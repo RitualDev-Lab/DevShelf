@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-22T10:33:36.188Z",
-  "totalScanned": 587,
-  "healthyCount": 557,
-  "flaggedCount": 30,
+  "timestamp": "2026-11-29T11:19:18.504Z",
+  "totalScanned": 612,
+  "healthyCount": 574,
+  "flaggedCount": 38,
   "flags": [
     {
       "name": "Flowise",
@@ -51,6 +51,22 @@
       "issueType": "ARCHIVED_REPO",
       "severity": "warning",
       "details": "Repository 'rhasspy/piper' has been marked archived by its maintainer."
+    },
+    {
+      "name": "Open Agent API",
+      "file": "ai-tools.json",
+      "url": "https://github.com/jiangxingfan1-coder/Open-Agent-API",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "GitHub repository returned HTTP 404 (Not Found or made private)."
+    },
+    {
+      "name": "Open Agent API",
+      "file": "ai-tools.json",
+      "url": "https://github.com/jiangxingfan1-coder/Open-Agent-API",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "Endpoint returned HTTP error code 404."
     },
     {
       "name": "Postgres MCP Server",
@@ -179,6 +195,54 @@
       "issueType": "HTTP_DEAD",
       "severity": "critical",
       "details": "Endpoint returned HTTP error code 404."
+    },
+    {
+      "name": "BrandShield",
+      "file": "cli-tools.json",
+      "url": "https://brand-checker.appwrite.network",
+      "issueType": "HTTP_DEAD",
+      "severity": "warning",
+      "details": "Endpoint returned HTTP error code 402."
+    },
+    {
+      "name": "Qorx CLI",
+      "file": "cli-tools.json",
+      "url": "https://github.com/bbrainfuckk/qorx/blob/main/docs/install.md",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "Endpoint returned HTTP error code 404."
+    },
+    {
+      "name": "FlashLane",
+      "file": "cli-tools.json",
+      "url": "https://github.com/RitualDev-Lab/FlashLane",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "GitHub repository returned HTTP 404 (Not Found or made private)."
+    },
+    {
+      "name": "FlashLane",
+      "file": "cli-tools.json",
+      "url": "https://github.com/RitualDev-Lab/FlashLane",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "Endpoint returned HTTP error code 404."
+    },
+    {
+      "name": "TheoremOS",
+      "file": "cli-tools.json",
+      "url": "https://github.com/huggingmath/theorem-os/blob/main/readme_en.md",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "Endpoint returned HTTP error code 404."
+    },
+    {
+      "name": "EverythingConnect",
+      "file": "cli-tools.json",
+      "url": "https://github.com/jiangxingfan1-coder/everythingconnect",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "GitHub repository returned HTTP 404 (Not Found or made private)."
     },
     {
       "name": "Aiven Free Tier",
