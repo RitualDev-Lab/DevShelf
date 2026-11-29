@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 613 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 614 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3982,6 +3982,14 @@ This updates #122....
 - **URL**: https://fairvalid.com/help/api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fairvalid-customer-api-and-mcp-integration.html
 - **Description**: MIT integration/skills for FairValid email verification and FairMatch via its proprietary hosted API/MCP. Account and credits required; 300 shared free credits monthly, optional purchases.
+
+### HeightPair MCP
+- **Category**: Other
+- **Pricing Model**: No published numeric request quota.
+- **Auth**: No Key
+- **URL**: https://heightpair.com/llms-full.txt
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/heightpair-mcp.html
+- **Description**: Four read-only tools for height comparisons, unit conversions, sourced reference dimensions and reference-based height percentiles. The public Streamable HTTP endpoint is https://heightpair.com/mcp.
 
 ### Supabase
 - **Category**: Databases & BaaS

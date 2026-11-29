@@ -1251,5 +1251,15 @@
     "rateLimit": "Account credits and service limits apply; 300 shared free credits monthly",
     "https": true,
     "tags": ["email-verification", "csv", "mcp", "api", "freemium"]
+  },
+  {
+    "name": "HeightPair MCP",
+    "category": "Other",
+    "description": "Four read-only tools for height comparisons, unit conversions, sourced reference dimensions and reference-based height percentiles. The public Streamable HTTP endpoint is https://heightpair.com/mcp.",
+    "url": "https://heightpair.com/llms-full.txt",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "No published numeric request quota.",
+    "https": true
   }
 ]

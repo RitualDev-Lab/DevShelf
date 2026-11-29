@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-29T22:25:32.807Z",
-  "totalCount": 613,
+  "updatedAt": "2026-11-29T23:35:01.345Z",
+  "totalCount": 614,
   "reposCount": 396,
   "facets": {
     "repos": 396
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 117,
     "cliTools": 146,
     "testingQa": 68,
-    "apis": 114,
+    "apis": 115,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 42,
@@ -6860,6 +6860,18 @@ window.DEVSHELF_DATA = {
         "api",
         "freemium"
       ],
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "HeightPair MCP",
+      "category": "Other",
+      "description": "Four read-only tools for height comparisons, unit conversions, sourced reference dimensions and reference-based height percentiles. The public Streamable HTTP endpoint is https://heightpair.com/mcp.",
+      "url": "https://heightpair.com/llms-full.txt",
+      "auth": "No Key",
+      "cors": "Yes",
+      "rateLimit": "No published numeric request quota.",
+      "https": true,
       "type": "api",
       "section": "Free & Public APIs"
     },
