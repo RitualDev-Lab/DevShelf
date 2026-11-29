@@ -833,6 +833,43 @@ DevShelf is initiated by the team at [RitualDev Lab](https://github.com/RitualDe
       </a><br />
       <sub>☁️ Sandscale (PR #300)</sub>
     </td>
+    <td align="center" width="160">
+      <a href="https://github.com/yuseferi">
+        <img src="https://github.com/yuseferi.png" width="70" style="border-radius: 50%;" alt="yuseferi"/><br />
+        <sub><b>yuseferi</b></sub>
+      </a><br />
+      <sub>⚡ TokenDefrag (PR #303)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/mclamee">
+        <img src="https://github.com/mclamee.png" width="70" style="border-radius: 50%;" alt="mclamee"/><br />
+        <sub><b>mclamee</b></sub>
+      </a><br />
+      <sub>📱 ShipWren (PR #306)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/meleganza">
+        <img src="https://github.com/meleganza.png" width="70" style="border-radius: 50%;" alt="meleganza"/><br />
+        <sub><b>meleganza</b></sub>
+      </a><br />
+      <sub>🌐 Melega Space API (PR #308)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/iyuyoung">
+        <img src="https://github.com/iyuyoung.png" width="70" style="border-radius: 50%;" alt="iyuyoung"/><br />
+        <sub><b>iyuyoung</b></sub>
+      </a><br />
+      <sub>📏 HeightPair MCP (PR #313)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/harbourlark">
+        <img src="https://github.com/harbourlark.png" width="70" style="border-radius: 50%;" alt="harbourlark"/><br />
+        <sub><b>harbourlark</b></sub>
+      </a><br />
+      <sub>🌊 Siebly Hyperliquid SDK (PR #315)</sub>
+    </td>
   </tr>
 </table>
 
