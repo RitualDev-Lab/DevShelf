@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-29T23:39:20.939Z",
-  "totalCount": 616,
-  "reposCount": 397,
+  "updatedAt": "2026-11-29T23:41:21.613Z",
+  "totalCount": 617,
+  "reposCount": 398,
   "facets": {
-    "repos": 397
+    "repos": 398
   },
   "counts": {
     "aiTools": 117,
-    "cliTools": 146,
+    "cliTools": 147,
     "testingQa": 69,
     "apis": 116,
     "freeCloud": 74,
@@ -4222,6 +4222,24 @@
         "sdk",
         "websocket",
         "api-client"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools"
+    },
+    {
+      "name": "TokenDefrag",
+      "category": "Coding-agent context and token measurement",
+      "description": "Estimates potential context-token savings from local Claude Code and OpenCode sessions. Shadow mode measures live requests without rewriting them or reducing the actual bill.",
+      "repo": "https://github.com/yuseferi/token-defrag",
+      "language": "Go",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "cli",
+        "claude-code",
+        "opencode",
+        "token-usage",
+        "cost-estimation"
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools"

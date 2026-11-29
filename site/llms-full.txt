@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 616 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 617 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2429,6 +2429,15 @@
 - **URL**: https://siebly.io/sdk/hyperliquid/javascript
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/siebly-hyperliquid-javascript-sdk-sieblyhyperliquid-api.html
 - **Description**: MIT-licensed Node.js and TypeScript SDK for the Hyperliquid API, with typed REST and WebSocket clients, built-in request signing for orders and transfers, and automatic WebSocket reconnect and resubscribe. Runs in Node.js, Bun, Deno, Cloudflare Workers and the browser, with runnable examples and...
+
+### TokenDefrag
+- **Category**: Coding-agent context and token measurement
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Go
+- **URL**: https://github.com/yuseferi/token-defrag
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tokendefrag.html
+- **Description**: Estimates potential context-token savings from local Claude Code and OpenCode sessions. Shadow mode measures live requests without rewriting them or reducing the actual bill.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
