@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-27T18:56:10.422Z",
-  "totalCount": 612,
-  "reposCount": 395,
+  "updatedAt": "2026-11-29T22:25:32.807Z",
+  "totalCount": 613,
+  "reposCount": 396,
   "facets": {
-    "repos": 395
+    "repos": 396
   },
   "counts": {
     "aiTools": 117,
-    "cliTools": 145,
+    "cliTools": 146,
     "testingQa": 68,
     "apis": 114,
     "freeCloud": 74,
@@ -4202,6 +4202,26 @@
       ],
       "statusTags": [
         "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools"
+    },
+    {
+      "name": "Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)",
+      "category": "TypeScript SDK for the Hyperliquid REST and WebSocket APIs",
+      "description": "MIT-licensed Node.js and TypeScript SDK for the Hyperliquid API, with typed REST and WebSocket clients, built-in request signing for orders and transfers, and automatic WebSocket reconnect and resubscribe. Runs in Node.js, Bun, Deno, Cloudflare Workers and the browser, with runnable examples and...",
+      "repo": "https://github.com/sieblyio/hyperliquid-api",
+      "url": "https://siebly.io/sdk/hyperliquid/javascript",
+      "language": "TypeScript / Node.js",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "hyperliquid",
+        "typescript",
+        "nodejs",
+        "sdk",
+        "websocket",
+        "api-client"
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools"

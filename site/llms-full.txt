@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 612 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 613 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2420,6 +2420,15 @@
 - **URL**: https://everythingconnect.pages.dev
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/everythingconnect.html
 - **Description**: Local tool gateway exposing ConnectIR definitions through CLI, MCP, ACP and OpenAPI, with dry runs and receipts. Native installers are published; the macOS build script uses ad-hoc signing and notarization is not established.
+
+### Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)
+- **Category**: TypeScript SDK for the Hyperliquid REST and WebSocket APIs
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **URL**: https://siebly.io/sdk/hyperliquid/javascript
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/siebly-hyperliquid-javascript-sdk-sieblyhyperliquid-api.html
+- **Description**: MIT-licensed Node.js and TypeScript SDK for the Hyperliquid API, with typed REST and WebSocket clients, built-in request signing for orders and transfers, and automatic WebSocket reconnect and resubscribe. Runs in Node.js, Bun, Deno, Cloudflare Workers and the browser, with runnable examples and...
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

@@ -1585,5 +1585,16 @@
     "codeSigned": false,
     "tags": ["mcp", "cli", "acp", "openapi", "local-tools"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)",
+    "category": "TypeScript SDK for the Hyperliquid REST and WebSocket APIs",
+    "description": "MIT-licensed Node.js and TypeScript SDK for the Hyperliquid API, with typed REST and WebSocket clients, built-in request signing for orders and transfers, and automatic WebSocket reconnect and resubscribe. Runs in Node.js, Bun, Deno, Cloudflare Workers and the browser, with runnable examples and...",
+    "repo": "https://github.com/sieblyio/hyperliquid-api",
+    "url": "https://siebly.io/sdk/hyperliquid/javascript",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["hyperliquid", "typescript", "nodejs", "sdk", "websocket", "api-client"]
   }
 ]
