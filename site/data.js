@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-27T18:56:10.422Z",
-  "totalCount": 612,
+  "updatedAt": "2026-11-29T05:29:06.241Z",
+  "totalCount": 611,
   "reposCount": 395,
   "facets": {
     "repos": 395
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 117,
     "cliTools": 145,
     "testingQa": 68,
-    "apis": 114,
+    "apis": 113,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 42,
@@ -5670,23 +5670,6 @@ window.DEVSHELF_DATA = {
         "No Card Required",
         "CI Verified"
       ],
-      "type": "api",
-      "section": "Free & Public APIs"
-    },
-    {
-      "name": "JSONBin.io",
-      "url": "https://jsonbin.io",
-      "category": "Development & Testing",
-      "description": "Free cloud storage for JSON data, ideal for prototyping frontend applications with mock backends.",
-      "auth": "Free API Key",
-      "cors": "Yes",
-      "rateLimit": "10,000 req/mo",
-      "https": true,
-      "statusTags": [
-        "Rate-Limited",
-        "CI Verified"
-      ],
-      "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs"
     },

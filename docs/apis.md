@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-114_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-113_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -57,7 +57,7 @@
 | [**Open Library Covers API**](https://openlibrary.org/dev/docs/api/covers) | 🟢 No Key | `Unlimited` | Retrieve book cover images and author portraits using ISBN, OCLC, LCCN, or OLID identifiers. |
 | [**Free Dictionary**](https://dictionaryapi.dev) | 🟢 No Key | `Unlimited` | Free developer-friendly English vocabulary API providing word origins, examples, and synonyms. |
 
-### <a id="development-testing"></a>Development & Testing (26)
+### <a id="development-testing"></a>Development & Testing (25)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -72,7 +72,6 @@
 | [**Httpbin.org**](https://httpbin.org) | 🟢 No Key | `Unlimited` | HTTP client testing service with endpoints for inspecting headers, status codes, methods, and payloads. |
 | [**RequestBin**](https://requestbin.com) | 🟢 No Key | `Unlimited` | Inspect HTTP requests and webhooks with real-time payload logging and debugging. |
 | [**Postman Echo**](https://postman-echo.com) | 🟢 No Key | `Unlimited` | Echo service to test REST clients, authorization headers, digest auth, and query parameters. |
-| [**JSONBin.io**](https://jsonbin.io) | 🔑 Free Key | `10,000 req/mo` | Free cloud storage for JSON data, ideal for prototyping frontend applications with mock backends. |
 | [**Mocky.io**](https://designer.mocky.io) | 🟢 No Key | `Unlimited` | Generate custom HTTP responses with custom bodies, headers, and status codes with zero backend setup. |
 | [**Beeceptor**](https://beeceptor.com) | 🟢 No Key | `50 req/day` | Create mock API endpoints in 5 seconds to test incoming webhooks, payloads, and simulated responses. |
 | [**Wikidata SPARQL API**](https://query.wikidata.org) | 🟢 No Key | `Unlimited` | Query Wikidata's linked open database using SPARQL queries to extract structured facts and entities. |
