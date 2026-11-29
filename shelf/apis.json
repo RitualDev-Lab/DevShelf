@@ -1261,5 +1261,15 @@
     "cors": "Yes",
     "rateLimit": "No published numeric request quota.",
     "https": true
+  },
+  {
+    "name": "Melega Space Public Read API",
+    "category": "Finance & Crypto",
+    "description": "Read the public beta endpoint catalogue and component status for Melega Space. The status endpoint returns component states and an observation timestamp. Example: https://melega.space/api/public/platform/status. Submitted by the Melega team on behalf of AMAAR ONE LTD.",
+    "url": "https://melega.space/developers",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
+    "https": true
   }
 ]

@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 614 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 615 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3990,6 +3990,14 @@ This updates #122....
 - **URL**: https://heightpair.com/llms-full.txt
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/heightpair-mcp.html
 - **Description**: Four read-only tools for height comparisons, unit conversions, sourced reference dimensions and reference-based height percentiles. The public Streamable HTTP endpoint is https://heightpair.com/mcp.
+
+### Melega Space Public Read API
+- **Category**: Finance & Crypto
+- **Pricing Model**: The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.
+- **Auth**: No Key
+- **URL**: https://melega.space/developers
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/melega-space-public-read-api.html
+- **Description**: Read the public beta endpoint catalogue and component status for Melega Space. The status endpoint returns component states and an observation timestamp. Example: https://melega.space/api/public/platform/status. Submitted by the Melega team on behalf of AMAAR ONE LTD.
 
 ### Supabase
 - **Category**: Databases & BaaS

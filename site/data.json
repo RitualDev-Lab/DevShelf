@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-29T23:35:01.345Z",
-  "totalCount": 614,
+  "updatedAt": "2026-11-29T23:37:14.757Z",
+  "totalCount": 615,
   "reposCount": 396,
   "facets": {
     "repos": 396
@@ -9,7 +9,7 @@
     "aiTools": 117,
     "cliTools": 146,
     "testingQa": 68,
-    "apis": 115,
+    "apis": 116,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 42,
@@ -6871,6 +6871,18 @@
       "auth": "No Key",
       "cors": "Yes",
       "rateLimit": "No published numeric request quota.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Melega Space Public Read API",
+      "category": "Finance & Crypto",
+      "description": "Read the public beta endpoint catalogue and component status for Melega Space. The status endpoint returns component states and an observation timestamp. Example: https://melega.space/api/public/platform/status. Submitted by the Melega team on behalf of AMAAR ONE LTD.",
+      "url": "https://melega.space/developers",
+      "auth": "No Key",
+      "cors": "Yes",
+      "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"
