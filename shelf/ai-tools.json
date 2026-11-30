@@ -1293,5 +1293,16 @@
     "license": "MIT (the template repository)",
     "featured": false,
     "tags": ["mcp", "memory", "claude-code", "codex", "git"]
+  },
+  {
+    "name": "SocialMediaScraper MCP (Python)",
+    "category": "MCP / Offline Request Planning",
+    "description": "Maker/AI-assisted submission: MIT Python stdio MCP with offline list_operations, describe_operation and preview_request across a dated 197-operation social-data catalog and 20 guides. Optional execute_request is disabled by default; live data needs a customer key/prepaid balance.",
+    "repo": "https://github.com/aistudio12/socialmediascraper-mcp",
+    "url": "https://socialmediascraper.org",
+    "language": "Python 3.11+",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["mcp", "python", "social-data", "offline-preview", "request-planning"]
   }
 ]
