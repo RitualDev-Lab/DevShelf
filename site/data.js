@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-30T01:23:54.784Z",
-  "totalCount": 619,
+  "updatedAt": "2026-11-30T01:25:42.461Z",
+  "totalCount": 620,
   "reposCount": 399,
   "facets": {
     "repos": 399
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 117,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 117,
+    "apis": 118,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 42,
@@ -6950,6 +6950,18 @@ window.DEVSHELF_DATA = {
       "category": "Other",
       "description": "Two free educational tools calculate a theoretical IQ percentile on a fixed mean-100/SD-15 curve and explain score ranges using published guides. No account or API key; does not access personal test results, reports or the question bank. Not a clinical or population-calibrated assessment....",
       "url": "https://iqinsight.io/developers/mcp",
+      "auth": "No Key",
+      "cors": "Unknown",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Pool Care Calculators MCP",
+      "category": "Other",
+      "description": "Two free public tools estimate pool salt addition and pool volume. No account or API key. Uses measured readings and user-supplied targets; includes estimation notes and retest cautions. Does not measure water or control equipment. A public Streamable HTTP endpoint.\n\nThis is a public Streamable...",
+      "url": "https://poolcarecalculators.com/mcp",
       "auth": "No Key",
       "cors": "Unknown",
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",

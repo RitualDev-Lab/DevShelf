@@ -1281,5 +1281,15 @@
     "cors": "Unknown",
     "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
     "https": true
+  },
+  {
+    "name": "Pool Care Calculators MCP",
+    "category": "Other",
+    "description": "Two free public tools estimate pool salt addition and pool volume. No account or API key. Uses measured readings and user-supplied targets; includes estimation notes and retest cautions. Does not measure water or control equipment. A public Streamable HTTP endpoint.\n\nThis is a public Streamable...",
+    "url": "https://poolcarecalculators.com/mcp",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+    "https": true
   }
 ]

@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-117_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-118_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -172,7 +172,7 @@
 | [**Dev.to API**](https://developers.forem.com/api/v1) | 🔑 Free Key | `30 req/30sec` | REST API for DEV Community (Forem) accessing articles, tag listings, user feeds, and comments. |
 | [**Reddit JSON API**](https://www.reddit.com/dev/api) | 🟢 No Key | `60 req/min` | Append .json to almost any public Reddit URL to get structured JSON post data and subreddit feeds. |
 
-### <a id="other"></a>Other (5)
+### <a id="other"></a>Other (6)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -181,6 +181,7 @@
 | [**CareJobs.Now Open Healthcare Jobs and Pay Data**](https://carejobs.now/data) | 🟢 No Key | `Unlimited (no key, read-only, cached static JSON)` | Free, no-key JSON and CSV endpoints providing US healthcare open jobs and posted hourly pay by role and employer. Aggregated daily from 270+ employers' career sites, complete with OpenAPI 3.1 specifications. |
 | [**HeightPair MCP**](https://heightpair.com/llms-full.txt) | 🟢 No Key | `No published numeric request quota.` | Four read-only tools for height comparisons, unit conversions, sourced reference dimensions and reference-based height percentiles. The public Streamable HTTP endpoint is https://heightpair.com/mcp. |
 | [**IQInsight MCP**](https://iqinsight.io/developers/mcp) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Two free educational tools calculate a theoretical IQ percentile on a fixed mean-100/SD-15 curve and explain score ranges using published guides. No account or API key; does not access personal test results, reports or the question bank. Not a clinical or population-calibrated assessment.... |
+| [**Pool Care Calculators MCP**](https://poolcarecalculators.com/mcp) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Two free public tools estimate pool salt addition and pool volume. No account or API key. Uses measured readings and user-supplied targets; includes estimation notes and retest cautions. Does not measure water or control equipment. A public Streamable HTTP endpoint.  This is a public Streamable... |
 
 ### <a id="science-astronomy"></a>Science & Astronomy (6)
 
