@@ -1,5 +1,5 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-29T23:44:15.832Z",
+  "updatedAt": "2026-11-30T00:02:35.885Z",
   "totalCount": 617,
   "reposCount": 398,
   "facets": {
@@ -4229,7 +4229,7 @@ window.DEVSHELF_DATA = {
     {
       "name": "TokenDefrag",
       "category": "Coding-agent context and token measurement",
-      "description": "Estimates potential context-token savings from local Claude Code and OpenCode sessions. Shadow mode measures live requests without rewriting them or reducing the actual bill.",
+      "description": "Shortens bulky tool output before Claude Code (beta) and OpenCode (experimental) read it, with an opt-in live mode, shadow-mode measurement, and offline savings estimates. Savings are estimates, not measured bills.",
       "repo": "https://github.com/yuseferi/token-defrag",
       "language": "Go",
       "license": "MIT",

@@ -58,7 +58,7 @@
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
-| [**TokenDefrag**](https://github.com/yuseferi/token-defrag) | `Go` | `MIT` | Estimates potential context-token savings from local Claude Code and OpenCode sessions. Shadow mode measures live requests without rewriting them or reducing the actual bill. | [GitHub](https://github.com/yuseferi/token-defrag) |
+| [**TokenDefrag**](https://github.com/yuseferi/token-defrag) | `Go` | `MIT` | Shortens bulky tool output before Claude Code (beta) and OpenCode (experimental) read it, with an opt-in live mode, shadow-mode measurement, and offline savings estimates. Savings are estimates, not measured bills. | [GitHub](https://github.com/yuseferi/token-defrag) |
 
 ### <a id="database-sql"></a>Database & SQL (8)
 
