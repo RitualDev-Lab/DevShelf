@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-11-30T14:01:41.616Z",
+  "updatedAt": "2026-11-30T14:03:49.686Z",
   "slug": "boilerplates",
   "name": "1-Click Deploy Boilerplates",
-  "count": 42,
+  "count": 43,
   "items": [
     {
       "name": "AstroWind Starter",
@@ -736,6 +736,24 @@
       "statusTags": [
         "No Card Required",
         "CI Verified"
+      ],
+      "type": "boilerplate",
+      "section": "One-Click Deployment Boilerplates"
+    },
+    {
+      "name": "Zelo",
+      "category": "Multi-tenant SaaS foundation",
+      "description": "Self-hostable multi-tenant SaaS foundation with a NestJS API, React admin, RBAC, subscriptions and independent business Cores. AI Native and MCP are optional. Submitted on behalf of the maintainer with AI assistance.",
+      "repo": "https://github.com/jinpen-g/zelo",
+      "language": "TypeScript / Node.js",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "saas",
+        "multi-tenancy",
+        "nestjs",
+        "react",
+        "self-hosted"
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates"

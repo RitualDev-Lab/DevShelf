@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 624 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 625 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -5234,6 +5234,15 @@ This is a public Streamable...
 - **URL**: https://github.com/reflex-dev/reflex
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/reflex-full-stack-starter.html
 - **Description**: Pure Python full-stack reactive web application starter. Builds interactive UIs with FastAPI backend and React frontend with zero JavaScript required.
+
+### Zelo
+- **Category**: Multi-tenant SaaS foundation
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **URL**: https://github.com/jinpen-g/zelo
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/zelo.html
+- **Description**: Self-hostable multi-tenant SaaS foundation with a NestJS API, React admin, RBAC, subscriptions and independent business Cores. AI Native and MCP are optional. Submitted on behalf of the maintainer with AI assistance.
 
 ### Zed
 - **Category**: Developer Utilities & CLI

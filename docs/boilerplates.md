@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Boilerplates](https://img.shields.io/badge/Boilerplates-42_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Boilerplates](https://img.shields.io/badge/Boilerplates-43_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & Full-Stack Starters](#ai-full-stack-starters) • [BaaS & Databases](#baas-databases) • [Backend & Microservices](#backend-microservices) • [Full-Stack Web Starter](#full-stack-web-starter) • [Mobile & Cross-Platform](#mobile-cross-platform) • [SaaS & Dashboard Starters](#saas-dashboard-starters) • [Static Site & Documentation](#static-site-documentation)
+[AI & Full-Stack Starters](#ai-full-stack-starters) • [BaaS & Databases](#baas-databases) • [Backend & Microservices](#backend-microservices) • [Full-Stack Web Starter](#full-stack-web-starter) • [Mobile & Cross-Platform](#mobile-cross-platform) • [Multi-tenant SaaS foundation](#multi-tenant-saas-foundation) • [SaaS & Dashboard Starters](#saas-dashboard-starters) • [Static Site & Documentation](#static-site-documentation)
 
 ---
 
@@ -70,6 +70,12 @@
 | [**Tauri App Starter**](https://github.com/tauri-apps/tauri) | **Tauri / Desktop** | [🚀 **Deploy**](https://tauri.app) | `100% Free Open Source` | Build tiny, blazingly fast binaries for all major desktop and mobile platforms using web frontend and Rust backend. |
 | [**Electron React Boilerplate**](https://github.com/electron-react-boilerplate/electron-react-boilerplate) | **Electron / Desktop** | [🚀 **Deploy**](https://electron-react-boilerplate.js.org) | `100% Free Open Source` | Scalable desktop application template using Electron, React, TypeScript, and Webpack with hot reload. |
 | [**Flutter Starter Kit**](https://github.com/flutter/samples) | **Flutter / Mobile** | [🚀 **Deploy**](https://flutter.dev) | `100% Free Open Source` | Official multi-platform starter templates from Google Flutter covering state management and Material 3. |
+
+### <a id="multi-tenant-saas-foundation"></a>Multi-tenant SaaS foundation (1)
+
+| Template & Repository | Platform | 1-Click Deploy | Free Tier Cost | Description |
+| :--- | :---: | :---: | :---: | :--- |
+| [**Zelo**](https://github.com/jinpen-g/zelo) | **** | [🚀 **Deploy**](undefined) | `` | Self-hostable multi-tenant SaaS foundation with a NestJS API, React admin, RBAC, subscriptions and independent business Cores. AI Native and MCP are optional. Submitted on behalf of the maintainer with AI assistance. |
 
 ### <a id="saas-dashboard-starters"></a>SaaS & Dashboard Starters (5)
 

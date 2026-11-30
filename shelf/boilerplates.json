@@ -502,5 +502,15 @@
     "language": "Python",
     "license": "Apache-2.0",
     "statusTags": ["No Card Required", "CI Verified"]
+  },
+  {
+    "name": "Zelo",
+    "category": "Multi-tenant SaaS foundation",
+    "description": "Self-hostable multi-tenant SaaS foundation with a NestJS API, React admin, RBAC, subscriptions and independent business Cores. AI Native and MCP are optional. Submitted on behalf of the maintainer with AI assistance.",
+    "repo": "https://github.com/jinpen-g/zelo",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["saas", "multi-tenancy", "nestjs", "react", "self-hosted"]
   }
 ]
