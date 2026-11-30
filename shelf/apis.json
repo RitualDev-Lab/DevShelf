@@ -1271,5 +1271,15 @@
     "cors": "Yes",
     "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
     "https": true
+  },
+  {
+    "name": "IQInsight MCP",
+    "category": "Other",
+    "description": "Two free educational tools calculate a theoretical IQ percentile on a fixed mean-100/SD-15 curve and explain score ranges using published guides. No account or API key; does not access personal test results, reports or the question bank. Not a clinical or population-calibrated assessment....",
+    "url": "https://iqinsight.io/developers/mcp",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+    "https": true
   }
 ]
