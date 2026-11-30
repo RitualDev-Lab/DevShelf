@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 623 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 624 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1086,6 +1086,15 @@
 - **URL**: https://thesmartoken.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/smartoken-mcp.html
 - **Description**: Local MCP server for model discovery and chat via SmarToken. Model listing is free without a key; chat requires a user-supplied prepaid key and may incur usage charges.
+
+### Cloud Alter Ego
+- **Category**: AI memory in plain files
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT (the template repository)
+- **Language**: Python
+- **URL**: https://cloudalterego.cafeboon.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/cloud-alter-ego.html
+- **Description**: MIT template that keeps AI rules and session journals as plain files in Git. I built it; the linked hosted Alter Ego connector (MCP) logs every question automatically but is a separate service and is not open source.
 
 ### FinePrint AI
 - **Category**: Developer Utilities

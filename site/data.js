@@ -1,12 +1,12 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-30T01:32:02.965Z",
-  "totalCount": 623,
-  "reposCount": 399,
+  "updatedAt": "2026-11-30T14:01:41.616Z",
+  "totalCount": 624,
+  "reposCount": 400,
   "facets": {
-    "repos": 399
+    "repos": 400
   },
   "counts": {
-    "aiTools": 117,
+    "aiTools": 118,
     "cliTools": 148,
     "testingQa": 69,
     "apis": 121,
@@ -1904,6 +1904,25 @@ window.DEVSHELF_DATA = {
         "python",
         "model discovery",
         "api gateway"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "Cloud Alter Ego",
+      "category": "AI memory in plain files",
+      "description": "MIT template that keeps AI rules and session journals as plain files in Git. I built it; the linked hosted Alter Ego connector (MCP) logs every question automatically but is a separate service and is not open source.",
+      "repo": "https://github.com/sebastiaanboon/cloud-alter-ego",
+      "url": "https://cloudalterego.cafeboon.com",
+      "language": "Python",
+      "license": "MIT (the template repository)",
+      "featured": false,
+      "tags": [
+        "mcp",
+        "memory",
+        "claude-code",
+        "codex",
+        "git"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs"

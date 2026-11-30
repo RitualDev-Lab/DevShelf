@@ -1282,5 +1282,16 @@
     "license": "MIT",
     "featured": false,
     "tags": ["mcp", "python", "model discovery", "api gateway"]
+  },
+  {
+    "name": "Cloud Alter Ego",
+    "category": "AI memory in plain files",
+    "description": "MIT template that keeps AI rules and session journals as plain files in Git. I built it; the linked hosted Alter Ego connector (MCP) logs every question automatically but is a separate service and is not open source.",
+    "repo": "https://github.com/sebastiaanboon/cloud-alter-ego",
+    "url": "https://cloudalterego.cafeboon.com",
+    "language": "Python",
+    "license": "MIT (the template repository)",
+    "featured": false,
+    "tags": ["mcp", "memory", "claude-code", "codex", "git"]
   }
 ]

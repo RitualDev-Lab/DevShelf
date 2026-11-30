@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-11-30T01:32:02.965Z",
+  "updatedAt": "2026-11-30T14:01:41.616Z",
   "slug": "ai",
   "name": "AI Agents & Local LLMs",
-  "count": 117,
+  "count": 118,
   "items": [
     {
       "name": "PromptShield",
@@ -1893,6 +1893,25 @@
         "python",
         "model discovery",
         "api gateway"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "Cloud Alter Ego",
+      "category": "AI memory in plain files",
+      "description": "MIT template that keeps AI rules and session journals as plain files in Git. I built it; the linked hosted Alter Ego connector (MCP) logs every question automatically but is a separate service and is not open source.",
+      "repo": "https://github.com/sebastiaanboon/cloud-alter-ego",
+      "url": "https://cloudalterego.cafeboon.com",
+      "language": "Python",
+      "license": "MIT (the template repository)",
+      "featured": false,
+      "tags": [
+        "mcp",
+        "memory",
+        "claude-code",
+        "codex",
+        "git"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs"
