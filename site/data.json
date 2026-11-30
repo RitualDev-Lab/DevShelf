@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T01:29:48.223Z",
-  "totalCount": 622,
+  "updatedAt": "2026-11-30T01:32:02.965Z",
+  "totalCount": 623,
   "reposCount": 399,
   "facets": {
     "repos": 399
@@ -9,7 +9,7 @@
     "aiTools": 117,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 120,
+    "apis": 121,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 42,
@@ -6986,6 +6986,18 @@
       "category": "Other",
       "description": "Two free read-only tools search published printable word searches, crosswords and mazes and retrieve exact puzzle details, instructions and real Letter/A4 PDF files. Each PDF includes an answer on page 2. No account or API key. This endpoint does not generate custom puzzles or search a math...",
       "url": "https://jotoak.com/developers/mcp",
+      "auth": "No Key",
+      "cors": "Unknown",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Raploom MCP",
+      "category": "Entertainment & Media",
+      "description": "Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private...",
+      "url": "https://raploom.com/llms.txt",
       "auth": "No Key",
       "cors": "Unknown",
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",

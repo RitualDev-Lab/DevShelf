@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 622 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 623 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4059,6 +4059,14 @@ This is a public Streamable...
 - **URL**: https://jotoak.com/developers/mcp
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/jotoak-mcp.html
 - **Description**: Two free read-only tools search published printable word searches, crosswords and mazes and retrieve exact puzzle details, instructions and real Letter/A4 PDF files. Each PDF includes an answer on page 2. No account or API key. This endpoint does not generate custom puzzles or search a math...
+
+### Raploom MCP
+- **Category**: Entertainment & Media
+- **Pricing Model**: No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.
+- **Auth**: No Key
+- **URL**: https://raploom.com/llms.txt
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/raploom-mcp.html
+- **Description**: Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private...
 
 ### Supabase
 - **Category**: Databases & BaaS

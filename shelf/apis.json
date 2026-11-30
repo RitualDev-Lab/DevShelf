@@ -1311,5 +1311,15 @@
     "cors": "Unknown",
     "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
     "https": true
+  },
+  {
+    "name": "Raploom MCP",
+    "category": "Entertainment & Media",
+    "description": "Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private...",
+    "url": "https://raploom.com/llms.txt",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+    "https": true
   }
 ]
