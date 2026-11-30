@@ -870,6 +870,20 @@ DevShelf is initiated by the team at [RitualDev Lab](https://github.com/RitualDe
       </a><br />
       <sub>🌊 Siebly Hyperliquid SDK (PR #315)</sub>
     </td>
+    <td align="center" width="160">
+      <a href="https://github.com/SebastiaanBoon">
+        <img src="https://github.com/SebastiaanBoon.png" width="70" style="border-radius: 50%;" alt="SebastiaanBoon"/><br />
+        <sub><b>SebastiaanBoon</b></sub>
+      </a><br />
+      <sub>🧠 Cloud Alter Ego (PR #334)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/JinPen-G">
+        <img src="https://github.com/JinPen-G.png" width="70" style="border-radius: 50%;" alt="JinPen-G"/><br />
+        <sub><b>JinPen-G</b></sub>
+      </a><br />
+      <sub>🧱 Zelo (PR #336)</sub>
+    </td>
   </tr>
 </table>
 
