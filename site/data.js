@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-30T16:46:34.152Z",
-  "totalCount": 626,
+  "updatedAt": "2026-12-01T14:53:57.735Z",
+  "totalCount": 627,
   "reposCount": 402,
   "facets": {
     "repos": 402
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 119,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 121,
+    "apis": 122,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 43,
@@ -7039,6 +7039,18 @@ window.DEVSHELF_DATA = {
       "auth": "No Key",
       "cors": "Unknown",
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Bigger vs Measurements MCP",
+      "category": "Other (reference data)",
+      "description": "Public read-only MCP service for sourced real-world dimensions. The three tools search objects, return an adopted measurement with its source and scope, and compare two objects. Streamable HTTP endpoint: https://biggervs.com/mcp (no API key). Registry: com.biggervs/biggervs.",
+      "url": "https://biggervs.com/.well-known/mcp.json",
+      "auth": "No Key",
+      "cors": "Unknown; tested with a native MCP HTTP client.",
+      "rateLimit": "Not published.",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"

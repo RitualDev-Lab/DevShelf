@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 626 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 627 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4085,6 +4085,14 @@ This is a public Streamable...
 - **URL**: https://raploom.com/llms.txt
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/raploom-mcp.html
 - **Description**: Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private...
+
+### Bigger vs Measurements MCP
+- **Category**: Other (reference data)
+- **Pricing Model**: Not published.
+- **Auth**: No Key
+- **URL**: https://biggervs.com/.well-known/mcp.json
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bigger-vs-measurements-mcp.html
+- **Description**: Public read-only MCP service for sourced real-world dimensions. The three tools search objects, return an adopted measurement with its source and scope, and compare two objects. Streamable HTTP endpoint: https://biggervs.com/mcp (no API key). Registry: com.biggervs/biggervs.
 
 ### Supabase
 - **Category**: Databases & BaaS
