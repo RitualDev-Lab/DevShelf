@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-11-30T16:41:25.644Z",
+  "updatedAt": "2026-11-30T16:43:40.104Z",
   "slug": "cli",
   "name": "CLI & Developer Productivity",
   "count": 148,
@@ -2326,7 +2326,7 @@
     {
       "name": "TokenDefrag",
       "category": "Coding-agent context and token measurement",
-      "description": "Shortens bulky tool output before Claude Code (beta) and OpenCode (experimental) read it, with an opt-in live mode, shadow-mode measurement, and offline savings estimates. Savings are estimates, not measured bills.",
+      "description": "Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it, with an opt-in live mode and offline savings estimates. A paired mock eval sent 37.3% fewer prompt tokens; real-session savings are estimates, not measured bills.",
       "repo": "https://github.com/yuseferi/token-defrag",
       "language": "Go",
       "license": "MIT",

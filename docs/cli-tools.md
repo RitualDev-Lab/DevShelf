@@ -58,7 +58,7 @@
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
-| [**TokenDefrag**](https://github.com/yuseferi/token-defrag) | `Go` | `MIT` | Shortens bulky tool output before Claude Code (beta) and OpenCode (experimental) read it, with an opt-in live mode, shadow-mode measurement, and offline savings estimates. Savings are estimates, not measured bills. | [GitHub](https://github.com/yuseferi/token-defrag) |
+| [**TokenDefrag**](https://github.com/yuseferi/token-defrag) | `Go` | `MIT` | Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it, with an opt-in live mode and offline savings estimates. A paired mock eval sent 37.3% fewer prompt tokens; real-session savings are estimates, not measured bills. | [GitHub](https://github.com/yuseferi/token-defrag) |
 
 ### <a id="database-sql"></a>Database & SQL (8)
 
