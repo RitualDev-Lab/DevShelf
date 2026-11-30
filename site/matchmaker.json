@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-23T16:40:25.658Z",
-  "totalProjects": 21,
-  "totalOpenIssues": 35,
-  "activeProjects": 20,
+  "updatedAt": "2026-11-30T17:36:06.557Z",
+  "totalProjects": 22,
+  "totalOpenIssues": 40,
+  "activeProjects": 21,
   "staleProjects": 1,
   "projects": [
     {
@@ -24,10 +24,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 95563,
-      "forks": 11819,
-      "pushedAt": "2026-11-23T16:38:51Z",
-      "lastActivityRelative": "just now",
+      "stars": 96058,
+      "forks": 11934,
+      "pushedAt": "2026-11-30T17:13:48Z",
+      "lastActivityRelative": "22m ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -50,10 +50,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 26185,
-      "forks": 1460,
-      "pushedAt": "2026-11-23T16:31:43Z",
-      "lastActivityRelative": "8m ago",
+      "stars": 26273,
+      "forks": 1538,
+      "pushedAt": "2026-11-30T17:31:24Z",
+      "lastActivityRelative": "4m ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -91,10 +91,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 41078,
-      "forks": 2366,
-      "pushedAt": "2026-11-23T16:35:07Z",
-      "lastActivityRelative": "5m ago",
+      "stars": 41199,
+      "forks": 2374,
+      "pushedAt": "2026-11-29T21:56:58Z",
+      "lastActivityRelative": "19h ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -158,10 +158,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 30707,
-      "forks": 2444,
-      "pushedAt": "2026-11-23T16:24:30Z",
-      "lastActivityRelative": "15m ago",
+      "stars": 30911,
+      "forks": 2466,
+      "pushedAt": "2026-11-30T17:30:30Z",
+      "lastActivityRelative": "5m ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -184,10 +184,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 16670,
-      "forks": 506,
-      "pushedAt": "2026-11-23T09:45:37Z",
-      "lastActivityRelative": "6h ago",
+      "stars": 16788,
+      "forks": 520,
+      "pushedAt": "2026-11-30T12:38:58Z",
+      "lastActivityRelative": "4h ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -210,10 +210,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 4668,
-      "forks": 220,
-      "pushedAt": "2026-11-23T10:21:15Z",
-      "lastActivityRelative": "6h ago",
+      "stars": 4676,
+      "forks": 226,
+      "pushedAt": "2026-11-30T09:08:42Z",
+      "lastActivityRelative": "8h ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -236,12 +236,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 12631,
-      "forks": 703,
-      "pushedAt": "2026-11-23T14:29:31Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 12634,
+      "forks": 702,
+      "pushedAt": "2026-11-27T09:28:12Z",
+      "lastActivityRelative": "3d ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 3
     },
     {
       "name": "WezTerm",
@@ -266,10 +266,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 29667,
-      "forks": 1895,
-      "pushedAt": "2026-11-23T13:18:31Z",
-      "lastActivityRelative": "3h ago",
+      "stars": 29753,
+      "forks": 1924,
+      "pushedAt": "2026-11-30T10:35:54Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -292,12 +292,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 20509,
-      "forks": 1777,
-      "pushedAt": "2026-11-21T16:28:17Z",
-      "lastActivityRelative": "2d ago",
+      "stars": 20522,
+      "forks": 1775,
+      "pushedAt": "2026-11-25T18:28:32Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 2
+      "daysInactive": 4
     },
     {
       "name": "Open Source Ideas",
@@ -323,8 +323,8 @@
       "pushedAt": "2025-09-24T14:59:31Z",
       "lastActivityRelative": "1y ago",
       "staleWarning": true,
-      "daysInactive": 425,
-      "staleReason": "Repository inactive for 425 days (>6 months)"
+      "daysInactive": 432,
+      "staleReason": "Repository inactive for 432 days (>6 months)"
     },
     {
       "name": "Up-For-Grabs",
@@ -345,10 +345,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6041,
-      "forks": 2548,
-      "pushedAt": "2026-11-23T13:55:36Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 6046,
+      "forks": 2573,
+      "pushedAt": "2026-11-30T13:24:58Z",
+      "lastActivityRelative": "4h ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -371,10 +371,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 459533,
-      "forks": 47411,
-      "pushedAt": "2026-11-23T15:11:56Z",
-      "lastActivityRelative": "1h ago",
+      "stars": 459766,
+      "forks": 47355,
+      "pushedAt": "2026-11-30T15:28:16Z",
+      "lastActivityRelative": "2h ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -415,7 +415,7 @@
           "title": "Allow to switch into different arrow types when using \"Tab\" switcher when bound to element/s or text",
           "url": "https://github.com/excalidraw/excalidraw/issues/9656",
           "createdAt": "2025-06-15T06:20:15Z",
-          "comments": 11,
+          "comments": 12,
           "labels": [
             "enhancement",
             "good first issue"
@@ -436,17 +436,17 @@
           "title": "Refactor point types ` { x, y }` to the proper unified point type in `@excalidraw/math`",
           "url": "https://github.com/excalidraw/excalidraw/issues/9297",
           "createdAt": "2025-03-24T14:10:41Z",
-          "comments": 18,
+          "comments": 19,
           "labels": [
             "good first issue"
           ],
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 136178,
-      "forks": 16261,
-      "pushedAt": "2026-11-23T15:46:31Z",
-      "lastActivityRelative": "53m ago",
+      "stars": 136604,
+      "forks": 16376,
+      "pushedAt": "2026-11-30T16:43:47Z",
+      "lastActivityRelative": "52m ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -469,12 +469,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 50341,
-      "forks": 15738,
+      "stars": 50502,
+      "forks": 15804,
       "pushedAt": "2026-11-13T19:35:07Z",
-      "lastActivityRelative": "9d ago",
+      "lastActivityRelative": "16d ago",
       "staleWarning": false,
-      "daysInactive": 9
+      "daysInactive": 16
     },
     {
       "name": "Documenso",
@@ -495,10 +495,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 15881,
-      "forks": 3532,
-      "pushedAt": "2026-11-23T09:36:24Z",
-      "lastActivityRelative": "7h ago",
+      "stars": 15961,
+      "forks": 3556,
+      "pushedAt": "2026-11-30T03:23:04Z",
+      "lastActivityRelative": "14h ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -521,9 +521,9 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 61368,
-      "forks": 10155,
-      "pushedAt": "2026-11-23T16:40:03Z",
+      "stars": 61702,
+      "forks": 10244,
+      "pushedAt": "2026-11-30T17:35:35Z",
       "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0
@@ -564,10 +564,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 55884,
-      "forks": 12076,
-      "pushedAt": "2026-11-23T16:27:16Z",
-      "lastActivityRelative": "13m ago",
+      "stars": 55962,
+      "forks": 12094,
+      "pushedAt": "2026-11-30T17:35:04Z",
+      "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -647,10 +647,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 40418,
-      "forks": 9838,
-      "pushedAt": "2026-11-23T16:23:54Z",
-      "lastActivityRelative": "16m ago",
+      "stars": 40828,
+      "forks": 9950,
+      "pushedAt": "2026-11-30T17:18:31Z",
+      "lastActivityRelative": "17m ago",
       "staleWarning": false,
       "daysInactive": 0
     },
@@ -673,12 +673,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 79427,
-      "forks": 6352,
+      "stars": 79805,
+      "forks": 6407,
       "pushedAt": "2026-11-15T11:08:51Z",
-      "lastActivityRelative": "8d ago",
+      "lastActivityRelative": "15d ago",
       "staleWarning": false,
-      "daysInactive": 8
+      "daysInactive": 15
     },
     {
       "name": "Affine",
@@ -699,9 +699,9 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 77211,
-      "forks": 5657,
-      "pushedAt": "2026-11-23T16:39:12Z",
+      "stars": 80722,
+      "forks": 6024,
+      "pushedAt": "2026-11-30T17:35:25Z",
       "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0
@@ -725,12 +725,87 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 25218,
-      "forks": 3410,
+      "stars": 25248,
+      "forks": 3420,
       "pushedAt": "2026-10-27T02:24:37Z",
-      "lastActivityRelative": "27d ago",
+      "lastActivityRelative": "1mo ago",
       "staleWarning": false,
-      "daysInactive": 27
+      "daysInactive": 34
+    },
+    {
+      "name": "Open Wearables",
+      "repo": "https://github.com/the-momentum/open-wearables",
+      "category": "Open-Source SaaS & Web Apps",
+      "language": "Python",
+      "seeking": "Python SDK, provider support, and sync performance work",
+      "description": "Self-hosted platform that brings wearable health data into a shared model and API for developers building health and fitness products. The MIT-licensed core runs in infrastructure the team controls.",
+      "openGoodFirstIssuesCount": 5,
+      "issues": [
+        {
+          "title": "feat: consider adding series types for unmapped Ultrahuman metrics",
+          "url": "https://github.com/the-momentum/open-wearables/issues/663",
+          "createdAt": "2026-03-24T11:48:45Z",
+          "comments": 2,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "backend",
+            "ultrahuman"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "N+1 query in sync_vendor_data - batch data_source lookups and event_record inserts",
+          "url": "https://github.com/the-momentum/open-wearables/issues/492",
+          "createdAt": "2026-02-19T13:22:43Z",
+          "comments": 3,
+          "labels": [
+            "good first issue",
+            "backend",
+            "performance"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Provider request: Xiaomi",
+          "url": "https://github.com/the-momentum/open-wearables/issues/333",
+          "createdAt": "2026-01-19T14:11:27Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "provider-request"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Stress testing for high-frequency data access",
+          "url": "https://github.com/the-momentum/open-wearables/issues/169",
+          "createdAt": "2025-12-10T15:18:00Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "backend"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Create Python SDK for Open Wearables API",
+          "url": "https://github.com/the-momentum/open-wearables/issues/119",
+          "createdAt": "2025-12-07T00:40:55Z",
+          "comments": 2,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 2831,
+      "forks": 556,
+      "pushedAt": "2026-11-30T14:54:46Z",
+      "lastActivityRelative": "2h ago",
+      "staleWarning": false,
+      "daysInactive": 0
     }
   ]
 }
