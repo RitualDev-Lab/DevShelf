@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 617 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 618 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2438,6 +2438,15 @@
 - **URL**: https://github.com/yuseferi/token-defrag
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tokendefrag.html
 - **Description**: Shortens bulky tool output before Claude Code (beta) and OpenCode (experimental) read it, with an opt-in live mode, shadow-mode measurement, and offline savings estimates. Savings are estimates, not measured bills.
+
+### Siebly Bybit JavaScript SDK (bybit-api)
+- **Category**: TypeScript SDK for the Bybit V5 REST and WebSocket APIs
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **URL**: https://siebly.io/sdk/bybit/javascript
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/siebly-bybit-javascript-sdk-bybit-api.html
+- **Description**: MIT-licensed Node.js and TypeScript SDK for the Bybit V5 API, with typed REST, WebSocket and WebSocket API clients, built-in request signing and automatic WebSocket reconnect and resubscribe. Runs in Node.js and the browser, with runnable examples and testnet support.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

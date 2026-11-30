@@ -1,13 +1,13 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-30T00:02:35.885Z",
-  "totalCount": 617,
-  "reposCount": 398,
+  "updatedAt": "2026-11-30T00:59:51.518Z",
+  "totalCount": 618,
+  "reposCount": 399,
   "facets": {
-    "repos": 398
+    "repos": 399
   },
   "counts": {
     "aiTools": 117,
-    "cliTools": 147,
+    "cliTools": 148,
     "testingQa": 69,
     "apis": 116,
     "freeCloud": 74,
@@ -4240,6 +4240,26 @@ window.DEVSHELF_DATA = {
         "opencode",
         "token-usage",
         "cost-estimation"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools"
+    },
+    {
+      "name": "Siebly Bybit JavaScript SDK (bybit-api)",
+      "category": "TypeScript SDK for the Bybit V5 REST and WebSocket APIs",
+      "description": "MIT-licensed Node.js and TypeScript SDK for the Bybit V5 API, with typed REST, WebSocket and WebSocket API clients, built-in request signing and automatic WebSocket reconnect and resubscribe. Runs in Node.js and the browser, with runnable examples and testnet support.",
+      "repo": "https://github.com/sieblyio/bybit-api",
+      "url": "https://siebly.io/sdk/bybit/javascript",
+      "language": "TypeScript / Node.js",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "bybit",
+        "typescript",
+        "nodejs",
+        "sdk",
+        "websocket",
+        "api-client"
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools"

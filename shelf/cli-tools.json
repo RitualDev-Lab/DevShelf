@@ -1606,5 +1606,16 @@
     "license": "MIT",
     "featured": false,
     "tags": ["cli", "claude-code", "opencode", "token-usage", "cost-estimation"]
+  },
+  {
+    "name": "Siebly Bybit JavaScript SDK (bybit-api)",
+    "category": "TypeScript SDK for the Bybit V5 REST and WebSocket APIs",
+    "description": "MIT-licensed Node.js and TypeScript SDK for the Bybit V5 API, with typed REST, WebSocket and WebSocket API clients, built-in request signing and automatic WebSocket reconnect and resubscribe. Runs in Node.js and the browser, with runnable examples and testnet support.",
+    "repo": "https://github.com/sieblyio/bybit-api",
+    "url": "https://siebly.io/sdk/bybit/javascript",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["bybit", "typescript", "nodejs", "sdk", "websocket", "api-client"]
   }
 ]
