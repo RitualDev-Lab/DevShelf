@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 620 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 621 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4043,6 +4043,14 @@ This updates #122....
 - **Description**: Two free public tools estimate pool salt addition and pool volume. No account or API key. Uses measured readings and user-supplied targets; includes estimation notes and retest cautions. Does not measure water or control equipment. A public Streamable HTTP endpoint.
 
 This is a public Streamable...
+
+### WordSearchClub MCP
+- **Category**: Other
+- **Pricing Model**: No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.
+- **Auth**: No Key
+- **URL**: https://wordsearchclub.com/developers/mcp
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/wordsearchclub-mcp.html
+- **Description**: Two free read-only tools, search_puzzles and get_puzzle, search the published frozen word-search catalogue and return real source pages, fixed puzzles and Letter/A4 puzzle and answer PDF links. No account or API key. No custom puzzle generation through this MCP endpoint; hard target words and...
 
 ### Supabase
 - **Category**: Databases & BaaS

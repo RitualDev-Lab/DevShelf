@@ -1291,5 +1291,15 @@
     "cors": "Unknown",
     "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
     "https": true
+  },
+  {
+    "name": "WordSearchClub MCP",
+    "category": "Other",
+    "description": "Two free read-only tools, search_puzzles and get_puzzle, search the published frozen word-search catalogue and return real source pages, fixed puzzles and Letter/A4 puzzle and answer PDF links. No account or API key. No custom puzzle generation through this MCP endpoint; hard target words and...",
+    "url": "https://wordsearchclub.com/developers/mcp",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+    "https": true
   }
 ]

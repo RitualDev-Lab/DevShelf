@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-11-30T01:25:42.461Z",
-  "totalCount": 620,
+  "updatedAt": "2026-11-30T01:27:47.565Z",
+  "totalCount": 621,
   "reposCount": 399,
   "facets": {
     "repos": 399
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 117,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 118,
+    "apis": 119,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 42,
@@ -6962,6 +6962,18 @@ window.DEVSHELF_DATA = {
       "category": "Other",
       "description": "Two free public tools estimate pool salt addition and pool volume. No account or API key. Uses measured readings and user-supplied targets; includes estimation notes and retest cautions. Does not measure water or control equipment. A public Streamable HTTP endpoint.\n\nThis is a public Streamable...",
       "url": "https://poolcarecalculators.com/mcp",
+      "auth": "No Key",
+      "cors": "Unknown",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "WordSearchClub MCP",
+      "category": "Other",
+      "description": "Two free read-only tools, search_puzzles and get_puzzle, search the published frozen word-search catalogue and return real source pages, fixed puzzles and Letter/A4 puzzle and answer PDF links. No account or API key. No custom puzzle generation through this MCP endpoint; hard target words and...",
+      "url": "https://wordsearchclub.com/developers/mcp",
       "auth": "No Key",
       "cors": "Unknown",
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
