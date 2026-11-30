@@ -1301,5 +1301,15 @@
     "cors": "Unknown",
     "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
     "https": true
+  },
+  {
+    "name": "JotOak MCP",
+    "category": "Other",
+    "description": "Two free read-only tools search published printable word searches, crosswords and mazes and retrieve exact puzzle details, instructions and real Letter/A4 PDF files. Each PDF includes an answer on page 2. No account or API key. This endpoint does not generate custom puzzles or search a math...",
+    "url": "https://jotoak.com/developers/mcp",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+    "https": true
   }
 ]
