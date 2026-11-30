@@ -1193,6 +1193,15 @@ DevShelf is initiated by the team at [RitualDev Lab](https://github.com/RitualDe
       <sub>🧱 Zelo (PR #336)</sub>
     </td>
   </tr>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/aistudio12">
+        <img src="https://github.com/aistudio12.png" width="70" style="border-radius: 50%;" alt="aistudio12"/><br />
+        <sub><b>aistudio12</b></sub>
+      </a><br />
+      <sub>🔌 SocialMediaScraper MCP (PR #341)</sub>
+    </td>
+  </tr>
 </table>
 
 <div align="center">
