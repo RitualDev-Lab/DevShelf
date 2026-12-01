@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 629 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 630 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1113,6 +1113,15 @@
 - **URL**: https://github.com/yuvin-labs/yuvin-consequence-layer
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/yuvin-consequence-layer.html
 - **Description**: MIT-licensed Python runtime for approving an agent's external write and checking provider evidence before recording it as verified. The alpha includes a local GitHub issue demo with a simulated provider and no API key.
+
+### megaworking
+- **Category**: Local Coding Agent Handoffs
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python
+- **URL**: https://wxy133.github.io/mega-working
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/megaworking.html
+- **Description**: Local star map for handing tasks between coding agents. Reads Codex and OpenCode sessions and starts a fresh session in the original folder with a short handoff instead of copying the chat history.
 
 ### FinePrint AI
 - **Category**: Developer Utilities

@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total AI Tools](https://img.shields.io/badge/AI_Tools-120_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total AI Tools](https://img.shields.io/badge/AI_Tools-121_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & Machine Learning](#ai-machine-learning) • [AI agent action verification](#ai-agent-action-verification) • [AI Agent Security & Defense](#ai-agent-security-defense) • [AI Agents & Autonomous Coding](#ai-agents-autonomous-coding) • [AI Agents & Local LLMs](#ai-agents-local-llms) • [AI Agents & MCP Servers](#ai-agents-mcp-servers) • [AI Coding & MCP](#ai-coding-mcp) • [AI Development & Local Retrieval](#ai-development-local-retrieval) • [AI memory in plain files](#ai-memory-in-plain-files) • [AI Workflow & Orchestration](#ai-workflow-orchestration) • [ai-tools](#ai-tools) • [Autonomous Coding & Agent Dev](#autonomous-coding-agent-dev) • [Decision memory for coding agents](#decision-memory-for-coding-agents) • [Local AI & Inference](#local-ai-inference) • [MCP / Offline Request Planning](#mcp-offline-request-planning) • [MCP Server & CLI for X Creator Sponsorships](#mcp-server-cli-for-x-creator-sponsorships) • [MCP server for model discovery and API access](#mcp-server-for-model-discovery-and-api-access) • [Offline Windows assistant for documents and meeting notes](#offline-windows-assistant-for-documents-and-meeting-notes) • [Web UI & Chat](#web-ui-chat)
+[AI & Machine Learning](#ai-machine-learning) • [AI agent action verification](#ai-agent-action-verification) • [AI Agent Security & Defense](#ai-agent-security-defense) • [AI Agents & Autonomous Coding](#ai-agents-autonomous-coding) • [AI Agents & Local LLMs](#ai-agents-local-llms) • [AI Agents & MCP Servers](#ai-agents-mcp-servers) • [AI Coding & MCP](#ai-coding-mcp) • [AI Development & Local Retrieval](#ai-development-local-retrieval) • [AI memory in plain files](#ai-memory-in-plain-files) • [AI Workflow & Orchestration](#ai-workflow-orchestration) • [ai-tools](#ai-tools) • [Autonomous Coding & Agent Dev](#autonomous-coding-agent-dev) • [Decision memory for coding agents](#decision-memory-for-coding-agents) • [Local AI & Inference](#local-ai-inference) • [Local Coding Agent Handoffs](#local-coding-agent-handoffs) • [MCP / Offline Request Planning](#mcp-offline-request-planning) • [MCP Server & CLI for X Creator Sponsorships](#mcp-server-cli-for-x-creator-sponsorships) • [MCP server for model discovery and API access](#mcp-server-for-model-discovery-and-api-access) • [Offline Windows assistant for documents and meeting notes](#offline-windows-assistant-for-documents-and-meeting-notes) • [Web UI & Chat](#web-ui-chat)
 
 ---
 
@@ -194,6 +194,12 @@
 | [**AutoRound**](https://github.com/intel/auto-round) | `Python` | `Apache-2.0` | Intel's advanced weight-only quantization algorithm for low-bit LLM optimization without accuracy degradation. | [GitHub](https://github.com/intel/auto-round) |
 | [**FastChat**](https://github.com/lm-sys/FastChat) | `Python` | `Apache-2.0` | An open platform for training, serving, and evaluating LLM-based chatbots, the core engine behind LMSYS Chatbot Arena. | [GitHub](https://github.com/lm-sys/FastChat) |
 | [**GPTCache**](https://github.com/zilliztech/gptcache) | `Python` | `MIT` | Semantic cache for LLM queries to cut costs and speed up response time up to 10x using vector similarity. | [GitHub](https://github.com/zilliztech/gptcache) |
+
+### <a id="local-coding-agent-handoffs"></a>Local Coding Agent Handoffs (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**megaworking**](https://github.com/wxy133/mega-working) | `Python` | `MIT` | Local star map for handing tasks between coding agents. Reads Codex and OpenCode sessions and starts a fresh session in the original folder with a short handoff instead of copying the chat history. | [GitHub](https://github.com/wxy133/mega-working) |
 
 ### <a id="mcp-offline-request-planning"></a>MCP / Offline Request Planning (1)
 

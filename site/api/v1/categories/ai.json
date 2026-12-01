@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-01T15:00:13.511Z",
+  "updatedAt": "2026-12-01T15:27:28.980Z",
   "slug": "ai",
   "name": "AI Agents & Local LLMs",
-  "count": 120,
+  "count": 121,
   "items": [
     {
       "name": "PromptShield",
@@ -1949,6 +1949,27 @@
         "human-in-the-loop",
         "reconciliation",
         "python"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "megaworking",
+      "category": "Local Coding Agent Handoffs",
+      "description": "Local star map for handing tasks between coding agents. Reads Codex and OpenCode sessions and starts a fresh session in the original folder with a short handoff instead of copying the chat history.",
+      "repo": "https://github.com/wxy133/mega-working",
+      "url": "https://wxy133.github.io/mega-working",
+      "language": "Python",
+      "license": "MIT",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": true,
+      "tags": [
+        "codex",
+        "opencode",
+        "context-handoff",
+        "local-first",
+        "windows"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs"

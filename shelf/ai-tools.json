@@ -1314,5 +1314,18 @@
     "license": "MIT",
     "featured": false,
     "tags": ["agents", "workflow", "human-in-the-loop", "reconciliation", "python"]
+  },
+  {
+    "name": "megaworking",
+    "category": "Local Coding Agent Handoffs",
+    "description": "Local star map for handing tasks between coding agents. Reads Codex and OpenCode sessions and starts a fresh session in the original folder with a short handoff instead of copying the chat history.",
+    "repo": "https://github.com/wxy133/mega-working",
+    "url": "https://wxy133.github.io/mega-working",
+    "language": "Python",
+    "license": "MIT",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": true,
+    "tags": ["codex", "opencode", "context-handoff", "local-first", "windows"]
   }
 ]
