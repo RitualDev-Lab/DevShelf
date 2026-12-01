@@ -1201,6 +1201,27 @@ DevShelf is initiated by the team at [RitualDev Lab](https://github.com/RitualDe
       </a><br />
       <sub>🔌 SocialMediaScraper MCP (PR #341)</sub>
     </td>
+    <td align="center" width="160">
+      <a href="https://github.com/AndrewRober">
+        <img src="https://github.com/AndrewRober.png" width="70" style="border-radius: 50%;" alt="AndrewRober"/><br />
+        <sub><b>AndrewRober</b></sub>
+      </a><br />
+      <sub>📊 FameMetric oEmbed (PR #348)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/yuvin-labs">
+        <img src="https://github.com/yuvin-labs.png" width="70" style="border-radius: 50%;" alt="yuvin-labs"/><br />
+        <sub><b>yuvin-labs</b></sub>
+      </a><br />
+      <sub>🛡️ Yuvin Consequence Layer (PR #350)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/wxy133">
+        <img src="https://github.com/wxy133.png" width="70" style="border-radius: 50%;" alt="wxy133"/><br />
+        <sub><b>wxy133</b></sub>
+      </a><br />
+      <sub>🔀 megaworking (PR #352)</sub>
+    </td>
   </tr>
 </table>
 
