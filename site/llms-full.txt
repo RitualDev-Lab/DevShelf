@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 628 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 629 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1104,6 +1104,15 @@
 - **URL**: https://socialmediascraper.org
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/socialmediascraper-mcp-python.html
 - **Description**: Maker/AI-assisted submission: MIT Python stdio MCP with offline list_operations, describe_operation and preview_request across a dated 197-operation social-data catalog and 20 guides. Optional execute_request is disabled by default; live data needs a customer key/prepaid balance.
+
+### Yuvin Consequence Layer
+- **Category**: AI agent action verification
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python
+- **URL**: https://github.com/yuvin-labs/yuvin-consequence-layer
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/yuvin-consequence-layer.html
+- **Description**: MIT-licensed Python runtime for approving an agent's external write and checking provider evidence before recording it as verified. The alpha includes a local GitHub issue demo with a simulated provider and no API key.
 
 ### FinePrint AI
 - **Category**: Developer Utilities

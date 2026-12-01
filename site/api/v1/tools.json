@@ -2,8 +2,8 @@
   "version": "1.1.3",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-01T14:57:02.764Z",
-  "totalCount": 628,
+  "updatedAt": "2026-12-01T15:00:13.511Z",
+  "totalCount": 629,
   "tools": [
     {
       "name": "PromptShield",
@@ -1931,6 +1931,24 @@
         "social-data",
         "offline-preview",
         "request-planning"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "Yuvin Consequence Layer",
+      "category": "AI agent action verification",
+      "description": "MIT-licensed Python runtime for approving an agent's external write and checking provider evidence before recording it as verified. The alpha includes a local GitHub issue demo with a simulated provider and no API key.",
+      "repo": "https://github.com/yuvin-labs/yuvin-consequence-layer",
+      "language": "Python",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "agents",
+        "workflow",
+        "human-in-the-loop",
+        "reconciliation",
+        "python"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs"

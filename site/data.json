@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-01T14:57:02.764Z",
-  "totalCount": 628,
-  "reposCount": 402,
+  "updatedAt": "2026-12-01T15:00:13.511Z",
+  "totalCount": 629,
+  "reposCount": 403,
   "facets": {
-    "repos": 402
+    "repos": 403
   },
   "counts": {
-    "aiTools": 119,
+    "aiTools": 120,
     "cliTools": 148,
     "testingQa": 69,
     "apis": 123,
@@ -1942,6 +1942,24 @@
         "social-data",
         "offline-preview",
         "request-planning"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "Yuvin Consequence Layer",
+      "category": "AI agent action verification",
+      "description": "MIT-licensed Python runtime for approving an agent's external write and checking provider evidence before recording it as verified. The alpha includes a local GitHub issue demo with a simulated provider and no API key.",
+      "repo": "https://github.com/yuvin-labs/yuvin-consequence-layer",
+      "language": "Python",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "agents",
+        "workflow",
+        "human-in-the-loop",
+        "reconciliation",
+        "python"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs"
