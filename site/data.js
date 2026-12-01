@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-12-01T14:53:57.735Z",
-  "totalCount": 627,
+  "updatedAt": "2026-12-01T14:57:02.764Z",
+  "totalCount": 628,
   "reposCount": 402,
   "facets": {
     "repos": 402
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 119,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 122,
+    "apis": 123,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 43,
@@ -7051,6 +7051,18 @@ window.DEVSHELF_DATA = {
       "auth": "No Key",
       "cors": "Unknown; tested with a native MCP HTTP client.",
       "rateLimit": "Not published.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "FameMetric oEmbed",
+      "category": "Entertainment & Media",
+      "description": "FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview.",
+      "url": "https://famemetric.com/en/for-publishers",
+      "auth": "No Key",
+      "cors": "No",
+      "rateLimit": "Not published. The comparison response advertises a five-minute public cache.",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"

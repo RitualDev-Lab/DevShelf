@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 627 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 628 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4093,6 +4093,14 @@ This is a public Streamable...
 - **URL**: https://biggervs.com/.well-known/mcp.json
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bigger-vs-measurements-mcp.html
 - **Description**: Public read-only MCP service for sourced real-world dimensions. The three tools search objects, return an adopted measurement with its source and scope, and compare two objects. Streamable HTTP endpoint: https://biggervs.com/mcp (no API key). Registry: com.biggervs/biggervs.
+
+### FameMetric oEmbed
+- **Category**: Entertainment & Media
+- **Pricing Model**: Not published. The comparison response advertises a five-minute public cache.
+- **Auth**: No Key
+- **URL**: https://famemetric.com/en/for-publishers
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/famemetric-oembed.html
+- **Description**: FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview.
 
 ### Supabase
 - **Category**: Databases & BaaS

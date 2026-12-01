@@ -2,8 +2,8 @@
   "version": "1.1.3",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-01T14:53:57.735Z",
-  "totalCount": 627,
+  "updatedAt": "2026-12-01T14:57:02.764Z",
+  "totalCount": 628,
   "tools": [
     {
       "name": "PromptShield",
@@ -7040,6 +7040,18 @@
       "auth": "No Key",
       "cors": "Unknown; tested with a native MCP HTTP client.",
       "rateLimit": "Not published.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "FameMetric oEmbed",
+      "category": "Entertainment & Media",
+      "description": "FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview.",
+      "url": "https://famemetric.com/en/for-publishers",
+      "auth": "No Key",
+      "cors": "No",
+      "rateLimit": "Not published. The comparison response advertises a five-minute public cache.",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"
