@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-12-01T15:30:20.602Z",
-  "totalCount": 630,
+  "updatedAt": "2026-12-02T01:19:50.566Z",
+  "totalCount": 631,
   "reposCount": 404,
   "facets": {
     "repos": 404
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 121,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 123,
+    "apis": 124,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 43,
@@ -7102,6 +7102,18 @@ window.DEVSHELF_DATA = {
       "auth": "No Key",
       "cors": "No",
       "rateLimit": "Not published. The comparison response advertises a five-minute public cache.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Nameidea MCP",
+      "category": "Other",
+      "description": "Two free read-only tools search_surnames and get_surname_record query a 3,000-record subset of the 2010 U.S. Census surname data and curated website collections, returning source links. No account or API key. No name meanings, ancestry claims, domain or availability checks; not_found applies...",
+      "url": "https://nameideahub.com/developers/mcp",
+      "auth": "No Key",
+      "cors": "No\n\nBrowser CORS is restricted to the Nameidea origin; server clients without Origin can connect.",
+      "rateLimit": "Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"

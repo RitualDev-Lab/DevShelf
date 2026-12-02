@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-123_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-124_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -174,7 +174,7 @@
 | [**Dev.to API**](https://developers.forem.com/api/v1) | 🔑 Free Key | `30 req/30sec` | REST API for DEV Community (Forem) accessing articles, tag listings, user feeds, and comments. |
 | [**Reddit JSON API**](https://www.reddit.com/dev/api) | 🟢 No Key | `60 req/min` | Append .json to almost any public Reddit URL to get structured JSON post data and subreddit feeds. |
 
-### <a id="other"></a>Other (8)
+### <a id="other"></a>Other (9)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -186,6 +186,7 @@
 | [**Pool Care Calculators MCP**](https://poolcarecalculators.com/mcp) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Two free public tools estimate pool salt addition and pool volume. No account or API key. Uses measured readings and user-supplied targets; includes estimation notes and retest cautions. Does not measure water or control equipment. A public Streamable HTTP endpoint.  This is a public Streamable... |
 | [**WordSearchClub MCP**](https://wordsearchclub.com/developers/mcp) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Two free read-only tools, search_puzzles and get_puzzle, search the published frozen word-search catalogue and return real source pages, fixed puzzles and Letter/A4 puzzle and answer PDF links. No account or API key. No custom puzzle generation through this MCP endpoint; hard target words and... |
 | [**JotOak MCP**](https://jotoak.com/developers/mcp) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Two free read-only tools search published printable word searches, crosswords and mazes and retrieve exact puzzle details, instructions and real Letter/A4 PDF files. Each PDF includes an answer on page 2. No account or API key. This endpoint does not generate custom puzzles or search a math... |
+| [**Nameidea MCP**](https://nameideahub.com/developers/mcp) | 🟢 No Key | `Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.` | Two free read-only tools search_surnames and get_surname_record query a 3,000-record subset of the 2010 U.S. Census surname data and curated website collections, returning source links. No account or API key. No name meanings, ancestry claims, domain or availability checks; not_found applies... |
 
 ### <a id="other-reference-data"></a>Other (reference data) (1)
 

@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-01T15:30:20.602Z",
+  "updatedAt": "2026-12-02T01:19:50.566Z",
   "slug": "apis",
   "name": "Free Public APIs",
-  "count": 123,
+  "count": 124,
   "items": [
     {
       "name": "Open-Meteo",
@@ -1892,6 +1892,18 @@
       "auth": "No Key",
       "cors": "No",
       "rateLimit": "Not published. The comparison response advertises a five-minute public cache.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Nameidea MCP",
+      "category": "Other",
+      "description": "Two free read-only tools search_surnames and get_surname_record query a 3,000-record subset of the 2010 U.S. Census surname data and curated website collections, returning source links. No account or API key. No name meanings, ancestry claims, domain or availability checks; not_found applies...",
+      "url": "https://nameideahub.com/developers/mcp",
+      "auth": "No Key",
+      "cors": "No\n\nBrowser CORS is restricted to the Nameidea origin; server clients without Origin can connect.",
+      "rateLimit": "Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"

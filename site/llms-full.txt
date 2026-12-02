@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 630 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 631 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4119,6 +4119,14 @@ This is a public Streamable...
 - **URL**: https://famemetric.com/en/for-publishers
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/famemetric-oembed.html
 - **Description**: FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview.
+
+### Nameidea MCP
+- **Category**: Other
+- **Pricing Model**: Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.
+- **Auth**: No Key
+- **URL**: https://nameideahub.com/developers/mcp
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/nameidea-mcp.html
+- **Description**: Two free read-only tools search_surnames and get_surname_record query a 3,000-record subset of the 2010 U.S. Census surname data and curated website collections, returning source links. No account or API key. No name meanings, ancestry claims, domain or availability checks; not_found applies...
 
 ### Supabase
 - **Category**: Databases & BaaS
