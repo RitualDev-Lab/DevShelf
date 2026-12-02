@@ -1,12 +1,12 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-12-02T01:19:50.566Z",
-  "totalCount": 631,
-  "reposCount": 404,
+  "updatedAt": "2026-12-02T20:36:35.288Z",
+  "totalCount": 632,
+  "reposCount": 405,
   "facets": {
-    "repos": 404
+    "repos": 405
   },
   "counts": {
-    "aiTools": 121,
+    "aiTools": 122,
     "cliTools": 148,
     "testingQa": 69,
     "apis": 124,
@@ -1981,6 +1981,27 @@ window.DEVSHELF_DATA = {
         "context-handoff",
         "local-first",
         "windows"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "YouTube Transcript MCP (GetYouTubeTranscript)",
+      "category": "MCP Servers: YouTube transcripts and search",
+      "description": "MCP server that gives Claude, Cursor, VS Code and other MCP clients YouTube transcripts with timestamps, video details, comments, YouTube search and channel/playlist listings. The repo is MIT; it calls the hosted getyoutubetranscript.com API, which needs an account (100 credits on sign-up, paid...",
+      "repo": "https://github.com/tubeagentkit/youtube-mcp",
+      "url": "https://getyoutubetranscript.com/youtube-mcp-server",
+      "language": "JavaScript (remote Streamable HTTP endpoint, no install)",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "mcp",
+        "youtube",
+        "transcripts",
+        "captions",
+        "claude",
+        "cursor",
+        "ai-agents"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs"

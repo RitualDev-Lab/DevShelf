@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 631 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 632 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1122,6 +1122,15 @@
 - **URL**: https://wxy133.github.io/mega-working
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/megaworking.html
 - **Description**: Local star map for handing tasks between coding agents. Reads Codex and OpenCode sessions and starts a fresh session in the original folder with a short handoff instead of copying the chat history.
+
+### YouTube Transcript MCP (GetYouTubeTranscript)
+- **Category**: MCP Servers: YouTube transcripts and search
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: JavaScript (remote Streamable HTTP endpoint, no install)
+- **URL**: https://getyoutubetranscript.com/youtube-mcp-server
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/youtube-transcript-mcp-getyoutubetranscript.html
+- **Description**: MCP server that gives Claude, Cursor, VS Code and other MCP clients YouTube transcripts with timestamps, video details, comments, YouTube search and channel/playlist listings. The repo is MIT; it calls the hosted getyoutubetranscript.com API, which needs an account (100 credits on sign-up, paid...
 
 ### FinePrint AI
 - **Category**: Developer Utilities

@@ -2,8 +2,8 @@
   "version": "1.1.3",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-02T01:19:50.566Z",
-  "totalCount": 631,
+  "updatedAt": "2026-12-02T20:36:35.288Z",
+  "totalCount": 632,
   "tools": [
     {
       "name": "PromptShield",
@@ -1970,6 +1970,27 @@
         "context-handoff",
         "local-first",
         "windows"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "YouTube Transcript MCP (GetYouTubeTranscript)",
+      "category": "MCP Servers: YouTube transcripts and search",
+      "description": "MCP server that gives Claude, Cursor, VS Code and other MCP clients YouTube transcripts with timestamps, video details, comments, YouTube search and channel/playlist listings. The repo is MIT; it calls the hosted getyoutubetranscript.com API, which needs an account (100 credits on sign-up, paid...",
+      "repo": "https://github.com/tubeagentkit/youtube-mcp",
+      "url": "https://getyoutubetranscript.com/youtube-mcp-server",
+      "language": "JavaScript (remote Streamable HTTP endpoint, no install)",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "mcp",
+        "youtube",
+        "transcripts",
+        "captions",
+        "claude",
+        "cursor",
+        "ai-agents"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs"
