@@ -1,0 +1,6 @@
+# Intentional public IndexNow key and historical HTML/JS scanner false positives
+d5394302f0d32b92ffc81dd00b62b85f32e7e736:site/tools/treseko-community.html:generic-api-key:97
+d5394302f0d32b92ffc81dd00b62b85f32e7e736:site/tools/treseko-community.html:generic-api-key:284
+d0efaed2531a72b717de65da4607a50cd70e6c48:scripts/submit-indexnow.ts:generic-api-key:17
+672f09e306f06cc25f85b4f332eca692b4df9e1e:site/app.js:generic-api-key:2102
+672f09e306f06cc25f85b4f332eca692b4df9e1e:site/app.js:generic-api-key:2116

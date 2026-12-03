@@ -778,6 +778,7 @@ async function generateSeo() {
     <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
     <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
   </footer>
+  <script src="../outbound-tracker.js" defer></script>
 </body>
 </html>
 `;
@@ -1235,6 +1236,7 @@ async function generateSeo() {
     <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
     <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
   </footer>
+  <script src="../outbound-tracker.js" defer></script>
 </body>
 </html>`;
 
@@ -1542,6 +1544,7 @@ async function generateSeo() {
     <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
     <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
   </footer>
+  <script src="../outbound-tracker.js" defer></script>
 </body>
 </html>`;
 
@@ -1852,6 +1855,7 @@ async function generateSeo() {
     <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
     <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
   </footer>
+  <script src="outbound-tracker.js" defer></script>
 </body>
 </html>`;
 

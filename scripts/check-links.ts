@@ -509,7 +509,9 @@ export async function checkDeadLinks() {
         gracePeriodDaysRemaining,
         eligibleForSunset,
         history: newHistory,
-        verifiedZeroPaywall: true,
+        verifiedZeroPaywall: Boolean(
+          ping.ok && ping.rotType !== "hard_paywall" && ping.rotType !== "soft_paywall",
+        ),
         lastVerifiedAt: nowIso,
       };
 

@@ -2,6 +2,11 @@ import { execSync } from "node:child_process";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  type DevShelfStateStore,
+  createConfiguredDevShelfStateStore,
+  hasRemoteStateBackendConfigured,
+} from "./state-store.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -35,6 +40,7 @@ export interface ActivateSponsorOptions {
   comment?: string;
   dryRun?: boolean;
   skipBuild?: boolean;
+  stateStore?: DevShelfStateStore;
 }
 
 export interface ActivationResult {
@@ -435,7 +441,18 @@ export async function activateSponsor(options: ActivateSponsorOptions): Promise<
     return result;
   }
 
-  // Write changes to disk
+  // Prefer remote D1/KV/Postgres state store when configured to avoid mutating git-tracked JSON
+  if (options.stateStore || hasRemoteStateBackendConfigured()) {
+    const store =
+      options.stateStore ??
+      createConfiguredDevShelfStateStore({
+        seedPaths: { sponsors: sponsorsJsonPath },
+      });
+    await store.setJson("sponsors", sponsorsData);
+    return result;
+  }
+
+  // Write changes to disk (git PR / build mode)
   await fs.writeFile(targetShelfPath, `${JSON.stringify(foundShelfData, null, 2)}\n`, "utf8");
   await fs.writeFile(sponsorsJsonPath, `${JSON.stringify(sponsorsData, null, 2)}\n`, "utf8");
 
@@ -501,7 +518,7 @@ Examples:
   const patronName = getArg("--patron-name");
   const github = getArg("--github");
   const amountStr = getArg("--amount");
-  const amount = amountStr ? parseFloat(amountStr) : undefined;
+  const amount = amountStr ? Number.parseFloat(amountStr) : undefined;
   const comment = getArg("--comment");
   const dryRun = args.includes("--dry-run");
   const skipBuild = args.includes("--skip-build");
@@ -536,8 +553,8 @@ Examples:
       `• Target Shelf File:   shelf/${result.shelfFile} (${result.isNewTool ? "New Tool Created" : "Existing Tool Promoted"})`,
     );
     console.log(`• Featured Flag:       true (Tagged as: "${result.item.sponsorTier}")`);
-    console.log(`• MCP AI Telemetry:    Injected into npx devshelf-mcp server recommendations`);
-    console.log(`• Wall of Patrons:     Ranked in data/sponsors.json & site/sponsors.html`);
+    console.log("• MCP AI Telemetry:    Injected into npx devshelf-mcp server recommendations");
+    console.log("• Wall of Patrons:     Ranked in data/sponsors.json & site/sponsors.html");
     console.log(
       `• Dry-Run Mode:        ${result.dryRun ? "YES (No files modified)" : "NO (Files synchronized)"}`,
     );

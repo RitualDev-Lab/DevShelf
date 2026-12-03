@@ -3,6 +3,7 @@ import { execSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
 import test, { describe } from "node:test";
+import vm from "node:vm";
 
 describe("DevShelf Site UI, A11y & Verification Architecture Suite", () => {
   const root = process.cwd();
@@ -102,6 +103,104 @@ describe("DevShelf Site UI, A11y & Verification Architecture Suite", () => {
       stdout,
       /Editorial Independence: Sponsoring does not bypass DevShelf zero-paywall audits/i,
       "CLI sponsors command must disclose editorial independence",
+    );
+  });
+
+  test("site/status.html has balanced <section> tags", () => {
+    const html = fs.readFileSync(statusPath, "utf8");
+    const openCount = (html.match(/<section\b/gi) || []).length;
+    const closeCount = (html.match(/<\/section>/gi) || []).length;
+    assert.ok(openCount > 0, "Expected at least one <section> tag");
+    assert.strictEqual(
+      openCount,
+      closeCount,
+      `Expected balanced <section> tags (${openCount} open vs ${closeCount} close)`,
+    );
+  });
+
+  test("site/status.html escapes HTML in rendered endpoints and checks verifiedZeroPaywall", async () => {
+    const html = fs.readFileSync(statusPath, "utf8");
+    const scriptMatch = html.match(/<script>([\s\S]*?)<\/script>\s*<\/body>/i);
+    assert.ok(scriptMatch, "Expected inline dashboard <script> in site/status.html");
+
+    const elements = new Map<string, any>();
+    const makeEl = (id: string) => {
+      const el = {
+        id,
+        innerHTML: "",
+        textContent: "",
+        className: "",
+        dataset: {},
+        classList: { add() {}, remove() {} },
+        addEventListener() {},
+      };
+      elements.set(id, el);
+      return el;
+    };
+
+    const mockEndpoints = [
+      {
+        name: `XSS <img src=x onerror="alert(1)"> & 'Tool'`,
+        url: `https://example.com/tool?a=1&b='2'`,
+        redirectUrl: `https://redirect.example.com/?q=<script>&k="v"`,
+        status: 200,
+        ok: true,
+        healthStatus: "healthy",
+        latencyMs: 42,
+        verifiedZeroPaywall: true,
+      },
+      {
+        name: "Unverified Tool",
+        url: "javascript:alert(1)",
+        status: 500,
+        ok: false,
+        healthStatus: "down",
+        verifiedZeroPaywall: false,
+      },
+    ];
+
+    const sandbox: any = {
+      URL,
+      window: {},
+      document: {
+        getElementById: (id: string) => elements.get(id) || makeEl(id),
+        querySelectorAll: () => [],
+      },
+      fetch: async () => ({
+        ok: true,
+        json: async () => ({
+          lastChecked: "2026-01-01T00:00:00.000Z",
+          healthPercent: 50,
+          totalChecked: 2,
+          endpoints: mockEndpoints,
+        }),
+      }),
+      console,
+    };
+
+    vm.runInNewContext(scriptMatch[1], sandbox);
+    await new Promise((resolve) => setTimeout(resolve, 20));
+
+    const rendered = elements.get("endpoints-list")?.innerHTML || "";
+    assert.ok(rendered.length > 0, "Expected endpoints-list innerHTML to be rendered");
+    assert.ok(!rendered.includes("<img src=x"), "Must escape <img> tag in item.name");
+    assert.ok(!rendered.includes("<script>"), "Must escape <script> tag in item.redirectUrl");
+    assert.ok(
+      !rendered.includes('href="javascript:alert(1)"'),
+      "Must not emit clickable javascript: href",
+    );
+    assert.ok(
+      rendered.includes(
+        "XSS &lt;img src=x onerror=&quot;alert(1)&quot;&gt; &amp; &#039;Tool&#039;",
+      ),
+      "Must HTML-escape &, <, >, \", ' in item.name",
+    );
+
+    const verifiedMatches = rendered.match(/Zero-Paywall Verified/g) || [];
+    assert.strictEqual(
+      verifiedMatches.length,
+      1,
+      "Only the item with verifiedZeroPaywall: true should show the Zero-Paywall Verified badge",
     );
   });
 });

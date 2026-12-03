@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { assembleCatalogFromShelf } from "../bin/lib/catalog-assembler.js";
+import { writeOutboundTrackerFile } from "./analytics.js";
 
 async function buildSiteData() {
   const root = process.cwd();
@@ -97,19 +98,17 @@ async function buildSiteData() {
       category: tool.section || tool.type,
       section: tool.section || "Developer Tools",
       description: tool.description,
-      repository: tool.repository || tool.url,
-      url: tool.url,
+      ...(tool.repository || tool.repo ? { repository: tool.repository || tool.repo } : {}),
+      url: tool.url || tool.repo,
       license: tool.license || "Open Source",
       language: tool.language || "TypeScript / Multi",
       featured: Boolean(tool.featured),
-      ebpfVerifiedEgress: true,
-      securityAttestation: {
-        zeroExfiltrationSockets: true,
-        airGapCompatible: true,
-        slsaProvenance: "Level 3",
-        status: "VERIFIED_SAFE",
+      verificationDigest,
+      metadataStatus: {
+        schemaValidated: true,
+        nativeBinary: Boolean(tool.nativeBinary),
+        codeSigned: tool.codeSigned === undefined ? undefined : Boolean(tool.codeSigned),
         verifiedAt: payload.updatedAt,
-        verificationDigest,
       },
       installCommand,
       ...(installCommands && installCommands.length > 0 ? { installCommands } : {}),
@@ -120,17 +119,16 @@ async function buildSiteData() {
 
   const programmaticRegistryPayload = {
     schemaVersion: "2.0.0",
-    registry: "DevShelf Verified Autonomous Tool & Skill Registry",
+    registry: "DevShelf Curated Developer Tool & Skill Registry",
     homepage: "https://devshelf.ritualdev.in",
     updatedAt: payload.updatedAt,
     totalTools: registryTools.length,
     documentation: "https://devshelf.ritualdev.in/docs/api.html",
     compliance: {
-      airGappedReady: true,
-      zeroDataRetention: true,
-      slsaProvenance: "Level 3",
+      schemaValidated: true,
+      binaryTrustPolicy:
+        "Native binary submissions require code-signing metadata or explicit securityWarning",
       securityPolicy: "https://ritualdev.in/.well-known/security.txt",
-      ebpfSandboxVerification: "Enforced across all catalog submissions",
     },
     tools: registryTools,
   };
@@ -254,8 +252,9 @@ async function buildSiteData() {
     );
   }
 
-  // 4. Write CNAME for custom domain
+  // 4. Write CNAME for custom domain & client outbound click tracker
   await fs.writeFile(path.join(siteDir, "CNAME"), "devshelf.ritualdev.in\n", "utf8");
+  await writeOutboundTrackerFile(siteDir);
 
   console.log(
     `✅ Built site/data.json & site/data.js with ${allResources.length} total resources (${reposCount} GitHub repos) and wrote CNAME.`,

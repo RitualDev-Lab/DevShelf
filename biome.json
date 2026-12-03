@@ -16,6 +16,7 @@
       "site/favicon.ico",
       "site/api/**",
       "site/.well-known/**",
+      "site/outbound-tracker.js",
       "extensions/**"
     ]
   },

@@ -373,7 +373,7 @@ function renderSpotlight() {
         : targetUrl.replace(/^https?:\/\/(www\.)?/, "");
 
       return `
-      <div class="spotlight-card rounded-2xl p-5 flex flex-col justify-between group">
+      <div class="spotlight-card rounded-2xl p-5 flex flex-col justify-between group" data-tool-name="${escapeHtml(item.name)}" data-tool-slug="${escapeHtml(slugify(item.name))}">
         <div>
           <div class="flex items-start justify-between gap-3 mb-2">
             <div>
@@ -2684,7 +2684,7 @@ function createCardHtml(item) {
     : "";
 
   return `
-    <div class="glass-card rounded-2xl p-5 flex flex-col justify-between relative group">
+    <div class="glass-card rounded-2xl p-5 flex flex-col justify-between relative group" data-tool-name="${escapeHtml(item.name)}" data-tool-slug="${escapeHtml(toolSlug)}">
       <div>
         <div class="flex items-start justify-between gap-3 mb-2">
           <div>

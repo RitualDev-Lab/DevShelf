@@ -45,16 +45,53 @@ export function slugify(str: string): string {
     .replace(/^-+|-+$/g, "");
 }
 
+export function escapeHtml(value: unknown): string {
+  if (value === null || value === undefined) return "";
+  return String(value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#039;");
+}
+
+export function validateHttpUrl(rawUrl: unknown): string {
+  if (typeof rawUrl !== "string" || !rawUrl.trim()) {
+    throw new Error("Affiliate URL must be a non-empty http(s) URL.");
+  }
+  const trimmed = rawUrl.trim();
+  let parsed: URL;
+  try {
+    parsed = new URL(trimmed);
+  } catch {
+    throw new Error(`Invalid affiliate URL: "${trimmed}". Must be a valid http(s) URL.`);
+  }
+  if (parsed.protocol !== "http:" && parsed.protocol !== "https:") {
+    throw new Error(
+      `Invalid URL scheme "${parsed.protocol}" for "${trimmed}". Only http: and https: URLs are allowed.`,
+    );
+  }
+  return trimmed;
+}
+
 export function generateGoRedirectHtml(partner: AffiliatePartner): string {
+  const safeUrl = escapeHtml(validateHttpUrl(partner.url));
+  const safeToolName = escapeHtml(partner.toolName);
+  const safePerkDescription = escapeHtml(
+    partner.perkDescription || "Redirecting you to official developer partner benefits...",
+  );
+  const safePerkTitle = escapeHtml(partner.perkTitle);
+  const safeCtaText = escapeHtml(partner.ctaText || "Continue to Partner Site →");
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=${partner.url}">
-  <link rel="canonical" href="${partner.url}">
+  <meta http-equiv="refresh" content="0; url=${safeUrl}">
+  <link rel="canonical" href="${safeUrl}">
   <meta name="robots" content="noindex, follow">
-  <title>Redirecting to ${partner.toolName} Partner Offer...</title>
+  <title>Redirecting to ${safeToolName} Partner Offer...</title>
   <style>
     body {
       background-color: #020617;
@@ -111,13 +148,13 @@ export function generateGoRedirectHtml(partner: AffiliatePartner): string {
 <body>
   <div class="card">
     <div style="font-size: 2rem; margin-bottom: 0.75rem;">⚡</div>
-    <h2>Connecting to ${partner.toolName}</h2>
-    <p>${partner.perkDescription || "Redirecting you to official developer partner benefits..."}</p>
+    <h2>Connecting to ${safeToolName}</h2>
+    <p>${safePerkDescription}</p>
     <div class="perk-box">
-      <strong>Verified Offer:</strong> ${partner.perkTitle}
+      <strong>Verified Offer:</strong> ${safePerkTitle}
     </div>
-    <a href="${partner.url}" rel="noopener noreferrer sponsored" class="btn">
-      ${partner.ctaText || "Continue to Partner Site →"}
+    <a href="${safeUrl}" rel="noopener noreferrer sponsored" class="btn">
+      ${safeCtaText}
     </a>
     <div class="disclosure">
       Verified Developer Partner Link • Zero paywalls, transparent community funding.
@@ -132,14 +169,15 @@ export async function addOrUpdateAffiliate(
   options: AddAffiliateOptions,
 ): Promise<{ partner: AffiliatePartner; isNew: boolean }> {
   const toolName = (options.tool || "").trim();
-  const url = (options.url || "").trim();
+  const rawUrl = (options.url || "").trim();
 
   if (!toolName) {
     throw new Error("Missing required argument: --tool <name>");
   }
-  if (!url) {
+  if (!rawUrl) {
     throw new Error("Missing required argument: --url <affiliate-url>");
   }
+  const url = validateHttpUrl(rawUrl);
 
   const slug = options.slug ? slugify(options.slug) : slugify(toolName);
   const vanityPath = `/go/${slug}.html`;

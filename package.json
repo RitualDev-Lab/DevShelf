@@ -60,7 +60,7 @@
     "launch:kit": "tsx scripts/generate-launch-kit.ts",
     "build": "npm run build:css && tsx scripts/build-site.ts && tsx scripts/build-readme.ts && tsx scripts/generate-seo.ts && tsx scripts/generate-newsletter.ts && tsx scripts/generate-counts.ts && tsx scripts/generate-badges.ts && tsx scripts/generate-launch-kit.ts",
     "test": "tsx --test",
-    "prepublishOnly": "npm run build && npm test && npm pack --dry-run",
+    "verify:pack": "npm run build && npm test && npm pack --dry-run",
     "validate": "tsx scripts/validate-shelf.ts",
     "validate:pr": "tsx scripts/validate-pr.ts",
     "validate:links": "node scripts/validate-links.js",
@@ -80,6 +80,8 @@
   "devDependencies": {
     "@biomejs/biome": "1.9.4",
     "@types/node": "26.6.11",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
     "tailwindcss": "3.4.19",
     "tsx": "4.23.15",
     "typescript": "7.0.2"

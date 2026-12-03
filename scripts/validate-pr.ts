@@ -7,6 +7,7 @@ import {
   fuzzyStringSimilarity,
   normalizeCanonicalUrl,
 } from "./fuzzy-duplicate-detector.js";
+import { validateShelfDataWithSchema } from "./schema-validator.js";
 
 interface ResourceItem {
   name: string;
@@ -202,6 +203,20 @@ async function runPrValidation() {
         issue: `JSON parsing failed: ${err instanceof Error ? err.message : String(err)}`,
       });
       continue;
+    }
+
+    const { issues: schemaIssues } = await validateShelfDataWithSchema(root, file, items);
+    for (const issue of schemaIssues) {
+      const itemLabel =
+        issue.index !== null
+          ? items[issue.index]?.name?.trim() || `Item #${issue.index + 1}`
+          : "ROOT";
+      errors.push({
+        file,
+        item: itemLabel,
+        field: issue.field,
+        issue: issue.issue,
+      });
     }
 
     const seenInFile = new Set<string>();
