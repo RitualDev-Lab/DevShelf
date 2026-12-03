@@ -1,0 +1,7 @@
+{
+  "name": "devshelf-e2e-ci",
+  "private": true,
+  "dependencies": {
+    "playwright": "1.65.2"
+  }
+}

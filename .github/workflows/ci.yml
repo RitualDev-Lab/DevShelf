@@ -116,25 +116,38 @@ jobs:
 
       - name: Run Headless Chromium Site E2E Smoke
         run: |
-          npm install --prefix /tmp/e2e --no-save playwright && /tmp/e2e/node_modules/.bin/playwright install chromium
-          npx --yes serve site -l 4174 &
-          SITE_PID=$!
-          trap "kill $SITE_PID 2>/dev/null || true" EXIT
-          sleep 2
-          NODE_PATH=/tmp/e2e/node_modules node --input-type=module -e '
+          npm ci --prefix .github/e2e
+          ./.github/e2e/node_modules/.bin/playwright install chromium
+          node --input-type=module -e '
             import assert from "node:assert/strict";
+            import fs from "node:fs";
+            import http from "node:http";
+            import path from "node:path";
             import { createRequire } from "node:module";
-            const require = createRequire("/tmp/e2e/package.json");
+            const mime = { ".html": "text/html", ".js": "application/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".xml": "application/xml" };
+            const server = http.createServer((req, res) => {
+              const rel = (req.url || "/").split("?")[0].replace(/^\/+/, "") || "index.html";
+              const fp = path.join("site", rel);
+              if (!fs.existsSync(fp) || fs.statSync(fp).isDirectory()) { res.writeHead(404); res.end(); return; }
+              res.writeHead(200, { "Content-Type": mime[path.extname(fp)] || "application/octet-stream" });
+              fs.createReadStream(fp).pipe(res);
+            });
+            await new Promise((r) => server.listen(4174, "127.0.0.1", r));
+            const require = createRequire(path.resolve(".github/e2e/package.json"));
             const { chromium } = require("playwright");
             const browser = await chromium.launch();
-            const page = await browser.newPage();
-            const errors = [];
-            page.on("pageerror", (e) => errors.push(e.message));
-            await page.goto("http://127.0.0.1:4174/index.html", { waitUntil: "networkidle" });
-            assert.ok((await page.locator("input").count()) >= 1);
-            await page.goto("http://127.0.0.1:4174/status.html", { waitUntil: "domcontentloaded" });
-            assert.deepEqual(errors, []);
-            await browser.close();
+            try {
+              const page = await browser.newPage();
+              const errors = [];
+              page.on("pageerror", (e) => errors.push(e.message));
+              await page.goto("http://127.0.0.1:4174/index.html", { waitUntil: "networkidle" });
+              assert.ok((await page.locator("input").count()) >= 1);
+              await page.goto("http://127.0.0.1:4174/status.html", { waitUntil: "domcontentloaded" });
+              assert.deepEqual(errors, []);
+            } finally {
+              await browser.close();
+              server.close();
+            }
           '
 
   security:
