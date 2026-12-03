@@ -268,7 +268,7 @@ export function buildOutboundTrackerScript(): string {
 
     if (target.tagName === "A") {
       var href = target.getAttribute("href") || "";
-      if (!href || href.startsWith("#") || href.startsWith("javascript:")) return;
+      if (!href || href.startsWith("#")) return;
       var card = target.closest("[data-tool-name], [data-tool-slug]");
       var itemName =
         target.getAttribute("data-tool-name") ||
@@ -288,9 +288,19 @@ export function buildOutboundTrackerScript(): string {
       if (/^https?:\\/\\//i.test(href)) {
         try {
           var parsed = new URL(href);
+          if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return;
           if (parsed.hostname === window.location.hostname) return;
-          if (parsed.hostname.indexOf("twitter.com") !== -1 || parsed.hostname.indexOf("x.com/intent") !== -1) return;
-          emit("outbound_click", itemSlug !== "directory-home" ? itemSlug : slugify(itemName), itemName, href);
+          if (
+            parsed.hostname === "twitter.com" ||
+            parsed.hostname.endsWith(".twitter.com") ||
+            (parsed.hostname === "x.com" && parsed.pathname.startsWith("/intent"))
+          ) return;
+          emit(
+            "outbound_click",
+            itemSlug !== "directory-home" ? itemSlug : slugify(itemName),
+            itemName,
+            href,
+          );
         } catch (e) {}
       }
       return;

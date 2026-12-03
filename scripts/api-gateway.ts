@@ -130,14 +130,14 @@ export function createDevShelfApiGateway(options: DevShelfGatewayOptions = {}): 
   ): { authenticated: boolean; roles: DevShelfRole[]; error?: string } => {
     const authHeader = req.headers.authorization;
     const xApiKey = req.headers["x-api-key"];
-    let token = "";
-    if (typeof authHeader === "string" && authHeader.toLowerCase().startsWith("bearer ")) {
-      token = authHeader.slice(7).trim();
-    } else if (typeof xApiKey === "string" && xApiKey.trim()) {
-      token = xApiKey.trim();
-    }
+    const bearerJwt =
+      typeof authHeader === "string" && authHeader.toLowerCase().startsWith("bearer ")
+        ? authHeader.slice(7).trim()
+        : "";
+    const rawCredential =
+      bearerJwt || (typeof xApiKey === "string" && xApiKey.trim() ? xApiKey.trim() : "");
 
-    if (!token) {
+    if (!rawCredential) {
       if (!requireAuth) {
         return { authenticated: true, roles: ["developer", "admin", "security_auditor"] };
       }
@@ -149,13 +149,13 @@ export function createDevShelfApiGateway(options: DevShelfGatewayOptions = {}): 
     }
 
     for (const entry of apiKeys) {
-      if (entry.key && timingSafeEquals(token, entry.key)) {
+      if (entry.key && timingSafeEquals(rawCredential, entry.key)) {
         return { authenticated: true, roles: entry.roles };
       }
     }
 
-    if (hmacSecret && token.split(".").length === 3) {
-      const [h, p, s] = token.split(".");
+    if (hmacSecret && bearerJwt && bearerJwt.split(".").length === 3) {
+      const [h, p, s] = bearerJwt.split(".");
       try {
         const hdr = JSON.parse(Buffer.from(h, "base64url").toString("utf-8")) as { alg?: string };
         if (hdr.alg === "HS256") {

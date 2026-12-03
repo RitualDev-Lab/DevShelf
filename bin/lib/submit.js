@@ -286,9 +286,13 @@ export function buildSubmissionEntry(options) {
     throw new Error("Description must be at least 10 characters.");
   }
   const repoUrl = options.repo ? assertValidHttpUrl(options.repo, "repo") : primaryUrl;
-  const defaultIssuesUrl = repoUrl.includes("github.com")
-    ? `${repoUrl.replace(/\/+$/, "")}/issues`
-    : repoUrl;
+  let isGitHubRepo = false;
+  try {
+    isGitHubRepo = new URL(repoUrl).hostname === "github.com";
+  } catch {
+    isGitHubRepo = false;
+  }
+  const defaultIssuesUrl = isGitHubRepo ? `${repoUrl.replace(/\/+$/, "")}/issues` : repoUrl;
   const goodFirstIssues = options.goodFirstIssues
     ? assertValidHttpUrl(options.goodFirstIssues, "goodFirstIssues")
     : defaultIssuesUrl;
