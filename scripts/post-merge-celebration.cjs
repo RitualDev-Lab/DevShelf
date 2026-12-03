@@ -70,9 +70,9 @@ module.exports = async function postMergeCelebration({ github, context }) {
     ? `https://devshelf.ritualdev.in/tools/${slug}.html`
     : "https://devshelf.ritualdev.in";
 
-  const spotlightCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva?quantity=1&paymentAmount=19&amount=19&paymentCurrency=USD&currency=USD&metadata_tier=spotlight_19&metadata_toolName=${encodeURIComponent(toolName)}&redirect_url=${encodeURIComponent(`https://ritualdev.in/partners/?success=true&tier=spotlight_19&tool=${slug}`)}`;
-  const categoryLeaderCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva?quantity=1&paymentAmount=49&amount=49&paymentCurrency=USD&currency=USD&metadata_tier=leader_49&metadata_toolName=${encodeURIComponent(toolName)}&redirect_url=${encodeURIComponent(`https://ritualdev.in/partners/?success=true&tier=leader_49&tool=${slug}`)}`;
-  const partnerPortalUrl = `https://ritualdev.in/partners/?tool=${slug}&name=${encodeURIComponent(toolName)}`;
+  const spotlightCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjONLXnMYR9e2SUlYJt?quantity=1&amount=19&currency=USD&metadata_tier=spotlight_19&metadata_toolName=${encodeURIComponent(toolName)}&redirect_url=${encodeURIComponent(`https://devshelf.ritualdev.in/sponsors.html?success=true&tier=spotlight&tool=${slug}`)}`;
+  const verifiedPartnerAnnualUrl = `https://checkout.dodopayments.com/buy/pdt_0NrFSmrXT8zU2u5BKGJ7y?quantity=1&amount=99&currency=USD&metadata_tier=partner_annual_99&metadata_toolName=${encodeURIComponent(toolName)}&redirect_url=${encodeURIComponent(`https://devshelf.ritualdev.in/sponsors.html?success=true&tier=partner&tool=${slug}`)}`;
+  const partnerPortalUrl = `https://devshelf.ritualdev.in/sponsors.html?tool=${slug}&name=${encodeURIComponent(toolName)}`;
 
   const tweetText = encodeURIComponent(
     `Excited to share that ${toolName} is now officially featured on @RitualDevLab's DevShelf — the zero-paywall directory for verified free developer tools & APIs! 🚀\n\nCheck it out here: ${toolPageUrl}`,
@@ -90,12 +90,12 @@ module.exports = async function postMergeCelebration({ github, context }) {
     "",
     "---",
     "",
-    "### ⚡ Want 10x More Developer Discovery? Feature Your Tool",
-    `DevShelf reaches **thousands of technical founders, engineers, and AI developers** every week across the Web, CLI (\`devshelf search\`), and MCP agents.`,
+    "### 🎁 Complimentary 14-Day Launch Spotlight + Click Tracking",
+    `As a launch perk, **${toolName}** is eligible for a **free 14-day DevShelf Spotlight** while we measure real outbound developer clicks & installs to your URL.`,
     "",
-    "As a verified contributor, unlock exclusive partner boost tiers:",
-    `- 🚀 **[Launch Spotlight ($19 one-time)](${spotlightCheckoutUrl})**: 30-day homepage & category boost, custom FAQ integration, and featured newsletter placement.`,
-    `- 👑 **[Category Leader ($49/mo)](${categoryLeaderCheckoutUrl})**: Pinned #1 in your category, Gold Verified Sponsor Badge, and MCP registry priority injection.`,
+    "Once you've seen the traffic from your listing:",
+    `- 🚀 **[Lock in Category Spotlight (\$19/mo)](${spotlightCheckoutUrl})**: Keep top-3 category placement and highlighted badges.`,
+    `- 👑 **[Lock in Verified Partner (\$99/yr)](${verifiedPartnerAnnualUrl})**: Annual verified sponsor placement across directory, newsletter, and MCP recommendations.`,
     "",
     `*(Or view all custom sponsorship packages and instant tax invoices on the [DevShelf Partner Portal](${partnerPortalUrl}))*`,
     "",

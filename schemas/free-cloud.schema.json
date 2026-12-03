@@ -6,7 +6,7 @@
   "type": "array",
   "items": {
     "type": "object",
-    "required": ["name", "url", "category", "description", "freeTier"],
+    "required": ["name", "url", "category", "description"],
     "properties": {
       "name": {
         "type": "string",
@@ -33,6 +33,29 @@
         "type": "string",
         "minLength": 5,
         "description": "Detailed specification of the non-expiring free allowance"
+      },
+      "repo": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Optional source repository URL"
+      },
+      "language": {
+        "type": "string",
+        "description": "Primary language"
+      },
+      "license": {
+        "type": "string",
+        "description": "Open source license"
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional descriptive tags"
+      },
+      "status": {
+        "type": "string",
+        "description": "Optional maintenance status flag"
       },
       "featured": {
         "type": "boolean",

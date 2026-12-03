@@ -27,6 +27,12 @@ import {
 } from "./lib/catalog.js";
 import { loadNewsletter } from "./lib/newsletter.js";
 import { loadSponsors } from "./lib/sponsors.js";
+import {
+  SUBMIT_VALUE_FLAGS,
+  buildSubmissionEntry,
+  getCliOption,
+  parseSubmitOptions,
+} from "./lib/submit.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -625,41 +631,29 @@ async function main() {
   const shouldOpen = args.includes("--open");
 
   function getOption(flag, alias) {
-    for (let i = 0; i < args.length; i++) {
-      if (args[i] === flag || (alias && args[i] === alias)) {
-        return args[i + 1] && !args[i + 1].startsWith("-") ? args[i + 1] : "";
-      }
-      if (args[i].startsWith(`${flag}=`)) {
-        return args[i].slice(flag.length + 1);
-      }
-      if (alias && args[i].startsWith(`${alias}=`)) {
-        return args[i].slice(alias.length + 1);
-      }
-    }
-    return null;
+    return getCliOption(args, flag, alias);
   }
 
   const tagFilter = getOption("--tag", "-t");
   const storageFilter = getOption("--free-tier-storage", "--storage");
   const categoryFilter = getOption("--category", "-c");
 
+  const valueFlags = new Set([
+    "-t",
+    "--tag",
+    "--free-tier-storage",
+    "--storage",
+    "-c",
+    "--category",
+    "--target",
+    ...SUBMIT_VALUE_FLAGS,
+  ]);
+
   const cleanArgs = [];
   for (let i = 0; i < args.length; i++) {
     const a = args[i];
     if (a.startsWith("-")) {
-      if (
-        [
-          "-t",
-          "--tag",
-          "--free-tier-storage",
-          "--storage",
-          "-c",
-          "--category",
-          "--target",
-        ].includes(a) &&
-        i + 1 < args.length &&
-        !args[i + 1].startsWith("-")
-      ) {
+      if (valueFlags.has(a) && i + 1 < args.length && !args[i + 1].startsWith("-")) {
         i++;
       }
       continue;
@@ -1160,30 +1154,17 @@ async function main() {
     printHeader();
     console.log(`  🚀 ${c.bold}DevShelf Terminal Submission Wizard${c.reset}\n`);
 
-    // Parse options from cleanArgs
-    let name = "";
-    let url = "";
-    let category = "ai-tools";
-    let description = "";
-    let freeTier = "";
-
-    const nameIdx = cleanArgs.indexOf("--name");
-    if (nameIdx !== -1 && cleanArgs[nameIdx + 1]) name = cleanArgs[nameIdx + 1];
-
-    const urlIdx = cleanArgs.indexOf("--url");
-    if (urlIdx !== -1 && cleanArgs[urlIdx + 1]) url = cleanArgs[urlIdx + 1];
-
-    const catIdx = cleanArgs.indexOf("--category");
-    if (catIdx !== -1 && cleanArgs[catIdx + 1]) category = cleanArgs[catIdx + 1];
-
-    const descIdx = cleanArgs.indexOf("--desc");
-    if (descIdx !== -1 && cleanArgs[descIdx + 1]) description = cleanArgs[descIdx + 1];
-
-    const freeIdx = cleanArgs.indexOf("--free-tier");
-    if (freeIdx !== -1 && cleanArgs[freeIdx + 1]) freeTier = cleanArgs[freeIdx + 1];
+    const submitOptions = parseSubmitOptions(args);
 
     // Interactive prompt if required fields are missing
-    if (!name || !url || !description) {
+    const needsDescPrompt = !["perks", "perk", "boilerplates", "boilerplate"].includes(
+      submitOptions.category.toLowerCase(),
+    );
+    if (
+      !submitOptions.name ||
+      (!submitOptions.url && !submitOptions.repo) ||
+      (needsDescPrompt && !submitOptions.description)
+    ) {
       const rl = readline.createInterface({
         input: process.stdin,
         output: process.stdout,
@@ -1191,56 +1172,66 @@ async function main() {
 
       const question = (q) => new Promise((res) => rl.question(q, res));
 
-      if (!name)
-        name = (await question(`  ${c.cyan}?${c.reset} Tool Name (e.g. Supabase, Bruno): `)).trim();
-      if (!url)
-        url = (await question(`  ${c.cyan}?${c.reset} Official Website or GitHub URL: `)).trim();
-      if (!description)
-        description = (await question(`  ${c.cyan}?${c.reset} Short Description: `)).trim();
-      if (!freeTier)
-        freeTier =
+      if (!submitOptions.name) {
+        submitOptions.name = (
+          await question(`  ${c.cyan}?${c.reset} Tool Name (e.g. Supabase, Bruno): `)
+        ).trim();
+      }
+      if (!submitOptions.url && !submitOptions.repo) {
+        submitOptions.url = (
+          await question(`  ${c.cyan}?${c.reset} Official Website or GitHub URL: `)
+        ).trim();
+      }
+      if (!submitOptions.description) {
+        submitOptions.description = (
+          await question(`  ${c.cyan}?${c.reset} Short Description: `)
+        ).trim();
+      }
+      if (!submitOptions.freeTier) {
+        submitOptions.freeTier =
           (
             await question(
               `  ${c.cyan}?${c.reset} Free Tier Allowance (e.g. 500MB free DB, 100% free open-source): `,
             )
           ).trim() || "100% Free Open Source";
+      }
 
       const catAnswer = (
         await question(
-          `  ${c.cyan}?${c.reset} Category (ai-tools, cli-tools, apis, free-cloud, testing-qa, boilerplates) [default: ${category}]: `,
+          `  ${c.cyan}?${c.reset} Category (ai-tools, cli-tools, apis, free-cloud, testing-qa, boilerplates, perks, contributors-wanted) [default: ${submitOptions.category}]: `,
         )
       ).trim();
-      if (catAnswer) category = catAnswer;
+      if (catAnswer) submitOptions.category = catAnswer;
 
       rl.close();
     }
 
-    if (!name || !url) {
+    if (!submitOptions.name || (!submitOptions.url && !submitOptions.repo)) {
       console.error(`\n  ${c.red}Error:${c.reset} Name and URL are required to submit.`);
       process.exit(1);
     }
 
-    // Determine target shelf file
-    const shelfFile = category.endsWith(".json") ? category : `${category}.json`;
-    const targetPath = path.resolve(process.cwd(), "shelf", shelfFile);
-    const isLocalRepo = fs.existsSync(targetPath);
+    let built;
+    try {
+      built = buildSubmissionEntry(submitOptions);
+    } catch (err) {
+      console.error(`\n  ${c.red}Error:${c.reset} ${err.message}`);
+      process.exit(1);
+    }
 
-    const submissionEntry = {
-      name,
-      url,
-      description,
-      freeTierCost: freeTier || "Free",
-      submittedAt: new Date().toISOString(),
-    };
+    const { shelfFile, entry: submissionEntry } = built;
+    const shelfDir = path.resolve(process.cwd(), "shelf");
+    const targetPath = path.resolve(shelfDir, shelfFile);
+    const isLocalRepo = path.dirname(targetPath) === shelfDir && fs.existsSync(targetPath);
 
     if (isLocalRepo) {
       try {
         const raw = fs.readFileSync(targetPath, "utf8");
         const items = JSON.parse(raw.replace(/^\uFEFF/, ""));
         // Check for duplicates
-        if (items.some((i) => i.name.toLowerCase() === name.toLowerCase())) {
+        if (items.some((i) => (i.name || "").toLowerCase() === submitOptions.name.toLowerCase())) {
           console.log(
-            `\n  ⚠️ ${c.amber}Warning:${c.reset} Tool "${name}" already exists in shelf/${shelfFile}.`,
+            `\n  ⚠️ ${c.amber}Warning:${c.reset} Tool "${submitOptions.name}" already exists in shelf/${shelfFile}.`,
           );
           return;
         }
@@ -1248,18 +1239,18 @@ async function main() {
         items.sort((a, b) => a.name.localeCompare(b.name));
         fs.writeFileSync(targetPath, `${JSON.stringify(items, null, 2)}\n`, "utf8");
         console.log(
-          `\n  ✅ Added ${c.bold}${name}${c.reset} to ${c.cyan}shelf/${shelfFile}${c.reset}!`,
+          `\n  ✅ Added ${c.bold}${submitOptions.name}${c.reset} to ${c.cyan}shelf/${shelfFile}${c.reset}!`,
         );
         console.log("\n  👉 Run git commit and create your pull request:");
         console.log(
-          `     ${c.gray}git checkout -b add-${name.toLowerCase().replace(/[^a-z0-9]/g, "-")}${c.reset}`,
+          `     ${c.gray}git checkout -b add-${submitOptions.name.toLowerCase().replace(/[^a-z0-9]/g, "-")}${c.reset}`,
         );
         console.log(`     ${c.gray}git add shelf/${shelfFile}${c.reset}`);
         console.log(
-          `     ${c.gray}git commit -m "feat(shelf): add ${name} to ${shelfFile}"${c.reset}`,
+          `     ${c.gray}git commit -m "feat(shelf): add ${submitOptions.name} to ${shelfFile}"${c.reset}`,
         );
         console.log(
-          `     ${c.gray}gh pr create --title "Add ${name}" --body "Submitting ${name} to DevShelf via terminal CLI"${c.reset}\n`,
+          `     ${c.gray}gh pr create --title "Add ${submitOptions.name}" --body "Submitting ${submitOptions.name} to DevShelf via terminal CLI"${c.reset}\n`,
         );
         return;
       } catch (err) {
@@ -1268,11 +1259,12 @@ async function main() {
     }
 
     // External submission: generate 1-click GitHub Pull Request / Issue Web URL
+    const primaryUrl = submitOptions.url || submitOptions.repo;
     console.log(`\n  ✨ ${c.green}Submission Validated!${c.reset}`);
     const prBody = encodeURIComponent(
-      `### 🚀 New Tool Submission via DevShelf CLI\n\n- **Name**: ${name}\n- **URL**: ${url}\n- **Category**: \`shelf/${shelfFile}\`\n- **Description**: ${description}\n- **Free Tier**: ${freeTier}\n\n*Submitted via \`npx devshelf submit\`*`,
+      `### 🚀 New Tool Submission via DevShelf CLI\n\n- **Name**: ${submitOptions.name}\n- **URL**: ${primaryUrl}\n- **Category**: \`shelf/${shelfFile}\`\n- **Description**: ${submitOptions.description}\n- **Free Tier**: ${submitOptions.freeTier}\n\n*Submitted via \`npx devshelf submit\`*`,
     );
-    const githubPrUrl = `https://github.com/RitualDev-Lab/DevShelf/issues/new?title=${encodeURIComponent(`[Submission]: ${name}`)}&body=${prBody}&labels=resource-submission`;
+    const githubPrUrl = `https://github.com/RitualDev-Lab/DevShelf/issues/new?title=${encodeURIComponent(`[Submission]: ${submitOptions.name}`)}&body=${prBody}&labels=resource-submission`;
 
     console.log("  👉 Submit directly to the DevShelf GitHub Repository:");
     console.log(`     ${c.underline}${c.blue}${githubPrUrl}${c.reset}\n`);

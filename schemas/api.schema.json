@@ -31,12 +31,27 @@
       },
       "auth": {
         "type": "string",
-        "enum": ["No Key", "Free Key", "API Key", "OAuth"],
+        "enum": ["No Key", "Free API Key", "Free Key", "API Key", "OAuth"],
         "description": "Authentication requirement"
       },
       "cors": {
-        "type": "boolean",
+        "type": ["boolean", "string"],
         "description": "Whether the API supports cross-origin resource sharing (CORS)"
+      },
+      "repo": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Optional repository URL"
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional descriptive tags"
+      },
+      "status": {
+        "type": "string",
+        "description": "Optional maintenance status flag"
       },
       "rateLimit": {
         "type": "string",

@@ -1,13 +1,17 @@
 import assert from "node:assert/strict";
+import { execFileSync } from "node:child_process";
 import fs from "node:fs/promises";
 import path from "node:path";
 import test, { describe } from "node:test";
 import {
   type AffiliatePartner,
   addOrUpdateAffiliate,
+  escapeHtml,
   generateGoRedirectHtml,
   slugify,
+  validateHttpUrl,
 } from "../scripts/add-affiliate.ts";
+import { getAwinApiToken } from "../scripts/sync-awin.ts";
 
 const ROOT = process.cwd();
 const DATA_DIR = path.join(ROOT, "data");
@@ -124,7 +128,10 @@ describe("DevShelf Affiliate Engine & Partner Registry Suite", async () => {
         content.includes('<meta name="robots" content="noindex, follow">'),
         `Missing noindex tag in ${partner.slug}.html`,
       );
-      assert.ok(content.includes(partner.url), `Missing destination link in ${partner.slug}.html`);
+      assert.ok(
+        content.includes(partner.url) || content.includes(escapeHtml(partner.url)),
+        `Missing destination link in ${partner.slug}.html`,
+      );
     }
   });
 
@@ -242,5 +249,76 @@ describe("DevShelf Affiliate Engine & Partner Registry Suite", async () => {
     assert.strictEqual(findPartner(redisTool), undefined);
     assert.strictEqual(findPartner(postgresTool), undefined);
     assert.strictEqual(findPartner(gitTool), undefined);
+  });
+
+  test("generateGoRedirectHtml escapes HTML special characters and rejects unsafe URL schemes", () => {
+    const xssPartner: AffiliatePartner = {
+      slug: "xss-cloud",
+      toolName: `Evil <script>alert("1")</script> & 'Friends'`,
+      url: "https://example.com/offer?a=1&b='2'",
+      vanityPath: "/go/xss-cloud.html",
+      perkTitle: `<b>$100</b> & "Bonus"`,
+      perkDescription: `Get <img src=x onerror=alert(1)> & 'credits'`,
+      ctaText: `Claim "Now" <tag> & 'Go'`,
+      active: true,
+    };
+
+    const html = generateGoRedirectHtml(xssPartner);
+
+    assert.ok(!html.includes("<script>alert"), "Must escape <script> in toolName");
+    assert.ok(!html.includes("<img src=x"), "Must escape <img> in perkDescription");
+    assert.ok(!html.includes("<b>$100</b>"), "Must escape HTML tags in perkTitle");
+    assert.ok(!html.includes("<tag>"), "Must escape HTML tags in ctaText");
+    assert.ok(
+      html.includes("&lt;script&gt;alert(&quot;1&quot;)&lt;/script&gt; &amp; &#039;Friends&#039;"),
+      "Must escape &, <, >, \", ' properly",
+    );
+    assert.ok(
+      html.includes('href="https://example.com/offer?a=1&amp;b=&#039;2&#039;"'),
+      "Must escape & and ' inside href attribute",
+    );
+
+    assert.throws(
+      () => validateHttpUrl("javascript:alert(1)"),
+      /Only http: and https: URLs are allowed/,
+    );
+    assert.throws(
+      () =>
+        generateGoRedirectHtml({
+          ...xssPartner,
+          url: "javascript:alert(document.cookie)",
+        }),
+      /Only http: and https: URLs are allowed/,
+    );
+  });
+
+  test("sync-awin requires AWIN_API_TOKEN and fails cleanly when unset", () => {
+    assert.throws(
+      () => getAwinApiToken({}),
+      /Missing required environment variable AWIN_API_TOKEN/,
+    );
+    assert.throws(
+      () => getAwinApiToken({ AWIN_API_TOKEN: "   " }),
+      /Missing required environment variable AWIN_API_TOKEN/,
+    );
+    assert.strictEqual(getAwinApiToken({ AWIN_API_TOKEN: " test-token-123 " }), "test-token-123");
+
+    const envWithoutToken = { ...process.env };
+    delete envWithoutToken.AWIN_API_TOKEN;
+    let exitStatus = 0;
+    let stderr = "";
+    try {
+      execFileSync(process.execPath, ["--import", "tsx", "scripts/sync-awin.ts"], {
+        cwd: ROOT,
+        env: envWithoutToken,
+        encoding: "utf8",
+        stdio: ["ignore", "pipe", "pipe"],
+      });
+    } catch (err: any) {
+      exitStatus = err.status ?? 1;
+      stderr = err.stderr?.toString() || "";
+    }
+    assert.notEqual(exitStatus, 0, "sync-awin.ts must exit non-zero when AWIN_API_TOKEN is unset");
+    assert.match(stderr, /AWIN_API_TOKEN/);
   });
 });

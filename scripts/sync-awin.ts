@@ -21,8 +21,17 @@ interface AwinProgramme {
   primarySector?: string;
 }
 
-const DEFAULT_TOKEN = process.env.AWIN_API_TOKEN || "9fe79340-0278-4001-94b4-f6a80823a268";
 const DEFAULT_PUBLISHER_ID = process.env.AWIN_PUBLISHER_ID || "3132128";
+
+export function getAwinApiToken(env: NodeJS.ProcessEnv = process.env): string {
+  const token = env.AWIN_API_TOKEN?.trim();
+  if (!token) {
+    throw new Error(
+      "Missing required environment variable AWIN_API_TOKEN. Set AWIN_API_TOKEN before running Awin sync.",
+    );
+  }
+  return token;
+}
 
 async function fetchAwinProgrammes(
   publisherId: string,
@@ -65,14 +74,22 @@ async function fetchAwinProgrammes(
 }
 
 export async function syncAwinAffiliates(): Promise<void> {
+  let token: string;
+  try {
+    token = getAwinApiToken();
+  } catch (err) {
+    console.error(`❌ ${err instanceof Error ? err.message : String(err)}`);
+    process.exit(1);
+  }
+
   console.log("🌐 [DevShelf Affiliate Engine] Syncing with Awin Publisher Network...");
   console.log(`• Publisher ID: ${DEFAULT_PUBLISHER_ID}`);
   console.log("• Authenticating via OAuth2 token...");
 
   try {
     const [joined, pending] = await Promise.all([
-      fetchAwinProgrammes(DEFAULT_PUBLISHER_ID, DEFAULT_TOKEN, "joined"),
-      fetchAwinProgrammes(DEFAULT_PUBLISHER_ID, DEFAULT_TOKEN, "pending"),
+      fetchAwinProgrammes(DEFAULT_PUBLISHER_ID, token, "joined"),
+      fetchAwinProgrammes(DEFAULT_PUBLISHER_ID, token, "pending"),
     ]);
 
     console.log("\n=======================================================");

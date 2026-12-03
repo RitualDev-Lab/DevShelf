@@ -23,6 +23,12 @@ importers:
       '@types/node':
         specifier: 26.6.11
         version: 26.6.11
+      ajv:
+        specifier: ^8.20.0
+        version: 8.20.0
+      ajv-formats:
+        specifier: ^3.0.1
+        version: 3.0.1(ajv@8.20.0)
       tailwindcss:
         specifier: 3.4.19
         version: 3.4.19(tsx@4.23.15)

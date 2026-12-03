@@ -6,7 +6,7 @@
   "type": "array",
   "items": {
     "type": "object",
-    "required": ["name", "repo", "category", "platform", "deployUrl", "freeTierCost"],
+    "required": ["name", "repo", "category"],
     "properties": {
       "name": {
         "type": "string",
@@ -41,6 +41,19 @@
         "type": "string",
         "maxLength": 300,
         "description": "Summary of frameworks, libraries, and tooling preconfigured in the template"
+      },
+      "language": {
+        "type": "string",
+        "description": "Primary programming language or runtime"
+      },
+      "license": {
+        "type": "string",
+        "description": "Open source license"
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional descriptive tags"
       },
       "featured": {
         "type": "boolean",

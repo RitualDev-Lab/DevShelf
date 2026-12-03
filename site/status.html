@@ -162,6 +162,8 @@
           </div>
         </div>
       </div>
+    </section>
+
     <!-- 3 Distinct Verification Tiers & Sponsor Independence Policy -->
     <section class="border border-slate-800 bg-slate-900/40 rounded-2xl p-6 sm:p-8 space-y-4">
       <div class="flex items-center gap-2.5 text-cyan-400">
@@ -363,6 +365,26 @@
       document.getElementById("count-watchlist").textContent = watchlistCount;
       document.getElementById("stat-watchlist-count").textContent = watchlistCount;
 
+      function escapeHtml(value) {
+        if (value === null || value === undefined) return "";
+        return String(value)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#039;");
+      }
+
+      function sanitizeHttpUrl(rawUrl) {
+        if (typeof rawUrl !== "string" || !rawUrl.trim()) return "";
+        try {
+          const parsed = new URL(rawUrl.trim());
+          return parsed.protocol === "http:" || parsed.protocol === "https:" ? parsed.href : "";
+        } catch {
+          return "";
+        }
+      }
+
       function renderEndpoints() {
         const filtered = endpoints.filter(item => {
           // Filter check
@@ -374,7 +396,7 @@
           // Search check
           if (searchQuery) {
             const q = searchQuery.toLowerCase();
-            const matchName = item.name.toLowerCase().includes(q);
+            const matchName = (item.name || "").toLowerCase().includes(q);
             const matchUrl = (item.url || "").toLowerCase().includes(q);
             return matchName || matchUrl;
           }
@@ -394,6 +416,14 @@
           const isUp = item.ok;
           const statusClass = isUp ? "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" : "text-rose-400 bg-rose-500/10 border-rose-500/20";
           const statusLabel = item.healthStatus === "bot_challenge" ? "CDN Bot Challenge (Reachable)" : (isUp ? `${item.status || 200} OK` : `Error ${item.status || 'Down'}`);
+          const safeName = escapeHtml(item.name || "Unnamed Resource");
+          const safeStatusLabel = escapeHtml(statusLabel);
+          const safeHttpUrl = sanitizeHttpUrl(item.url);
+          const safeUrlDisplay = escapeHtml(item.url || "");
+          const safeRedirectHttpUrl = sanitizeHttpUrl(item.redirectUrl);
+          const safeRedirectDisplay = escapeHtml(item.redirectUrl || "");
+          const safeGraceDays = escapeHtml(item.gracePeriodDaysRemaining !== undefined ? item.gracePeriodDaysRemaining : 14);
+          const safeLatency = escapeHtml(item.latencyMs || 95);
 
           // Render 7-day history pips
           const history = Array.isArray(item.history) && item.history.length > 0 ? item.history : [1, 1, 1, 1, 1, 1, 1];
@@ -402,16 +432,32 @@
             return `<span class="history-pip ${pipColor}" title="${h === 1 ? 'Reachable' : 'Outage / Fail'}"></span>`;
           }).join("");
 
+          const nameLinkHtml = safeHttpUrl
+            ? `<a href="${escapeHtml(safeHttpUrl)}" target="_blank" rel="noopener" class="font-bold text-white hover:text-purple-300 transition text-base">${safeName}</a>`
+            : `<span class="font-bold text-white text-base">${safeName}</span>`;
+
+          const urlLinkHtml = safeHttpUrl
+            ? `<a href="${escapeHtml(safeHttpUrl)}" target="_blank" rel="noopener" class="hover:underline">${safeUrlDisplay}</a>`
+            : `<span>${safeUrlDisplay}</span>`;
+
+          const zeroPaywallBadgeHtml = item.verifiedZeroPaywall === true
+            ? `<span class="text-xs px-2 py-0.5 rounded-md font-mono bg-purple-500/10 text-purple-300 border border-purple-500/20">
+                    ✓ Zero-Paywall Verified
+                  </span>`
+            : "";
+
           const redirectHtml = item.redirectUrl && item.redirectUrl !== item.url ? `
             <div class="text-[11px] font-mono text-cyan-400/90 flex items-center gap-1.5 mt-0.5">
               <span>↳ Redirect:</span>
-              <a href="${item.redirectUrl}" target="_blank" rel="noopener" class="hover:underline truncate max-w-xs">${item.redirectUrl}</a>
+              ${safeRedirectHttpUrl
+                ? `<a href="${escapeHtml(safeRedirectHttpUrl)}" target="_blank" rel="noopener" class="hover:underline truncate max-w-xs">${safeRedirectDisplay}</a>`
+                : `<span class="truncate max-w-xs">${safeRedirectDisplay}</span>`}
             </div>
           ` : "";
 
           const gracePeriodHtml = !isUp ? `
             <div class="text-[11px] font-mono text-amber-300 mt-1">
-              ⚠️ Sunset Grace: ${item.gracePeriodDaysRemaining !== undefined ? item.gracePeriodDaysRemaining : 14} days remaining before delisting PR
+              ⚠️ Sunset Grace: ${safeGraceDays} days remaining before delisting PR
             </div>
           ` : "";
 
@@ -419,18 +465,14 @@
             <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:bg-slate-800/40 transition">
               <div class="space-y-1">
                 <div class="flex items-center gap-2.5 flex-wrap">
-                  <a href="${item.url}" target="_blank" rel="noopener" class="font-bold text-white hover:text-purple-300 transition text-base">
-                    ${item.name}
-                  </a>
+                  ${nameLinkHtml}
                   <span class="text-xs px-2 py-0.5 rounded-md font-mono border ${statusClass}">
-                    ${statusLabel}
+                    ${safeStatusLabel}
                   </span>
-                  <span class="text-xs px-2 py-0.5 rounded-md font-mono bg-purple-500/10 text-purple-300 border border-purple-500/20">
-                    ✓ Zero-Paywall Verified
-                  </span>
+                  ${zeroPaywallBadgeHtml}
                 </div>
                 <div class="text-xs font-mono text-slate-500 truncate max-w-lg">
-                  <a href="${item.url}" target="_blank" rel="noopener" class="hover:underline">${item.url}</a>
+                  ${urlLinkHtml}
                 </div>
                 ${redirectHtml}
                 ${gracePeriodHtml}
@@ -441,7 +483,7 @@
                   ${pipsHtml}
                 </div>
                 <div class="text-right">
-                  <div class="text-xs font-mono font-bold text-slate-300">${item.latencyMs || 95}ms</div>
+                  <div class="text-xs font-mono font-bold text-slate-300">${safeLatency}ms</div>
                   <div class="text-[11px] font-mono text-slate-500">Latency</div>
                 </div>
               </div>

@@ -27,6 +27,21 @@
         "pattern": "^https?://",
         "description": "GitHub repository URL"
       },
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Optional project homepage URL"
+      },
+      "license": {
+        "type": "string",
+        "description": "Open source license"
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional descriptive tags"
+      },
       "category": {
         "type": "string",
         "description": "Functional domain of the project"

@@ -6,11 +6,12 @@
   "type": "array",
   "items": {
     "type": "object",
-    "required": ["name", "repo", "category", "description", "language", "license"],
+    "required": ["name", "category", "description"],
+    "anyOf": [{ "required": ["repo"] }, { "required": ["url"] }],
     "properties": {
       "name": {
         "type": "string",
-        "minLength": 2,
+        "minLength": 1,
         "description": "Name of the developer tool"
       },
       "repo": {
@@ -18,6 +19,12 @@
         "format": "uri",
         "pattern": "^https?://",
         "description": "Direct link to the public GitHub / GitLab repository"
+      },
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Official homepage or tool URL"
       },
       "category": {
         "type": "string",
@@ -57,6 +64,45 @@
         "type": "array",
         "items": { "type": "string" },
         "description": "Optional telemetry status tags"
+      },
+      "tags": {
+        "type": "array",
+        "items": { "type": "string" },
+        "description": "Optional descriptive tags"
+      },
+      "goodFirstIssues": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https?://",
+        "description": "Optional link to contributor good-first-issues"
+      },
+      "pypi": {
+        "type": "string",
+        "description": "Optional PyPI package name"
+      },
+      "freeTier": {
+        "type": "string",
+        "description": "Optional free tier description"
+      },
+      "auth": {
+        "type": "string",
+        "description": "Optional authentication summary"
+      },
+      "nativeBinary": {
+        "type": "boolean",
+        "description": "Whether the tool ships native OS binaries"
+      },
+      "codeSigned": {
+        "type": "boolean",
+        "description": "Whether native binaries are code-signed"
+      },
+      "securityWarning": {
+        "type": "string",
+        "description": "Optional security warning disclosed to users"
+      },
+      "status": {
+        "type": "string",
+        "description": "Optional maintenance status flag"
       },
       "lastCheckedAt": {
         "type": "string",
@@ -140,6 +186,22 @@
         },
         "additionalProperties": false,
         "description": "Promotional spotlight callout unlocked on Paid Spotlight and Category Leader tiers"
+      },
+      "id": {
+        "type": "string",
+        "description": "Canonical slug or cross-registry identifier (e.g. synced from MCPShelf)"
+      },
+      "mcpCommand": {
+        "type": "string",
+        "description": "Direct MCP launcher command (e.g. npx -y ... or uvx ...)"
+      },
+      "sourceOrigin": {
+        "type": "string",
+        "description": "Originating signed registry manifest name"
+      },
+      "shelfCategory": {
+        "type": "string",
+        "description": "Target shelf bucket identifier"
       }
     },
     "additionalProperties": false
