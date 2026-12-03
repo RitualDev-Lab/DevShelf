@@ -1,4 +1,4 @@
-(() => {
+(function () {
   if (typeof window === "undefined" || typeof document === "undefined") return;
   if (window.__DEVSHELF_TRACKER_READY) return;
   window.__DEVSHELF_TRACKER_READY = true;
@@ -12,15 +12,13 @@
   }
 
   function slugify(text) {
-    return (
-      String(text || "catalog")
-        .toLowerCase()
-        .replace(/[^\w\s-]/g, "")
-        .trim()
-        .replace(/\s+/g, "-")
-        .replace(/-+/g, "-")
-        .slice(0, 120) || "catalog"
-    );
+    return String(text || "catalog")
+      .toLowerCase()
+      .replace(/[^\w\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-")
+      .replace(/-+/g, "-")
+      .slice(0, 120) || "catalog";
   }
 
   function derivePageSlug() {
@@ -35,15 +33,9 @@
       var raw = localStorage.getItem(STORAGE_KEY);
       var data = raw ? JSON.parse(raw) : { counts: {} };
       if (!data.counts[payload.slug]) {
-        data.counts[payload.slug] = {
-          pageview: 0,
-          outbound_click: 0,
-          affiliate_click: 0,
-          install_copy: 0,
-        };
+        data.counts[payload.slug] = { pageview: 0, outbound_click: 0, affiliate_click: 0, install_copy: 0 };
       }
-      data.counts[payload.slug][payload.event] =
-        (data.counts[payload.slug][payload.event] || 0) + 1;
+      data.counts[payload.slug][payload.event] = (data.counts[payload.slug][payload.event] || 0) + 1;
       data.updatedAt = new Date().toISOString();
       localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
     } catch (e) {}
@@ -55,7 +47,7 @@
       slug: slugify(slug),
       name: name ? String(name).slice(0, 140) : undefined,
       targetUrl: targetUrl ? String(targetUrl).slice(0, 500) : undefined,
-      sourcePath: window.location.pathname || "/",
+      sourcePath: window.location.pathname || "/"
     };
     persistLocal(payload);
     if (!endpoint) return;
@@ -66,14 +58,12 @@
         if (navigator.sendBeacon(endpoint, blob)) return;
       }
       if (window.fetch) {
-        window
-          .fetch(endpoint, {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: body,
-            keepalive: true,
-          })
-          .catch(() => {});
+        window.fetch(endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: body,
+          keepalive: true
+        }).catch(function () {});
       }
     } catch (e) {}
   }
@@ -83,67 +73,58 @@
   // Record initial pageview cleanly
   emit("pageview", derivePageSlug(), document.title || "");
 
-  document.addEventListener(
-    "click",
-    (ev) => {
-      var target = ev.target && ev.target.closest ? ev.target.closest("a, button") : null;
-      if (!target) return;
+  document.addEventListener("click", function (ev) {
+    var target = ev.target && ev.target.closest ? ev.target.closest("a, button") : null;
+    if (!target) return;
 
-      if (target.tagName === "A") {
-        var href = target.getAttribute("href") || "";
-        if (!href || href.startsWith("#")) return;
-        var card = target.closest("[data-tool-name], [data-tool-slug]");
-        var itemName =
-          target.getAttribute("data-tool-name") ||
-          (card && card.getAttribute("data-tool-name")) ||
-          target.textContent.trim();
-        var itemSlug =
-          target.getAttribute("data-tool-slug") ||
-          (card && card.getAttribute("data-tool-slug")) ||
-          derivePageSlug();
+    if (target.tagName === "A") {
+      var href = target.getAttribute("href") || "";
+      if (!href || href.startsWith("#")) return;
+      var card = target.closest("[data-tool-name], [data-tool-slug]");
+      var itemName =
+        target.getAttribute("data-tool-name") ||
+        (card && card.getAttribute("data-tool-name")) ||
+        target.textContent.trim();
+      var itemSlug =
+        target.getAttribute("data-tool-slug") ||
+        (card && card.getAttribute("data-tool-slug")) ||
+        derivePageSlug();
 
-        if (href.indexOf("/go/") !== -1 || target.hasAttribute("data-affiliate")) {
-          var affMatch = href.match(/\/go\/([^/.]+)\.html/i);
-          emit("affiliate_click", affMatch ? affMatch[1] : itemSlug, itemName, href);
-          return;
-        }
-
-        if (/^https?:\/\//i.test(href)) {
-          try {
-            var parsed = new URL(href);
-            if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return;
-            if (parsed.hostname === window.location.hostname) return;
-            if (
-              parsed.hostname === "twitter.com" ||
-              parsed.hostname.endsWith(".twitter.com") ||
-              (parsed.hostname === "x.com" && parsed.pathname.startsWith("/intent"))
-            )
-              return;
-            emit(
-              "outbound_click",
-              itemSlug !== "directory-home" ? itemSlug : slugify(itemName),
-              itemName,
-              href,
-            );
-          } catch (e) {}
-        }
+      if (href.indexOf("/go/") !== -1 || target.hasAttribute("data-affiliate")) {
+        var affMatch = href.match(/\/go\/([^/.]+)\.html/i);
+        emit("affiliate_click", affMatch ? affMatch[1] : itemSlug, itemName, href);
         return;
       }
 
-      if (target.tagName === "BUTTON") {
-        var isCopy =
-          target.hasAttribute("data-copy") ||
-          target.classList.contains("copy-btn") ||
-          /copy/i.test(target.id || "");
-        if (isCopy) {
+      if (/^https?:\/\//i.test(href)) {
+        try {
+          var parsed = new URL(href);
+          if (parsed.protocol !== "http:" && parsed.protocol !== "https:") return;
+          if (parsed.hostname === window.location.hostname) return;
+          if (
+            parsed.hostname === "twitter.com" ||
+            parsed.hostname.endsWith(".twitter.com") ||
+            (parsed.hostname === "x.com" && parsed.pathname.startsWith("/intent"))
+          ) return;
           emit(
-            "install_copy",
-            target.getAttribute("data-tool-slug") || derivePageSlug(),
-            document.title || "",
+            "outbound_click",
+            itemSlug !== "directory-home" ? itemSlug : slugify(itemName),
+            itemName,
+            href,
           );
-        }
+        } catch (e) {}
       }
-    },
-    { passive: true },
-  );
+      return;
+    }
+
+    if (target.tagName === "BUTTON") {
+      var isCopy =
+        target.hasAttribute("data-copy") ||
+        target.classList.contains("copy-btn") ||
+        /copy/i.test(target.id || "");
+      if (isCopy) {
+        emit("install_copy", target.getAttribute("data-tool-slug") || derivePageSlug(), document.title || "");
+      }
+    }
+  }, { passive: true });
 })();

@@ -1,6 +1,6 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-12-03T02:51:17.550Z",
-  "totalCount": 633,
+  "updatedAt": "2026-12-03T17:42:46.283Z",
+  "totalCount": 634,
   "reposCount": 405,
   "facets": {
     "repos": 405
@@ -9,7 +9,7 @@ window.DEVSHELF_DATA = {
     "aiTools": 122,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 125,
+    "apis": 126,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 43,
@@ -5232,6 +5232,18 @@ window.DEVSHELF_DATA = {
       ],
       "type": "testing",
       "section": "Testing & QA Reliability"
+    },
+    {
+      "name": "Left Unsaid Public Site Information",
+      "url": "https://leftunsaid.app/",
+      "category": "Other",
+      "description": "Read-only JSON for the public description and navigation links for a social web app. Returns links to discovery, groups, rules, and privacy, with no posts, messages, or member data. GET https://leftunsaid.app/api/site-info. OpenAPI: https://leftunsaid.app/openapi.json.",
+      "auth": "No Key",
+      "cors": "Unknown",
+      "rateLimit": "No fixed quota specified in the public OpenAPI document",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
     },
     {
       "name": "Open-Meteo",
