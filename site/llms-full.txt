@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 633 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 634 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3136,6 +3136,14 @@
 - **URL**: https://shipwren.dev
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shipwren-mobile-config-checker.html
 - **Description**: Checks Expo, iOS and Android config files for issues such as missing foreground-service permissions and vague permission prompts. Runs in the browser or offline without uploading files; findings need confirmation in the built app.
+
+### Left Unsaid Public Site Information
+- **Category**: Other
+- **Pricing Model**: No fixed quota specified in the public OpenAPI document
+- **Auth**: No Key
+- **URL**: https://leftunsaid.app/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/left-unsaid-public-site-information.html
+- **Description**: Read-only JSON for the public description and navigation links for a social web app. Returns links to discovery, groups, rules, and privacy, with no posts, messages, or member data. GET https://leftunsaid.app/api/site-info. OpenAPI: https://leftunsaid.app/openapi.json.
 
 ### Open-Meteo
 - **Category**: Weather & Climate
