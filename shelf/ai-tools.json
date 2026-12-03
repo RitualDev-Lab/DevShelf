@@ -1327,5 +1327,16 @@
     "nativeBinary": true,
     "codeSigned": true,
     "tags": ["codex", "opencode", "context-handoff", "local-first", "windows"]
+  },
+  {
+    "name": "Agent Desk",
+    "category": "Compliance",
+    "description": "Agent Desk is a free, open-source tool that tells US insurance agents whether they can call, autodial or text a lead, and cites the rule behind each answer.",
+    "repo": "https://github.com/yellowstake/agent-desk",
+    "url": "https://yellowstake.com/tools/agent-desk",
+    "language": "JavaScript / Node.js 20+",
+    "license": "MIT (code), CC BY 4.0 (rules data)",
+    "featured": false,
+    "tags": ["mcp", "insurance", "compliance", "tcpa"]
   }
 ]

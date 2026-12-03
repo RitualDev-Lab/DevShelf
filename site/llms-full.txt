@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 631 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 633 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1122,6 +1122,15 @@
 - **URL**: https://wxy133.github.io/mega-working
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/megaworking.html
 - **Description**: Local star map for handing tasks between coding agents. Reads Codex and OpenCode sessions and starts a fresh session in the original folder with a short handoff instead of copying the chat history.
+
+### Agent Desk
+- **Category**: Compliance
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT (code), CC BY 4.0 (rules data)
+- **Language**: JavaScript / Node.js 20+
+- **URL**: https://yellowstake.com/tools/agent-desk
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agent-desk.html
+- **Description**: Agent Desk is a free, open-source tool that tells US insurance agents whether they can call, autodial or text a lead, and cites the rule behind each answer.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
@@ -4127,6 +4136,14 @@ This is a public Streamable...
 - **URL**: https://nameideahub.com/developers/mcp
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/nameidea-mcp.html
 - **Description**: Two free read-only tools search_surnames and get_surname_record query a 3,000-record subset of the 2010 U.S. Census surname data and curated website collections, returning source links. No account or API key. No name meanings, ancestry claims, domain or availability checks; not_found applies...
+
+### Keenable
+- **Category**: AI & Machine Learning
+- **Pricing Model**: 1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month
+- **Auth**: No Key
+- **URL**: https://docs.keenable.ai
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/keenable.html
+- **Description**: Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs.
 
 ### Supabase
 - **Category**: Databases & BaaS

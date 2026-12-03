@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-02T01:19:50.566Z",
+  "updatedAt": "2026-12-03T13:27:20.372Z",
   "slug": "apis",
   "name": "Free Public APIs",
-  "count": 124,
+  "count": 125,
   "items": [
     {
       "name": "Open-Meteo",
@@ -1904,6 +1904,17 @@
       "auth": "No Key",
       "cors": "No\n\nBrowser CORS is restricted to the Nameidea origin; server clients without Origin can connect.",
       "rateLimit": "Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Keenable",
+      "url": "https://docs.keenable.ai",
+      "category": "AI & Machine Learning",
+      "description": "Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs.",
+      "auth": "No Key",
+      "rateLimit": "1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"
