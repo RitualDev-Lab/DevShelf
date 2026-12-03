@@ -47,9 +47,11 @@ function normalizeRoles(raw: unknown): DevShelfRole[] {
   return roles.size > 0 ? Array.from(roles) : ["developer"];
 }
 
+const COMPARE_SALT = crypto.randomBytes(16);
+
 function timingSafeEquals(a: string, b: string): boolean {
-  const da = crypto.createHash("sha256").update(a, "utf-8").digest();
-  const db = crypto.createHash("sha256").update(b, "utf-8").digest();
+  const da = crypto.scryptSync(a, COMPARE_SALT, 32);
+  const db = crypto.scryptSync(b, COMPARE_SALT, 32);
   return crypto.timingSafeEqual(da, db);
 }
 

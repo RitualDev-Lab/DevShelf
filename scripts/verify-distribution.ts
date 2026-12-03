@@ -31,9 +31,13 @@ export function auditDevShelfDistribution(
     checkoutMatches.push(`https://checkout.dodopayments.com/buy/${productIdMatches[1]}`);
   }
   const uniqueUrls = [...new Set(checkoutMatches)];
-  const sandboxCheckoutUrls = uniqueUrls.filter((u) =>
-    u.includes("test.checkout.dodopayments.com"),
-  );
+  const sandboxCheckoutUrls = uniqueUrls.filter((u) => {
+    try {
+      return new URL(u).hostname === "test.checkout.dodopayments.com";
+    } catch {
+      return false;
+    }
+  });
   const liveCheckoutUrls = uniqueUrls.filter((u) =>
     u.startsWith("https://checkout.dodopayments.com/buy/"),
   );

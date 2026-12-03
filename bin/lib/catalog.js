@@ -313,7 +313,7 @@ export function parseStorageSizeToMB(str) {
   if (!str || typeof str !== "string") return null;
   const match = str.trim().match(/^(\d+(?:\.\d+)?)\s*(mb|gb|tb|kb)?$/i);
   if (!match) return null;
-  const num = parseFloat(match[1]);
+  const num = Number.parseFloat(match[1]);
   const unit = (match[2] || "mb").toLowerCase();
   if (unit === "tb") return num * 1024 * 1024;
   if (unit === "gb") return num * 1024;
@@ -332,7 +332,7 @@ export function extractMaxStorageMB(text) {
   let maxMB = 0;
   let match;
   while ((match = regex.exec(text)) !== null) {
-    const val = parseFloat(match[1]);
+    const val = Number.parseFloat(match[1]);
     const unit = match[2].toLowerCase();
     let mb = val;
     if (unit === "gb") mb = val * 1024;

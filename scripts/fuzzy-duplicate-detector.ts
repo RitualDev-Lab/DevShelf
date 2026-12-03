@@ -50,7 +50,7 @@ export function normalizeCanonicalUrl(rawUrl: string): string {
 
   try {
     const parsed = new URL(clean);
-    let host = parsed.hostname.toLowerCase().replace(/^www\./, "");
+    const host = parsed.hostname.toLowerCase().replace(/^www\./, "");
     let pathname = parsed.pathname.replace(/\/+$/, "").replace(/\.git$/i, "");
 
     if (COMMON_CODE_HOSTS.has(host)) {
