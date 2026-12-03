@@ -1,10 +1,10 @@
 {
-  "totalCount": 632,
+  "totalCount": 633,
   "milestone": "630+",
-  "exactCount": 632,
+  "exactCount": 633,
   "shelfCounts": {
     "ai-tools.json": 122,
-    "apis.json": 124,
+    "apis.json": 125,
     "boilerplates.json": 43,
     "cli-tools.json": 148,
     "contributors-wanted.json": 22,
@@ -13,5 +13,5 @@
     "testing-qa.json": 69
   },
   "reposCount": 405,
-  "updatedAt": "2026-12-02T09:14:24.488Z"
+  "updatedAt": "2026-12-03T13:27:24.128Z"
 }

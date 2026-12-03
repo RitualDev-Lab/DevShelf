@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-02T09:14:23.384Z",
-  "totalCount": 632,
+  "updatedAt": "2026-12-03T13:27:20.372Z",
+  "totalCount": 633,
   "reposCount": 405,
   "facets": {
     "repos": 405
@@ -9,7 +9,7 @@
     "aiTools": 122,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 124,
+    "apis": 125,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 43,
@@ -7132,6 +7132,17 @@
       "auth": "No Key",
       "cors": "No\n\nBrowser CORS is restricted to the Nameidea origin; server clients without Origin can connect.",
       "rateLimit": "Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Keenable",
+      "url": "https://docs.keenable.ai",
+      "category": "AI & Machine Learning",
+      "description": "Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs.",
+      "auth": "No Key",
+      "rateLimit": "1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs"
