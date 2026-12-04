@@ -1903,7 +1903,7 @@ function getHealthBarsHtml(item) {
       : "● Active • CI Verified (Link & Status OK)";
 
   return `
-    <div class="health-bars" title="${tooltipText}" aria-label="7-day operational status: ${tooltipText}">
+    <div class="health-bars" role="img" title="${tooltipText}" aria-label="7-day operational status: ${tooltipText}">
       ${segmentsHtml}
       <span class="health-tooltip">${tooltipText}</span>
     </div>
@@ -1913,31 +1913,31 @@ function getHealthBarsHtml(item) {
 const SEED_CONTRIBUTORS = [
   {
     login: "RitualDev-Lab",
-    avatar_url: "https://avatars.githubusercontent.com/u/198754124?v=4",
+    avatar_url: "https://avatars.githubusercontent.com/u/198754124?s=64&v=4",
     contributions: 42,
     role: "Core Maintainer",
   },
   {
     login: "Voyagerroc-Lab",
-    avatar_url: "https://github.com/Voyagerroc-Lab.png",
+    avatar_url: "https://api.dicebear.com/7.x/identicon/png?seed=Voyagerroc-Lab&size=64",
     contributions: 18,
     role: "Top Curator",
   },
   {
     login: "Divyansh-Ritual",
-    avatar_url: "https://avatars.githubusercontent.com/u/198754124?v=4",
+    avatar_url: "https://avatars.githubusercontent.com/u/198754124?s=64&v=4",
     contributions: 25,
     role: "Lead Architect",
   },
   {
     login: "OpenSourceDev",
-    avatar_url: "https://avatars.githubusercontent.com/u/9919?s=200&v=4",
+    avatar_url: "https://avatars.githubusercontent.com/u/9919?s=64&v=4",
     contributions: 9,
     role: "Verified Contributor",
   },
   {
     login: "CloudArchitect",
-    avatar_url: "https://avatars.githubusercontent.com/u/583231?s=200&v=4",
+    avatar_url: "https://avatars.githubusercontent.com/u/583231?s=64&v=4",
     contributions: 7,
     role: "Pioneer Contributor",
   },
@@ -1959,9 +1959,24 @@ async function loadContributors() {
         for (const c of contributors) map.set(c.login.toLowerCase(), c);
         for (const c of data) {
           const existing = map.get(c.login.toLowerCase());
+          let sizedAvatar = c.avatar_url;
+          if (c.avatar_url) {
+            try {
+              const parsedAvatar = new URL(c.avatar_url);
+              if (
+                parsedAvatar.protocol === "https:" &&
+                parsedAvatar.hostname === "avatars.githubusercontent.com"
+              ) {
+                parsedAvatar.searchParams.set("s", "64");
+                sizedAvatar = parsedAvatar.toString();
+              }
+            } catch {
+              sizedAvatar = c.avatar_url;
+            }
+          }
           map.set(c.login.toLowerCase(), {
             login: c.login,
-            avatar_url: c.avatar_url,
+            avatar_url: sizedAvatar,
             contributions: c.contributions,
             role:
               existing?.role ||
@@ -1986,7 +2001,7 @@ async function loadContributors() {
     .map(
       (c) => `
       <a href="https://github.com/${escapeHtml(c.login)}" target="_blank" rel="noreferrer" class="contributor-card">
-        <img src="${c.avatar_url}" alt="${escapeHtml(c.login)}" class="w-10 h-10 rounded-full border border-purple-500/40 p-0.5 bg-slate-900 shrink-0" loading="lazy" onerror="this.src='https://avatars.githubusercontent.com/u/9919?s=200&v=4'">
+        <img src="${c.avatar_url}" alt="${escapeHtml(c.login)}" width="40" height="40" class="w-10 h-10 rounded-full border border-purple-500/40 p-0.5 bg-slate-900 shrink-0" loading="lazy" decoding="async" onerror="this.src='https://avatars.githubusercontent.com/u/9919?s=64&v=4'">
         <div class="min-w-0">
           <div class="flex items-center space-x-1.5">
             <span class="text-xs font-bold text-white truncate">@${escapeHtml(c.login)}</span>
@@ -2672,7 +2687,7 @@ function createCardHtml(item) {
 
   const toolSlug = slugify(item.name);
   const detailsActionBtn = `
-    <a href="tools/${toolSlug}.html" class="inline-flex items-center space-x-1 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-800 hover:bg-slate-700 text-purple-300 hover:text-white transition border border-slate-700 shadow-sm" title="View dedicated SEO details for ${escapeHtml(item.name)}">
+    <a href="tools/${toolSlug}.html" aria-label="View details for ${escapeHtml(item.name)}" class="inline-flex items-center space-x-1 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-800 hover:bg-slate-700 text-purple-300 hover:text-white transition border border-slate-700 shadow-sm" title="View dedicated SEO details for ${escapeHtml(item.name)}">
       <span>📄 Details</span>
     </a>
   `;
@@ -4125,30 +4140,33 @@ function initComparator() {
 
   if (!compareModal || !select1 || !select2) return;
 
-  // Populate options
-  const sorted = [...allResources].sort((a, b) => a.name.localeCompare(b.name));
-  const optionsHtml = sorted
-    .map(
-      (item) =>
-        `<option value="${escapeHtml(item.name)}">${escapeHtml(item.name)} (${escapeHtml(item.category || item.section || "Tool")})</option>`,
-    )
-    .join("");
+  let comparatorPopulated = false;
+  function ensureComparatorPopulated() {
+    if (comparatorPopulated) return;
+    comparatorPopulated = true;
+    const sorted = [...allResources].sort((a, b) => a.name.localeCompare(b.name));
+    const optionsHtml = sorted
+      .map(
+        (item) =>
+          `<option value="${escapeHtml(item.name)}">${escapeHtml(item.name)} (${escapeHtml(item.category || item.section || "Tool")})</option>`,
+      )
+      .join("");
 
-  const optionalOptionsHtml = '<option value="">(None - Select Tool)</option>' + optionsHtml;
+    const optionalOptionsHtml = '<option value="">(None - Select Tool)</option>' + optionsHtml;
 
-  select1.innerHTML = optionsHtml;
-  select2.innerHTML = optionsHtml;
-  if (select3) select3.innerHTML = optionalOptionsHtml;
-  if (select4) select4.innerHTML = optionalOptionsHtml;
+    select1.innerHTML = optionsHtml;
+    select2.innerHTML = optionsHtml;
+    if (select3) select3.innerHTML = optionalOptionsHtml;
+    if (select4) select4.innerHTML = optionalOptionsHtml;
 
-  // Set initial selections from myCompareList or defaults
-  const defaultA = sorted.find((i) => i.name.toLowerCase().includes("supabase")) || sorted[0];
-  const defaultB = sorted.find((i) => i.name.toLowerCase().includes("pocketbase")) || sorted[1];
+    const defaultA = sorted.find((i) => i.name.toLowerCase().includes("supabase")) || sorted[0];
+    const defaultB = sorted.find((i) => i.name.toLowerCase().includes("pocketbase")) || sorted[1];
 
-  select1.value = myCompareList[0] || (defaultA ? defaultA.name : "");
-  select2.value = myCompareList[1] || (defaultB ? defaultB.name : "");
-  if (select3) select3.value = myCompareList[2] || "";
-  if (select4) select4.value = myCompareList[3] || "";
+    select1.value = myCompareList[0] || (defaultA ? defaultA.name : "");
+    select2.value = myCompareList[1] || (defaultB ? defaultB.name : "");
+    if (select3) select3.value = myCompareList[2] || "";
+    if (select4) select4.value = myCompareList[3] || "";
+  }
 
   function renderComparison() {
     const selectedNames = [select1.value, select2.value, select3?.value, select4?.value].filter(
@@ -4258,6 +4276,7 @@ function initComparator() {
   }
 
   function openModal() {
+    ensureComparatorPopulated();
     renderComparison();
     compareModal.classList.remove("opacity-0", "pointer-events-none");
     const inner = compareModal.querySelector("div");
