@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 638 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 639 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4177,6 +4177,14 @@ This is a public Streamable...
 - **URL**: https://gikyapi.com/docs#section-3
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/giky-api-model-catalog.html
 - **Description**: Read-only JSON catalog of image and video AI models with availability, supported input parameters, and published USD pricing at https://gikyapi.com/api/catalog (no key or account required).
+
+### GimmeProxy
+- **Category**: Development & Testing
+- **Pricing Model**: 50 requests per IP per day without an account or API key (Rate-Limit-Total: 50); higher limits available on keyed plans.
+- **Auth**: No Key
+- **URL**: https://gimmeproxy.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/gimmeproxy.html
+- **Description**: Public proxy API returning one recently checked proxy with optional country and protocol filters via GET https://gimmeproxy.com/api/getProxy (docs at https://gimmeproxy.com/docs, OpenAPI at https://gimmeproxy.com/openapi.json; no API key required).
 
 ### Supabase
 - **Category**: Databases & BaaS

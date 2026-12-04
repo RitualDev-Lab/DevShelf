@@ -24,7 +24,8 @@ jobs:
     steps:
       - name: Generate GitHub App Token (if configured)
         id: app-token
-        if: vars.APP_ID != '' && secrets.APP_PRIVATE_KEY != ''
+        if: vars.APP_ID != ''
+        continue-on-error: true
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           app-id: ${{ vars.APP_ID }}
@@ -54,6 +55,7 @@ jobs:
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
         run: |
           npx tsx scripts/process-submission.ts
 

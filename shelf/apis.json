@@ -1392,5 +1392,16 @@
     "rateLimit": "No numeric rate limit published for the read-only catalog endpoint.",
     "https": true,
     "tags": ["ai", "models", "pricing", "catalog", "image", "video"]
+  },
+  {
+    "name": "GimmeProxy",
+    "category": "Development & Testing",
+    "description": "Public proxy API returning one recently checked proxy with optional country and protocol filters via GET https://gimmeproxy.com/api/getProxy (docs at https://gimmeproxy.com/docs, OpenAPI at https://gimmeproxy.com/openapi.json; no API key required).",
+    "url": "https://gimmeproxy.com",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "50 requests per IP per day without an account or API key (Rate-Limit-Total: 50); higher limits available on keyed plans.",
+    "https": true,
+    "tags": ["proxy", "networking", "openapi", "cors", "no-key"]
   }
 ]
