@@ -11,6 +11,8 @@ body:
         Fill out this form to submit your open-source tool, free public API, CLI utility, or MCP server.
         Our automated GitHub Actions bot will validate your URLs, verify the JSON schema, and **automatically open a pull request on your behalf** with you credited as co-author.
 
+        > **Building an MCP Server?** You can also submit directly via **[MCPShelf](https://mcp.ritualdev.in/submit.html)** ([GitHub Form](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml)) for automated 5-factor security scoring, 1-click Cursor/Claude/VS Code install links, and automatic cross-sync into DevShelf.
+
   - type: input
     id: name
     attributes:

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T05:21:19.442Z",
-  "totalCount": 634,
-  "reposCount": 405,
+  "updatedAt": "2026-12-04T10:08:00.518Z",
+  "totalCount": 635,
+  "reposCount": 406,
   "facets": {
-    "repos": 405
+    "repos": 406
   },
   "counts": {
-    "aiTools": 122,
+    "aiTools": 123,
     "cliTools": 148,
     "testingQa": 69,
     "apis": 126,
@@ -71,6 +71,26 @@
         "Featured"
       ],
       "pypi": "https://pypi.org/project/mcp-monetize/",
+      "firstParty": true,
+      "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "MCPShelf",
+      "repo": "https://github.com/RitualDev-Lab/MCPShelf",
+      "url": "https://mcp.ritualdev.in",
+      "category": "AI Agents & MCP Servers",
+      "description": "Open-source Model Context Protocol (MCP) registry, 5-factor security trust rubric, 1-click Cursor/Claude/VS Code install config generator, and local stdio discovery server.",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "featured": true,
+      "goodFirstIssues": "https://github.com/RitualDev-Lab/MCPShelf/issues",
+      "statusTags": [
+        "No Card Required",
+        "Featured"
+      ],
+      "pypi": "https://pypi.org/project/mcpshelf/",
       "firstParty": true,
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "ai",

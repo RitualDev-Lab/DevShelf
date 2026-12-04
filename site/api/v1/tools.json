@@ -2,8 +2,8 @@
   "version": "1.1.3",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-04T05:21:19.442Z",
-  "totalCount": 634,
+  "updatedAt": "2026-12-04T10:08:00.518Z",
+  "totalCount": 635,
   "tools": [
     {
       "name": "PromptShield",
@@ -60,6 +60,26 @@
         "Featured"
       ],
       "pypi": "https://pypi.org/project/mcp-monetize/",
+      "firstParty": true,
+      "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
+      "type": "ai",
+      "section": "AI Agents & Local LLMs"
+    },
+    {
+      "name": "MCPShelf",
+      "repo": "https://github.com/RitualDev-Lab/MCPShelf",
+      "url": "https://mcp.ritualdev.in",
+      "category": "AI Agents & MCP Servers",
+      "description": "Open-source Model Context Protocol (MCP) registry, 5-factor security trust rubric, 1-click Cursor/Claude/VS Code install config generator, and local stdio discovery server.",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "featured": true,
+      "goodFirstIssues": "https://github.com/RitualDev-Lab/MCPShelf/issues",
+      "statusTags": [
+        "No Card Required",
+        "Featured"
+      ],
+      "pypi": "https://pypi.org/project/mcpshelf/",
       "firstParty": true,
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "ai",
