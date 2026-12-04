@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T20:39:37.156Z",
-  "totalCount": 638,
+  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "totalCount": 639,
   "reposCount": 407,
   "facets": {
     "repos": 407
@@ -9,7 +9,7 @@
     "aiTools": 123,
     "cliTools": 148,
     "testingQa": 69,
-    "apis": 128,
+    "apis": 129,
     "freeCloud": 74,
     "perks": 30,
     "boilerplates": 43,
@@ -7213,6 +7213,25 @@
         "catalog",
         "image",
         "video"
+      ],
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "GimmeProxy",
+      "category": "Development & Testing",
+      "description": "Public proxy API returning one recently checked proxy with optional country and protocol filters via GET https://gimmeproxy.com/api/getProxy (docs at https://gimmeproxy.com/docs, OpenAPI at https://gimmeproxy.com/openapi.json; no API key required).",
+      "url": "https://gimmeproxy.com",
+      "auth": "No Key",
+      "cors": "Yes",
+      "rateLimit": "50 requests per IP per day without an account or API key (Rate-Limit-Total: 50); higher limits available on keyed plans.",
+      "https": true,
+      "tags": [
+        "proxy",
+        "networking",
+        "openapi",
+        "cors",
+        "no-key"
       ],
       "type": "api",
       "section": "Free & Public APIs"

@@ -1,5 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { evaluateBinaryTrustPolicy } from "./binary-trust-policy.js";
 import { findDuplicatesInCatalog, normalizeCanonicalUrl } from "./fuzzy-duplicate-detector.js";
 
@@ -36,11 +37,12 @@ function extractEmbeddedJson(text: string): Record<string, unknown> | null {
   return null;
 }
 
-function parseFormBody(body: string): Record<string, string> {
+export function parseFormBody(body: string, issueTitle = ""): Record<string, string> {
   const sections: Record<string, string> = {};
-  const lines = body.split("\n");
+  const lines = body.split(/\r?\n/);
   let currentKey = "";
   let currentVal: string[] = [];
+  const proseLines: string[] = [];
 
   for (const line of lines) {
     if (line.startsWith("### ")) {
@@ -49,13 +51,73 @@ function parseFormBody(body: string): Record<string, string> {
       }
       currentKey = line.replace(/^###\s+/, "").trim();
       currentVal = [];
-    } else {
+      continue;
+    }
+
+    if (currentKey) {
       currentVal.push(line);
+      continue;
+    }
+
+    const h2Match = line.match(/^##\s+(.+)$/);
+    if (h2Match && !sections.name) {
+      sections.name = h2Match[1].trim();
+      continue;
+    }
+
+    const bulletMatch = line.match(/^[-*]\s+([^:]+):\s*(.+)$/);
+    if (bulletMatch) {
+      const bKey = bulletMatch[1].trim().toLowerCase();
+      const bVal = bulletMatch[2].trim();
+      if (!sections[bKey]) {
+        sections[bKey] = bVal;
+      }
+      continue;
+    }
+
+    const trimmed = line.trim();
+    if (trimmed && !/^disclosure:/i.test(trimmed) && !trimmed.startsWith("```")) {
+      proseLines.push(trimmed);
     }
   }
   if (currentKey) {
     sections[currentKey.toLowerCase()] = currentVal.join("\n").trim();
   }
+
+  if (!sections.name && issueTitle) {
+    const titleMatch = issueTitle.match(/^(?:\[[^\]]+\]|[^:]+):\s*(.+)$/);
+    if (titleMatch) {
+      sections.name = titleMatch[1].trim();
+    }
+  }
+
+  if (!sections.website && sections["api reference"]) {
+    sections.website = sections["api reference"];
+  }
+
+  if (!sections["free tier rate limit"] && !sections.rateLimit) {
+    const accessLine = sections["free access"] || "";
+    const quotaMatch = accessLine.match(/^([^.]+(?:\.\s|$))/);
+    if (quotaMatch) {
+      sections.rateLimit = quotaMatch[1].trim().replace(/\.$/, "");
+    }
+  }
+
+  if (!sections.auth && /without an account or api key|no api key|keyless|no key/i.test(body)) {
+    sections.auth = "No Key";
+  }
+
+  if (!sections.cors && /access-control-allow-origin:\s*\*/i.test(body)) {
+    sections.cors = "Yes";
+  }
+
+  if (!sections.description) {
+    const descParts = [sections["free access"], ...proseLines].filter(Boolean);
+    if (descParts.length > 0) {
+      sections.description = descParts.join(" ").replace(/`/g, "").trim();
+    }
+  }
+
   return sections;
 }
 
@@ -87,7 +149,10 @@ function resolveTargetFile(
     combined.includes("rest") ||
     combined.includes("graphql") ||
     Boolean(formData["api name"]) ||
-    Boolean(formData["api website or documentation url"])
+    Boolean(formData["api website or documentation url"]) ||
+    Boolean(formData["free endpoint"]) ||
+    Boolean(formData["api reference"]) ||
+    Boolean(formData["openapi description"])
   ) {
     return "apis.json";
   }
@@ -164,7 +229,7 @@ async function run() {
 
   // Check if issue has a pre-validated JSON block or issue form
   const embedded = extractEmbeddedJson(issueBody);
-  const formData = parseFormBody(issueBody);
+  const formData = parseFormBody(issueBody, process.env.ISSUE_TITLE || "");
 
   const name = (
     (embedded?.name as string) ||
@@ -256,9 +321,11 @@ async function run() {
   }
 
   const isApiShelf = targetFile === "apis.json";
+  const itemCategory =
+    isApiShelf && /free\s*&?\s*public api/i.test(category) ? "Development & Testing" : category;
   const item: CatalogItem = {
     name,
-    category,
+    category: itemCategory,
     description,
   };
 
@@ -331,7 +398,11 @@ async function run() {
   console.log(`✅ Successfully processed community submission: '${name}' into ${targetFile}`);
 }
 
-run().catch((err) => {
-  console.warn("⚠️ Submission processing notice:", err.message);
-  process.exit(0);
-});
+const entryFile = process.argv[1] ? path.resolve(process.argv[1]) : "";
+const currentFile = fileURLToPath(import.meta.url);
+if (entryFile === currentFile) {
+  run().catch((err) => {
+    console.warn("⚠️ Submission processing notice:", err.message);
+    process.exit(0);
+  });
+}
