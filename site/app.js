@@ -1959,10 +1959,21 @@ async function loadContributors() {
         for (const c of contributors) map.set(c.login.toLowerCase(), c);
         for (const c of data) {
           const existing = map.get(c.login.toLowerCase());
-          const sizedAvatar =
-            c.avatar_url && c.avatar_url.includes("avatars.githubusercontent.com")
-              ? `${c.avatar_url}${c.avatar_url.includes("?") ? "&" : "?"}s=64`
-              : c.avatar_url;
+          let sizedAvatar = c.avatar_url;
+          if (c.avatar_url) {
+            try {
+              const parsedAvatar = new URL(c.avatar_url);
+              if (
+                parsedAvatar.protocol === "https:" &&
+                parsedAvatar.hostname === "avatars.githubusercontent.com"
+              ) {
+                parsedAvatar.searchParams.set("s", "64");
+                sizedAvatar = parsedAvatar.toString();
+              }
+            } catch {
+              sizedAvatar = c.avatar_url;
+            }
+          }
           map.set(c.login.toLowerCase(), {
             login: c.login,
             avatar_url: sizedAvatar,
