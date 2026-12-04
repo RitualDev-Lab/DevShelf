@@ -258,13 +258,13 @@
   }
   </script>
 
-  <!-- Preconnect & Asynchronous Fonts (Non-Render-Blocking for LCP & FCP) -->
+  <!-- Preconnect & Asynchronous Fonts (Non-Render-Blocking & Zero CLS) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=optional">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=optional" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=optional">
   </noscript>
 
 
@@ -286,7 +286,7 @@
       <!-- Brand Logo -->
       <div class="flex items-center space-x-2.5 shrink-0">
         <a href="https://ritualdev.in/" class="flex items-center gap-2 text-xs font-mono text-slate-400 hover:text-cyan-300 transition hidden sm:inline-flex">
-          <img src="ritualdev-logo.png" alt="RitualDev Lab" width="22" height="22" class="w-5 h-5 rounded bg-white p-0.5 object-contain">
+          <img src="ritualdev-logo-sm.png" alt="" aria-hidden="true" width="20" height="20" class="w-5 h-5 rounded bg-white p-0.5 object-contain">
           <span>RitualDev Lab</span>
         </a>
         <span class="text-slate-700 hidden sm:inline">/</span>
@@ -652,8 +652,8 @@
         <button id="controls-random-btn" class="px-3 py-2 bg-gradient-to-r from-amber-500/10 via-orange-500/10 to-amber-500/10 hover:from-amber-500/20 hover:to-orange-500/20 border border-amber-500/40 rounded-xl text-amber-200 text-xs font-bold transition flex items-center space-x-1.5 shadow-sm" title="Discover a Random Tool (Shortcut: r)">
           <span>🎲 Random</span>
         </button>
-        <span class="text-slate-300 font-semibold hidden sm:inline">Sort:</span>
-        <select id="sort-select" class="px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-slate-100 text-xs font-bold focus:outline-none focus:ring-2 focus:ring-purple-500">
+        <label for="sort-select" class="text-slate-300 font-semibold hidden sm:inline">Sort:</label>
+        <select id="sort-select" aria-label="Sort resources" class="px-3 py-2 bg-slate-900 border border-slate-700 rounded-xl text-slate-100 text-xs font-bold focus:outline-none focus:ring-2 focus:ring-purple-500">
           <option value="featured">⭐ Featured First</option>
           <option value="name-asc">🔤 Name (A → Z)</option>
           <option value="category">📁 By Category</option>
@@ -897,7 +897,7 @@
     <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 max-w-5xl mx-auto mb-10">
       <div class="glass-card rounded-2xl p-5 text-center">
         <a href="https://github.com/divyanshujethi" target="_blank" rel="noreferrer" class="inline-block group">
-          <img src="https://github.com/divyanshujethi.png" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-purple-400 group-hover:scale-105 transition" alt="Divyanshu Jethi" loading="lazy" decoding="async" width="64" height="64">
+          <img src="https://github.com/divyanshujethi.png?size=64?size=128" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-purple-400 group-hover:scale-105 transition" alt="Divyanshu Jethi" loading="lazy" decoding="async" width="64" height="64">
           <div class="font-bold text-sm text-white group-hover:text-purple-300 transition">Divyanshu Jethi</div>
           <div class="text-xs text-purple-300 font-mono font-semibold mt-1">🚀 Founder & Lead</div>
         </a>
@@ -905,7 +905,7 @@
 
       <div class="glass-card rounded-2xl p-5 text-center">
         <a href="https://github.com/Sakshisharma1616" target="_blank" rel="noreferrer" class="inline-block group">
-          <img src="https://github.com/Sakshisharma1616.png" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-pink-400 group-hover:scale-105 transition" alt="Sakshi Sharma" loading="lazy" decoding="async" width="64" height="64">
+          <img src="https://github.com/Sakshisharma1616.png?size=64?size=128" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-pink-400 group-hover:scale-105 transition" alt="Sakshi Sharma" loading="lazy" decoding="async" width="64" height="64">
           <div class="font-bold text-sm text-white group-hover:text-pink-300 transition">Sakshi Sharma</div>
           <div class="text-xs text-pink-300 font-mono font-semibold mt-1">🎨 Core Maintainer & Product</div>
         </a>
@@ -913,7 +913,7 @@
 
       <div class="glass-card rounded-2xl p-5 text-center">
         <a href="https://github.com/Ritual-Dev-Git" target="_blank" rel="noreferrer" class="inline-block group">
-          <img src="https://github.com/Ritual-Dev-Git.png" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-cyan-400 group-hover:scale-105 transition" alt="RitualDev" loading="lazy" decoding="async" width="64" height="64">
+          <img src="https://github.com/Ritual-Dev-Git.png?size=64?size=128" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-cyan-400 group-hover:scale-105 transition" alt="RitualDev" loading="lazy" decoding="async" width="64" height="64">
           <div class="font-bold text-sm text-white group-hover:text-cyan-300 transition">RitualDev</div>
           <div class="text-xs text-cyan-300 font-mono font-semibold mt-1">⚙️ Core Maintainer & Infra</div>
         </a>
@@ -921,7 +921,7 @@
 
       <div class="glass-card rounded-2xl p-5 text-center">
         <a href="https://github.com/Divyanshu-hub-dotcom" target="_blank" rel="noreferrer" class="inline-block group">
-          <img src="https://github.com/Divyanshu-hub-dotcom.png" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-amber-400 group-hover:scale-105 transition" alt="Divyanshu-hub-dotcom" loading="lazy" decoding="async" width="64" height="64">
+          <img src="https://github.com/Divyanshu-hub-dotcom.png?size=64?size=128" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-amber-400 group-hover:scale-105 transition" alt="Divyanshu-hub-dotcom" loading="lazy" decoding="async" width="64" height="64">
           <div class="font-bold text-sm text-white group-hover:text-amber-300 transition">Divyanshu-hub-dotcom</div>
           <div class="text-xs text-amber-300 font-mono font-semibold mt-1">🛠️ Core Member</div>
         </a>
@@ -929,7 +929,7 @@
 
       <div class="glass-card rounded-2xl p-5 text-center">
         <a href="https://github.com/ayushxx01" target="_blank" rel="noreferrer" class="inline-block group">
-          <img src="https://github.com/ayushxx01.png" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-emerald-400 group-hover:scale-105 transition" alt="Ayush" loading="lazy" decoding="async" width="64" height="64">
+          <img src="https://github.com/ayushxx01.png?size=64?size=128" class="w-16 h-16 rounded-full mx-auto mb-2.5 border-2 border-emerald-400 group-hover:scale-105 transition" alt="Ayush" loading="lazy" decoding="async" width="64" height="64">
           <div class="font-bold text-sm text-white group-hover:text-emerald-300 transition">Ayush</div>
           <div class="text-xs text-emerald-300 font-mono font-semibold mt-1">🛡️ Core Maintainer & Triage</div>
         </a>
@@ -943,77 +943,77 @@
       <!-- Instant Contributor Avatars -->
       <div class="flex items-center justify-center flex-wrap gap-3 mb-5">
         <a href="https://github.com/Jayant134" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="Jayant134 (Contributor #85 - Dog API)">
-          <img src="https://github.com/Jayant134.png" class="w-8 h-8 rounded-full border border-purple-400" alt="Jayant134" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/Jayant134.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="Jayant134" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">Jayant134</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #85 • Dog API</span>
           </div>
         </a>
         <a href="https://github.com/majorpart" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="majorpart (Contributor #81 - Photo AI)">
-          <img src="https://github.com/majorpart.png" class="w-8 h-8 rounded-full border border-purple-400" alt="majorpart" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/majorpart.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="majorpart" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">majorpart</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #81 • Photo AI</span>
           </div>
         </a>
         <a href="https://github.com/SolonaBot" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="SolonaBot (Contributor #20 - agent-browser)">
-          <img src="https://github.com/SolonaBot.png" class="w-8 h-8 rounded-full border border-purple-400" alt="SolonaBot" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/SolonaBot.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="SolonaBot" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">SolonaBot</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #20 • agent-browser</span>
           </div>
         </a>
         <a href="https://github.com/odykyi" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="odykyi (Contributor #104 - Flisk)">
-          <img src="https://github.com/odykyi.png" class="w-8 h-8 rounded-full border border-purple-400" alt="odykyi" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/odykyi.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="odykyi" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">odykyi</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #104 • Flisk</span>
           </div>
         </a>
         <a href="https://github.com/antoinekm" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="antoinekm (Contributor #103 - unicum.gg)">
-          <img src="https://github.com/antoinekm.png" class="w-8 h-8 rounded-full border border-purple-400" alt="antoinekm" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/antoinekm.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="antoinekm" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">antoinekm</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #103 • unicum.gg</span>
           </div>
         </a>
         <a href="https://github.com/vpshostreview" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="vpshostreview (Contributor #101 - vhr-bench)">
-          <img src="https://github.com/vpshostreview.png" class="w-8 h-8 rounded-full border border-purple-400" alt="vpshostreview" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/vpshostreview.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="vpshostreview" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">vpshostreview</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #101 • vhr-bench</span>
           </div>
         </a>
         <a href="https://github.com/MGM-FALCON" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="MGM-FALCON (Contributor #99 - QuelLLM)">
-          <img src="https://github.com/MGM-FALCON.png" class="w-8 h-8 rounded-full border border-purple-400" alt="MGM-FALCON" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/MGM-FALCON.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="MGM-FALCON" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">MGM-FALCON</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #99 • QuelLLM</span>
           </div>
         </a>
         <a href="https://github.com/jn6825rsr7-afk" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="jn6825rsr7-afk (Contributor #97 - ShipVela)">
-          <img src="https://github.com/jn6825rsr7-afk.png" class="w-8 h-8 rounded-full border border-purple-400" alt="jn6825rsr7-afk" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/jn6825rsr7-afk.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="jn6825rsr7-afk" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">jn6825rsr7-afk</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #97 • ShipVela</span>
           </div>
         </a>
         <a href="https://github.com/brodyga45" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="brodyga45 (Contributor #95 - Clockshift)">
-          <img src="https://github.com/brodyga45.png" class="w-8 h-8 rounded-full border border-purple-400" alt="brodyga45" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/brodyga45.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="brodyga45" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">brodyga45</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #95 • Clockshift</span>
           </div>
         </a>
         <a href="https://github.com/Shaisolaris" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="Shaisolaris (Contributor #93 - Solaris Dev Shop)">
-          <img src="https://github.com/Shaisolaris.png" class="w-8 h-8 rounded-full border border-purple-400" alt="Shaisolaris" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://api.dicebear.com/7.x/identicon/png?seed=Shaisolaris&amp;size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="Shaisolaris" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">Shaisolaris</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #93 • Solaris Dev Shop</span>
           </div>
         </a>
         <a href="https://github.com/firzen" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="firzen (Contributor #92 - StoneSVN)">
-          <img src="https://github.com/firzen.png" class="w-8 h-8 rounded-full border border-purple-400" alt="firzen" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/firzen.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="firzen" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">firzen</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #92 • StoneSVN</span>
@@ -1027,168 +1027,168 @@
           </div>
         </a>
         <a href="https://github.com/ayushxx01" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="ayushxx01 (Contributor #36 - Dog API)">
-          <img src="https://github.com/ayushxx01.png" class="w-8 h-8 rounded-full border border-purple-400" alt="ayushxx01" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/ayushxx01.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="ayushxx01" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">ayushxx01</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #36 • Dog API</span>
           </div>
         </a>
         <a href="https://github.com/pranshuchittora" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="pranshuchittora (Contributor #37 - Agent QA)">
-          <img src="https://github.com/pranshuchittora.png" class="w-8 h-8 rounded-full border border-purple-400" alt="pranshuchittora" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/pranshuchittora.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="pranshuchittora" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">pranshuchittora</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #37 • Agent QA</span>
           </div>
         </a>
         <a href="https://github.com/KRISHNAMMurarka" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="KRISHNAMMurarka (Contributor #41 - Budget Gate)">
-          <img src="https://github.com/KRISHNAMMurarka.png" class="w-8 h-8 rounded-full border border-purple-400" alt="KRISHNAMMurarka" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/KRISHNAMMurarka.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="KRISHNAMMurarka" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">KRISHNAMMurarka</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #41 • Budget Gate</span>
           </div>
         </a>
         <a href="https://github.com/louis030195" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="louis030195 (Contributor #44 - Hyperconsciousness)">
-          <img src="https://github.com/louis030195.png" class="w-8 h-8 rounded-full border border-purple-400" alt="louis030195" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/louis030195.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="louis030195" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">louis030195</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #44 • Hyperconsciousness</span>
           </div>
         </a>
         <a href="https://github.com/mahdi-salmanzade" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="mahdi-salmanzade (Contributor #53 - MCP Dubai)">
-          <img src="https://github.com/mahdi-salmanzade.png" class="w-8 h-8 rounded-full border border-purple-400" alt="mahdi-salmanzade" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/mahdi-salmanzade.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="mahdi-salmanzade" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">mahdi-salmanzade</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #53 • MCP Dubai</span>
           </div>
         </a>
         <a href="https://github.com/BlueSkyID666" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="BlueSkyID666 (Contributor #55 - OrkasVideoStudio)">
-          <img src="https://github.com/BlueSkyID666.png" class="w-8 h-8 rounded-full border border-purple-400" alt="BlueSkyID666" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/BlueSkyID666.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="BlueSkyID666" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">BlueSkyID666</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #55 • OrkasVideoStudio</span>
           </div>
         </a>
         <a href="https://github.com/deiucanta" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="deiucanta (Contributor #56 - Easypanel)">
-          <img src="https://github.com/deiucanta.png" class="w-8 h-8 rounded-full border border-purple-400" alt="deiucanta" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/deiucanta.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="deiucanta" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">deiucanta</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #56 • Easypanel</span>
           </div>
         </a>
         <a href="https://github.com/yannickmonney" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="yannickmonney (Contributor #59 - Tale)">
-          <img src="https://github.com/yannickmonney.png" class="w-8 h-8 rounded-full border border-purple-400" alt="yannickmonney" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/yannickmonney.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="yannickmonney" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">yannickmonney</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #59 • Tale</span>
           </div>
         </a>
         <a href="https://github.com/Eigenwise" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="Eigenwise (Contributor #61 - Toolshed)">
-          <img src="https://github.com/Eigenwise.png" class="w-8 h-8 rounded-full border border-purple-400" alt="Eigenwise" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/Eigenwise.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="Eigenwise" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">Eigenwise</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #61 • Toolshed</span>
           </div>
         </a>
         <a href="https://github.com/foklepoint" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="foklepoint (Contributor #63 - Court Rules)">
-          <img src="https://github.com/foklepoint.png" class="w-8 h-8 rounded-full border border-purple-400" alt="foklepoint" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/foklepoint.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="foklepoint" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">foklepoint</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #63 • Court Rules</span>
           </div>
         </a>
         <a href="https://github.com/stefanautomateed" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="stefanautomateed (Contributor #65 - Shipvela)">
-          <img src="https://github.com/stefanautomateed.png" class="w-8 h-8 rounded-full border border-purple-400" alt="stefanautomateed" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/stefanautomateed.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="stefanautomateed" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">stefanautomateed</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #65 • Shipvela</span>
           </div>
         </a>
         <a href="https://github.com/zealous1" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="zealous1 (Contributor #67 - Arcmira)">
-          <img src="https://github.com/zealous1.png" class="w-8 h-8 rounded-full border border-purple-400" alt="zealous1" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/zealous1.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="zealous1" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">zealous1</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #67 • Arcmira</span>
           </div>
         </a>
         <a href="https://github.com/jeshuadomingo-byte" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="jeshuadomingo-byte (Contributor #68 - Caption-Pack)">
-          <img src="https://github.com/jeshuadomingo-byte.png" class="w-8 h-8 rounded-full border border-purple-400" alt="jeshuadomingo-byte" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/jeshuadomingo-byte.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="jeshuadomingo-byte" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">jeshuadomingo-byte</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #68 • Caption-Pack</span>
           </div>
         </a>
         <a href="https://github.com/Jamailar" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="Jamailar (Contributor #70 - LeanFPS)">
-          <img src="https://github.com/Jamailar.png" class="w-8 h-8 rounded-full border border-purple-400" alt="Jamailar" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/Jamailar.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="Jamailar" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">Jamailar</span>
             <span class="block text-[10px] text-purple-300 font-mono">#70 • LeanFPS</span>
           </div>
         </a>
         <a href="https://github.com/Shaisolaris" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="Shaisolaris (Contributor #71 - Solaris Dev Shop)">
-          <img src="https://github.com/Shaisolaris.png" class="w-8 h-8 rounded-full border border-purple-400" alt="Shaisolaris" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://api.dicebear.com/7.x/identicon/png?seed=Shaisolaris&amp;size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="Shaisolaris" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">Shaisolaris</span>
             <span class="block text-[10px] text-purple-300 font-mono">#71 • Solaris Dev Shop</span>
           </div>
         </a>
         <a href="https://github.com/estevecastells" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="estevecastells (Contributor #74 - Invokely)">
-          <img src="https://github.com/estevecastells.png" class="w-8 h-8 rounded-full border border-purple-400" alt="estevecastells" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/estevecastells.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="estevecastells" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">estevecastells</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #74 • Invokely</span>
           </div>
         </a>
         <a href="https://github.com/Alox1d" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="Alox1d (Contributor #76 - DateParser)">
-          <img src="https://github.com/Alox1d.png" class="w-8 h-8 rounded-full border border-purple-400" alt="Alox1d" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/Alox1d.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="Alox1d" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">Alox1d</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #76 • DateParser</span>
           </div>
         </a>
         <a href="https://github.com/Dramex" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="Dramex (Contributor #77, #86, #87 - RowSafe)">
-          <img src="https://github.com/Dramex.png" class="w-8 h-8 rounded-full border border-purple-400" alt="Dramex" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/Dramex.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="Dramex" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">Dramex</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #77 • RowSafe</span>
           </div>
         </a>
         <a href="https://github.com/SergiuPogor" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="SergiuPogor (Contributor #79 - CurlShot)">
-          <img src="https://github.com/SergiuPogor.png" class="w-8 h-8 rounded-full border border-purple-400" alt="SergiuPogor" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://api.dicebear.com/7.x/identicon/png?seed=SergiuPogor&amp;size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="SergiuPogor" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">SergiuPogor</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #79 • CurlShot</span>
           </div>
         </a>
         <a href="https://github.com/harshitethic" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="harshitethic (Contributor #80 - ClonePeek)">
-          <img src="https://github.com/harshitethic.png" class="w-8 h-8 rounded-full border border-purple-400" alt="harshitethic" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/harshitethic.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="harshitethic" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">harshitethic</span>
             <span class="block text-[10px] text-purple-300 font-mono">#80 • ClonePeek</span>
           </div>
         </a>
         <a href="https://github.com/yumaheymans" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="yumaheymans (Contributor #83 - CareJobs.Now)">
-          <img src="https://github.com/yumaheymans.png" class="w-8 h-8 rounded-full border border-purple-400" alt="yumaheymans" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/yumaheymans.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="yumaheymans" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">yumaheymans</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #83 • CareJobs.Now</span>
           </div>
         </a>
         <a href="https://github.com/mountainowl" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="mountainowl (Contributor #89 - Bubo)">
-          <img src="https://github.com/mountainowl.png" class="w-8 h-8 rounded-full border border-purple-400" alt="mountainowl" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/mountainowl.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="mountainowl" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">mountainowl</span>
             <span class="block text-[10px] text-purple-300 font-mono">PR #89 • Bubo</span>
           </div>
         </a>
         <a href="https://github.com/cpys" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="cpys (Contributor #38 - Codex Quota Overlay)">
-          <img src="https://github.com/cpys.png" class="w-8 h-8 rounded-full border border-purple-400" alt="cpys" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/cpys.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="cpys" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">cpys</span>
             <span class="block text-[10px] text-purple-300 font-mono">#38 • Codex Quota</span>
           </div>
         </a>
         <a href="https://github.com/InsightFactoryAPP" target="_blank" rel="noreferrer" class="inline-flex items-center space-x-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-purple-500/50 hover:border-purple-400 hover:scale-105 transition shadow-md group" title="InsightFactoryAPP (Contributor #3 - YYLO)">
-          <img src="https://github.com/InsightFactoryAPP.png" class="w-8 h-8 rounded-full border border-purple-400" alt="InsightFactoryAPP" loading="lazy" decoding="async" width="32" height="32">
+          <img src="https://github.com/InsightFactoryAPP.png?size=64" class="w-8 h-8 rounded-full border border-purple-400" alt="InsightFactoryAPP" loading="lazy" decoding="async" width="32" height="32">
           <div class="text-left">
             <span class="text-xs font-bold text-white group-hover:text-purple-300 transition">InsightFactoryAPP</span>
             <span class="block text-[10px] text-purple-300 font-mono">#3 • YYLO</span>

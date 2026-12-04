@@ -31,7 +31,7 @@ async function buildSiteData() {
   // 2. Write data.js for instantaneous synchronous offline/local/zero-latency execution
   await fs.writeFile(
     path.join(siteDir, "data.js"),
-    `window.DEVSHELF_DATA = ${JSON.stringify(payload, null, 2)};\n`,
+    `window.DEVSHELF_DATA=${JSON.stringify(payload)};\n`,
     "utf8",
   );
 
