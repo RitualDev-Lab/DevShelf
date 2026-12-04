@@ -1,7 +1,7 @@
 ﻿name: 🌐 Submit a Free API
 description: Add a free or public API to DevShelf
-title: \"[Submit API]: <API Name>\"
-labels: [\"submission\", \"api\"]
+title: "[Submit API]: <API Name>"
+labels: ["submission", "api"]
 body:
   - type: markdown
     attributes:

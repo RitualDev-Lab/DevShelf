@@ -4,14 +4,14 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-126_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-128_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
 
 ---
 
-### <a id="ai-machine-learning"></a>AI & Machine Learning (7)
+### <a id="ai-machine-learning"></a>AI & Machine Learning (8)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -22,6 +22,7 @@
 | [**AgentSandboxes**](https://agentsandboxes.fyi/developers) | 🟢 No Key | `300 requests per 60 seconds` | Directory of cloud sandbox providers for AI agents. Listings show isolation, cold start, persistence, GPU support and pricing with a cited source per fact. Read-only JSON API, no key needed. |
 | [**Anansi Haven (hosted remote MCP server)**](https://anansi-haven.anansidata.workers.dev) | 🟢 No Key | `No published limit for the free tools (no key needed); intended for agent/server-side use` | A hosted remote MCP server (JSON-RPC over HTTP POST at https://anansi-haven.anansidata.workers.dev/mcp) for AI agents. Its free read-only tools (time zones, units, math, text, JSON Schema, hashes, web metadata, prop-firm rules lookup) work on the first call with no key, and its find_tools... |
 | [**Keenable**](https://docs.keenable.ai) | 🟢 No Key | `1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month` | Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs. |
+| [**Giky API Model Catalog**](https://gikyapi.com/docs#section-3) | 🟢 No Key | `No numeric rate limit published for the read-only catalog endpoint.` | Read-only JSON catalog of image and video AI models with availability, supported input parameters, and published USD pricing at https://gikyapi.com/api/catalog (no key or account required). |
 
 ### <a id="animals-fun"></a>Animals & Fun (16)
 
@@ -58,7 +59,7 @@
 | [**Open Library Covers API**](https://openlibrary.org/dev/docs/api/covers) | 🟢 No Key | `Unlimited` | Retrieve book cover images and author portraits using ISBN, OCLC, LCCN, or OLID identifiers. |
 | [**Free Dictionary**](https://dictionaryapi.dev) | 🟢 No Key | `Unlimited` | Free developer-friendly English vocabulary API providing word origins, examples, and synonyms. |
 
-### <a id="development-testing"></a>Development & Testing (26)
+### <a id="development-testing"></a>Development & Testing (27)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -88,6 +89,7 @@
 | [**CurlShot**](https://curlshot.com/docs) | 🔑 Free Key | `100 screenshots/month (resets monthly), 10 requests/minute; failed renders and cache hits not counted` | Screenshot API: one GET request renders a URL, HTML, or Markdown to PNG, JPEG, WebP, PDF, or scrolling video (MP4/WebM/GIF), with full-page and element capture, device presets, dark mode, and ad/cookie-banner blocking. Free plan: 100 screenshots/month that resets monthly, no credit card. |
 | [**Datacircle**](https://datacircle.dev) | 🟢 No Key | `60 calls/min` | Find the best GTM APIs. Benchmarking GTM APIs with published results at datacircle.dev. Base URL https://api.datacircle.dev/v1. |
 | [**Cloudbrowser REST API**](https://cloudbrowser.tv/docs/api) | 🔑 Free Key | `1 browser-hour per UTC calendar month, with 1 running browser at a time. Reaching that limit pauses the browser until the allowance resets or the user upgrades. There is no Free-plan overage charge.` | The REST API gives developers a persistent hosted Chrome browser for browser automation. It manages creation, pause and resume, and copies of paused browser profiles. Automation clients connect over CDP; teammates can inspect the browser in a permission-controlled Live View.  This updates #122.... |
+| [**MAILALO Public Discovery API**](https://mailalo.com/api/public/openapi) | 🟢 No Key | `No numeric quota verified for the public discovery GETs.` | Read MAILALO's published OpenAPI contract and signed-out commercial capability model before planning an integration. Covers the two read-only public discovery GET endpoints without an API key. |
 
 ### <a id="email-verification-and-verified-work-email-search"></a>Email verification and verified work-email search (1)
 
