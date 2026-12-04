@@ -56,10 +56,12 @@ Curated on @RitualDevLab 🚀
 DevShelf includes an official MCP server (`npx devshelf-mcp`). Listing DevShelf across emerging MCP registries brings steady AI-first inbound discovery:
 
 ### Submission Targets:
-1. **[Smithery.ai](https://smithery.ai)** &mdash; `smithery submit devshelf-mcp`
-2. **[Glama MCP Directory](https://glama.ai/mcp)** &mdash; Submit GitHub repo `RitualDev-Lab/DevShelf`
-3. **[PulseMCP](https://pulsemcp.com)** &mdash; Submit stdio protocol spec
-4. **[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** &mdash; Submit PR under "Developer Tools / Utilities"
+1. **[MCPShelf](https://mcp.ritualdev.in)** ([`RitualDev-Lab/MCPShelf`](https://github.com/RitualDev-Lab/MCPShelf)) &mdash; Open-source MCP registry, 5-factor Trust Score directory, and automatic DevShelf cross-sync (`npx @ritualdev-lab/mcpshelf submit ./server.json`)
+2. **[Smithery.ai](https://smithery.ai)** &mdash; `smithery submit devshelf-mcp`
+3. **[Glama MCP Directory](https://glama.ai/mcp)** &mdash; Submit GitHub repo `RitualDev-Lab/DevShelf`
+4. **[PulseMCP](https://pulsemcp.com)** &mdash; Submit stdio protocol spec
+5. **[TensorBlock Awesome MCP Servers](https://github.com/TensorBlock/awesome-mcp-servers)** &mdash; Submit PR to `docs/developer-productivity--utilities.md`
+6. **[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** &mdash; Submit PR under "Developer Tools / Utilities" (requires live Glama listing backlink)
 
 ### Hook for MCP Registries:
 > *"Ask your AI coding assistant (Claude, Cursor, Windsurf) to find verified free APIs, vector DBs, and open-source alternatives without leaving your editor."*

@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 634 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 635 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -30,6 +30,15 @@
 - **URL**: https://github.com/RitualDev-Lab/mcp-monetize
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcp-monetize.html
 - **Description**: Drop-in billing, credit tracking, and paywall middleware for Model Context Protocol (MCP) servers with Dodo Payments & Stripe support.
+
+### MCPShelf
+- **Category**: AI Agents & MCP Servers
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: TypeScript
+- **URL**: https://mcp.ritualdev.in
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcpshelf.html
+- **Description**: Open-source Model Context Protocol (MCP) registry, 5-factor security trust rubric, 1-click Cursor/Claude/VS Code install config generator, and local stdio discovery server.
 
 ### HOL Guard
 - **Category**: AI Agent Security & Defense

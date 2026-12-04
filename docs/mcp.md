@@ -147,6 +147,7 @@ Once configured, ask your AI assistant questions like:
 ## 🌐 Community Registries & MCP Ecosystem
 
 DevShelf MCP is designed to be listed in community MCP registries:
+- **[MCPShelf](https://mcp.ritualdev.in)** ([`RitualDev-Lab/MCPShelf`](https://github.com/RitualDev-Lab/MCPShelf)) — Sister open-source MCP registry indexing 400+ servers with 5-factor security trust scores and 1-click install configs (`npx -y @ritualdev-lab/mcpshelf mcp`)
 - [Smithery.ai](https://smithery.ai)
 - [Glama MCP Directory](https://glama.ai/mcp)
 - [PulseMCP](https://pulsemcp.com)

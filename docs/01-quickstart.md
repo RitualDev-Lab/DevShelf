@@ -16,7 +16,8 @@ npx devshelf install <tool-slug> --dry-run
 ```
 
 ## 3. Browse Online
-Visit the interactive searchable catalog at [ritualdev.in/devshelf](https://ritualdev.in/devshelf/).
+- Interactive developer tools directory: [devshelf.ritualdev.in](https://devshelf.ritualdev.in/)
+- Dedicated 400+ MCP Server Registry & Security Trust Directory: **[mcp.ritualdev.in (MCPShelf)](https://mcp.ritualdev.in/)** (`npx -y @ritualdev-lab/mcpshelf search "postgres"`)
 
 ## Next Steps
 - [02 — Architecture](02-architecture.md)

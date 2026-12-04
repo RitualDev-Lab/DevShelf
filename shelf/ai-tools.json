@@ -51,6 +51,21 @@
     "editorialNote": "RitualDev Studio First-Party / Affiliated Project"
   },
   {
+    "name": "MCPShelf",
+    "repo": "https://github.com/RitualDev-Lab/MCPShelf",
+    "url": "https://mcp.ritualdev.in",
+    "category": "AI Agents & MCP Servers",
+    "description": "Open-source Model Context Protocol (MCP) registry, 5-factor security trust rubric, 1-click Cursor/Claude/VS Code install config generator, and local stdio discovery server.",
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "featured": true,
+    "goodFirstIssues": "https://github.com/RitualDev-Lab/MCPShelf/issues",
+    "statusTags": ["No Card Required", "Featured"],
+    "pypi": "https://pypi.org/project/mcpshelf/",
+    "firstParty": true,
+    "editorialNote": "RitualDev Studio First-Party / Affiliated Project"
+  },
+  {
     "name": "HOL Guard",
     "repo": "https://github.com/hashgraph-online/hol-guard",
     "category": "AI Agent Security & Defense",
