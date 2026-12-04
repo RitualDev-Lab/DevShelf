@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T10:32:46.368Z",
+  "updatedAt": "2026-12-04T20:18:39.987Z",
   "slug": "apis",
   "name": "Free Public APIs",
-  "count": 126,
+  "count": 128,
   "items": [
     {
       "name": "Left Unsaid Public Site Information",
@@ -1928,6 +1928,44 @@
       "auth": "No Key",
       "rateLimit": "1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month",
       "https": true,
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "MAILALO Public Discovery API",
+      "url": "https://mailalo.com/api/public/openapi",
+      "category": "Development & Testing",
+      "description": "Read MAILALO's published OpenAPI contract and signed-out commercial capability model before planning an integration. Covers the two read-only public discovery GET endpoints without an API key.",
+      "auth": "No Key",
+      "cors": "No",
+      "rateLimit": "No numeric quota verified for the public discovery GETs.",
+      "https": true,
+      "tags": [
+        "openapi",
+        "discovery",
+        "email",
+        "specification"
+      ],
+      "type": "api",
+      "section": "Free & Public APIs"
+    },
+    {
+      "name": "Giky API Model Catalog",
+      "url": "https://gikyapi.com/docs#section-3",
+      "category": "AI & Machine Learning",
+      "description": "Read-only JSON catalog of image and video AI models with availability, supported input parameters, and published USD pricing at https://gikyapi.com/api/catalog (no key or account required).",
+      "auth": "No Key",
+      "cors": "No",
+      "rateLimit": "No numeric rate limit published for the read-only catalog endpoint.",
+      "https": true,
+      "tags": [
+        "ai",
+        "models",
+        "pricing",
+        "catalog",
+        "image",
+        "video"
+      ],
       "type": "api",
       "section": "Free & Public APIs"
     }
