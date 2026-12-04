@@ -204,7 +204,7 @@
     "tags": ["wearables", "self-hosted", "health-data", "open-source", "python"]
   },
   {
-    "name": "MCPShelf",
+    "name": "MCPShelf (Good First Issues)",
     "repo": "https://github.com/RitualDev-Lab/MCPShelf",
     "category": "AI & MCP Registries",
     "description": "Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.",

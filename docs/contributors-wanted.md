@@ -15,7 +15,7 @@
 
 | Project | Language | Seeking Contributions For | Good First Issues | Repo |
 | :--- | :---: | :--- | :---: | :---: |
-| [**MCPShelf**](https://github.com/RitualDev-Lab/MCPShelf) | `TypeScript` | 5-line community server drop-ins, Goose/Continue client config adapters, trust audit fixtures, and starter docs | [Browse Issues](https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue) | [GitHub](https://github.com/RitualDev-Lab/MCPShelf) |
+| [**MCPShelf (Good First Issues)**](https://github.com/RitualDev-Lab/MCPShelf) | `TypeScript` | 5-line community server drop-ins, Goose/Continue client config adapters, trust audit fixtures, and starter docs | [Browse Issues](https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue) | [GitHub](https://github.com/RitualDev-Lab/MCPShelf) |
 
 ### <a id="community-education"></a>Community & Education (1)
 

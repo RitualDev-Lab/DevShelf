@@ -5510,11 +5510,11 @@ This is a public Streamable...
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/open-wearables.html
 - **Description**: Self-hosted platform that brings wearable health data into a shared model and API for developers building health and fitness products. The MIT-licensed core runs in infrastructure the team controls.
 
-### MCPShelf
+### MCPShelf (Good First Issues)
 - **Category**: AI & MCP Registries
 - **Pricing Model**: See official site for free access and limits
 - **License**: Apache-2.0
 - **Language**: TypeScript
 - **URL**: https://github.com/RitualDev-Lab/MCPShelf
-- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcpshelf.html
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcpshelf-good-first-issues.html
 - **Description**: Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.

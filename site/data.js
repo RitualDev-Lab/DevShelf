@@ -1,5 +1,5 @@
 window.DEVSHELF_DATA = {
-  "updatedAt": "2026-12-04T10:20:34.198Z",
+  "updatedAt": "2026-12-04T10:23:17.627Z",
   "totalCount": 636,
   "reposCount": 407,
   "facets": {
@@ -9526,7 +9526,7 @@ window.DEVSHELF_DATA = {
       "section": "Contributors Wanted"
     },
     {
-      "name": "MCPShelf",
+      "name": "MCPShelf (Good First Issues)",
       "repo": "https://github.com/RitualDev-Lab/MCPShelf",
       "category": "AI & MCP Registries",
       "description": "Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.",
