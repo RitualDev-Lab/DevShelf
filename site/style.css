@@ -1070,3 +1070,9 @@ a {
     opacity: 1;
   }
 }
+
+.matrix-count,
+[id^="pill-count-"],
+#hero-total-count {
+  font-variant-numeric: tabular-nums;
+}

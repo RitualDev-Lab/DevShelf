@@ -27,15 +27,87 @@ async function generateCounts() {
 
   const milestone = `${Math.floor(totalCount / 10) * 10}+`;
 
-  // Load site/data.json if it exists to get exact reposCount
+  // Load site/data.json if it exists to compute exact category & matrix counts
   let reposCount = 0;
+  let dataCounts: Record<string, number> = {};
+  let resources: Array<Record<string, any>> = [];
   try {
     const rawData = await fs.readFile(path.join(siteDir, "data.json"), "utf8");
     const data = JSON.parse(rawData);
-    reposCount = data.reposCount || 0;
+    reposCount = data.reposCount || data.facets?.repos || data.counts?.repos || 0;
+    dataCounts = data.counts || {};
+    resources = Array.isArray(data.resources) ? data.resources : [];
   } catch {
     // If not yet built, will be populated on build
   }
+
+  const isMcpTool = (item: Record<string, any>) => {
+    const name = String(item.name || "").toLowerCase();
+    const desc = String(item.description || "").toLowerCase();
+    const cat = String(item.category || item.section || "").toLowerCase();
+    const tags = Array.isArray(item.tags) ? item.tags.join(" ").toLowerCase() : "";
+    const sTags = Array.isArray(item.statusTags) ? item.statusTags.join(" ").toLowerCase() : "";
+    return (
+      name.includes("mcp") ||
+      desc.includes("mcp") ||
+      desc.includes("model context protocol") ||
+      cat.includes("mcp") ||
+      tags.includes("mcp") ||
+      sTags.includes("mcp") ||
+      item.mcp === true
+    );
+  };
+
+  const matrixCounts = {
+    noauth: 0,
+    alternatives: 0,
+    docker: 0,
+    selfhost: 0,
+    freetier: 0,
+    offline: 0,
+    mcp: 0,
+  };
+  for (const item of resources) {
+    const statusTags: string[] = Array.isArray(item.statusTags) ? item.statusTags : [];
+    if (
+      item.auth === "No Key" ||
+      statusTags.some(
+        (t) => t.toLowerCase().includes("no auth") || t.toLowerCase().includes("no key"),
+      )
+    ) {
+      matrixCounts.noauth++;
+    }
+    if (item.alternativeTo) matrixCounts.alternatives++;
+    if (item.dockerCompose) matrixCounts.docker++;
+    if (
+      item.type === "boilerplate" ||
+      item.dockerCompose ||
+      statusTags.some(
+        (t) => t.toLowerCase().includes("self-hostable") || t.toLowerCase().includes("selfhost"),
+      )
+    ) {
+      matrixCounts.selfhost++;
+    }
+    if (
+      item.type === "boilerplate" ||
+      item.auth === "No Key" ||
+      (item.freeTier && !String(item.freeTier).toLowerCase().includes("credit card")) ||
+      statusTags.some(
+        (t) => t.toLowerCase().includes("no card") || t.toLowerCase().includes("nocard"),
+      )
+    ) {
+      matrixCounts.freetier++;
+    }
+    if (statusTags.some((t) => t.toLowerCase().includes("offline"))) {
+      matrixCounts.offline++;
+    }
+    if (isMcpTool(item)) {
+      matrixCounts.mcp++;
+    }
+  }
+  const contributorsCount =
+    dataCounts.contributors ||
+    resources.filter((r) => r.contributorsWanted || r.seeking || r.type === "contributors").length;
 
   console.log(
     `📊 Total verified catalog items: ${totalCount} (${milestone}) across ${Object.keys(shelfCounts).length} shelf files`,
@@ -85,11 +157,61 @@ async function generateCounts() {
       `<span id="stat-total" class="font-bold text-white">${totalCount} Resources</span>`,
     );
 
-    // Replace hero-total-count
+    // Replace hero-total-count with exact totalCount matching app.js so Desktop paint never shifts
     indexHtml = indexHtml.replace(
-      /<span id="hero-total-count">\d+\+<\/span>/,
-      `<span id="hero-total-count">${milestone}</span>`,
+      /<span id="hero-total-count">[^<]+<\/span>/,
+      `<span id="hero-total-count">${totalCount}</span>`,
     );
+
+    const replaceBadgeCount = (id: string, value: number) => {
+      const escapedId = id.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      indexHtml = indexHtml.replace(
+        new RegExp(`(<span[^>]*id="${escapedId}"[^>]*>)[^<]*(<\\/span>)`),
+        `$1${value}$2`,
+      );
+    };
+
+    if (resources.length > 0) {
+      replaceBadgeCount("matrix-count-noauth", matrixCounts.noauth);
+      replaceBadgeCount("matrix-count-alternatives", matrixCounts.alternatives);
+      replaceBadgeCount("matrix-count-docker", matrixCounts.docker);
+      replaceBadgeCount("matrix-count-selfhost", matrixCounts.selfhost);
+      replaceBadgeCount("matrix-count-freetier", matrixCounts.freetier);
+      replaceBadgeCount("matrix-count-offline", matrixCounts.offline);
+      replaceBadgeCount("matrix-count-mcp", matrixCounts.mcp);
+      replaceBadgeCount("pill-count-mcp", matrixCounts.mcp);
+    }
+
+    replaceBadgeCount("pill-count-all", totalCount);
+    if (reposCount > 0) replaceBadgeCount("pill-count-repo", reposCount);
+    if (dataCounts.boilerplates ?? shelfCounts["boilerplates.json"]) {
+      replaceBadgeCount(
+        "pill-count-boilerplates",
+        dataCounts.boilerplates ?? shelfCounts["boilerplates.json"],
+      );
+    }
+    if (dataCounts.apis ?? shelfCounts["apis.json"]) {
+      replaceBadgeCount("pill-count-api", dataCounts.apis ?? shelfCounts["apis.json"]);
+    }
+    if (dataCounts.aiTools ?? shelfCounts["ai-tools.json"]) {
+      replaceBadgeCount("pill-count-ai", dataCounts.aiTools ?? shelfCounts["ai-tools.json"]);
+    }
+    if (dataCounts.cliTools ?? shelfCounts["cli-tools.json"]) {
+      replaceBadgeCount("pill-count-cli", dataCounts.cliTools ?? shelfCounts["cli-tools.json"]);
+    }
+    if (dataCounts.testingQa ?? shelfCounts["testing-qa.json"]) {
+      replaceBadgeCount(
+        "pill-count-testing",
+        dataCounts.testingQa ?? shelfCounts["testing-qa.json"],
+      );
+    }
+    if (dataCounts.freeCloud ?? shelfCounts["free-cloud.json"]) {
+      replaceBadgeCount("pill-count-cloud", dataCounts.freeCloud ?? shelfCounts["free-cloud.json"]);
+    }
+    if (dataCounts.perks ?? shelfCounts["perks.json"]) {
+      replaceBadgeCount("pill-count-perks", dataCounts.perks ?? shelfCounts["perks.json"]);
+    }
+    if (contributorsCount > 0) replaceBadgeCount("pill-count-contributors", contributorsCount);
 
     // Replace stat-repos if known
     if (reposCount > 0) {
