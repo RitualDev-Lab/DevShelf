@@ -252,8 +252,9 @@ async function buildSiteData() {
     );
   }
 
-  // 4. Write CNAME for custom domain & client outbound click tracker
+  // 4. Write CNAME for custom domain, .nojekyll for .well-known serving, & client outbound click tracker
   await fs.writeFile(path.join(siteDir, "CNAME"), "devshelf.ritualdev.in\n", "utf8");
+  await fs.writeFile(path.join(siteDir, ".nojekyll"), "", "utf8");
   await writeOutboundTrackerFile(siteDir);
 
   console.log(

@@ -1994,13 +1994,20 @@ ${topFeatured
   console.log("✅ Generated site/.well-known/ai-plugin.json ChatGPT plugin manifest.");
 
   // Generate OpenAPI 3.1.0 Specification: site/api/v1/openapi.json
+  let apiVersion = "1.1.3";
+  try {
+    const pkgMeta = JSON.parse(await fs.readFile(path.join(root, "package.json"), "utf8"));
+    if (pkgMeta?.version) apiVersion = pkgMeta.version;
+  } catch {
+    // Temp test sandboxes may omit package.json
+  }
   const openApiSpec = {
     openapi: "3.1.0",
     info: {
       title: "DevShelf Open Developer Resource API",
       description:
         "Zero-paywall developer tools, public APIs, and open-source alternatives directory API.",
-      version: "1.1.2",
+      version: apiVersion,
       license: {
         name: "MIT",
         url: "https://opensource.org/licenses/MIT",

@@ -235,6 +235,10 @@ async function generateCounts() {
       /Query and explore \d+\+ free developer tools/g,
       `Query and explore ${milestone} free developer tools`,
     );
+    indexHtml = indexHtml.replace(
+      /real-time access to \d+\+ free developer tools/g,
+      `real-time access to ${milestone} free developer tools`,
+    );
 
     await fs.writeFile(indexPath, indexHtml, "utf8");
     console.log("✅ Updated site/index.html metrics & unified count claims.");
