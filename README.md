@@ -42,6 +42,8 @@ $ npx @ritualdev-lab/devshelf search "postgres"
 
 DevShelf is community-curated. Every merged PR automatically publishes your tool to the terminal CLI, the [public JSON API](https://devshelf.ritualdev.in/api/v1/tools.json), the MCP server, and a live dossier page on [devshelf.ritualdev.in](https://devshelf.ritualdev.in).
 
+> **🤖 Submitting an MCP server?** Submit on **[MCPShelf](https://mcp.ritualdev.in/submit.html)** first ([30s GitHub Form →](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml)) — it auto-generates Cursor/Claude/VS Code 1-click install links, calculates your 5-factor Security Trust Score (plus Verified README badge & free 14-day Spotlight), and syncs verified servers into **DevShelf** automatically via `cross-sync-devshelf.yml`.
+
 1. Fork this repo and add one JSON entry to the matching file under `shelf/` (e.g. `shelf/cli-tools.json` or `shelf/ai-llms.json`).
 2. Open a PR — our automated validator checks schema, live HTTPS reachability, and binary code-signing metadata in seconds.
 
@@ -934,6 +936,7 @@ DevShelf is powered by the open-source community! We provide tailored issue temp
 | Action / Goal | Issue Template | Description |
 | :--- | :--- | :--- |
 | **🎃 Hacktoberfest 2026** | [**View Guide →**](HACKTOBERFEST.md) • [**Starter Task →**](https://github.com/RitualDev-Lab/DevShelf/issues/new?template=08_hacktoberfest_task.yml) | Find qualifying starter tasks, curation guidelines, and earn Hacktoberfest recognition |
+| **🤖 Submit an MCP Server (Two-for-One)** | [**Submit on MCPShelf →**](https://github.com/RitualDev-Lab/MCPShelf/issues/new?template=mcp_server_submission.yml) • [**Web Wizard →**](https://mcp.ritualdev.in/submit.html) | Submit on **MCPShelf** first for 1-click Cursor/Claude/VS Code install links, 5-factor Trust Score, Verified Badge, & automatic sync to **DevShelf** via `cross-sync-devshelf.yml` |
 | **🚀 Submit Open Source Tool** | [**Open Project Form →**](https://github.com/RitualDev-Lab/DevShelf/issues/new?template=01_submit_tool.yml) | Submit your developer tool, CLI, or library for automated addition & social shoutout |
 | **🌐 Submit Free Public API** | [**Open API Form →**](https://github.com/RitualDev-Lab/DevShelf/issues/new?template=02_submit_api.yml) | Add a free, no-key, or generous rate-limit public API |
 | **💡 Propose a Feature** | [**Open Feature Request →**](https://github.com/RitualDev-Lab/DevShelf/issues/new?template=03_feature_request.yml) | Suggest new UI features, dark mode, filtering capabilities, or web app improvements |
