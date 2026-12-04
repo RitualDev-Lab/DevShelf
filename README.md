@@ -1,6 +1,6 @@
 # DevShelf
 
-**A CI-audited, zero-paywall directory of 635 developer tools, free APIs, and MCP servers — searchable in your terminal, browser, or inside Claude/Cursor via MCP.**
+**A CI-audited, zero-paywall directory of 636 developer tools, free APIs, and MCP servers — searchable in your terminal, browser, or inside Claude/Cursor via MCP.**
 
 [![CI](https://github.com/RitualDev-Lab/DevShelf/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RitualDev-Lab/DevShelf/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@ritualdev-lab/devshelf.svg?style=flat-square&color=cb3837)](https://www.npmjs.com/package/@ritualdev-lab/devshelf)
@@ -12,7 +12,7 @@ No link rot. No "14-day free trial" bait. Unsigned native binaries are explicitl
 ### Try it in 5 seconds
 
 ```bash
-# Search 635 CI-audited tools directly from your terminal
+# Search 636 CI-audited tools directly from your terminal
 npx @ritualdev-lab/devshelf search "postgres"
 
 # Or plug the catalog into Claude Desktop / Cursor / Windsurf as an MCP server
@@ -21,7 +21,7 @@ npx @ritualdev-lab/devshelf mcp
 
 ```text
 $ npx @ritualdev-lab/devshelf search "postgres"
-📚 DevShelf CLI — 635 Curated Tools (CI Link & Binary-Trust Audited)
+📚 DevShelf CLI — 636 Curated Tools (CI Link & Binary-Trust Audited)
 
 [1] Neon (Database / Serverless)
     Serverless Postgres with branching and free tier (0.5 GB storage)
@@ -49,7 +49,7 @@ DevShelf is community-curated. Every merged PR automatically publishes your tool
 
 | 🌐 Free APIs | 🤖 AI & LLMs | ⚡ CLI Tools | 🧪 Testing & QA | ☁️ Free Cloud | 🤝 Up for Grabs | 🎁 Dev Perks | 🚀 1-Click Deploys |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `126` | `123` | `148` | `69` | `74` | `22` | `30` | `43` |
+| `126` | `123` | `148` | `69` | `74` | `23` | `30` | `43` |
 
 ---
 
@@ -149,7 +149,7 @@ npx devshelf stats
 
 ## 📂 Browse Catalog by Category
 
-Explore our curated collections of **635+ zero-paywall developer tools**, categorized into dedicated guides with subcategory indexing:
+Explore our curated collections of **636+ zero-paywall developer tools**, categorized into dedicated guides with subcategory indexing:
 
 | Category | Resources | Description & Subcategories | Guide |
 | :--- | :---: | :--- | :---: |
@@ -158,7 +158,7 @@ Explore our curated collections of **635+ zero-paywall developer tools**, catego
 | ⚡ **CLI & Productivity Tools** | **148** | Terminal Utilities, Git Power Tools, Docker & DevOps, Benchmarking, DBs | [**Browse CLI Tools →**](docs/cli-tools.md) |
 | 🧪 **Testing & QA Reliability** | **69** | E2E Testing, Mock Servers, Contract Testing, Security Auditing, Performance | [**Browse Testing Tools →**](docs/testing-qa.md) |
 | ☁️ **Free Cloud & Developer Tiers** | **74** | Databases, Auth & Identity, Serverless Compute, Object Storage, Email, APM | [**Browse Cloud Tiers →**](docs/free-cloud.md) |
-| 🤝 **Contributors Wanted** | **22** | Active open-source repos with curated Good First Issues and starter tasks | [**Browse Projects →**](docs/contributors-wanted.md) |
+| 🤝 **Contributors Wanted** | **23** | Active open-source repos with curated Good First Issues and starter tasks | [**Browse Projects →**](docs/contributors-wanted.md) |
 | 🎁 **Developer Discounts & Perks** | **30** | Cloud credits, free IDE licenses, student packs, open-source sponsorships | [**Browse Perks →**](docs/perks.md) |
 | 🚀 **1-Click Deploys & Boilerplates** | **43** | Full-Stack templates, SaaS starters, BaaS, microservices deployable in 1 click | [**Browse Boilerplates →**](docs/boilerplates.md) |
 

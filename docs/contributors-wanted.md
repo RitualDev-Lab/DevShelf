@@ -4,12 +4,18 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Open Projects](https://img.shields.io/badge/Projects-22_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Open Projects](https://img.shields.io/badge/Projects-23_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[Community & Education](#community-education) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity)
+[AI & MCP Registries](#ai-mcp-registries) • [Community & Education](#community-education) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity)
 
 ---
+
+### <a id="ai-mcp-registries"></a>AI & MCP Registries (1)
+
+| Project | Language | Seeking Contributions For | Good First Issues | Repo |
+| :--- | :---: | :--- | :---: | :---: |
+| [**MCPShelf (Good First Issues)**](https://github.com/RitualDev-Lab/MCPShelf) | `TypeScript` | 5-line community server drop-ins, Goose/Continue client config adapters, trust audit fixtures, and starter docs | [Browse Issues](https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue) | [GitHub](https://github.com/RitualDev-Lab/MCPShelf) |
 
 ### <a id="community-education"></a>Community & Education (1)
 

@@ -202,5 +202,17 @@
     "license": "MIT",
     "featured": false,
     "tags": ["wearables", "self-hosted", "health-data", "open-source", "python"]
+  },
+  {
+    "name": "MCPShelf (Good First Issues)",
+    "repo": "https://github.com/RitualDev-Lab/MCPShelf",
+    "category": "AI & MCP Registries",
+    "description": "Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.",
+    "seeking": "5-line community server drop-ins, Goose/Continue client config adapters, trust audit fixtures, and starter docs",
+    "goodFirstIssues": "https://github.com/RitualDev-Lab/MCPShelf/labels/good%20first%20issue",
+    "language": "TypeScript",
+    "license": "Apache-2.0",
+    "featured": true,
+    "tags": ["mcp", "mcp-servers", "security", "registry", "good-first-issue"]
   }
 ]
