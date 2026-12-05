@@ -1619,8 +1619,23 @@
       <!-- Tab Content Area -->
       <div class="flex-1 overflow-y-auto py-4">
         <div id="stack-diagram-preview" class="hidden mb-3"></div>
-        <div class="relative">
-          <pre id="stack-export-content" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-slate-200 overflow-x-auto whitespace-pre leading-relaxed min-h-[220px] max-h-[380px]"></pre>
+        <div class="relative mb-3">
+          <pre id="stack-export-content" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-slate-200 overflow-x-auto whitespace-pre leading-relaxed min-h-[200px] max-h-[340px]"></pre>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-950/90 border border-purple-500/30 space-y-2">
+          <div class="flex items-center justify-between flex-wrap gap-2">
+            <span class="text-xs font-bold text-purple-300 flex items-center space-x-1.5">
+              <span>🪪</span>
+              <span>Embeddable GitHub Profile Stack Card</span>
+            </span>
+            <button type="button" id="copy-stack-card-btn" class="px-3 py-1 rounded-lg bg-purple-600 hover:bg-purple-500 text-white text-[11px] font-bold transition">
+              📋 Copy Profile Card Markdown
+            </button>
+          </div>
+          <div class="overflow-x-auto rounded-lg bg-slate-900/70 p-2 border border-slate-800">
+            <img id="stack-card-img" src="api/v1/badges/stacks/custom.svg" alt="DevShelf Stack Card Preview" class="max-w-full h-auto rounded-lg" />
+          </div>
+          <code id="stack-card-md" class="block text-[10px] font-mono text-emerald-300 bg-slate-900 border border-slate-800 rounded-lg px-2.5 py-1.5 overflow-x-auto select-all">[![My DevShelf Stack](https://devshelf.ritualdev.in/api/v1/badges/stacks/custom.svg)](https://devshelf.ritualdev.in)</code>
         </div>
       </div>
 
