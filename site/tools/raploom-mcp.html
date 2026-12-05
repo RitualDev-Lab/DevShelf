@@ -218,6 +218,126 @@
       
       
       
+      <div class="mt-8 p-6 rounded-2xl bg-slate-950/90 border border-cyan-500/30 space-y-4" id="api-playground">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <div class="flex items-center space-x-2">
+            <span class="text-base">🧪</span>
+            <h3 class="text-xs font-mono font-bold text-cyan-300 uppercase tracking-wider">Live HTTP API Playground</h3>
+          </div>
+          <span class="text-[11px] font-mono text-slate-400">Direct Browser fetch() + curl Fallback</span>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs font-mono">
+          <select id="api-pg-method" onchange="updateApiPlaygroundCurl()" class="bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-2 text-emerald-300 font-bold">
+            <option value="GET">GET</option>
+            <option value="HEAD">HEAD</option>
+            <option value="POST">POST</option>
+            <option value="OPTIONS">OPTIONS</option>
+          </select>
+          <input id="api-pg-url" type="url" value="https://raploom.com/llms.txt" oninput="updateApiPlaygroundCurl()" class="sm:col-span-3 bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-slate-100" aria-label="API Endpoint URL" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-mono">
+          <div>
+            <label for="api-pg-params" class="block text-[11px] text-slate-400 mb-1">Query Parameters</label>
+            <input id="api-pg-params" type="text" placeholder="e.g. format=json&amp;limit=5" oninput="updateApiPlaygroundCurl()" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200" />
+          </div>
+          <div>
+            <label for="api-pg-headers" class="block text-[11px] text-slate-400 mb-1">Request Headers (JSON)</label>
+            <input id="api-pg-headers" type="text" value="{&quot;Accept&quot;:&quot;application/json&quot;}" oninput="updateApiPlaygroundCurl()" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200" />
+          </div>
+        </div>
+        <div id="api-pg-body-wrap" class="hidden text-xs font-mono">
+          <label for="api-pg-body" class="block text-[11px] text-slate-400 mb-1">JSON Request Body</label>
+          <textarea id="api-pg-body" rows="3" oninput="updateApiPlaygroundCurl()" class="w-full bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-200">{}</textarea>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="runApiPlaygroundRequest()" id="api-pg-send-btn" class="px-4 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-white text-xs font-bold font-mono transition">▶ Send Live Request</button>
+          <button type="button" onclick="copyApiPlaygroundCurl(this)" class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-bold font-mono transition">📋 Copy cURL</button>
+          <span id="api-pg-status" class="text-[11px] font-mono text-slate-400 ml-auto">Ready</span>
+        </div>
+        <pre id="api-pg-curl" class="p-3 rounded-xl bg-black/80 border border-slate-800 text-[11px] font-mono text-amber-300 overflow-x-auto"></pre>
+        <pre id="api-pg-output" class="p-3 rounded-xl bg-slate-900/90 border border-slate-800 text-[11px] font-mono text-emerald-300 overflow-x-auto max-h-60">// Click "Send Live Request" to inspect response status and JSON payload.</pre>
+      </div>
+      <script>
+        function buildPlaygroundEndpoint() {
+          var rawUrl = (document.getElementById('api-pg-url').value || '').trim();
+          var params = (document.getElementById('api-pg-params').value || '').trim().replace(/^\?/, '');
+          var parsed = new URL(rawUrl);
+          if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+            throw new Error('Only http:// or https:// endpoints are permitted.');
+          }
+          if (params) {
+            parsed.search = parsed.search ? (parsed.search + '&' + params) : ('?' + params);
+          }
+          return parsed.toString();
+        }
+        function updateApiPlaygroundCurl() {
+          var method = document.getElementById('api-pg-method').value || 'GET';
+          var bodyWrap = document.getElementById('api-pg-body-wrap');
+          if (bodyWrap) bodyWrap.classList.toggle('hidden', method !== 'POST');
+          try {
+            var fullUrl = buildPlaygroundEndpoint();
+            var hdrText = (document.getElementById('api-pg-headers').value || '{}').trim();
+            var cmd = 'curl -i -X ' + method + ' ' + JSON.stringify(fullUrl);
+            try {
+              var hdrs = JSON.parse(hdrText);
+              Object.keys(hdrs).forEach(function (k) {
+                cmd += ' -H ' + JSON.stringify(k + ': ' + hdrs[k]);
+              });
+            } catch (_e) {}
+            if (method === 'POST') {
+              var bodyVal = (document.getElementById('api-pg-body').value || '').trim();
+              if (bodyVal) cmd += ' -d ' + JSON.stringify(bodyVal);
+            }
+            document.getElementById('api-pg-curl').textContent = cmd;
+          } catch (err) {
+            document.getElementById('api-pg-curl').textContent = '# Invalid URL: ' + err.message;
+          }
+        }
+        async function runApiPlaygroundRequest() {
+          var statusEl = document.getElementById('api-pg-status');
+          var outEl = document.getElementById('api-pg-output');
+          var method = document.getElementById('api-pg-method').value || 'GET';
+          var start = performance.now();
+          try {
+            var fullUrl = buildPlaygroundEndpoint();
+            var headers = {};
+            var hdrRaw = (document.getElementById('api-pg-headers').value || '').trim();
+            if (hdrRaw) headers = JSON.parse(hdrRaw);
+            var opts = { method: method, headers: headers };
+            if (method === 'POST') {
+              opts.body = document.getElementById('api-pg-body').value || '{}';
+            }
+            var controller = new AbortController();
+            var timer = setTimeout(function () { controller.abort(); }, 10000);
+            opts.signal = controller.signal;
+            statusEl.textContent = 'Requesting...';
+            var resp = await fetch(fullUrl, opts);
+            clearTimeout(timer);
+            var ms = Math.round(performance.now() - start);
+            statusEl.textContent = resp.status + ' ' + (resp.statusText || 'OK') + ' • ' + ms + 'ms';
+            var text = await resp.text();
+            try {
+              outEl.textContent = JSON.stringify(JSON.parse(text), null, 2);
+            } catch (_e) {
+              outEl.textContent = text.slice(0, 4000) || '(Empty response body)';
+            }
+          } catch (err) {
+            var elapsed = Math.round(performance.now() - start);
+            statusEl.textContent = 'Network / CORS blocked (' + elapsed + 'ms)';
+            outEl.textContent = 'Could not fetch directly from browser (' + err.message + ').\nMany public APIs restrict browser CORS headers — use the generated curl command above to test from your terminal.';
+          }
+        }
+        function copyApiPlaygroundCurl(btn) {
+          var text = document.getElementById('api-pg-curl').textContent;
+          navigator.clipboard.writeText(text).then(function () {
+            var orig = btn.textContent;
+            btn.textContent = '✓ Copied!';
+            setTimeout(function () { btn.textContent = orig; }, 1500);
+          });
+        }
+        if (document.getElementById('api-pg-url')) updateApiPlaygroundCurl();
+      </script>
+      
       
       
       <div class="mt-8 p-6 rounded-2xl bg-gradient-to-b from-slate-950 to-slate-900 border border-slate-800">

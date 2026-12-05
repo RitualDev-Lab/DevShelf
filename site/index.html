@@ -1587,14 +1587,22 @@
         <button id="close-stack-modal-btn" class="text-slate-400 hover:text-white text-lg p-1.5 rounded-lg hover:bg-slate-800 transition">✕</button>
       </div>
 
-      <!-- Tabs -->
-      <!-- Preset Blueprints Bar -->
-      <div class="px-1 py-2.5 border-b border-slate-800 flex flex-wrap items-center gap-1.5 text-xs">
-        <span class="text-slate-400 font-mono text-[11px] mr-1">⚡ Presets:</span>
-        <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-slate-700 transition" data-preset="saas">Zero-Cost SaaS Starter</button>
-        <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-purple-300 border border-slate-700 transition" data-preset="ai">Local-First AI Agent Stack</button>
-        <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 transition" data-preset="fullstack">Full-Stack TypeScript FOSS</button>
-        <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 transition" data-preset="rust">Rust Systems Dev</button>
+      <!-- Preset Blueprints & Named Stack Bar -->
+      <div class="px-1 py-2.5 border-b border-slate-800 space-y-2 text-xs">
+        <div class="flex flex-wrap items-center gap-2">
+          <input type="text" id="stack-blueprint-name" placeholder="Stack Blueprint Name (e.g. Zero-Cost Indie SaaS)" class="flex-1 min-w-[180px] bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-white focus:outline-none focus:border-cyan-500" />
+          <button id="save-stack-blueprint-btn" class="px-3 py-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/40 font-bold transition">💾 Save Blueprint</button>
+          <select id="saved-blueprints-select" class="bg-slate-950 border border-slate-700 rounded-lg px-2.5 py-1.5 text-xs text-slate-200 focus:outline-none focus:border-cyan-500">
+            <option value="">Saved Blueprints (0)</option>
+          </select>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-slate-400 font-mono text-[11px] mr-1">⚡ Presets:</span>
+          <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-cyan-300 border border-slate-700 transition" data-preset="saas">Zero-Cost Indie SaaS Stack</button>
+          <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-purple-300 border border-slate-700 transition" data-preset="ai">Offline Local AI Stack</button>
+          <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 transition" data-preset="fullstack">Full-Stack TypeScript FOSS</button>
+          <button class="stack-preset-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 border border-slate-700 transition" data-preset="rust">Rust Systems Dev</button>
+        </div>
       </div>
 
       <!-- Tabs -->
@@ -1604,11 +1612,13 @@
         <button data-stacktab="script" class="stack-tab px-3 py-1.5 rounded-lg font-mono">🚀 setup-stack.sh</button>
         <button data-stacktab="mcp" class="stack-tab px-3 py-1.5 rounded-lg font-mono">🤖 .cursor/mcp.json</button>
         <button data-stacktab="markdown" class="stack-tab px-3 py-1.5 rounded-lg font-mono">📝 README Markdown</button>
+        <button data-stacktab="diagram" class="stack-tab px-3 py-1.5 rounded-lg font-mono">🏗️ Architecture Diagram</button>
         <button data-stacktab="json" class="stack-tab px-3 py-1.5 rounded-lg font-mono">{ } JSON Blueprint</button>
       </div>
 
       <!-- Tab Content Area -->
       <div class="flex-1 overflow-y-auto py-4">
+        <div id="stack-diagram-preview" class="hidden mb-3"></div>
         <div class="relative">
           <pre id="stack-export-content" class="bg-slate-950 border border-slate-800 rounded-xl p-4 text-xs font-mono text-slate-200 overflow-x-auto whitespace-pre leading-relaxed min-h-[220px] max-h-[380px]"></pre>
         </div>
