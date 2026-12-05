@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-05T02:28:27.406Z",
-  "totalCount": 639,
-  "reposCount": 407,
+  "updatedAt": "2026-12-05T17:30:42.368Z",
+  "totalCount": 640,
+  "reposCount": 408,
   "facets": {
-    "repos": 407
+    "repos": 408
   },
   "counts": {
     "aiTools": 123,
-    "cliTools": 148,
+    "cliTools": 149,
     "testingQa": 69,
     "apis": 129,
     "freeCloud": 74,
@@ -7350,6 +7350,36 @@
       "section": "CLI & Productivity Tools",
       "tokenFootprint": 185,
       "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "MCP Env Presence",
+      "category": "Developer Utilities",
+      "description": "Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library.",
+      "repo": "https://github.com/cooldk/kunavo-examples",
+      "url": "https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence",
+      "language": "Python 3.9+",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "python",
+        "cli",
+        "environment-variables",
+        "debugging",
+        "offline"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,
