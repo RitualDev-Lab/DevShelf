@@ -409,12 +409,137 @@ export function generateSandboxBadgeSvg(
 </svg>`;
 }
 
+export interface StackCardSpec {
+  slug: string;
+  presetKey?: string;
+  title: string;
+  subtitle: string;
+  items: string[];
+}
+
+export const CURATED_DEVSHELF_STACK_CARDS: StackCardSpec[] = [
+  {
+    slug: "zero-cost-saas-starter",
+    presetKey: "saas",
+    title: "Zero-Cost Indie SaaS Stack",
+    subtitle: "4 zero-paywall essentials • devshelf.ritualdev.in",
+    items: ["Supabase", "Resend", "Clerk", "Vercel"],
+  },
+  {
+    slug: "local-first-ai-agent-stack",
+    presetKey: "ai",
+    title: "Offline Local AI Agent Stack",
+    subtitle: "4 local-first AI tools • devshelf.ritualdev.in",
+    items: ["Ollama", "AgentShield", "SQLite MCP Server", "Playwright MCP Server"],
+  },
+  {
+    slug: "full-stack-typescript-foss",
+    presetKey: "fullstack",
+    title: "Full-Stack TypeScript FOSS",
+    subtitle: "4 open-source TS staples • devshelf.ritualdev.in",
+    items: ["Hono", "Drizzle ORM", "Biome", "Vitest"],
+  },
+  {
+    slug: "rust-systems-dev",
+    presetKey: "rust",
+    title: "Rust Systems Dev Stack",
+    subtitle: "4 blazing-fast CLI tools • devshelf.ritualdev.in",
+    items: ["uv", "just", "difftastic", "tokei"],
+  },
+];
+
+export function generateStackCardSvg(options: {
+  title?: string;
+  items?: string[];
+  subtitle?: string;
+}): string {
+  const rawTitle = (options.title || "My DevShelf Tech Stack").trim();
+  const safeTitle = escapeXml(rawTitle.length > 44 ? `${rawTitle.slice(0, 42)}…` : rawTitle);
+  const cleanedItems = (Array.isArray(options.items) ? options.items : [])
+    .map((s) => String(s || "").trim())
+    .filter(Boolean);
+  const shown = cleanedItems.slice(0, 6);
+  const extraCount = Math.max(0, cleanedItems.length - shown.length);
+
+  const width = 560;
+  const rows = Math.max(1, Math.ceil((shown.length + (extraCount > 0 ? 1 : 0)) / 2));
+  const pillsStartY = 82;
+  const rowH = 38;
+  const height = 104 + rows * rowH;
+
+  const defaultSubtitle =
+    cleanedItems.length > 0
+      ? `${cleanedItems.length} curated zero-paywall tools • devshelf.ritualdev.in`
+      : "Zero-Paywall Open-Source Stack • devshelf.ritualdev.in";
+  const safeSubtitle = escapeXml((options.subtitle || defaultSubtitle).slice(0, 72));
+
+  const pillNodes: string[] = [];
+  const totalSlots = shown.length + (extraCount > 0 ? 1 : 0);
+  for (let i = 0; i < totalSlots; i++) {
+    const col = i % 2;
+    const row = Math.floor(i / 2);
+    const x = 22 + col * 262;
+    const y = pillsStartY + row * rowH;
+    const isOverflow = i >= shown.length;
+    const labelRaw = isOverflow ? `+${extraCount} more tools` : shown[i];
+    const truncated = labelRaw.length > 28 ? `${labelRaw.slice(0, 26)}…` : labelRaw;
+    const stroke = isOverflow ? "#22d3ee" : "rgba(148, 163, 184, 0.28)";
+    const textFill = isOverflow ? "#22d3ee" : "#e2e8f0";
+    const dotFill = isOverflow ? "#22d3ee" : "#a855f7";
+
+    pillNodes.push(`
+  <rect x="${x}" y="${y}" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="${stroke}" stroke-width="1"/>
+  <circle cx="${x + 13}" cy="${y + 14.5}" r="3.5" fill="${dotFill}"/>
+  <text x="${x + 24}" y="${y + 18.5}" fill="${textFill}" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">${escapeXml(truncated)}</text>`);
+  }
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" fill="none" role="img" aria-label="${safeTitle} — ${safeSubtitle}">
+  <defs>
+    <linearGradient id="ds-stack-bg" x1="0" y1="0" x2="${width}" y2="${height}" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ds-stack-border" x1="0" y1="0" x2="${width}" y2="${height}" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="${width}" height="${height}" rx="16" fill="url(#ds-stack-bg)"/>
+  <rect x="0.75" y="0.75" width="${width - 1.5}" height="${height - 1.5}" rx="15.25" stroke="url(#ds-stack-border)" stroke-width="1.5"/>
+  <rect x="22" y="18" width="132" height="22" rx="11" fill="rgba(15, 23, 42, 0.9)" stroke="#a855f7" stroke-opacity="0.45"/>
+  <text x="88" y="32.5" text-anchor="middle" fill="#c084fc" font-size="10.5" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">📚 DevShelf Stack</text>
+  <text x="${width - 22}" y="32.5" text-anchor="end" fill="#64748b" font-size="10" font-family="ui-monospace,monospace">devshelf.ritualdev.in/badges</text>
+  <text x="22" y="59" fill="#f8fafc" font-size="16" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">${safeTitle}</text>
+  <text x="22" y="74" fill="#94a3b8" font-size="11" font-family="ui-monospace,monospace">${safeSubtitle}</text>
+  ${pillNodes.join("")}
+</svg>`;
+}
+
 export async function buildStaticBadges() {
   await fs.mkdir(BADGES_DIR, { recursive: true });
   await fs.mkdir(path.join(BADGES_DIR, "uptime"), { recursive: true });
   await fs.mkdir(path.join(BADGES_DIR, "verified"), { recursive: true });
   await fs.mkdir(path.join(BADGES_DIR, "tokens"), { recursive: true });
   await fs.mkdir(path.join(BADGES_DIR, "sandbox"), { recursive: true });
+  const stacksDir = path.join(BADGES_DIR, "stacks");
+  await fs.mkdir(stacksDir, { recursive: true });
+
+  for (const preset of CURATED_DEVSHELF_STACK_CARDS) {
+    const stackSvg = generateStackCardSvg(preset);
+    await fs.writeFile(path.join(stacksDir, `${preset.slug}.svg`), stackSvg, "utf8");
+    if (preset.presetKey) {
+      await fs.writeFile(path.join(stacksDir, `${preset.presetKey}.svg`), stackSvg, "utf8");
+    }
+  }
+  await fs.writeFile(
+    path.join(stacksDir, "custom.svg"),
+    generateStackCardSvg({
+      title: "My DevShelf Zero-Paywall Stack",
+      items: ["Supabase", "Hono", "Biome", "Ollama"],
+      subtitle: "4 curated zero-paywall tools • devshelf.ritualdev.in",
+    }),
+    "utf8",
+  );
 
   const tiers: Array<BadgeOptions["tier"]> = [
     "enterprise",

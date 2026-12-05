@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="180" viewBox="0 0 560 180" fill="none" role="img" aria-label="Rust Systems Dev Stack — 4 blazing-fast CLI tools • devshelf.ritualdev.in">
+  <defs>
+    <linearGradient id="ds-stack-bg" x1="0" y1="0" x2="560" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="ds-stack-border" x1="0" y1="0" x2="560" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+  <rect width="560" height="180" rx="16" fill="url(#ds-stack-bg)"/>
+  <rect x="0.75" y="0.75" width="558.5" height="178.5" rx="15.25" stroke="url(#ds-stack-border)" stroke-width="1.5"/>
+  <rect x="22" y="18" width="132" height="22" rx="11" fill="rgba(15, 23, 42, 0.9)" stroke="#a855f7" stroke-opacity="0.45"/>
+  <text x="88" y="32.5" text-anchor="middle" fill="#c084fc" font-size="10.5" font-weight="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">📚 DevShelf Stack</text>
+  <text x="538" y="32.5" text-anchor="end" fill="#64748b" font-size="10" font-family="ui-monospace,monospace">devshelf.ritualdev.in/badges</text>
+  <text x="22" y="59" fill="#f8fafc" font-size="16" font-weight="800" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif">Rust Systems Dev Stack</text>
+  <text x="22" y="74" fill="#94a3b8" font-size="11" font-family="ui-monospace,monospace">4 blazing-fast CLI tools • devshelf.ritualdev.in</text>
+  
+  <rect x="22" y="82" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
+  <circle cx="35" cy="96.5" r="3.5" fill="#a855f7"/>
+  <text x="46" y="100.5" fill="#e2e8f0" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">uv</text>
+  <rect x="284" y="82" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
+  <circle cx="297" cy="96.5" r="3.5" fill="#a855f7"/>
+  <text x="308" y="100.5" fill="#e2e8f0" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">just</text>
+  <rect x="22" y="120" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
+  <circle cx="35" cy="134.5" r="3.5" fill="#a855f7"/>
+  <text x="46" y="138.5" fill="#e2e8f0" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">difftastic</text>
+  <rect x="284" y="120" width="250" height="29" rx="8" fill="rgba(15, 23, 42, 0.85)" stroke="rgba(148, 163, 184, 0.28)" stroke-width="1"/>
+  <circle cx="297" cy="134.5" r="3.5" fill="#a855f7"/>
+  <text x="308" y="138.5" fill="#e2e8f0" font-size="11.5" font-weight="600" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">tokei</text>
+</svg>

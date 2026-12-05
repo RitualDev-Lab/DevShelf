@@ -3109,6 +3109,15 @@ document.addEventListener("DOMContentLoaded", () => {
       renderStackExport();
     });
   }
+  const copyCardBtn = document.getElementById("copy-stack-card-btn");
+  if (copyCardBtn) {
+    copyCardBtn.addEventListener("click", () => {
+      const mdEl = document.getElementById("stack-card-md");
+      if (mdEl?.textContent) {
+        copyToClipboard(mdEl.textContent, "GitHub Profile Stack Card Markdown copied! 🪪");
+      }
+    });
+  }
 });
 
 function openStackModal() {
@@ -3273,6 +3282,27 @@ function renderStackExport() {
 
   if (hintEl) {
     hintEl.textContent = `${items.length} ${items.length === 1 ? "tool" : "tools"} in "${activeStackName}"`;
+  }
+
+  const cardImgEl = document.getElementById("stack-card-img");
+  const cardMdEl = document.getElementById("stack-card-md");
+  const matchedPresetEntry = Object.entries(STACK_PRESETS).find(
+    ([, p]) => p.name.toLowerCase() === activeStackName.toLowerCase(),
+  );
+  const itemsCsv = items.map((i) => i.name).join(",");
+  const cardUrl = matchedPresetEntry
+    ? `https://devshelf.ritualdev.in/api/v1/badges/stacks/${matchedPresetEntry[0]}.svg`
+    : `https://mcp.ritualdev.in/api/v1/stack-card.svg?platform=devshelf&title=${encodeURIComponent(activeStackName)}&items=${encodeURIComponent(itemsCsv || "Supabase,Hono,Biome,Ollama")}`;
+  const shareHref = items.length > 0 ? getStackShareUrl() : "https://devshelf.ritualdev.in";
+  if (cardImgEl) {
+    cardImgEl.src = matchedPresetEntry
+      ? `api/v1/badges/stacks/${matchedPresetEntry[0]}.svg`
+      : items.length === 0
+        ? "api/v1/badges/stacks/custom.svg"
+        : cardUrl;
+  }
+  if (cardMdEl) {
+    cardMdEl.textContent = `[![${activeStackName}](${cardUrl})](${shareHref})`;
   }
 
   if (items.length === 0) {

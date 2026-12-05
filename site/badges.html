@@ -204,6 +204,65 @@
       </div>
     </div>
 
+    <!-- Embeddable GitHub Profile Stack Cards -->
+    <section class="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-slate-900 to-slate-950 border border-indigo-500/30 shadow-2xl mb-12 space-y-6" id="stack-cards">
+      <div class="flex items-center justify-between flex-wrap gap-3">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-purple-950/80 border border-purple-500/40 text-purple-300 mb-2">🪪 GitHub Profile Stack Cards</span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-white">Embed Your Favorite DevShelf Stack on GitHub</h2>
+          <p class="text-xs sm:text-sm text-slate-300 mt-1">Dark glassmorphic multi-item SVG Stack Cards built for your GitHub profile README.</p>
+        </div>
+        <button id="copy-dyn-stack-btn" class="px-4 py-2 rounded-xl text-xs font-bold font-mono bg-purple-600 hover:bg-purple-500 text-white transition shadow-lg">📋 Copy Custom Card Markdown</button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono">
+        <div>
+          <label for="stack-card-title-input" class="block text-slate-400 mb-1">Stack Card Title</label>
+          <input id="stack-card-title-input" type="text" value="My Zero-Paywall Indie Stack" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white" />
+        </div>
+        <div>
+          <label for="stack-card-items-input" class="block text-slate-400 mb-1">Comma-Separated Tools</label>
+          <input id="stack-card-items-input" type="text" value="Supabase,Resend,Hono,Biome,Ollama" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white" />
+        </div>
+      </div>
+      <div class="overflow-x-auto rounded-xl bg-slate-950 p-3 border border-slate-800">
+        <img id="dyn-stack-preview" src="api/v1/badges/stacks/custom.svg" alt="DevShelf Stack Card Preview" class="max-w-full h-auto rounded-lg" />
+      </div>
+      <input id="dyn-stack-md" type="text" readonly value="[![My Zero-Paywall Indie Stack](https://mcp.ritualdev.in/api/v1/stack-card.svg?platform=devshelf&amp;title=My+Zero-Paywall+Indie+Stack&amp;items=Supabase%2CResend%2CHono%2CBiome%2COllama)](https://devshelf.ritualdev.in)" aria-label="Dynamic Stack Card Markdown" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-emerald-300 select-all" />
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2">
+        <div class="p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-cyan-300">Zero-Cost Indie SaaS Stack</span>
+            <button type="button" data-copy-input="preset-md-saas" class="stack-card-copy-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 text-[11px] font-mono font-bold transition">📋 Copy Markdown</button>
+          </div>
+          <img src="api/v1/badges/stacks/saas.svg" alt="Zero-Cost Indie SaaS Stack Card" class="w-full h-auto rounded-lg" loading="lazy" />
+          <input id="preset-md-saas" type="text" readonly value="[![Zero-Cost Indie SaaS Stack](https://devshelf.ritualdev.in/api/v1/badges/stacks/saas.svg)](https://devshelf.ritualdev.in/?stackName=Zero-Cost%20SaaS%20Starter&amp;stack=supabase,resend,clerk,vercel)" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-[10px] font-mono text-slate-300 select-all" />
+        </div>
+        <div class="p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-xs font-bold text-purple-300">Offline Local AI Agent Stack</span>
+            <button type="button" data-copy-input="preset-md-ai" class="stack-card-copy-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 text-[11px] font-mono font-bold transition">📋 Copy Markdown</button>
+          </div>
+          <img src="api/v1/badges/stacks/ai.svg" alt="Offline Local AI Agent Stack Card" class="w-full h-auto rounded-lg" loading="lazy" />
+          <input id="preset-md-ai" type="text" readonly value="[![Offline Local AI Agent Stack](https://devshelf.ritualdev.in/api/v1/badges/stacks/ai.svg)](https://devshelf.ritualdev.in/?stackName=Local-First%20AI%20Agent%20Stack&amp;stack=ollama,agentshield,sqlite-mcp-server,playwright-mcp-server)" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-[10px] font-mono text-slate-300 select-all" />
+        </div>
+      </div>
+
+      <div class="p-4 rounded-xl bg-slate-950 border border-emerald-500/30 space-y-2">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <span class="text-xs font-bold text-emerald-300 font-mono">🤖 Auto-Sync Releases via Reusable GitHub Action (.devshelf.yml)</span>
+          <span class="text-[11px] text-slate-400 font-mono">uses: RitualDev-Lab/DevShelf@main</span>
+        </div>
+        <pre class="text-[11px] font-mono text-slate-200 overflow-x-auto leading-relaxed"># .devshelf.yml in your repository root:
+name: My Tool
+type: cli
+category: CLI &amp; Developer Utilities
+description: Fast, permanent free open-source developer CLI.
+repo: https://github.com/your-org/your-tool</pre>
+      </div>
+    </section>
+
     <!-- Why Add the DevShelf Badge Flywheel -->
     <section class="mb-14">
       <div class="text-center max-w-2xl mx-auto mb-10">
@@ -455,6 +514,46 @@
 
       // Initialize
       updateAll();
+
+      // Dynamic & Preset Stack Card handlers
+      const scTitle = document.getElementById('stack-card-title-input');
+      const scItems = document.getElementById('stack-card-items-input');
+      const scPreview = document.getElementById('dyn-stack-preview');
+      const scMd = document.getElementById('dyn-stack-md');
+      const copyDynStackBtn = document.getElementById('copy-dyn-stack-btn');
+      function updateStackCardSnippet() {
+        const t = (scTitle && scTitle.value ? scTitle.value : 'My DevShelf Stack').trim();
+        const it = (scItems && scItems.value ? scItems.value : '').trim();
+        const img = `https://mcp.ritualdev.in/api/v1/stack-card.svg?platform=devshelf&title=${encodeURIComponent(t)}&items=${encodeURIComponent(it)}`;
+        if (scMd) {
+          scMd.value = `[![${t}](${img})](https://devshelf.ritualdev.in/?stackName=${encodeURIComponent(t)}&stack=${encodeURIComponent(it)})`;
+        }
+        if (scPreview && it) {
+          scPreview.alt = `${t} Stack Card`;
+        }
+      }
+      if (scTitle) scTitle.addEventListener('input', updateStackCardSnippet);
+      if (scItems) scItems.addEventListener('input', updateStackCardSnippet);
+      if (copyDynStackBtn && scMd) {
+        copyDynStackBtn.addEventListener('click', () => {
+          navigator.clipboard.writeText(scMd.value).then(() => {
+            const orig = copyDynStackBtn.textContent;
+            copyDynStackBtn.textContent = '✓ Copied!';
+            setTimeout(() => { copyDynStackBtn.textContent = orig; }, 1600);
+          });
+        });
+      }
+      document.querySelectorAll('.stack-card-copy-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const inp = document.getElementById(btn.getAttribute('data-copy-input'));
+          if (!inp) return;
+          navigator.clipboard.writeText(inp.value).then(() => {
+            const orig = btn.textContent;
+            btn.textContent = '✓ Copied!';
+            setTimeout(() => { btn.textContent = orig; }, 1600);
+          });
+        });
+      });
     })();
   </script>
 </body>
