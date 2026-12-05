@@ -1,6 +1,12 @@
 import { execSync } from "node:child_process";
 import fs from "node:fs/promises";
 import path from "node:path";
+import {
+  computeMaintenanceGrade,
+  loadRepoHealthCache,
+  type MaintenanceGrade,
+  type RepoHealthMetrics,
+} from "./phase3-telemetry.ts";
 
 export interface MatchmakerIssue {
   title: string;
@@ -27,6 +33,8 @@ export interface MatchmakerProject {
   staleWarning?: boolean;
   daysInactive?: number;
   staleReason?: string;
+  maintenanceGrade?: MaintenanceGrade;
+  busFactorScore?: number;
   issues: MatchmakerIssue[];
 }
 
@@ -111,6 +119,11 @@ export async function syncGoodFirstIssues() {
     "User-Agent": "DevShelf-Matchmaker/1.0",
   };
   if (token) headers.Authorization = `Bearer ${token}`;
+
+  const dataDir = path.join(root, "data");
+  const repoHealthCache: Record<string, RepoHealthMetrics> = {
+    ...loadRepoHealthCache(dataDir),
+  };
 
   const matchmakerProjects: MatchmakerProject[] = [];
 
@@ -255,8 +268,46 @@ export async function syncGoodFirstIssues() {
       projectData.openGoodFirstIssuesCount = 1;
     }
 
+    const cachedMetrics: RepoHealthMetrics = (repoSlug && repoHealthCache[repoSlug]) || {};
+    const mergedHealth: RepoHealthMetrics = {
+      ...cachedMetrics,
+      stars: projectData.stars ?? cachedMetrics.stars ?? null,
+      pushedAt: projectData.pushedAt || cachedMetrics.pushedAt || "",
+    };
+    const telemetry = computeMaintenanceGrade(mergedHealth, {
+      hasRepo: true,
+    });
+    projectData.maintenanceGrade = telemetry.maintenanceGrade;
+    projectData.busFactorScore = telemetry.busFactorScore;
+    if (repoSlug) {
+      repoHealthCache[repoSlug] = {
+        ...cachedMetrics,
+        stars: telemetry.stars,
+        pushedAt: telemetry.pushedAt || undefined,
+        commitVelocity: telemetry.commitVelocity,
+        openClosedIssueRatio: telemetry.openClosedIssueRatio,
+        contributorCount: telemetry.contributorCount,
+        archived: telemetry.archived,
+      };
+    }
+
     matchmakerProjects.push(projectData);
   }
+
+  await fs.mkdir(dataDir, { recursive: true });
+  await fs.writeFile(
+    path.join(dataDir, "repo-health.json"),
+    `${JSON.stringify(
+      {
+        updatedAt: new Date().toISOString(),
+        totalRepos: Object.keys(repoHealthCache).length,
+        repos: repoHealthCache,
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
 
   const outputPayload = {
     updatedAt: new Date().toISOString(),

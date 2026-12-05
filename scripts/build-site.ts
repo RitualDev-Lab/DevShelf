@@ -3,15 +3,39 @@ import path from "node:path";
 import { assembleCatalogFromShelf } from "../bin/lib/catalog-assembler.js";
 import { writeOutboundTrackerFile } from "./analytics.js";
 import { computeToolAgentMetrics } from "./agent-trust-metrics.js";
+import {
+  computeMaintenanceGrade,
+  loadPricingWatchCache,
+  loadRepoHealthCache,
+  parseGitHubOwnerRepo,
+} from "./phase3-telemetry.js";
 
 async function buildSiteData() {
   const root = process.cwd();
   const shelfDir = path.join(root, "shelf");
+  const dataDir = path.join(root, "data");
   const siteDir = path.join(root, "site");
+
+  const repoHealthCache = loadRepoHealthCache(dataDir);
+  const pricingWatch = loadPricingWatchCache(dataDir);
 
   const payload = assembleCatalogFromShelf(shelfDir);
   const allResources = payload.resources.map((item: any) => {
     const metrics = computeToolAgentMetrics(item);
+    const parsedRepo = parseGitHubOwnerRepo(item.repo || item.repository || item.url);
+    const repoKey = parsedRepo ? `${parsedRepo.owner}/${parsedRepo.repo}` : "";
+    const cachedHealth = repoKey ? repoHealthCache[repoKey] : undefined;
+    const telemetry = computeMaintenanceGrade(
+      {
+        ...cachedHealth,
+        stars: cachedHealth?.stars ?? item.githubStars ?? item.stars ?? null,
+        pushedAt: cachedHealth?.pushedAt || item.pushedAt || item.lastCommit || "",
+      },
+      {
+        hasRepo: Boolean(item.repo || item.repository || parsedRepo),
+      },
+    );
+    const driftAlerts = pricingWatch.alerts[item.name] || [];
     return {
       ...item,
       tokenFootprint: metrics.tokenFootprint,
@@ -19,6 +43,16 @@ async function buildSiteData() {
       sandboxScore: metrics.sandboxScore,
       sandboxTier: metrics.sandboxTier,
       zeroLeakVerified: metrics.zeroLeakVerified,
+      maintenanceGrade: telemetry.maintenanceGrade,
+      busFactorScore: telemetry.busFactorScore,
+      commitVelocity: telemetry.commitVelocity,
+      openClosedIssueRatio: telemetry.openClosedIssueRatio,
+      contributorCount: telemetry.contributorCount,
+      ...(typeof telemetry.stars === "number"
+        ? { stars: telemetry.stars, githubStars: telemetry.stars }
+        : {}),
+      ...(telemetry.pushedAt ? { lastCommit: telemetry.pushedAt.slice(0, 10) } : {}),
+      ...(driftAlerts.length > 0 ? { driftAlerts } : {}),
     };
   });
   payload.resources = allResources;

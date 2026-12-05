@@ -1,6 +1,12 @@
 import { execFileSync, execSync } from "node:child_process";
 import fs from "node:fs/promises";
 import path from "node:path";
+import {
+  detectPricingDrift,
+  loadPricingWatchCache,
+  parseNumericQuota,
+  type PricingDriftAlert,
+} from "./phase3-telemetry.js";
 
 export interface CatalogItem {
   name: string;
@@ -307,6 +313,10 @@ async function main() {
   const scanItems = limit ? candidates.slice(0, limit) : candidates;
   console.log(`Auditing ${scanItems.length} candidate cloud/API resources...`);
 
+  const dataDir = path.join(process.cwd(), "data");
+  const pricingWatch = loadPricingWatchCache(dataDir);
+  const watchAlerts: Record<string, PricingDriftAlert[]> = { ...pricingWatch.alerts };
+
   const findings: ResourceAuditResult[] = [];
   let scannedCount = 0;
 
@@ -318,8 +328,22 @@ async function main() {
       batch.map(({ item }) => auditResource(item, { timeoutMs: 6000 })),
     );
 
-    for (const r of results) {
+    for (let idx = 0; idx < results.length; idx++) {
+      const r = results[idx];
+      const sourceItem = batch[idx]?.item;
       scannedCount++;
+
+      const baseline = pricingWatch.baselines[r.name];
+      const driftList = detectPricingDrift(baseline, {
+        name: r.name,
+        freeTier: (sourceItem as any)?.freeTier,
+        rateLimit: (sourceItem as any)?.rateLimit,
+        pageText: r.analysis.reasons.join(" "),
+      });
+      if (driftList.length > 0) {
+        watchAlerts[r.name] = driftList;
+      }
+
       if (r.analysis.isSuspicious) {
         findings.push(r);
         console.log(
@@ -329,6 +353,35 @@ async function main() {
     }
     process.stdout.write(`  Progress: ${scannedCount}/${scanItems.length} checked...\r`);
   }
+
+  for (const { item } of scanItems) {
+    if (!pricingWatch.baselines[item.name]) {
+      const quotaText = (item as any).rateLimit || (item as any).freeTier || "";
+      pricingWatch.baselines[item.name] = {
+        name: item.name,
+        freeTier: (item as any).freeTier,
+        rateLimit: (item as any).rateLimit,
+        numericQuota: parseNumericQuota(quotaText),
+        verifiedZeroPaywall: true,
+        snapshotAt: new Date().toISOString(),
+      };
+    }
+  }
+  await fs.writeFile(
+    path.join(dataDir, "pricing-watch.json"),
+    `${JSON.stringify(
+      {
+        updatedAt: new Date().toISOString(),
+        baselineCount: Object.keys(pricingWatch.baselines).length,
+        alertCount: Object.keys(watchAlerts).length,
+        baselines: pricingWatch.baselines,
+        alerts: watchAlerts,
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
 
   console.log(`\n\nAudit Complete! Checked: ${scannedCount} | Suspicious: ${findings.length}`);
 

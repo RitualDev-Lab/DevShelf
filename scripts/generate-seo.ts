@@ -2,6 +2,13 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { type AffiliatePartner, generateGoRedirectHtml } from "./add-affiliate.ts";
 import { computeToolAgentMetrics, toBadgeSlug } from "./agent-trust-metrics.ts";
+import {
+  buildFlagDriftIssueUrl,
+  computeMaintenanceGrade,
+  loadPricingWatchCache,
+  loadRepoHealthCache,
+  parseGitHubOwnerRepo,
+} from "./phase3-telemetry.ts";
 
 function slugify(text: string): string {
   return (
@@ -185,6 +192,9 @@ async function generateSeo() {
   const milestone = `${Math.floor(resources.length / 10) * 10}+`;
   const currentYear = new Date().getFullYear();
   const today = new Date().toISOString().split("T")[0];
+  const dataDir = path.join(path.dirname(siteDir), "data");
+  const repoHealthCache = loadRepoHealthCache(dataDir);
+  const pricingWatch = loadPricingWatchCache(dataDir);
   const sitemapUrls: string[] = [
     `  <url>\n    <loc>${domain}/</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>`,
     `  <url>\n    <loc>${domain}/newsletter.html</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`,
@@ -216,6 +226,27 @@ async function generateSeo() {
     const alternativeTo = escapeHtml(item.alternativeTo || "");
     const dockerCompose = item.dockerCompose || "";
     const agentMetrics = computeToolAgentMetrics(item);
+    const parsedRepo = parseGitHubOwnerRepo(item.repo || item.repository || item.url);
+    const repoKey = parsedRepo ? `${parsedRepo.owner}/${parsedRepo.repo}` : "";
+    const cachedHealth = repoKey ? repoHealthCache[repoKey] : undefined;
+    const telemetry = computeMaintenanceGrade(
+      {
+        ...cachedHealth,
+        stars: cachedHealth?.stars ?? item.githubStars ?? item.stars ?? null,
+        pushedAt: cachedHealth?.pushedAt || item.pushedAt || item.lastCommit || "",
+      },
+      {
+        hasRepo: Boolean(item.repo || item.repository || parsedRepo),
+      },
+    );
+    const driftAlerts = Array.isArray(item.driftAlerts)
+      ? item.driftAlerts
+      : pricingWatch.alerts[item.name] || [];
+    const flagIssueUrl = buildFlagDriftIssueUrl({
+      name: item.name,
+      url: targetUrl,
+      repo: item.repo,
+    });
     const badgeSlug = toBadgeSlug(item.name) || slug;
 
     const pageTitle = alternativeTo
@@ -841,6 +872,16 @@ async function generateSeo() {
             <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border ${agentMetrics.zeroLeakVerified ? "bg-emerald-950/80 border-emerald-500/40 text-emerald-300" : agentMetrics.sandboxTier === "Safe-for-Agents" ? "bg-sky-950/80 border-sky-500/40 text-sky-300" : "bg-amber-950/80 border-amber-500/40 text-amber-300"}">
               ${agentMetrics.zeroLeakVerified ? "🔒" : "🛡️"} ${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)
             </span>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border ${telemetry.maintenanceGrade === "A" ? "bg-emerald-950/80 border-emerald-500/40 text-emerald-300" : telemetry.maintenanceGrade === "B" ? "bg-sky-950/80 border-sky-500/40 text-sky-300" : telemetry.maintenanceGrade === "C" ? "bg-amber-950/80 border-amber-500/40 text-amber-300" : "bg-rose-950/80 border-rose-500/40 text-rose-300"}">
+              🩺 Maintenance Grade ${escapeHtml(telemetry.maintenanceGrade)} (Bus ${telemetry.busFactorScore}/10)
+            </span>
+            ${
+              driftAlerts.length > 0
+                ? `<span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold bg-rose-950/80 border border-rose-500/50 text-rose-300">
+                    ⚠️ Pricing / Quota Drift Alert
+                  </span>`
+                : ""
+            }
             ${
               partner
                 ? `<span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-950/80 border border-amber-500/40 text-amber-300">
@@ -875,6 +916,10 @@ async function generateSeo() {
             <span>Visit Official Page</span>
             <span>→</span>
           </a>
+          <a href="${escapeHtml(flagIssueUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-1.5 px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-rose-950/80 border border-slate-700 hover:border-rose-500/50 text-slate-300 hover:text-rose-200 font-semibold text-xs font-mono transition" title="Report expired free tier, quota shrinkage, or broken link">
+            <span>🚩</span>
+            <span>Flag Pricing Drift / Broken</span>
+          </a>
         </div>
       </div>
 
@@ -888,6 +933,23 @@ async function generateSeo() {
           <strong>Is ${name} free to use?</strong> ${freeTier}
         </p>
       </div>
+
+      ${
+        driftAlerts.length > 0
+          ? `<div class="mb-6 p-4 rounded-xl bg-rose-950/40 border border-rose-500/50 text-xs text-rose-200 font-mono space-y-1.5" role="alert">
+              <div class="flex items-center justify-between flex-wrap gap-2 font-bold text-rose-300">
+                <span>⚠️ PRICING WATCH &amp; DRIFT ALERT</span>
+                <a href="${escapeHtml(flagIssueUrl)}" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">🚩 Confirm / Report Drift →</a>
+              </div>
+              ${driftAlerts
+                .map(
+                  (a: any) =>
+                    `<div class="text-slate-200">• <strong>${escapeHtml(a.type)}</strong>: ${escapeHtml(a.summary)}</div>`,
+                )
+                .join("")}
+            </div>`
+          : ""
+      }
 
       <p class="text-slate-300 text-base sm:text-lg leading-relaxed mb-8">
         ${desc}
@@ -910,6 +972,14 @@ async function generateSeo() {
           <span class="text-slate-500 block mb-1">Agent Sandbox</span>
           <span class="${agentMetrics.zeroLeakVerified ? "text-emerald-400" : "text-sky-300"} font-semibold">${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)</span>
         </div>
+        <div>
+          <span class="text-slate-500 block mb-1">Maintenance &amp; Bus Factor</span>
+          <span class="text-emerald-300 font-semibold">Grade ${escapeHtml(telemetry.maintenanceGrade)} · ${telemetry.busFactorScore}/10 (${telemetry.contributorCount} contrib.)</span>
+        </div>
+        <div>
+          <span class="text-slate-500 block mb-1">Repo Health Signals</span>
+          <span class="text-slate-200">${typeof telemetry.stars === "number" ? `★ ${telemetry.stars.toLocaleString()} · ` : ""}${telemetry.commitVelocity}/wk · Ratio ${telemetry.openClosedIssueRatio}</span>
+        </div>
       </div>
 
       ${categorySponsorHtml}
@@ -930,9 +1000,15 @@ async function generateSeo() {
         <a href="../directory.html" class="text-xs text-slate-400 hover:text-slate-200 transition font-mono">
           All Tools Index (${milestone}) →
         </a>
-        <span class="text-xs text-slate-500 font-mono">
-          Verified Zero-Paywall Resource
-        </span>
+        <div class="flex items-center space-x-3 text-xs font-mono">
+          <a href="${escapeHtml(flagIssueUrl)}" target="_blank" rel="noopener noreferrer" class="text-rose-400 hover:text-rose-300 transition">
+            🚩 Flag Pricing Drift / Broken
+          </a>
+          <span class="text-slate-600">•</span>
+          <span class="text-slate-500">
+            Verified Zero-Paywall Resource
+          </span>
+        </div>
       </div>
     </div>
   </main>
@@ -1136,6 +1212,7 @@ async function generateSeo() {
               <th class="p-3.5">Category</th>
               <th class="p-3.5">GitHub Stars</th>
               <th class="p-3.5">Last Commit</th>
+              <th class="p-3.5">Maintenance</th>
               <th class="p-3.5">License</th>
               <th class="p-3.5">Self-Hosting</th>
               <th class="p-3.5">Free-Tier Rate Limit</th>
@@ -1173,6 +1250,22 @@ async function generateSeo() {
                   t.freeTierCost ||
                   "Unlimited / Open Source";
                 const licenseCell = t.license || (t.repo ? "Open Source" : "Free Tier");
+                const altParsedRepo = parseGitHubOwnerRepo(t.repo || t.repository || t.url);
+                const altRepoKey = altParsedRepo
+                  ? `${altParsedRepo.owner}/${altParsedRepo.repo}`
+                  : "";
+                const altHealth = altRepoKey ? repoHealthCache[altRepoKey] : undefined;
+                const altTelemetry = computeMaintenanceGrade(
+                  {
+                    ...altHealth,
+                    stars: altHealth?.stars ?? rawStars ?? null,
+                    pushedAt: altHealth?.pushedAt || commitDate || "",
+                  },
+                  {
+                    hasRepo: Boolean(t.repo || t.repository || altParsedRepo),
+                  },
+                );
+                const altDriftCount = (pricingWatch.alerts[t.name] || []).length;
                 return `
               <tr class="hover:bg-slate-800/40 transition">
                 <td class="p-3.5 font-bold text-white">
@@ -1184,6 +1277,7 @@ async function generateSeo() {
                 <td class="p-3.5 text-slate-400">${escapeHtml(t.category || "Tool")}</td>
                 <td class="p-3.5 text-amber-300">${escapeHtml(starsCell)}</td>
                 <td class="p-3.5 text-slate-300">${escapeHtml(lastCommitCell)}</td>
+                <td class="p-3.5 text-emerald-300">🩺 ${escapeHtml(altTelemetry.maintenanceGrade)} (${altTelemetry.busFactorScore}/10)${altDriftCount > 0 ? ' <span class="text-rose-400" title="Pricing drift detected">⚠️</span>' : ""}</td>
                 <td class="p-3.5 text-purple-300">${escapeHtml(licenseCell)}</td>
                 <td class="p-3.5 ${isSelfHost ? "text-emerald-400" : "text-slate-400"}">${isSelfHost ? "🐳 Self-Hostable" : "☁️ Cloud / API"}</td>
                 <td class="p-3.5 text-emerald-400">${escapeHtml(rateLimitCell)}</td>

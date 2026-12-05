@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-05T02:06:10.087Z",
+  "updatedAt": "2026-12-05T02:19:12.393Z",
   "slug": "boilerplates",
   "name": "1-Click Deploy Boilerplates",
   "count": 43,
@@ -26,7 +26,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "PocketBase 1-Click Backend",
@@ -51,7 +57,13 @@
       "compactedTokens": 49,
       "sandboxScore": 7.8,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Full-Stack FastAPI Template",
@@ -75,7 +87,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Stirling-PDF Ultimate Toolbox",
@@ -100,7 +118,13 @@
       "compactedTokens": 49,
       "sandboxScore": 7.8,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Go Clean Architecture API",
@@ -123,7 +147,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Directus Instant Data Engine",
@@ -145,7 +175,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "WXT Extension Framework",
@@ -168,7 +204,13 @@
       "compactedTokens": 49,
       "sandboxScore": 7.8,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Remix Indie Stack",
@@ -191,7 +233,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Create T3 App",
@@ -213,7 +261,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Shadcn Taxonomy",
@@ -236,7 +290,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Next-Forge",
@@ -259,7 +319,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Bulletproof React",
@@ -281,7 +347,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "FastAPI Full Stack Template",
@@ -304,7 +376,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Astro Paper",
@@ -326,7 +404,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Refine",
@@ -349,7 +433,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Medusa",
@@ -372,7 +462,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Next.js Enterprise Boilerplate",
@@ -394,7 +490,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SaaS Boilerplate by BoxyHQ",
@@ -417,7 +519,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Turborepo Starter",
@@ -439,7 +547,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Payload CMS Starter",
@@ -462,7 +576,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Nuxt 3 Starter",
@@ -484,7 +604,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Vitesse",
@@ -507,7 +633,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Vitesse WebExt",
@@ -529,7 +661,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Expo Starter Kit",
@@ -551,7 +689,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Tauri App Starter",
@@ -574,7 +718,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Electron React Boilerplate",
@@ -596,7 +746,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Flutter Starter Kit",
@@ -618,7 +774,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "NestJS Starter",
@@ -640,7 +802,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "FastAPI Clean Architecture",
@@ -662,7 +830,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Django Boilerplate (Wemake)",
@@ -684,7 +858,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Go Clean Architecture Template",
@@ -706,7 +886,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Rust Axum Starter",
@@ -728,7 +914,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Spring Boot Initializr Template",
@@ -750,7 +942,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AdonisJS Starter",
@@ -772,7 +970,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Vercel AI SDK Starter",
@@ -794,7 +998,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LangChain Next.js Template",
@@ -816,7 +1026,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Streamlit AI Dashboard Starter",
@@ -838,7 +1054,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Hono Starter",
@@ -860,7 +1082,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Elysia Starter",
@@ -882,7 +1110,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Fastify Starter",
@@ -904,7 +1138,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Astro Blog Starter",
@@ -926,7 +1166,13 @@
       "compactedTokens": 49,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Reflex Full-Stack Starter",
@@ -948,7 +1194,13 @@
       "compactedTokens": 58,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Zelo",
@@ -971,7 +1223,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     }
   ]
 }

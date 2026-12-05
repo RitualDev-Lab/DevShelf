@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-05T02:06:10.087Z",
+  "updatedAt": "2026-12-05T02:19:12.393Z",
   "slug": "perks",
   "name": "Developer Perks & Startup Credits",
   "count": 30,
@@ -18,7 +18,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Sentry for Open Source",
@@ -34,7 +40,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "GitHub for Startups",
@@ -49,7 +61,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AWS Activate Founders",
@@ -64,7 +82,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Google Cloud for Startups",
@@ -79,7 +103,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "DigitalOcean Open Source Sponsorship",
@@ -94,7 +124,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Postman Open Source Sponsorship",
@@ -109,7 +145,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Datadog for Open Source",
@@ -124,7 +166,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "BrowserStack Open Source",
@@ -139,7 +187,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Docker Open Source Community",
@@ -154,7 +208,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "JetBrains Mono",
@@ -169,7 +229,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Fira Code",
@@ -184,7 +250,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Cascadia Code",
@@ -199,7 +271,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "GitHub Student Developer Pack",
@@ -214,7 +292,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Microsoft for Startups Founders Hub",
@@ -229,7 +313,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Cloudflare for Open Source",
@@ -245,7 +335,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "1Password for Open Source",
@@ -261,7 +357,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Netlify for Open Source",
@@ -277,7 +379,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Vercel for Open Source",
@@ -293,7 +401,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "GitLab for Open Source",
@@ -308,7 +422,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Atlassian Open Source Project Licensing",
@@ -323,7 +443,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "JetBrains Student Pack",
@@ -338,7 +464,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Notion for Education",
@@ -353,7 +485,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Twilio Startups Program",
@@ -369,7 +507,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Figma for Education",
@@ -384,7 +528,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "MongoDB for Startups",
@@ -399,7 +549,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Codecov for Open Source",
@@ -414,7 +570,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Crowdin for Open Source",
@@ -430,7 +592,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Termius for Students",
@@ -445,7 +613,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Snyk for Open Source",
@@ -460,7 +634,13 @@
       "compactedTokens": 33,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     }
   ]
 }
