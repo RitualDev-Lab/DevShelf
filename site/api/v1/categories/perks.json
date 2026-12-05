@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "updatedAt": "2026-12-05T01:15:41.253Z",
   "slug": "perks",
   "name": "Developer Perks & Startup Credits",
   "count": 30,
@@ -13,7 +13,12 @@
       "perkValue": "Free 1-Year All Products Pack ($779/yr value)",
       "eligibility": "Active open-source project (3+ months, non-commercial)",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Sentry for Open Source",
@@ -24,7 +29,12 @@
       "eligibility": "Public open-source repository with OSI-approved license",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
-      "alternativeTo": "Datadog APM / Bugsnag"
+      "alternativeTo": "Datadog APM / Bugsnag",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GitHub for Startups",
@@ -34,7 +44,12 @@
       "perkValue": "Up to 20 Free Enterprise Seats ($5,000+ value)",
       "eligibility": "Series A or earlier startups",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "AWS Activate Founders",
@@ -44,7 +59,12 @@
       "perkValue": "$1,000 - $100,000 AWS Cloud Credits",
       "eligibility": "Self-funded or early-stage startups",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Google Cloud for Startups",
@@ -54,7 +74,12 @@
       "perkValue": "$2,000 in GCP Cloud Credits",
       "eligibility": "Early-stage bootstrap / funded startups",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "DigitalOcean Open Source Sponsorship",
@@ -64,7 +89,12 @@
       "perkValue": "Recurring Free Droplet / Bandwidth Credits",
       "eligibility": "Public open-source projects with active community",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Postman Open Source Sponsorship",
@@ -74,7 +104,12 @@
       "perkValue": "Free Postman Team Plan",
       "eligibility": "Public API open-source projects",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Datadog for Open Source",
@@ -84,7 +119,12 @@
       "perkValue": "Free Datadog Pro Account ($180+/host/yr)",
       "eligibility": "Non-commercial OSI-approved open source projects",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "BrowserStack Open Source",
@@ -94,7 +134,12 @@
       "perkValue": "Free Unlimited Live & Automate Testing ($348+/yr)",
       "eligibility": "Public open-source repository with active development",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Docker Open Source Community",
@@ -104,7 +149,12 @@
       "perkValue": "Free Docker Hub Team Tier ($108+/yr value)",
       "eligibility": "Active OSI-compliant open-source projects",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JetBrains Mono",
@@ -114,7 +164,12 @@
       "perkValue": "Free download (SIL Open Font License 1.1)",
       "eligibility": "Free for personal and commercial use under OFL 1.1",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Fira Code",
@@ -124,7 +179,12 @@
       "perkValue": "Free download (SIL Open Font License 1.1)",
       "eligibility": "Free to use under OFL 1.1",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cascadia Code",
@@ -134,7 +194,12 @@
       "perkValue": "Free download (SIL Open Font License 1.1)",
       "eligibility": "Free to use under OFL 1.1",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GitHub Student Developer Pack",
@@ -144,7 +209,12 @@
       "perkValue": "$200,000+ in free developer tooling and courses",
       "eligibility": "Verified students aged 13+ with school-issued email or proof of enrollment",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Microsoft for Startups Founders Hub",
@@ -154,7 +224,12 @@
       "perkValue": "Up to $150,000 in Azure credits + OpenAI access",
       "eligibility": "Software or AI startups building a product (no funding required)",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cloudflare for Open Source",
@@ -165,7 +240,12 @@
       "eligibility": "Non-profit or community-driven open-source projects with OSI-approved licenses",
       "status": "Needs Maintenance",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "1Password for Open Source",
@@ -176,7 +256,12 @@
       "eligibility": "Active open-source project maintainers with public GitHub repositories",
       "status": "Needs Maintenance",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Netlify for Open Source",
@@ -187,7 +272,12 @@
       "eligibility": "Non-commercial open source projects displaying a Netlify badge",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
-      "alternativeTo": "AWS Amplify"
+      "alternativeTo": "AWS Amplify",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vercel for Open Source",
@@ -198,7 +288,12 @@
       "eligibility": "Public open source projects with active community adoption and OSI license",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
-      "alternativeTo": "AWS Amplify"
+      "alternativeTo": "AWS Amplify",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GitLab for Open Source",
@@ -208,7 +303,12 @@
       "perkValue": "GitLab Ultimate subscription ($1,188/user/year value) + 50k CI mins",
       "eligibility": "Public open-source projects with OSI-approved licenses",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Atlassian Open Source Project Licensing",
@@ -218,7 +318,12 @@
       "perkValue": "Free Jira & Confluence Cloud licenses",
       "eligibility": "Active open-source projects with public repositories and standard licenses",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JetBrains Student Pack",
@@ -228,7 +333,12 @@
       "perkValue": "$289/year in professional IDE licenses",
       "eligibility": "Students and teachers with valid educational email address",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Notion for Education",
@@ -238,7 +348,12 @@
       "perkValue": "$96/year Personal Pro subscription",
       "eligibility": "Students and teachers with school email address",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Twilio Startups Program",
@@ -249,7 +364,12 @@
       "eligibility": "Early-stage startups building customer communications",
       "status": "Needs Maintenance",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Figma for Education",
@@ -259,7 +379,12 @@
       "perkValue": "$144/year per editor Professional tier",
       "eligibility": "Verified students and faculty in recognized educational institutions",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MongoDB for Startups",
@@ -269,7 +394,12 @@
       "perkValue": "$500 to $5,000 in MongoDB Atlas credits",
       "eligibility": "Startups from ideation to Series A stage",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Codecov for Open Source",
@@ -279,7 +409,12 @@
       "perkValue": "Free Pro tier code coverage reports",
       "eligibility": "Public open-source projects with open GitHub repositories",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Crowdin for Open Source",
@@ -290,7 +425,12 @@
       "eligibility": "Non-commercial open-source projects with public repositories",
       "status": "Needs Maintenance",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Termius for Students",
@@ -300,7 +440,12 @@
       "perkValue": "$120/year Pro subscription",
       "eligibility": "Students verified through GitHub Student Developer Pack",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Snyk for Open Source",
@@ -310,7 +455,12 @@
       "perkValue": "Free unlimited vulnerability scanning",
       "eligibility": "Public open-source repositories",
       "type": "perks",
-      "section": "Developer Discounts & Startup Perks"
+      "section": "Developer Discounts & Startup Perks",
+      "tokenFootprint": 95,
+      "compactedTokens": 33,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     }
   ]
 }

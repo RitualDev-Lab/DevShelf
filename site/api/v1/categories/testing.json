@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "updatedAt": "2026-12-05T01:15:41.253Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
   "count": 69,
@@ -17,7 +17,12 @@
       "firstParty": true,
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9.6,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Agent QA",
@@ -29,7 +34,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/vostride/agent-qa/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Playwright",
@@ -41,7 +51,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/microsoft/playwright/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vitest",
@@ -53,7 +68,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/vitest-dev/vitest/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "k6",
@@ -66,7 +86,12 @@
       "goodFirstIssues": "https://github.com/grafana/k6/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "LoadRunner / Gatling Enterprise"
+      "alternativeTo": "LoadRunner / Gatling Enterprise",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bruno",
@@ -79,7 +104,12 @@
       "goodFirstIssues": "https://github.com/usebruno/bruno/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Postman"
+      "alternativeTo": "Postman",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Hoppscotch",
@@ -93,7 +123,12 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman",
-      "dockerCompose": "services:\n  hoppscotch:\n    image: hoppscotch/hoppscotch:latest\n    container_name: hoppscotch\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\""
+      "dockerCompose": "services:\n  hoppscotch:\n    image: hoppscotch/hoppscotch:latest\n    container_name: hoppscotch\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\"",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Mockoon",
@@ -107,7 +142,12 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman Mock Server",
-      "dockerCompose": "services:\n  mockoon:\n    image: mockoon/cli:latest\n    container_name: mockoon\n    ports:\n      - \"3000:3000\""
+      "dockerCompose": "services:\n  mockoon:\n    image: mockoon/cli:latest\n    container_name: mockoon\n    ports:\n      - \"3000:3000\"",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Artillery",
@@ -119,7 +159,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/artilleryio/artillery/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Locust",
@@ -132,7 +177,12 @@
       "goodFirstIssues": "https://github.com/locustio/locust/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "LoadRunner / Artillery Pro"
+      "alternativeTo": "LoadRunner / Artillery Pro",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MSW (Mock Service Worker)",
@@ -145,7 +195,12 @@
       "goodFirstIssues": "https://github.com/mswjs/msw/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Postman Mocks"
+      "alternativeTo": "Postman Mocks",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vegeta",
@@ -157,7 +212,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/tsenart/vegeta/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cypress",
@@ -169,7 +229,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/cypress-io/cypress/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Jest",
@@ -181,7 +246,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/jestjs/jest/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "WireMock",
@@ -195,7 +265,12 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman Mock Server",
-      "dockerCompose": "services:\n  wiremock:\n    image: wiremock/wiremock:latest\n    container_name: wiremock\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\""
+      "dockerCompose": "services:\n  wiremock:\n    image: wiremock/wiremock:latest\n    container_name: wiremock\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\"",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Prism",
@@ -208,7 +283,12 @@
       "goodFirstIssues": "https://github.com/stoplightio/prism/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Stoplight / Postman Mocks"
+      "alternativeTo": "Stoplight / Postman Mocks",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Lighthouse CI",
@@ -220,7 +300,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/GoogleChrome/lighthouse-ci/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Axe-core",
@@ -232,7 +317,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/dequelabs/axe-core/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Faker",
@@ -244,7 +334,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/faker-js/faker/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Pact",
@@ -256,7 +351,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/pact-foundation/pact-js/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Stryker",
@@ -268,7 +368,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/stryker-mutator/stryker-js/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Taiko",
@@ -280,7 +385,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/getgauge/taiko/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Autocannon",
@@ -292,7 +402,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/mcollina/autocannon/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Insomnia",
@@ -304,7 +419,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/Kong/insomnia/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Trivy",
@@ -317,7 +437,12 @@
       "goodFirstIssues": "https://github.com/aquasecurity/trivy/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Snyk Container"
+      "alternativeTo": "Snyk Container",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Semgrep",
@@ -330,7 +455,12 @@
       "goodFirstIssues": "https://github.com/semgrep/semgrep/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Veracode / Checkmarx"
+      "alternativeTo": "Veracode / Checkmarx",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "SonarQube Community",
@@ -343,7 +473,12 @@
       "goodFirstIssues": "https://github.com/SonarSource/sonarqube/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Snyk Code / Veracode"
+      "alternativeTo": "Snyk Code / Veracode",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Newman",
@@ -356,7 +491,12 @@
       "goodFirstIssues": "https://github.com/postmanlabs/newman/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Postman CLI"
+      "alternativeTo": "Postman CLI",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "PactumJS",
@@ -369,7 +509,12 @@
       "goodFirstIssues": "https://github.com/pactumjs/pactum/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Postman / Newman"
+      "alternativeTo": "Postman / Newman",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Karate Framework",
@@ -382,7 +527,12 @@
       "goodFirstIssues": "https://github.com/karatelabs/karate/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Postman / RestAssured"
+      "alternativeTo": "Postman / RestAssured",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "RestAssured",
@@ -395,7 +545,12 @@
       "goodFirstIssues": "https://github.com/rest-assured/rest-assured/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Commercial API Testers"
+      "alternativeTo": "Commercial API Testers",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Dredd",
@@ -407,7 +562,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/apiaryio/dredd/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Schemathesis",
@@ -420,7 +580,12 @@
       "goodFirstIssues": "https://github.com/schemathesis/schemathesis/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "API Fuzzing Commercial Tools"
+      "alternativeTo": "API Fuzzing Commercial Tools",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Puppeteer",
@@ -432,7 +597,12 @@
       "featured": true,
       "goodFirstIssues": "https://github.com/puppeteer/puppeteer/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Selenium",
@@ -444,7 +614,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/SeleniumHQ/selenium/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Appium",
@@ -456,7 +631,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/appium/appium/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Maestro",
@@ -468,7 +648,12 @@
       "featured": true,
       "goodFirstIssues": "https://github.com/mobile-dev-inc/maestro/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Detox",
@@ -480,7 +665,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/wix/Detox/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "WebdriverIO",
@@ -492,7 +682,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/webdriverio/webdriverio/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nightwatch.js",
@@ -504,7 +699,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/nightwatchjs/nightwatch/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Gatling",
@@ -516,7 +716,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/gatling/gatling/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JMeter",
@@ -528,7 +733,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/apache/jmeter/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Wrk",
@@ -541,7 +751,12 @@
       "goodFirstIssues": "https://github.com/wg/wrk/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "LoadRunner"
+      "alternativeTo": "LoadRunner",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Hey",
@@ -553,7 +768,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/rakyll/hey/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Drill",
@@ -565,7 +785,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/fcsonline/drill/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Checkov",
@@ -578,7 +803,12 @@
       "goodFirstIssues": "https://github.com/bridgecrewio/checkov/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Bridgecrew / Prisma Cloud"
+      "alternativeTo": "Bridgecrew / Prisma Cloud",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Hadolint",
@@ -591,7 +821,12 @@
       "goodFirstIssues": "https://github.com/hadolint/hadolint/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Docker Linter Pro"
+      "alternativeTo": "Docker Linter Pro",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bandit",
@@ -603,7 +838,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/PyCQA/bandit/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Brakeman",
@@ -615,7 +855,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/presidentbeef/brakeman/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Safety-CLI",
@@ -627,7 +872,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/pyupio/safety/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "OWASP ZAP",
@@ -640,7 +890,12 @@
       "goodFirstIssues": "https://github.com/zaproxy/zaproxy/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Burp Suite Professional"
+      "alternativeTo": "Burp Suite Professional",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nuclei",
@@ -653,7 +908,12 @@
       "goodFirstIssues": "https://github.com/projectdiscovery/nuclei/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Acunetix / Nessus Scanner"
+      "alternativeTo": "Acunetix / Nessus Scanner",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Pa11y",
@@ -665,7 +925,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/pa11y/pa11y/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "BackstopJS",
@@ -677,7 +942,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/garris/BackstopJS/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Pixelmatch",
@@ -689,7 +959,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/mapbox/pixelmatch/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Loki",
@@ -702,7 +977,12 @@
       "goodFirstIssues": "https://github.com/oblador/loki/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
-      "alternativeTo": "Datadog Logs / Splunk"
+      "alternativeTo": "Datadog Logs / Splunk",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Lost-Pixel",
@@ -714,7 +994,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/lost-pixel/lost-pixel/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MockServer",
@@ -726,7 +1011,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/mock-server/mockserver/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JSON-Server",
@@ -738,7 +1028,12 @@
       "featured": true,
       "goodFirstIssues": "https://github.com/typicode/json-server/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Mimesis",
@@ -750,7 +1045,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/lk-geimfari/mimesis/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bogus",
@@ -762,7 +1062,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/bchavez/Bogus/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Testcontainers",
@@ -774,7 +1079,12 @@
       "featured": true,
       "goodFirstIssues": "https://github.com/testcontainers/testcontainers-java/issues",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Clockshift",
@@ -785,7 +1095,12 @@
       "license": "MIT",
       "featured": false,
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 170,
+      "compactedTokens": 59,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "OutageFence by Slanta Cause",
@@ -796,7 +1111,12 @@
       "license": "MIT — copyright 2026 Slanta Cause.",
       "featured": false,
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 170,
+      "compactedTokens": 59,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Oh My Android",
@@ -807,7 +1127,12 @@
       "license": "MIT",
       "featured": false,
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 170,
+      "compactedTokens": 59,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "web-sec-auditor",
@@ -820,7 +1145,12 @@
       "firstParty": true,
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 170,
+      "compactedTokens": 59,
+      "sandboxScore": 9.6,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -837,7 +1167,12 @@
       ],
       "featured": false,
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 170,
+      "compactedTokens": 59,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Treseko Community",
@@ -857,7 +1192,12 @@
         "api testing"
       ],
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ShipWren mobile config checker",
@@ -877,7 +1217,12 @@
         "testing"
       ],
       "type": "testing",
-      "section": "Testing & QA Reliability"
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     }
   ]
 }

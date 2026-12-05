@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { assembleCatalogFromShelf } from "../bin/lib/catalog-assembler.js";
 import { writeOutboundTrackerFile } from "./analytics.js";
+import { computeToolAgentMetrics } from "./agent-trust-metrics.js";
 
 async function buildSiteData() {
   const root = process.cwd();
@@ -9,7 +10,18 @@ async function buildSiteData() {
   const siteDir = path.join(root, "site");
 
   const payload = assembleCatalogFromShelf(shelfDir);
-  const allResources = payload.resources;
+  const allResources = payload.resources.map((item: any) => {
+    const metrics = computeToolAgentMetrics(item);
+    return {
+      ...item,
+      tokenFootprint: metrics.tokenFootprint,
+      compactedTokens: metrics.compactedTokens,
+      sandboxScore: metrics.sandboxScore,
+      sandboxTier: metrics.sandboxTier,
+      zeroLeakVerified: metrics.zeroLeakVerified,
+    };
+  });
+  payload.resources = allResources;
   const reposCount = payload.reposCount;
 
   const aiTools = allResources.filter((r: any) => r.type === "ai");

@@ -202,6 +202,20 @@
       "shelfCategory": {
         "type": "string",
         "description": "Target shelf bucket identifier"
+      },
+      "tokenFootprint": {
+        "type": ["integer", "object"],
+        "description": "Optional context window token cost estimate (raw int or { totalTokensEstimated, compactedTokens })"
+      },
+      "securityAudit": {
+        "type": "object",
+        "properties": {
+          "sandboxScore": { "type": "number", "minimum": 0, "maximum": 10 },
+          "sandboxTier": { "type": "string" },
+          "zeroLeakVerified": { "type": "boolean" }
+        },
+        "additionalProperties": false,
+        "description": "Optional agent sandbox verification score and trust metadata"
       }
     },
     "additionalProperties": false

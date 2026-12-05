@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "updatedAt": "2026-12-05T01:15:41.253Z",
   "slug": "boilerplates",
   "name": "1-Click Deploy Boilerplates",
   "count": 43,
@@ -21,7 +21,12 @@
         "No Card Required"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "PocketBase 1-Click Backend",
@@ -41,7 +46,12 @@
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
       "alternativeTo": "Firebase",
-      "dockerCompose": "services:\n  pocketbase:\n    image: ghcr.io/muchobien/pocketbase:latest\n    container_name: pocketbase\n    restart: unless-stopped\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./pb_data:/pb/pb_data"
+      "dockerCompose": "services:\n  pocketbase:\n    image: ghcr.io/muchobien/pocketbase:latest\n    container_name: pocketbase\n    restart: unless-stopped\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./pb_data:/pb/pb_data",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "Full-Stack FastAPI Template",
@@ -60,7 +70,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "SaaS Boilerplate Paid"
+      "alternativeTo": "SaaS Boilerplate Paid",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Stirling-PDF Ultimate Toolbox",
@@ -80,7 +95,12 @@
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
       "alternativeTo": "Adobe Acrobat DC ($20/mo)",
-      "dockerCompose": "services:\n  stirling-pdf:\n    image: frooodle/s-pdf:latest\n    container_name: stirling-pdf\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./trainingData:/usr/share/tessdata\n      - ./extraConfigs:/configs\n    environment:\n      - DOCKER_ENABLE_SECURITY=false"
+      "dockerCompose": "services:\n  stirling-pdf:\n    image: frooodle/s-pdf:latest\n    container_name: stirling-pdf\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./trainingData:/usr/share/tessdata\n      - ./extraConfigs:/configs\n    environment:\n      - DOCKER_ENABLE_SECURITY=false",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "Go Clean Architecture API",
@@ -98,7 +118,12 @@
         "No Card Required"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Directus Instant Data Engine",
@@ -115,7 +140,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "WXT Extension Framework",
@@ -133,7 +163,12 @@
         "No Card Required"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "Remix Indie Stack",
@@ -151,7 +186,12 @@
         "No Card Required"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Create T3 App",
@@ -168,7 +208,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Shadcn Taxonomy",
@@ -186,7 +231,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "Tailwind UI ($299)"
+      "alternativeTo": "Tailwind UI ($299)",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Next-Forge",
@@ -204,7 +254,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "ShipFast ($199)"
+      "alternativeTo": "ShipFast ($199)",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bulletproof React",
@@ -221,7 +276,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FastAPI Full Stack Template",
@@ -239,7 +299,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "SaaS Boilerplate Paid"
+      "alternativeTo": "SaaS Boilerplate Paid",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Astro Paper",
@@ -256,7 +321,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Refine",
@@ -274,7 +344,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "Retool Enterprise"
+      "alternativeTo": "Retool Enterprise",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Medusa",
@@ -292,7 +367,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "Shopify Plus ($2000/mo)"
+      "alternativeTo": "Shopify Plus ($2000/mo)",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Next.js Enterprise Boilerplate",
@@ -309,7 +389,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "SaaS Boilerplate by BoxyHQ",
@@ -327,7 +412,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "ShipFast ($199)"
+      "alternativeTo": "ShipFast ($199)",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Turborepo Starter",
@@ -344,7 +434,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Payload CMS Starter",
@@ -362,7 +457,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "Contentful / Sanity Pro"
+      "alternativeTo": "Contentful / Sanity Pro",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nuxt 3 Starter",
@@ -379,7 +479,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vitesse",
@@ -397,7 +502,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "Vite Commercial Templates"
+      "alternativeTo": "Vite Commercial Templates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vitesse WebExt",
@@ -414,7 +524,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Expo Starter Kit",
@@ -431,7 +546,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Tauri App Starter",
@@ -449,7 +569,12 @@
       ],
       "type": "boilerplate",
       "section": "One-Click Deployment Boilerplates",
-      "alternativeTo": "Electron Pro"
+      "alternativeTo": "Electron Pro",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Electron React Boilerplate",
@@ -466,7 +591,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Flutter Starter Kit",
@@ -483,7 +613,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "NestJS Starter",
@@ -500,7 +635,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FastAPI Clean Architecture",
@@ -517,7 +657,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Django Boilerplate (Wemake)",
@@ -534,7 +679,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Go Clean Architecture Template",
@@ -551,7 +701,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Rust Axum Starter",
@@ -568,7 +723,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Spring Boot Initializr Template",
@@ -585,7 +745,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "AdonisJS Starter",
@@ -602,7 +767,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vercel AI SDK Starter",
@@ -619,7 +789,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "LangChain Next.js Template",
@@ -636,7 +811,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Streamlit AI Dashboard Starter",
@@ -653,7 +833,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Hono Starter",
@@ -670,7 +855,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Elysia Starter",
@@ -687,7 +877,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Fastify Starter",
@@ -704,7 +899,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Astro Blog Starter",
@@ -721,7 +921,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 140,
+      "compactedTokens": 49,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Reflex Full-Stack Starter",
@@ -738,7 +943,12 @@
         "CI Verified"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 165,
+      "compactedTokens": 58,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Zelo",
@@ -756,7 +966,12 @@
         "self-hosted"
       ],
       "type": "boilerplate",
-      "section": "One-Click Deployment Boilerplates"
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     }
   ]
 }

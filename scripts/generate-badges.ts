@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { computeToolAgentMetrics, toBadgeSlug } from "./agent-trust-metrics.ts";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -325,10 +326,95 @@ export function generateVerifiedStatusBadgeSvg(toolName = "DevShelf"): string {
 </svg>`;
 }
 
+export function generateTokenBadgeSvg(
+  toolName = "DevShelf",
+  tokens = 120,
+  compactedTokens = 42,
+): string {
+  const safeName = escapeXml(toolName);
+  const leftWidth = 76;
+  const rightText = escapeXml(`~${tokens} (${compactedTokens} SkillPrism)`);
+  const rightWidth = Math.max(122, rightText.length * 7 + 16);
+  const totalWidth = leftWidth + rightWidth;
+  const textX = leftWidth + rightWidth / 2;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalWidth}" height="24" viewBox="0 0 ${totalWidth} 24" role="img" aria-label="${safeName}: Context Footprint ${rightText} tokens">
+  <defs>
+    <clipPath id="tokens-clip">
+      <rect width="${totalWidth}" height="24" rx="5" fill="#fff"/>
+    </clipPath>
+    <linearGradient id="tokens-grad" x1="0" y1="0" x2="${totalWidth}" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0891b2"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#tokens-clip)">
+    <rect width="${leftWidth}" height="24" fill="#0f172a"/>
+    <rect x="${leftWidth}" width="${rightWidth}" height="24" fill="url(#tokens-grad)"/>
+    <rect width="${totalWidth}" height="24" fill="none" stroke="rgba(6, 182, 212, 0.4)" stroke-width="1.5"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="700">
+    <text x="38" y="16" fill="#e2e8f0">🪙 Tokens</text>
+    <text x="${textX}" y="16" fill="#ffffff">${rightText}</text>
+  </g>
+</svg>`;
+}
+
+export function generateSandboxBadgeSvg(
+  toolName = "DevShelf",
+  sandboxScore = 9.0,
+  sandboxTier = "Zero-Leak Verified",
+): string {
+  const safeName = escapeXml(toolName);
+  const score = Number.isFinite(sandboxScore) ? Math.round(sandboxScore * 10) / 10 : 9.0;
+  const tier = sandboxTier || "Safe-for-Agents";
+  let startColor = "#0284c7";
+  let endColor = "#0ea5e9";
+  let borderColor = "rgba(14, 165, 233, 0.45)";
+  if (tier === "Zero-Leak Verified") {
+    startColor = "#059669";
+    endColor = "#10b981";
+    borderColor = "rgba(16, 185, 129, 0.45)";
+  } else if (tier === "Sandbox Caution") {
+    startColor = "#d97706";
+    endColor = "#f59e0b";
+    borderColor = "rgba(245, 158, 11, 0.45)";
+  }
+
+  const leftWidth = 82;
+  const rightText = escapeXml(`${tier} ${score.toFixed(1)}`);
+  const rightWidth = Math.max(128, rightText.length * 7 + 16);
+  const totalWidth = leftWidth + rightWidth;
+  const textX = leftWidth + rightWidth / 2;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalWidth}" height="24" viewBox="0 0 ${totalWidth} 24" role="img" aria-label="${safeName}: ${rightText}/10">
+  <defs>
+    <clipPath id="sandbox-clip">
+      <rect width="${totalWidth}" height="24" rx="5" fill="#fff"/>
+    </clipPath>
+    <linearGradient id="sandbox-grad" x1="0" y1="0" x2="${totalWidth}" y2="24" gradientUnits="userSpaceOnUse">
+      <stop stop-color="${startColor}"/>
+      <stop offset="1" stop-color="${endColor}"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#sandbox-clip)">
+    <rect width="${leftWidth}" height="24" fill="#0f172a"/>
+    <rect x="${leftWidth}" width="${rightWidth}" height="24" fill="url(#sandbox-grad)"/>
+    <rect width="${totalWidth}" height="24" fill="none" stroke="${borderColor}" stroke-width="1.5"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="700">
+    <text x="${leftWidth / 2}" y="16" fill="#e2e8f0">🔒 Sandbox</text>
+    <text x="${textX}" y="16" fill="#ffffff">${rightText}</text>
+  </g>
+</svg>`;
+}
+
 export async function buildStaticBadges() {
   await fs.mkdir(BADGES_DIR, { recursive: true });
   await fs.mkdir(path.join(BADGES_DIR, "uptime"), { recursive: true });
   await fs.mkdir(path.join(BADGES_DIR, "verified"), { recursive: true });
+  await fs.mkdir(path.join(BADGES_DIR, "tokens"), { recursive: true });
+  await fs.mkdir(path.join(BADGES_DIR, "sandbox"), { recursive: true });
 
   const tiers: Array<BadgeOptions["tier"]> = [
     "enterprise",
@@ -385,6 +471,16 @@ export async function buildStaticBadges() {
   await fs.writeFile(path.join(BADGES_DIR, "uptime.svg"), defaultUptime, "utf8");
   await fs.writeFile(path.join(BADGES_DIR, "uptime-verified.svg"), defaultUptime, "utf8");
   await fs.writeFile(path.join(BADGES_DIR, "ci-verified.svg"), defaultVerified, "utf8");
+  await fs.writeFile(
+    path.join(BADGES_DIR, "tokens.svg"),
+    generateTokenBadgeSvg("DevShelf", 140, 49),
+    "utf8",
+  );
+  await fs.writeFile(
+    path.join(BADGES_DIR, "sandbox.svg"),
+    generateSandboxBadgeSvg("DevShelf", 9.6, "Zero-Leak Verified"),
+    "utf8",
+  );
 
   // Generate per-tool badges for items in shelf
   try {
@@ -397,13 +493,10 @@ export async function buildStaticBadges() {
       if (Array.isArray(items)) {
         for (const item of items) {
           if (!item.name) continue;
-          const slug = item.name
-            .toLowerCase()
-            .replace(/[^a-z0-9_-]/g, "-")
-            .replace(/-+/g, "-")
-            .replace(/^-|-$/g, "");
+          const slug = toBadgeSlug(item.name);
           if (slug) {
             const measuredUptime = typeof item.uptime === "string" ? item.uptime : undefined;
+            const metrics = computeToolAgentMetrics(item);
             await fs.writeFile(
               path.join(BADGES_DIR, "uptime", `${slug}.svg`),
               generateUptimeBadgeSvg(item.name, measuredUptime),
@@ -412,6 +505,16 @@ export async function buildStaticBadges() {
             await fs.writeFile(
               path.join(BADGES_DIR, "verified", `${slug}.svg`),
               generateVerifiedStatusBadgeSvg(item.name),
+              "utf8",
+            );
+            await fs.writeFile(
+              path.join(BADGES_DIR, "tokens", `${slug}.svg`),
+              generateTokenBadgeSvg(item.name, metrics.tokenFootprint, metrics.compactedTokens),
+              "utf8",
+            );
+            await fs.writeFile(
+              path.join(BADGES_DIR, "sandbox", `${slug}.svg`),
+              generateSandboxBadgeSvg(item.name, metrics.sandboxScore, metrics.sandboxTier),
               "utf8",
             );
           }

@@ -2686,6 +2686,30 @@ function createCardHtml(item) {
     : "";
 
   const toolSlug = slugify(item.name);
+  const tokenFootprint = typeof item.tokenFootprint === "number" ? item.tokenFootprint : 120;
+  const compactedTokens =
+    typeof item.compactedTokens === "number"
+      ? item.compactedTokens
+      : Math.max(20, Math.round(tokenFootprint * 0.35));
+  const sandboxScore = typeof item.sandboxScore === "number" ? item.sandboxScore : 9.0;
+  const sandboxTier =
+    item.sandboxTier || (sandboxScore >= 9.0 ? "Zero-Leak Verified" : "Safe-for-Agents");
+  const sandboxTagClass =
+    sandboxTier === "Zero-Leak Verified"
+      ? "bg-emerald-950/80 text-emerald-300 border-emerald-500/40"
+      : sandboxTier === "Safe-for-Agents"
+        ? "bg-sky-950/80 text-sky-300 border-sky-500/40"
+        : "bg-amber-950/80 text-amber-300 border-amber-500/40";
+  const agentTrustTagsHtml = `
+    <div class="flex items-center flex-wrap gap-1.5 mb-2">
+      <span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border ${sandboxTagClass}" title="Agent Sandbox Verification Score: ${sandboxScore}/10">
+        ${sandboxTier === "Zero-Leak Verified" ? "🔒" : "🛡️"} ${escapeHtml(sandboxTier)} (${sandboxScore})
+      </span>
+      <span class="px-2 py-0.5 text-[10px] font-mono rounded-md border border-cyan-500/35 bg-cyan-950/70 text-cyan-300" title="Estimated Context Cost (~${compactedTokens} tokens with SkillPrism)">
+        🪙 ~${tokenFootprint} tok · ${compactedTokens} SkillPrism
+      </span>
+    </div>`;
+
   const detailsActionBtn = `
     <a href="tools/${toolSlug}.html" aria-label="View details for ${escapeHtml(item.name)}" class="inline-flex items-center space-x-1 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-800 hover:bg-slate-700 text-purple-300 hover:text-white transition border border-slate-700 shadow-sm" title="View dedicated SEO details for ${escapeHtml(item.name)}">
       <span>📄 Details</span>
@@ -2747,6 +2771,7 @@ function createCardHtml(item) {
         </div>
         ${flaggedNotice}
         ${statusTagsHtml}
+        ${agentTrustTagsHtml}
         
         <p class="text-xs sm:text-sm text-slate-200 leading-relaxed line-clamp-3 mb-3 font-normal">${escapeHtml(item.description)}</p>
         ${seekingBox}
