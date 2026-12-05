@@ -216,7 +216,10 @@
         },
         "additionalProperties": false,
         "description": "Optional agent sandbox verification score and trust metadata"
-      }
+      },
+      "githubStars": { "type": "integer", "minimum": 0 },
+      "stars": { "type": "integer", "minimum": 0 },
+      "lastCommit": { "type": "string" }
     },
     "additionalProperties": false
   }

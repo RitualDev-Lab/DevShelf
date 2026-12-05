@@ -118,7 +118,10 @@
         },
         "additionalProperties": false,
         "description": "Optional agent sandbox verification metadata"
-      }
+      },
+      "githubStars": { "type": "integer", "minimum": 0 },
+      "stars": { "type": "integer", "minimum": 0 },
+      "lastCommit": { "type": "string" }
     },
     "additionalProperties": false
   }

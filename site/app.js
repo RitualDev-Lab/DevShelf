@@ -11,6 +11,8 @@ let uptimeData = null;
 let affiliatePartners = [];
 const myStack = new Set();
 let activeStackTab = "env";
+let activeStackName = "Custom DevShelf Stack";
+const SAVED_BLUEPRINTS_KEY = "devshelf_saved_blueprints";
 const myBookmarks = new Set();
 let myCompareList = [];
 let activeMcpClient = "cursor";
@@ -918,11 +920,13 @@ function setupListeners() {
     // 9i. Nav Stack / Open Stack Modal
     if (e.target.closest("#nav-stack-btn")) {
       e.preventDefault();
-      if (myStack.size === 0) {
-        showToast("Your stack is empty! Click 🔀 +Stack on any tool to begin.");
-      } else {
-        openStackModal();
-      }
+      openStackModal();
+      return;
+    }
+
+    if (e.target.closest("#save-stack-blueprint-btn")) {
+      e.preventDefault();
+      saveNamedBlueprint();
       return;
     }
 
@@ -2860,11 +2864,18 @@ function loadStackFromStorageAndUrl() {
     // Ignore storage parse issues
   }
 
-  // URL override: if ?stack=... exists, load those tools
+  // URL override: if ?stack=... or ?stackName=... exists, load those tools & blueprint title
   try {
     const urlParams = new URLSearchParams(window.location.search);
+    const stackNameParam = urlParams.get("stackName");
+    if (stackNameParam?.trim()) {
+      activeStackName = stackNameParam.trim();
+      const nameInput = document.getElementById("stack-blueprint-name");
+      if (nameInput) nameInput.value = activeStackName;
+    }
     const stackParam = urlParams.get("stack");
     if (stackParam) {
+      myStack.clear();
       const slugs = stackParam
         .split(",")
         .map((s) => s.trim().toLowerCase())
@@ -2882,6 +2893,7 @@ function loadStackFromStorageAndUrl() {
     // Ignore URL parse issues
   }
 
+  refreshSavedBlueprintsDropdown();
   updateStackUi();
 }
 
@@ -2896,8 +2908,14 @@ function saveStackToStorage() {
     if (myStack.size > 0) {
       const slugs = [...myStack].map((name) => escapeSlug(name)).join(",");
       url.searchParams.set("stack", slugs);
+      if (activeStackName && activeStackName !== "Custom DevShelf Stack") {
+        url.searchParams.set("stackName", activeStackName);
+      } else {
+        url.searchParams.delete("stackName");
+      }
     } else {
       url.searchParams.delete("stack");
+      url.searchParams.delete("stackName");
     }
     window.history.replaceState({}, "", url.toString());
   } catch (_e) {}
@@ -2999,7 +3017,85 @@ function updateStackUi() {
   }
 }
 
+function loadSavedBlueprints() {
+  try {
+    const raw = localStorage.getItem(SAVED_BLUEPRINTS_KEY);
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (_e) {
+    return [];
+  }
+}
+
+function refreshSavedBlueprintsDropdown() {
+  const select = document.getElementById("saved-blueprints-select");
+  if (!select) return;
+  const saved = loadSavedBlueprints();
+  select.innerHTML =
+    `<option value="">Saved Blueprints (${saved.length})</option>` +
+    saved
+      .map(
+        (bp, i) =>
+          `<option value="${i}">${escapeHtml(bp.name)} (${Array.isArray(bp.tools) ? bp.tools.length : 0})</option>`,
+      )
+      .join("");
+}
+
+function saveNamedBlueprint() {
+  if (myStack.size === 0) {
+    showToast("Add tools to your stack first before saving a blueprint!");
+    return;
+  }
+  const input = document.getElementById("stack-blueprint-name");
+  const name = input?.value.trim() || `DevShelf Stack ${new Date().toISOString().slice(0, 10)}`;
+  activeStackName = name;
+  const list = loadSavedBlueprints().filter((bp) => bp.name !== name);
+  list.unshift({ name, tools: [...myStack], savedAt: new Date().toISOString() });
+  try {
+    localStorage.setItem(SAVED_BLUEPRINTS_KEY, JSON.stringify(list.slice(0, 20)));
+  } catch (_e) {}
+  refreshSavedBlueprintsDropdown();
+  saveStackToStorage();
+  renderStackExport();
+  showToast(`Saved blueprint "${name}"! 💾`);
+}
+
+function loadSavedBlueprintByIndex(idxStr) {
+  if (idxStr === "") return;
+  const saved = loadSavedBlueprints();
+  const bp = saved[Number(idxStr)];
+  if (!bp || !Array.isArray(bp.tools)) return;
+  myStack.clear();
+  for (const tName of bp.tools) myStack.add(tName);
+  activeStackName = bp.name || "Custom DevShelf Stack";
+  const input = document.getElementById("stack-blueprint-name");
+  if (input) input.value = activeStackName;
+  saveStackToStorage();
+  updateStackUi();
+  renderStackExport();
+  render();
+  showToast(`Loaded "${activeStackName}" blueprint! 🏗️`);
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  const savedSelect = document.getElementById("saved-blueprints-select");
+  if (savedSelect) {
+    savedSelect.addEventListener("change", (e) => loadSavedBlueprintByIndex(e.target.value));
+  }
+  const bpNameInput = document.getElementById("stack-blueprint-name");
+  if (bpNameInput) {
+    bpNameInput.addEventListener("input", (e) => {
+      activeStackName = e.target.value.trim() || "Custom DevShelf Stack";
+      saveStackToStorage();
+      renderStackExport();
+    });
+  }
+});
+
 function openStackModal() {
+  refreshSavedBlueprintsDropdown();
+  const bpInput = document.getElementById("stack-blueprint-name");
+  if (bpInput && !bpInput.value.trim()) bpInput.value = activeStackName;
   const modal = document.getElementById("stack-modal");
   if (modal) {
     modal.classList.remove("hidden");
@@ -3030,8 +3126,59 @@ function setStackTab(tab) {
 }
 
 function getStackShareUrl() {
+  const params = new URLSearchParams();
   const slugs = [...myStack].map((n) => escapeSlug(n)).join(",");
-  return `https://devshelf.ritualdev.in/?stack=${slugs}`;
+  if (slugs) params.set("stack", slugs);
+  if (activeStackName && activeStackName !== "Custom DevShelf Stack") {
+    params.set("stackName", activeStackName);
+  }
+  return `https://devshelf.ritualdev.in/?${params.toString()}`;
+}
+
+function renderStackDiagramSvg(stackName, items) {
+  const safeName = escapeHtml(stackName || "Custom DevShelf Stack");
+  const shown = items.slice(0, 6);
+  const rowH = 50;
+  const height = Math.max(180, 68 + shown.length * rowH);
+  const midY = Math.round(height / 2);
+  const nodesHtml = shown
+    .map((item, idx) => {
+      const y = 48 + idx * rowH;
+      const lineY = y + 18;
+      const shortTitle = escapeHtml(
+        item.name.length > 26 ? `${item.name.slice(0, 24)}…` : item.name,
+      );
+      const sub = escapeHtml(
+        `${item.category || item.section || "Tool"} • ${item.license || item.auth || "Free"}`,
+      );
+      return `<path d="M 320 ${midY} C 355 ${midY}, 355 ${lineY}, 390 ${lineY}" fill="none" stroke="#22d3ee" stroke-width="1.6" stroke-opacity="0.75"/>
+        <rect x="390" y="${y}" width="260" height="38" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4"/>
+        <text x="400" y="${y + 16}" fill="#f8fafc" font-size="11" font-weight="700" font-family="ui-monospace,monospace">${shortTitle}</text>
+        <text x="400" y="${y + 30}" fill="#94a3b8" font-size="9.5" font-family="ui-monospace,monospace">${sub}</text>`;
+    })
+    .join("");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 ${height}" class="w-full h-auto rounded-xl bg-slate-950 border border-slate-800" role="img" aria-label="Architecture diagram for ${safeName}">
+    <text x="18" y="26" fill="#22d3ee" font-size="12" font-weight="700" font-family="system-ui,sans-serif">🏗️ ${safeName}</text>
+    <rect x="18" y="${midY - 22}" width="128" height="44" rx="9" fill="#1e1b4b" stroke="#a855f7" stroke-width="1.5"/>
+    <text x="82" y="${midY + 4}" text-anchor="middle" fill="#f3e8ff" font-size="11" font-weight="700" font-family="system-ui,sans-serif">Application UI / CLI</text>
+    <line x1="146" y1="${midY}" x2="184" y2="${midY}" stroke="#a855f7" stroke-width="2"/>
+    <rect x="184" y="${midY - 24}" width="136" height="48" rx="9" fill="#064e3b" stroke="#10b981" stroke-width="1.5"/>
+    <text x="252" y="${midY - 2}" text-anchor="middle" fill="#ecfdf5" font-size="11" font-weight="700" font-family="system-ui,sans-serif">DevShelf Stack Core</text>
+    <text x="252" y="${midY + 13}" text-anchor="middle" fill="#6ee7b7" font-size="9.5" font-family="ui-monospace,monospace">Zero-Paywall Layer</text>
+    ${nodesHtml}
+  </svg>`;
+}
+
+function renderStackMermaidBlock(stackName, items) {
+  const safeLabel = (stackName || "Custom DevShelf Stack").replace(/"/g, "'");
+  const lines = ["```mermaid", "flowchart LR", `  App["Application"] --> Stack["${safeLabel}"]`];
+  items.forEach((item, idx) => {
+    const label = `${item.name.replace(/"/g, "'")} (${item.category || item.section || "Tool"})`;
+    lines.push(`  Stack --> T${idx + 1}["${label}"]`);
+  });
+  lines.push("```");
+  return lines.join("\n");
 }
 
 function shareStackUrl() {
@@ -3094,19 +3241,24 @@ function downloadStackArtifact() {
 function renderStackExport() {
   const contentEl = document.getElementById("stack-export-content");
   const hintEl = document.getElementById("stack-export-hint");
+  const diagramPreviewEl = document.getElementById("stack-diagram-preview");
   if (!contentEl) return;
 
   const items = [...myStack]
     .map((name) => allResources.find((r) => r.name === name))
     .filter(Boolean);
 
+  if (diagramPreviewEl) {
+    diagramPreviewEl.classList.toggle("hidden", activeStackTab !== "diagram" || items.length === 0);
+  }
+
   if (hintEl) {
-    hintEl.textContent = `${items.length} ${items.length === 1 ? "tool" : "tools"} in your stack`;
+    hintEl.textContent = `${items.length} ${items.length === 1 ? "tool" : "tools"} in "${activeStackName}"`;
   }
 
   if (items.length === 0) {
     contentEl.textContent =
-      '# Your stack is currently empty.\n# Click "🔀 +Stack" on any tool card in the directory to add it to your stack!';
+      '# Your stack is currently empty.\n# Click "🔀 +Stack" on any tool card or select a Preset Blueprint above!';
     return;
   }
 
@@ -3120,9 +3272,15 @@ function renderStackExport() {
     contentEl.textContent = generateStackMcpConfig(items);
   } else if (activeStackTab === "markdown") {
     contentEl.textContent = generateStackMarkdown(items);
+  } else if (activeStackTab === "diagram") {
+    if (diagramPreviewEl) {
+      diagramPreviewEl.innerHTML = renderStackDiagramSvg(activeStackName, items);
+    }
+    contentEl.textContent = `${renderStackMermaidBlock(activeStackName, items)}\n\n${generateStackMarkdown(items)}`;
   } else if (activeStackTab === "json") {
     contentEl.textContent = JSON.stringify(
       {
+        blueprintName: activeStackName,
         exportedAt: new Date().toISOString(),
         devshelfStackUrl: getStackShareUrl(),
         totalTools: items.length,
@@ -3400,9 +3558,11 @@ services:
 
 function generateStackMarkdown(items) {
   const shareUrl = getStackShareUrl();
-  let md = `### 🛠️ Tech Stack & Architecture
+  let md = `### 🛠️ ${activeStackName} — Tech Stack & Architecture
 
 Curated with [DevShelf](https://devshelf.ritualdev.in) &mdash; 100% Free & Open-Source Stack.
+
+${renderStackMermaidBlock(activeStackName, items)}
 
 | Category / Layer | Tool | Free Tier / Cost | License | Direct Link |
 | :--- | :--- | :--- | :---: | :---: |
@@ -4005,6 +4165,9 @@ function applyStackPreset(presetKey) {
   const preset = STACK_PRESETS[presetKey];
   if (!preset) return;
 
+  activeStackName = preset.name;
+  const bpInput = document.getElementById("stack-blueprint-name");
+  if (bpInput) bpInput.value = activeStackName;
   myStack.clear();
   for (const tName of preset.tools) {
     const match = allResources.find(
@@ -4261,16 +4424,28 @@ function initComparator() {
 
                 <div class="space-y-1.5 text-[11px] font-mono">
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">GitHub Stars:</span>
+                    <span class="font-bold text-amber-300">${escapeHtml(item.githubStars || item.stars ? `★ ${Number(item.githubStars || item.stars).toLocaleString()}` : item.repo ? "FOSS Repo" : "Hosted API")}</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">Last Commit:</span>
+                    <span class="font-bold text-slate-200">${escapeHtml((item.lastCommit || item.lastVerifiedAt || item.lastCheckedAt || item.pricingVerifiedAt || "").slice(0, 10) || (item.repo ? "Maintained" : "Active"))}</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">License:</span>
                     <span class="font-bold text-slate-200">${escapeHtml(item.license || (isFoss ? "Open Source" : "Free Plan"))}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
-                    <span class="text-slate-400">Offline Execution:</span>
-                    <span class="font-bold ${isOffline ? "text-emerald-400" : "text-slate-300"}">${isOffline ? "⚡ 100% Offline" : "☁️ Cloud / API"}</span>
+                    <span class="text-slate-400">Self-Hosting:</span>
+                    <span class="font-bold ${isOffline || item.dockerCompose || (item.statusTags || []).some((t) => /self-host/i.test(t)) ? "text-emerald-400" : "text-slate-300"}">${isOffline || item.dockerCompose || (item.statusTags || []).some((t) => /self-host/i.test(t)) ? "🐳 Self-Hostable" : "☁️ Cloud / API"}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
-                    <span class="text-slate-400">Security Attestation:</span>
-                    <span class="font-bold ${isSigned ? "text-emerald-400" : "text-slate-300"}">${isSigned ? "🛡️ SEC-06 Signed" : item.firstParty ? "🏛️ RitualDev FOSS" : "Community Verified"}</span>
+                    <span class="text-slate-400">Free-Tier Limit:</span>
+                    <span class="font-bold text-cyan-300 truncate max-w-[160px]" title="${escapeHtml(item.rateLimit || item.freeTierLimits || item.freeTier || "Open Source")}">${escapeHtml(item.rateLimit || item.freeTierLimits || item.freeTier || "Unlimited / FOSS")}</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">Agent Sandbox:</span>
+                    <span class="font-bold ${isSigned ? "text-emerald-400" : "text-slate-300"}">${escapeHtml(item.sandboxTier || (isSigned ? "Zero-Leak Verified" : "Safe-for-Agents"))} (${item.sandboxScore || 9.0})</span>
                   </div>
                   ${
                     item.dockerCompose
