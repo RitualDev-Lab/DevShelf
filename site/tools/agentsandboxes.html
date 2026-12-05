@@ -67,7 +67,7 @@
       "isAccessibleForFree": true,
       "url": "https://agentsandboxes.fyi/developers",
       "mainEntityOfPage": "https://devshelf.ritualdev.in/tools/agentsandboxes.html",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-05",
       "copyrightYear": 2026,
       "offers": {
         "@type": "Offer",
@@ -163,6 +163,9 @@
             <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-purple-950/80 border border-purple-500/40 text-purple-300">
               AI &amp; Machine Learning
             </span>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border bg-emerald-950/80 border-emerald-500/40 text-emerald-300">
+              🔒 Zero-Leak Verified (9.3/10)
+            </span>
             
             
           </div>
@@ -201,6 +204,14 @@
         
         <div><span class="text-slate-500 block mb-1">Auth Requirement</span><span class="text-amber-300 font-semibold">No Key</span></div>
         <div class="col-span-2"><span class="text-slate-500 block mb-1">Free Tier Allowance</span><span class="text-slate-200">300 requests per 60 seconds</span></div>
+        <div>
+          <span class="text-slate-500 block mb-1">Context Footprint</span>
+          <span class="text-cyan-300 font-semibold">~135 tok (47 SkillPrism)</span>
+        </div>
+        <div>
+          <span class="text-slate-500 block mb-1">Agent Sandbox</span>
+          <span class="text-emerald-400 font-semibold">Zero-Leak Verified (9.3/10)</span>
+        </div>
       </div>
 
       
@@ -255,6 +266,37 @@
             <input type="text" readonly value="[![DevShelf Verified Free](https://devshelf.ritualdev.in/api/v1/badges/verified-free.svg)](https://devshelf.ritualdev.in/tools/agentsandboxes.html)" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-emerald-300 border border-slate-800 select-all">
           </div>
           
+          <!-- Context Token Footprint Badge -->
+          <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-cyan-300 font-mono">Style 4: Context Token Footprint</span>
+              <button onclick="navigator.clipboard.writeText(this.closest('div').parentElement.querySelector('input').value); this.innerText = '✓ Copied!'; setTimeout(() => this.innerText = 'Copy', 2000);" class="px-2.5 py-1 text-xs font-bold font-mono rounded bg-cyan-600 hover:bg-cyan-500 text-white transition">
+                Copy
+              </button>
+            </div>
+            <div class="mb-2">
+              <a href="https://devshelf.ritualdev.in/tools/agentsandboxes.html" target="_blank" rel="noopener noreferrer">
+                <img src="../api/v1/badges/tokens/agentsandboxes.svg" alt="Context Footprint ~135 tokens" class="h-6 inline-block" loading="lazy">
+              </a>
+            </div>
+            <input type="text" readonly value="[![Context Footprint: ~135 tok](https://devshelf.ritualdev.in/api/v1/badges/tokens/agentsandboxes.svg)](https://devshelf.ritualdev.in/tools/agentsandboxes.html)" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-cyan-300 border border-slate-800 select-all">
+          </div>
+
+          <!-- Agent Sandbox Verification Badge -->
+          <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-emerald-300 font-mono">Style 5: Agent Sandbox Score</span>
+              <button onclick="navigator.clipboard.writeText(this.closest('div').parentElement.querySelector('input').value); this.innerText = '✓ Copied!'; setTimeout(() => this.innerText = 'Copy', 2000);" class="px-2.5 py-1 text-xs font-bold font-mono rounded bg-emerald-600 hover:bg-emerald-500 text-white transition">
+                Copy
+              </button>
+            </div>
+            <div class="mb-2">
+              <a href="https://devshelf.ritualdev.in/tools/agentsandboxes.html" target="_blank" rel="noopener noreferrer">
+                <img src="../api/v1/badges/sandbox/agentsandboxes.svg" alt="Zero-Leak Verified (9.3/10)" class="h-6 inline-block" loading="lazy">
+              </a>
+            </div>
+            <input type="text" readonly value="[![Zero-Leak Verified (9.3/10)](https://devshelf.ritualdev.in/api/v1/badges/sandbox/agentsandboxes.svg)](https://devshelf.ritualdev.in/tools/agentsandboxes.html)" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-emerald-300 border border-slate-800 select-all">
+          </div>
         </div>
       </div>
       

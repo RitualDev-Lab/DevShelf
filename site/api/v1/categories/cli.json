@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "updatedAt": "2026-12-05T01:15:41.253Z",
   "slug": "cli",
   "name": "CLI & Developer Productivity",
   "count": 148,
@@ -21,7 +21,12 @@
       "firstParty": true,
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 9.6,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "lazygit",
@@ -37,7 +42,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "ripgrep",
@@ -54,7 +64,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Grep"
+      "alternativeTo": "Grep",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "eza",
@@ -71,7 +86,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Ls"
+      "alternativeTo": "Ls",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "fzf",
@@ -88,7 +108,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Command-T / QuickOpen"
+      "alternativeTo": "Command-T / QuickOpen",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "agent-browser",
@@ -104,7 +129,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "bat",
@@ -121,7 +151,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Cat"
+      "alternativeTo": "Cat",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "delta",
@@ -137,7 +172,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "hyperfine",
@@ -153,7 +193,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "tldr",
@@ -169,7 +214,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "dust",
@@ -185,7 +235,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "procs",
@@ -201,7 +256,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "bottom",
@@ -217,7 +277,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "curlie",
@@ -233,7 +298,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "Starship",
@@ -250,7 +320,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Oh My Zsh"
+      "alternativeTo": "Oh My Zsh",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "zoxide",
@@ -267,7 +342,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Autojump"
+      "alternativeTo": "Autojump",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "gh-dash",
@@ -283,7 +363,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "HTTPie",
@@ -299,7 +384,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "fd",
@@ -315,7 +405,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "btop",
@@ -332,7 +427,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Activity Monitor / Datadog Agent"
+      "alternativeTo": "Activity Monitor / Datadog Agent",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "k9s",
@@ -349,7 +449,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Lens Kubernetes IDE"
+      "alternativeTo": "Lens Kubernetes IDE",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "act",
@@ -365,7 +470,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "duf",
@@ -382,7 +492,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Df Command"
+      "alternativeTo": "Df Command",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "tokei",
@@ -399,7 +514,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "CLOC Enterprise"
+      "alternativeTo": "CLOC Enterprise",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "xh",
@@ -416,7 +536,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "HTTPie / Postman CLI"
+      "alternativeTo": "HTTPie / Postman CLI",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "doggo",
@@ -432,7 +557,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "fx",
@@ -448,7 +578,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "jless",
@@ -464,7 +599,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "lazysql",
@@ -480,7 +620,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "gum",
@@ -496,7 +641,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "vhs",
@@ -512,7 +662,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "glow",
@@ -528,7 +683,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "dive",
@@ -544,7 +704,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "lazydocker",
@@ -561,7 +726,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Docker Desktop"
+      "alternativeTo": "Docker Desktop",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "usql",
@@ -577,7 +747,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "gping",
@@ -593,7 +768,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "bandwhich",
@@ -609,7 +789,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "choose",
@@ -625,7 +810,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "sd",
@@ -641,7 +831,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "mcfly",
@@ -658,7 +853,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Shell History Pro"
+      "alternativeTo": "Shell History Pro",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "yazi",
@@ -675,7 +875,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Mac Finder / TotalFinder"
+      "alternativeTo": "Mac Finder / TotalFinder",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "helix",
@@ -691,7 +896,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "zellij",
@@ -707,7 +917,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "nnn",
@@ -723,7 +938,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "ranger",
@@ -739,7 +959,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "broot",
@@ -755,7 +980,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "superfile",
@@ -772,7 +1002,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "TotalFinder / Directory Opus"
+      "alternativeTo": "TotalFinder / Directory Opus",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "htop",
@@ -788,7 +1023,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "glances",
@@ -804,7 +1044,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "fastfetch",
@@ -820,7 +1065,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "ncdu",
@@ -838,7 +1088,12 @@
       "status": "Needs Maintenance",
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Disk Inventory X / DaisyDisk"
+      "alternativeTo": "Disk Inventory X / DaisyDisk",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "gdu",
@@ -854,7 +1109,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "aria2",
@@ -870,7 +1130,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "croc",
@@ -886,7 +1151,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "magic-wormhole",
@@ -902,7 +1172,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "trippy",
@@ -919,7 +1194,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Traceroute Pro"
+      "alternativeTo": "Traceroute Pro",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "mitmproxy",
@@ -936,7 +1216,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Charles Proxy / Fiddler Everywhere"
+      "alternativeTo": "Charles Proxy / Fiddler Everywhere",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "websocat",
@@ -952,7 +1237,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "grpcurl",
@@ -968,7 +1258,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "gh",
@@ -984,7 +1279,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "glab",
@@ -1000,7 +1300,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "git-cliff",
@@ -1016,7 +1321,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "onefetch",
@@ -1033,7 +1343,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Neofetch Pro"
+      "alternativeTo": "Neofetch Pro",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "gitleaks",
@@ -1049,7 +1364,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "trufflehog",
@@ -1066,7 +1386,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "GitGuardian"
+      "alternativeTo": "GitGuardian",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "osv-scanner",
@@ -1083,7 +1408,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Snyk Open Source"
+      "alternativeTo": "Snyk Open Source",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "tmux",
@@ -1099,7 +1429,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "atuin",
@@ -1115,7 +1450,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "thefuck",
@@ -1132,7 +1472,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Shell Error Corrector"
+      "alternativeTo": "Shell Error Corrector",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "direnv",
@@ -1148,7 +1493,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "mise",
@@ -1165,7 +1515,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "ASDF"
+      "alternativeTo": "ASDF",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "asdf-vm",
@@ -1181,7 +1536,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "pnpm",
@@ -1197,7 +1557,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "bun",
@@ -1213,7 +1578,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "deno",
@@ -1229,7 +1599,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "jq",
@@ -1245,7 +1620,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "yq",
@@ -1261,7 +1641,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "miller",
@@ -1277,7 +1662,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "csvkit",
@@ -1293,7 +1683,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "pandoc",
@@ -1309,7 +1704,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "typos-cli",
@@ -1325,7 +1725,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "vale",
@@ -1342,7 +1747,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Grammarly Business"
+      "alternativeTo": "Grammarly Business",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "RowSafe",
@@ -1354,7 +1764,12 @@
       "license": "Apache-2.0",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "pgcli",
@@ -1370,7 +1785,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "mycli",
@@ -1386,7 +1806,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "iredis",
@@ -1402,7 +1827,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "litecli",
@@ -1418,7 +1848,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "stern",
@@ -1435,7 +1870,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Kubernetes Log Viewers"
+      "alternativeTo": "Kubernetes Log Viewers",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "kubectx",
@@ -1452,7 +1892,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Kubernetes Context Switchers"
+      "alternativeTo": "Kubernetes Context Switchers",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "helm",
@@ -1468,7 +1913,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "kustomize",
@@ -1484,7 +1934,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "minikube",
@@ -1501,7 +1956,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "Docker Desktop Kubernetes"
+      "alternativeTo": "Docker Desktop Kubernetes",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "kind",
@@ -1518,7 +1978,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "EKS / GKE Local"
+      "alternativeTo": "EKS / GKE Local",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "dasel",
@@ -1534,7 +1999,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "zenith",
@@ -1550,7 +2020,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "diskonaut",
@@ -1566,7 +2041,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "ctop",
@@ -1582,7 +2062,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "speedtest-cli",
@@ -1598,7 +2083,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "git-sizer",
@@ -1614,7 +2104,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "cz-cli",
@@ -1630,7 +2125,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "volta",
@@ -1647,7 +2147,12 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
-      "alternativeTo": "NVM"
+      "alternativeTo": "NVM",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "q",
@@ -1663,7 +2168,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "lf",
@@ -1679,7 +2189,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "inxi",
@@ -1695,7 +2210,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "Codex Quota Overlay",
@@ -1706,7 +2226,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Web Performance Budget Gate",
@@ -1717,7 +2242,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Hyperconsciousness",
@@ -1728,7 +2258,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Image Format Readiness",
@@ -1739,7 +2274,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Docs Link Integrity Checker",
@@ -1750,7 +2290,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "OpenAPI Example Validator",
@@ -1761,7 +2306,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "OrkasVideoStudio",
@@ -1772,7 +2322,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Shipvela publishing plugin and skills",
@@ -1783,7 +2338,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "LeanFPS",
@@ -1798,7 +2358,12 @@
       "codeSigned": false,
       "securityWarning": "[UNVERIFIED BINARY - UNSIGNED]",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 6.8,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false
     },
     {
       "name": "Solaris Dev Shop",
@@ -1810,7 +2375,12 @@
       "featured": false,
       "status": "Needs Maintenance",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "DateParser Kotlin",
@@ -1821,7 +2391,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ClonePeek",
@@ -1832,7 +2407,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bubo",
@@ -1843,7 +2423,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "StoneSVN",
@@ -1854,7 +2439,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "vhr-bench",
@@ -1866,7 +2456,12 @@
       "featured": false,
       "goodFirstIssues": "https://github.com/vpshostreview/vhr-vps-benchmark/issues",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Flisk",
@@ -1882,7 +2477,12 @@
       ],
       "goodFirstIssues": "https://github.com/flisk-sh/flisk/issues",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cloady MCP",
@@ -1893,7 +2493,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Kilobat CLI",
@@ -1904,7 +2509,12 @@
       "license": "GPL-3.0-only",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "mcp-builder-kit",
@@ -1917,7 +2527,12 @@
       "firstParty": true,
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9.6,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FastMCP",
@@ -1928,7 +2543,12 @@
       "license": "Apache-2.0",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Stagehand",
@@ -1939,7 +2559,12 @@
       "license": "MIT",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Crawlee",
@@ -1950,7 +2575,12 @@
       "license": "Apache-2.0",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "E2B Code Interpreter",
@@ -1961,7 +2591,12 @@
       "license": "Apache-2.0",
       "featured": false,
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Akii: SEO & AI Search Optimizer",
@@ -1979,7 +2614,12 @@
       "installDocsUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer#installation",
       "installDocsLabel": "Official installation instructions",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "uv",
@@ -1995,7 +2635,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "DuckDB",
@@ -2011,7 +2656,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "just",
@@ -2027,7 +2677,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "difftastic",
@@ -2043,7 +2698,12 @@
         "No Card Required"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "Wix to Notion Reference Connector",
@@ -2061,7 +2721,12 @@
         "reference"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nexus Shell",
@@ -2078,7 +2743,12 @@
       "installDocsUrl": "https://nexusshell.app/en/",
       "installDocsLabel": "Nexus Shell downloads and edition details",
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "BrandShield",
@@ -2101,7 +2771,12 @@
         "free"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 195,
+      "compactedTokens": 68,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Qorx CLI",
@@ -2123,7 +2798,12 @@
         "[UNVERIFIED BINARY - UNSIGNED]"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 165,
+      "compactedTokens": 58,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false
     },
     {
       "name": "WebDecoy Node SDK",
@@ -2142,7 +2822,12 @@
         "express"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vertov CLI",
@@ -2160,7 +2845,12 @@
         "developer-utilities"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Poly Cloud Remote Cache",
@@ -2179,7 +2869,12 @@
         "caching"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FlashLane",
@@ -2198,7 +2893,12 @@
         "cross-platform"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 150,
+      "compactedTokens": 53,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FCaptcha",
@@ -2216,7 +2916,12 @@
         "developer-tools"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Agenterm",
@@ -2241,7 +2946,12 @@
         "[UNVERIFIED BINARY - UNSIGNED]"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false
     },
     {
       "name": "TheoremOS",
@@ -2259,7 +2969,12 @@
         "theorem-proving"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Migration Redirect Guard",
@@ -2277,7 +2992,12 @@
         "github-actions"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "EverythingConnect",
@@ -2301,7 +3021,12 @@
         "[UNVERIFIED BINARY - UNSIGNED]"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false
     },
     {
       "name": "Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)",
@@ -2321,7 +3046,12 @@
         "api-client"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "TokenDefrag",
@@ -2339,7 +3069,12 @@
         "cost-estimation"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Siebly Bybit JavaScript SDK (bybit-api)",
@@ -2359,7 +3094,12 @@
         "api-client"
       ],
       "type": "cli",
-      "section": "CLI & Productivity Tools"
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     }
   ]
 }

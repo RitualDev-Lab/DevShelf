@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "updatedAt": "2026-12-05T01:15:41.253Z",
   "slug": "apis",
   "name": "Free Public APIs",
   "count": 129,
@@ -15,7 +15,12 @@
       "rateLimit": "No fixed quota specified in the public OpenAPI document",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open-Meteo",
@@ -32,7 +37,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GroqCloud Free Tier",
@@ -48,7 +58,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JSONPlaceholder",
@@ -64,7 +79,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Hugging Face Serverless Inference",
@@ -80,7 +100,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ipapi.co",
@@ -97,7 +122,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CoinGecko Free API",
@@ -113,7 +143,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Rest Countries",
@@ -130,7 +165,12 @@
         "Rate-Limited"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "PokeAPI",
@@ -147,7 +187,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Library",
@@ -163,7 +208,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ReqRes",
@@ -179,7 +229,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ipify",
@@ -195,7 +250,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "DummyJSON",
@@ -211,7 +271,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nominatim OpenStreetMap",
@@ -228,7 +293,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ExchangeRate-API",
@@ -244,7 +314,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cat Facts",
@@ -260,7 +335,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Dog API",
@@ -276,7 +356,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Frankfurter",
@@ -292,7 +377,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "NASA Open APIs",
@@ -308,7 +398,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Food Facts",
@@ -324,7 +419,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Brewery DB",
@@ -340,7 +440,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Rick and Morty API",
@@ -356,7 +461,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Gutendex",
@@ -372,7 +482,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "7Timer!",
@@ -388,7 +503,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "IP-API",
@@ -404,7 +524,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Dictionary API",
@@ -420,7 +545,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "RoboHash",
@@ -436,7 +566,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "DiceBear",
@@ -452,7 +587,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Universities List API",
@@ -468,7 +608,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Zippopotam.us",
@@ -484,7 +629,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Chuck Norris Jokes API",
@@ -500,7 +650,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bored API",
@@ -516,7 +671,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Agify.io",
@@ -532,7 +692,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Genderize.io",
@@ -548,7 +713,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nationalize.io",
@@ -564,7 +734,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "RandomUser.me",
@@ -580,7 +755,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Httpbin.org",
@@ -596,7 +776,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "RequestBin",
@@ -612,7 +797,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Postman Echo",
@@ -628,7 +818,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JSONBin.io",
@@ -645,7 +840,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Mocky.io",
@@ -662,7 +862,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Beeceptor",
@@ -678,7 +883,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Binlist",
@@ -694,7 +904,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Hacker News Firebase API",
@@ -710,7 +925,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Dev.to API",
@@ -726,7 +946,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Reddit JSON API",
@@ -742,7 +967,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Wikipedia REST API",
@@ -759,7 +989,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Wikidata SPARQL API",
@@ -775,7 +1010,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Archive.org API",
@@ -791,7 +1031,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Geocode.xyz",
@@ -807,7 +1052,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Sunrise-Sunset.org API",
@@ -823,7 +1073,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "USGS Earthquake API",
@@ -840,7 +1095,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "OpenSky Network API",
@@ -857,7 +1117,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "TVMaze API",
@@ -873,7 +1138,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "The Movie Database (TMDB) API",
@@ -890,7 +1160,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "AniList GraphQL API",
@@ -906,7 +1181,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Jikan API",
@@ -922,7 +1202,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Trivia DB",
@@ -938,7 +1223,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "xkcd JSON API",
@@ -954,7 +1244,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "PoetryDB",
@@ -970,7 +1265,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Quotable API",
@@ -986,7 +1286,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Advice Slip API",
@@ -1002,7 +1307,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cataas (Cat as a service)",
@@ -1018,7 +1328,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "RandomFox API",
@@ -1034,7 +1349,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Shibe.Online",
@@ -1051,7 +1371,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FishWatch API",
@@ -1067,7 +1392,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "SpaceX REST API",
@@ -1083,7 +1413,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Launch Library 2",
@@ -1099,7 +1434,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Solar System OpenData API",
@@ -1115,7 +1455,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "QR Code Generator API",
@@ -1131,7 +1476,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "URLhaus Malware API",
@@ -1147,7 +1497,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Have I Been Pwned Pwned Passwords",
@@ -1163,7 +1518,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Coinpaprika API",
@@ -1179,7 +1539,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CryptoCompare API",
@@ -1196,7 +1561,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open-Meteo Air Quality",
@@ -1212,7 +1582,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Library Covers API",
@@ -1228,7 +1603,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Meme Generator API",
@@ -1244,7 +1624,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JokeAPI",
@@ -1260,7 +1645,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Deck of Cards API",
@@ -1276,7 +1666,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Source Licenses API",
@@ -1292,7 +1687,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "REST Countries v3",
@@ -1308,7 +1708,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Carbon Interface API",
@@ -1324,7 +1729,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Genderize API",
@@ -1341,7 +1751,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Agify API",
@@ -1358,7 +1773,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nationalize API",
@@ -1375,7 +1795,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Public APIs Index",
@@ -1392,7 +1817,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ipinfo.io Lite",
@@ -1408,7 +1838,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Big Data Cloud Free IP",
@@ -1424,7 +1859,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Free Dictionary",
@@ -1440,7 +1880,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bored API Mirror",
@@ -1456,7 +1901,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Corporate Bullshit Generator",
@@ -1472,7 +1922,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Evil Insult Generator",
@@ -1488,7 +1943,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Geek Jokes API",
@@ -1504,7 +1964,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Kanye Rest",
@@ -1520,7 +1985,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Tronald Dump API",
@@ -1536,7 +2006,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FoxPics",
@@ -1552,7 +2027,12 @@
         "CI Verified"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Court Rules",
@@ -1564,7 +2044,12 @@
       "rateLimit": "Generous Free Tier",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Arcmira: YouTube Transcript Search",
@@ -1576,7 +2061,12 @@
       "rateLimit": "60 requests per minute per key; 1,000 included credits per month. First five search passages per request use zero credits. The Free plan withholds the newest 30 days and later result pages. No card required; Free is not a time-limited trial. Premium transcripts and sponsor research use paid plans.\n\nCurrent limits: https://arcmira.com/docs/usage-and-billing",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Caption-Pack API",
@@ -1592,7 +2082,12 @@
         "Rate-Limited"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Invokely",
@@ -1604,7 +2099,12 @@
       "rateLimit": "500 calls/month; MCP trial 25/day per IP",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CurlShot",
@@ -1616,7 +2116,12 @@
       "rateLimit": "100 screenshots/month (resets monthly), 10 requests/minute; failed renders and cache hits not counted",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CareJobs.Now Open Healthcare Jobs and Pay Data",
@@ -1628,7 +2133,12 @@
       "rateLimit": "Unlimited (no key, read-only, cached static JSON)",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "QuelLLM",
@@ -1641,7 +2151,12 @@
       "https": true,
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "unicum.gg",
@@ -1654,7 +2169,12 @@
       "https": true,
       "status": "Needs Maintenance",
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "AgentSandboxes",
@@ -1666,7 +2186,12 @@
       "rateLimit": "300 requests per 60 seconds",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Agent Wallet Index",
@@ -1678,7 +2203,12 @@
       "rateLimit": "300 requests per 60 seconds",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CreditUnions",
@@ -1690,7 +2220,12 @@
       "rateLimit": "300 requests per 60 seconds",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bucketlist.nl Dream of the Day",
@@ -1702,7 +2237,12 @@
       "rateLimit": "No numeric request quota or reset period is published in the official documentation. The selected content changes daily; that content schedule does not specify the number of permitted requests.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Datacircle",
@@ -1718,7 +2258,12 @@
         "Rate-Limited"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "链小知区块链 (Lianxiaozhi)",
@@ -1730,7 +2275,12 @@
       "rateLimit": "A fixed request quota is not published in the documentation reviewed. The API is currently free and anonymous; respect Cache-Control, ETag and Retry-After. This is not a claim of unlimited usage.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "BeliefState Company Coverage API",
@@ -1742,7 +2292,12 @@
       "rateLimit": "A fixed quota is not published. The coverage request is free and keyless.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cloudbrowser REST API",
@@ -1754,7 +2309,12 @@
       "rateLimit": "1 browser-hour per UTC calendar month, with 1 running browser at a time. Reaching that limit pauses the browser until the allowance resets or the user upgrades. There is no Free-plan overage charge.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Anansi Haven (hosted remote MCP server)",
@@ -1766,7 +2326,12 @@
       "rateLimit": "No published limit for the free tools (no key needed); intended for agent/server-side use",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MacroDial Public Knowledge API",
@@ -1778,7 +2343,12 @@
       "rateLimit": "No published fixed quota",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 110,
+      "compactedTokens": 39,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FairValid Customer API and MCP Integration",
@@ -1798,7 +2368,12 @@
         "freemium"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "HeightPair MCP",
@@ -1810,7 +2385,12 @@
       "rateLimit": "No published numeric request quota.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Melega Space Public Read API",
@@ -1822,7 +2402,12 @@
       "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "IQInsight MCP",
@@ -1834,7 +2419,12 @@
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Pool Care Calculators MCP",
@@ -1846,7 +2436,12 @@
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "WordSearchClub MCP",
@@ -1858,7 +2453,12 @@
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "JotOak MCP",
@@ -1870,7 +2470,12 @@
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Raploom MCP",
@@ -1882,7 +2487,12 @@
       "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Bigger vs Measurements MCP",
@@ -1894,7 +2504,12 @@
       "rateLimit": "Not published.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FameMetric oEmbed",
@@ -1906,7 +2521,12 @@
       "rateLimit": "Not published. The comparison response advertises a five-minute public cache.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nameidea MCP",
@@ -1918,7 +2538,12 @@
       "rateLimit": "Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Keenable",
@@ -1929,7 +2554,12 @@
       "rateLimit": "1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month",
       "https": true,
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MAILALO Public Discovery API",
@@ -1947,7 +2577,12 @@
         "specification"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Giky API Model Catalog",
@@ -1967,7 +2602,12 @@
         "video"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 165,
+      "compactedTokens": 58,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GimmeProxy",
@@ -1986,7 +2626,12 @@
         "no-key"
       ],
       "type": "api",
-      "section": "Free & Public APIs"
+      "section": "Free & Public APIs",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     }
   ]
 }

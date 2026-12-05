@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { type AffiliatePartner, generateGoRedirectHtml } from "./add-affiliate.ts";
+import { computeToolAgentMetrics, toBadgeSlug } from "./agent-trust-metrics.ts";
 
 function slugify(text: string): string {
   return (
@@ -214,6 +215,8 @@ async function generateSeo() {
 
     const alternativeTo = escapeHtml(item.alternativeTo || "");
     const dockerCompose = item.dockerCompose || "";
+    const agentMetrics = computeToolAgentMetrics(item);
+    const badgeSlug = toBadgeSlug(item.name) || slug;
 
     const pageTitle = alternativeTo
       ? `${name} — Best Free ${alternativeTo} Alternative (${currentYear}) | DevShelf`
@@ -351,6 +354,8 @@ async function generateSeo() {
     const badgeAltMd = alternativeTo
       ? `[![Free ${escapeHtml(item.alternativeTo)} Alternative](${domain}/api/v1/badges/free-alternative.svg)](${pageUrl})`
       : "";
+    const badgeTokensMd = `[![Context Footprint: ~${agentMetrics.tokenFootprint} tok](${domain}/api/v1/badges/tokens/${badgeSlug}.svg)](${pageUrl})`;
+    const badgeSandboxMd = `[![${agentMetrics.sandboxTier} (${agentMetrics.sandboxScore}/10)](${domain}/api/v1/badges/sandbox/${badgeSlug}.svg)](${pageUrl})`;
 
     const badgeSectionHtml = `
       <div class="mt-8 p-6 rounded-2xl bg-gradient-to-b from-slate-950 to-slate-900 border border-slate-800">
@@ -418,6 +423,37 @@ async function generateSeo() {
           </div>`
               : ""
           }
+          <!-- Context Token Footprint Badge -->
+          <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-cyan-300 font-mono">Style 4: Context Token Footprint</span>
+              <button onclick="navigator.clipboard.writeText(this.closest('div').parentElement.querySelector('input').value); this.innerText = '✓ Copied!'; setTimeout(() => this.innerText = 'Copy', 2000);" class="px-2.5 py-1 text-xs font-bold font-mono rounded bg-cyan-600 hover:bg-cyan-500 text-white transition">
+                Copy
+              </button>
+            </div>
+            <div class="mb-2">
+              <a href="${pageUrl}" target="_blank" rel="noopener noreferrer">
+                <img src="../api/v1/badges/tokens/${badgeSlug}.svg" alt="Context Footprint ~${agentMetrics.tokenFootprint} tokens" class="h-6 inline-block" loading="lazy">
+              </a>
+            </div>
+            <input type="text" readonly value="${escapeHtml(badgeTokensMd)}" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-cyan-300 border border-slate-800 select-all">
+          </div>
+
+          <!-- Agent Sandbox Verification Badge -->
+          <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-bold text-emerald-300 font-mono">Style 5: Agent Sandbox Score</span>
+              <button onclick="navigator.clipboard.writeText(this.closest('div').parentElement.querySelector('input').value); this.innerText = '✓ Copied!'; setTimeout(() => this.innerText = 'Copy', 2000);" class="px-2.5 py-1 text-xs font-bold font-mono rounded bg-emerald-600 hover:bg-emerald-500 text-white transition">
+                Copy
+              </button>
+            </div>
+            <div class="mb-2">
+              <a href="${pageUrl}" target="_blank" rel="noopener noreferrer">
+                <img src="../api/v1/badges/sandbox/${badgeSlug}.svg" alt="${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)" class="h-6 inline-block" loading="lazy">
+              </a>
+            </div>
+            <input type="text" readonly value="${escapeHtml(badgeSandboxMd)}" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-emerald-300 border border-slate-800 select-all">
+          </div>
         </div>
       </div>`;
 
@@ -678,6 +714,9 @@ async function generateSeo() {
             <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-purple-950/80 border border-purple-500/40 text-purple-300">
               ${category}
             </span>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border ${agentMetrics.zeroLeakVerified ? "bg-emerald-950/80 border-emerald-500/40 text-emerald-300" : agentMetrics.sandboxTier === "Safe-for-Agents" ? "bg-sky-950/80 border-sky-500/40 text-sky-300" : "bg-amber-950/80 border-amber-500/40 text-amber-300"}">
+              ${agentMetrics.zeroLeakVerified ? "🔒" : "🛡️"} ${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)
+            </span>
             ${
               partner
                 ? `<span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-950/80 border border-amber-500/40 text-amber-300">
@@ -739,6 +778,14 @@ async function generateSeo() {
         ${license ? `<div><span class="text-slate-500 block mb-1">License</span><span class="text-purple-300 font-semibold">${license}</span></div>` : ""}
         ${auth ? `<div><span class="text-slate-500 block mb-1">Auth Requirement</span><span class="text-amber-300 font-semibold">${auth}</span></div>` : ""}
         ${freeTier ? `<div class="col-span-2"><span class="text-slate-500 block mb-1">Free Tier Allowance</span><span class="text-slate-200">${freeTier}</span></div>` : ""}
+        <div>
+          <span class="text-slate-500 block mb-1">Context Footprint</span>
+          <span class="text-cyan-300 font-semibold">~${agentMetrics.tokenFootprint} tok (${agentMetrics.compactedTokens} SkillPrism)</span>
+        </div>
+        <div>
+          <span class="text-slate-500 block mb-1">Agent Sandbox</span>
+          <span class="${agentMetrics.zeroLeakVerified ? "text-emerald-400" : "text-sky-300"} font-semibold">${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)</span>
+        </div>
       </div>
 
       ${categorySponsorHtml}

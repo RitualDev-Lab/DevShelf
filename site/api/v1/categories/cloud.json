@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "updatedAt": "2026-12-05T01:15:41.253Z",
   "slug": "cloud",
   "name": "Free Cloud & Databases",
   "count": 74,
@@ -18,7 +18,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Firebase / AWS RDS",
-      "dockerCompose": "services:\n  supabase-db:\n    image: supabase/postgres:15.1.1.78\n    container_name: supabase-db\n    restart: unless-stopped\n    ports:\n      - \"5432:5432\"\n    environment:\n      POSTGRES_PASSWORD: postgres"
+      "dockerCompose": "services:\n  supabase-db:\n    image: supabase/postgres:15.1.1.78\n    container_name: supabase-db\n    restart: unless-stopped\n    ports:\n      - \"5432:5432\"\n    environment:\n      POSTGRES_PASSWORD: postgres",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Neon",
@@ -32,7 +37,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "AWS Aurora Serverless"
+      "alternativeTo": "AWS Aurora Serverless",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cloudflare Workers",
@@ -45,7 +55,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Clerk",
@@ -58,7 +73,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Resend",
@@ -71,7 +91,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "PocketBase",
@@ -86,7 +111,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Firebase",
-      "dockerCompose": "services:\n  pocketbase:\n    image: ghcr.io/muchobien/pocketbase:latest\n    container_name: pocketbase\n    restart: unless-stopped\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./pb_data:/pb/pb_data"
+      "dockerCompose": "services:\n  pocketbase:\n    image: ghcr.io/muchobien/pocketbase:latest\n    container_name: pocketbase\n    restart: unless-stopped\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./pb_data:/pb/pb_data",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Appwrite",
@@ -100,7 +130,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Firebase"
+      "alternativeTo": "Firebase",
+      "tokenFootprint": 150,
+      "compactedTokens": 53,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Fly.io",
@@ -113,7 +148,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Render",
@@ -127,7 +167,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Heroku"
+      "alternativeTo": "Heroku",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Koyeb",
@@ -141,7 +186,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Heroku / Render Paid"
+      "alternativeTo": "Heroku / Render Paid",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Auth.js",
@@ -154,7 +204,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Better Auth",
@@ -167,7 +222,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Lucia",
@@ -181,7 +241,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Auth0"
+      "alternativeTo": "Auth0",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "SuperTokens",
@@ -196,7 +261,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / Clerk",
-      "dockerCompose": "services:\n  supertokens:\n    image: registry.supertokens.io/supertokens/supertokens-postgresql:latest\n    container_name: supertokens\n    ports:\n      - \"3567:3567\""
+      "dockerCompose": "services:\n  supertokens:\n    image: registry.supertokens.io/supertokens/supertokens-postgresql:latest\n    container_name: supertokens\n    ports:\n      - \"3567:3567\"",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Logto",
@@ -210,7 +280,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Auth0 / Clerk"
+      "alternativeTo": "Auth0 / Clerk",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Coolify",
@@ -225,7 +300,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Vercel / Heroku",
-      "dockerCompose": "# 60-Second Coolify Quick-Install\n# Run in bash:\n# curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash"
+      "dockerCompose": "# 60-Second Coolify Quick-Install\n# Run in bash:\n# curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Dokku",
@@ -240,7 +320,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Heroku / Vercel",
-      "dockerCompose": "# 60-Second Dokku Quick-Install\n# Run in bash:\n# wget -NP . https://dokku.com/bootstrap.sh && sudo DOKKU_TAG=v0.34.8 bash bootstrap.sh"
+      "dockerCompose": "# 60-Second Dokku Quick-Install\n# Run in bash:\n# wget -NP . https://dokku.com/bootstrap.sh && sudo DOKKU_TAG=v0.34.8 bash bootstrap.sh",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CapRover",
@@ -254,7 +339,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Easypanel",
@@ -267,7 +357,12 @@
         "No Card Required"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Turso",
@@ -281,7 +376,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "PlanetScale"
+      "alternativeTo": "PlanetScale",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Upstash",
@@ -295,7 +395,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Redis Enterprise / AWS DynamoDB"
+      "alternativeTo": "Redis Enterprise / AWS DynamoDB",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "PostHog",
@@ -310,7 +415,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Mixpanel / Segment / Amplitude",
-      "dockerCompose": "services:\n  posthog:\n    image: posthog/posthog:latest\n    container_name: posthog\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\""
+      "dockerCompose": "services:\n  posthog:\n    image: posthog/posthog:latest\n    container_name: posthog\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\"",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Umami",
@@ -325,7 +435,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Google Analytics",
-      "dockerCompose": "services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    container_name: umami\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\"\n    environment:\n      - DATABASE_URL=postgresql://umami:umami@db:5432/umami\n      - DATABASE_TYPE=postgresql\n      - APP_SECRET=devshelf-secret-replace-me"
+      "dockerCompose": "services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    container_name: umami\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\"\n    environment:\n      - DATABASE_URL=postgresql://umami:umami@db:5432/umami\n      - DATABASE_TYPE=postgresql\n      - APP_SECRET=devshelf-secret-replace-me",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Directus",
@@ -338,7 +453,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Strapi",
@@ -352,7 +472,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Contentful / Strapi Cloud"
+      "alternativeTo": "Contentful / Strapi Cloud",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MinIO",
@@ -367,7 +492,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "AWS S3",
-      "dockerCompose": "services:\n  minio:\n    image: minio/minio:latest\n    container_name: minio\n    restart: unless-stopped\n    command: server /data --console-address \":9001\"\n    ports:\n      - \"9000:9000\"\n      - \"9001:9001\"\n    environment:\n      - MINIO_ROOT_USER=admin\n      - MINIO_ROOT_PASSWORD=password123\n    volumes:\n      - ./minio_data:/data"
+      "dockerCompose": "services:\n  minio:\n    image: minio/minio:latest\n    container_name: minio\n    restart: unless-stopped\n    command: server /data --console-address \":9001\"\n    ports:\n      - \"9000:9000\"\n      - \"9001:9001\"\n    environment:\n      - MINIO_ROOT_USER=admin\n      - MINIO_ROOT_PASSWORD=password123\n    volumes:\n      - ./minio_data:/data",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GlitchTip",
@@ -382,7 +512,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Datadog / Sentry SaaS",
-      "dockerCompose": "services:\n  glitchtip:\n    image: glitchtip/glitchtip:latest\n    container_name: glitchtip\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\""
+      "dockerCompose": "services:\n  glitchtip:\n    image: glitchtip/glitchtip:latest\n    container_name: glitchtip\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\"",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Meilisearch",
@@ -397,7 +532,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Algolia",
-      "dockerCompose": "services:\n  meilisearch:\n    image: getmeili/meilisearch:latest\n    container_name: meilisearch\n    restart: unless-stopped\n    ports:\n      - \"7700:7700\"\n    environment:\n      - MEILI_MASTER_KEY=masterKey123\n    volumes:\n      - ./meili_data:/meili_data"
+      "dockerCompose": "services:\n  meilisearch:\n    image: getmeili/meilisearch:latest\n    container_name: meilisearch\n    restart: unless-stopped\n    ports:\n      - \"7700:7700\"\n    environment:\n      - MEILI_MASTER_KEY=masterKey123\n    volumes:\n      - ./meili_data:/meili_data",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Typesense",
@@ -412,7 +552,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Algolia",
-      "dockerCompose": "services:\n  typesense:\n    image: typesense/typesense:26.0\n    container_name: typesense\n    restart: unless-stopped\n    ports:\n      - \"8108:8108\"\n    volumes:\n      - ./typesense_data:/data\n    command: '--data-dir /data --api-key=xyz --enable-cors'"
+      "dockerCompose": "services:\n  typesense:\n    image: typesense/typesense:26.0\n    container_name: typesense\n    restart: unless-stopped\n    ports:\n      - \"8108:8108\"\n    volumes:\n      - ./typesense_data:/data\n    command: '--data-dir /data --api-key=xyz --enable-cors'",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Qdrant Cloud",
@@ -427,7 +572,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Pinecone",
-      "dockerCompose": "services:\n  qdrant:\n    image: qdrant/qdrant:latest\n    container_name: qdrant\n    restart: unless-stopped\n    ports:\n      - \"6333:6333\"\n      - \"6334:6334\"\n    volumes:\n      - ./qdrant_storage:/qdrant/storage"
+      "dockerCompose": "services:\n  qdrant:\n    image: qdrant/qdrant:latest\n    container_name: qdrant\n    restart: unless-stopped\n    ports:\n      - \"6333:6333\"\n      - \"6334:6334\"\n    volumes:\n      - ./qdrant_storage:/qdrant/storage",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Railway",
@@ -442,7 +592,12 @@
       "status": "Needs Maintenance",
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Heroku"
+      "alternativeTo": "Heroku",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Oracle Cloud Always Free",
@@ -455,7 +610,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Deno Deploy",
@@ -468,7 +628,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Vercel",
@@ -481,7 +646,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Netlify",
@@ -494,7 +664,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cloudflare Pages",
@@ -507,7 +682,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GitHub Pages",
@@ -520,7 +700,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "GitLab Pages",
@@ -533,7 +718,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Glitch",
@@ -546,7 +736,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "deed.page",
@@ -558,7 +753,12 @@
         "No Card Required"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 150,
+      "compactedTokens": 53,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Sandscale",
@@ -568,7 +768,12 @@
       "freeTier": "Free plan: 100 awake vCPU-hours/month, 3 boxes at once, 5 GB storage, one workspace",
       "statusTags": [],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 150,
+      "compactedTokens": 53,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Aiven Free Tier",
@@ -582,7 +787,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MongoDB Atlas",
@@ -596,7 +806,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "AWS DocumentDB"
+      "alternativeTo": "AWS DocumentDB",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Redis Cloud",
@@ -610,7 +825,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "AWS ElastiCache"
+      "alternativeTo": "AWS ElastiCache",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CockroachDB Serverless",
@@ -623,7 +843,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "TiDB Serverless",
@@ -637,7 +862,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Google Cloud Spanner"
+      "alternativeTo": "Google Cloud Spanner",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Backblaze B2",
@@ -650,7 +880,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Scaleway Stardust & Object Storage",
@@ -663,7 +898,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Keycloak",
@@ -678,7 +918,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / Okta",
-      "dockerCompose": "services:\n  keycloak:\n    image: quay.io/keycloak/keycloak:latest\n    container_name: keycloak\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\"\n    environment:\n      - KEYCLOAK_ADMIN=admin\n      - KEYCLOAK_ADMIN_PASSWORD=admin\n    command: start-dev"
+      "dockerCompose": "services:\n  keycloak:\n    image: quay.io/keycloak/keycloak:latest\n    container_name: keycloak\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\"\n    environment:\n      - KEYCLOAK_ADMIN=admin\n      - KEYCLOAK_ADMIN_PASSWORD=admin\n    command: start-dev",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Authentik",
@@ -691,7 +936,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Authelia",
@@ -704,7 +954,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Zitadel",
@@ -719,7 +974,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / Okta",
-      "dockerCompose": "services:\n  zitadel:\n    image: ghcr.io/zitadel/zitadel:latest\n    container_name: zitadel\n    ports:\n      - \"8080:8080\"\n    command: 'start-from-init --masterkey \"MasterkeyNeedsToHave32Characters\" --tlsMode disabled'"
+      "dockerCompose": "services:\n  zitadel:\n    image: ghcr.io/zitadel/zitadel:latest\n    container_name: zitadel\n    ports:\n      - \"8080:8080\"\n    command: 'start-from-init --masterkey \"MasterkeyNeedsToHave32Characters\" --tlsMode disabled'",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "FusionAuth",
@@ -732,7 +992,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Casdoor",
@@ -745,7 +1010,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Ory Kratos",
@@ -759,7 +1029,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Auth0 / AWS Cognito"
+      "alternativeTo": "Auth0 / AWS Cognito",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Portainer Community",
@@ -774,7 +1049,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Docker Desktop GUI",
-      "dockerCompose": "services:\n  portainer:\n    image: portainer/portainer-ce:latest\n    container_name: portainer\n    restart: always\n    ports:\n      - \"9000:9000\"\n      - \"9443:9443\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - portainer_data:/data\n\nvolumes:\n  portainer_data:"
+      "dockerCompose": "services:\n  portainer:\n    image: portainer/portainer-ce:latest\n    container_name: portainer\n    restart: always\n    ports:\n      - \"9000:9000\"\n      - \"9443:9443\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - portainer_data:/data\n\nvolumes:\n  portainer_data:",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nginx Proxy Manager",
@@ -789,7 +1069,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Cloudflare Pro / Traefik Enterprise",
-      "dockerCompose": "services:\n  app:\n    image: jc21/nginx-proxy-manager:latest\n    container_name: npm\n    restart: unless-stopped\n    ports:\n      - '80:80'\n      - '81:81'\n      - '443:443'\n    volumes:\n      - ./data:/data\n      - ./letsencrypt:/etc/letsencrypt"
+      "dockerCompose": "services:\n  app:\n    image: jc21/nginx-proxy-manager:latest\n    container_name: npm\n    restart: unless-stopped\n    ports:\n      - '80:80'\n      - '81:81'\n      - '443:443'\n    volumes:\n      - ./data:/data\n      - ./letsencrypt:/etc/letsencrypt",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Traefik Community",
@@ -803,7 +1088,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "NGINX Plus / AWS ALB"
+      "alternativeTo": "NGINX Plus / AWS ALB",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Caddy Web Server",
@@ -816,7 +1106,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "CasaOS",
@@ -830,7 +1125,12 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
-      "alternativeTo": "Docker Desktop / Umbrel"
+      "alternativeTo": "Docker Desktop / Umbrel",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Umbrel",
@@ -843,7 +1143,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "YunoHost",
@@ -856,7 +1161,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "RabbitMQ",
@@ -869,7 +1179,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Eclipse Mosquitto",
@@ -882,7 +1197,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "EMQX",
@@ -895,7 +1215,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Brevo (formerly Sendinblue)",
@@ -908,7 +1233,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "SendGrid Free Tier",
@@ -921,7 +1251,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Mailgun Free Foundation",
@@ -935,7 +1270,12 @@
       ],
       "status": "Needs Maintenance",
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Plausible Analytics Self-Hosted",
@@ -951,7 +1291,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Google Analytics",
-      "dockerCompose": "services:\n  plausible:\n    image: ghcr.io/plausible/community-edition:latest\n    container_name: plausible\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\""
+      "dockerCompose": "services:\n  plausible:\n    image: ghcr.io/plausible/community-edition:latest\n    container_name: plausible\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\"",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Grafana OSS",
@@ -964,7 +1309,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Prometheus",
@@ -979,7 +1329,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Datadog Metrics",
-      "dockerCompose": "services:\n  prometheus:\n    image: prom/prometheus:latest\n    container_name: prometheus\n    restart: unless-stopped\n    ports:\n      - \"9090:9090\""
+      "dockerCompose": "services:\n  prometheus:\n    image: prom/prometheus:latest\n    container_name: prometheus\n    restart: unless-stopped\n    ports:\n      - \"9090:9090\"",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Uptime Kuma",
@@ -994,7 +1349,12 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Datadog / Better Uptime",
-      "dockerCompose": "services:\n  uptime-kuma:\n    image: louislam/uptime-kuma:1\n    container_name: uptime-kuma\n    restart: always\n    ports:\n      - \"3001:3001\"\n    volumes:\n      - ./uptime-kuma-data:/app/data"
+      "dockerCompose": "services:\n  uptime-kuma:\n    image: louislam/uptime-kuma:1\n    container_name: uptime-kuma\n    restart: always\n    ports:\n      - \"3001:3001\"\n    volumes:\n      - ./uptime-kuma-data:/app/data",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Dragonfly",
@@ -1007,7 +1367,12 @@
         "CI Verified"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 125,
+      "compactedTokens": 44,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "SiteWatcher",
@@ -1024,7 +1389,12 @@
         "status page"
       ],
       "type": "cloud",
-      "section": "Free Cloud & Developer Tiers"
+      "section": "Free Cloud & Developer Tiers",
+      "tokenFootprint": 160,
+      "compactedTokens": 56,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     }
   ]
 }

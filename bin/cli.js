@@ -1293,7 +1293,7 @@ async function main() {
 
   if (command === "install" || command === "add") {
     const toolSlug = cleanArgs[1];
-    const targetOption = getOption("--target");
+    const targetOption = getOption("--target") || getOption("--client");
     const dryRun = args.includes("--dry-run");
     const workspace = args.includes("--workspace") || args.includes("-w");
 
@@ -1303,7 +1303,7 @@ async function main() {
       printHeader();
       console.log(`\n  ${c.bold}⚡ 1-Click MCP Registry Installer${c.reset}`);
       console.log(
-        `  ${c.gray}Writes verified MCP server configs directly into Claude Desktop, Cursor & Windsurf.${c.reset}\n`,
+        `  ${c.gray}Auto-detects and merges verified MCP configs into Claude Desktop, Cursor, Windsurf, Zed & VS Code.${c.reset}\n`,
       );
       console.log(
         `  ${c.amber}Usage:${c.reset} ${c.green}npx devshelf install <tool-slug> [options]${c.reset}\n`,
@@ -1315,13 +1315,14 @@ async function main() {
         );
       }
       console.log(
-        `\n  ${c.gray}Options: --target claude,cursor,windsurf | --workspace | --dry-run${c.reset}\n`,
+        `\n  ${c.gray}Options: --target auto|all|claude,cursor,windsurf,zed,vscode | --workspace | --dry-run${c.reset}\n`,
       );
       return;
     }
 
     const result = installMcpServer(toolSlug, {
       target: targetOption,
+      autoDetect: !targetOption && !dryRun,
       dryRun,
       workspace,
     });
@@ -1340,13 +1341,24 @@ async function main() {
       `  Command:     ${c.gray}${result.definition.config.command} ${result.definition.config.args.join(" ")}${c.reset}\n`,
     );
 
+    if (result.noClientsDetected) {
+      console.log(`  ${c.amber}⚠️  No local IDE MCP directories detected automatically.${c.reset}`);
+      console.log(
+        `  ${c.gray}Run with --target claude|cursor|windsurf|zed|vscode|all or --dry-run to preview config.${c.reset}\n`,
+      );
+      return;
+    }
+
+    const clientLabels = {
+      claude: "Claude Desktop",
+      cursor: "Cursor",
+      windsurf: "Windsurf",
+      zed: "Zed",
+      vscode: "VS Code",
+    };
+
     for (const res of result.results) {
-      const clientLabel =
-        res.client === "claude"
-          ? "Claude Desktop"
-          : res.client === "cursor"
-            ? "Cursor"
-            : "Windsurf";
+      const clientLabel = clientLabels[res.client] || res.client;
       if (res.success) {
         const actionLabel =
           res.action === "dry-run"
@@ -1355,7 +1367,7 @@ async function main() {
               ? "Updated"
               : "Installed";
         console.log(
-          `  ${c.green}✔${c.reset} ${c.bold}${clientLabel.padEnd(16)}${c.reset} ${c.green}${actionLabel}${c.reset} → ${c.gray}${res.path}${c.reset}`,
+          `  ${c.green}✔${c.reset} ${c.bold}${clientLabel.padEnd(16)}${c.reset} ${c.green}${actionLabel}${c.reset} → ${c.gray}${res.path}${res.backupPath ? " (backup created)" : ""}${c.reset}`,
         );
       } else {
         console.log(
@@ -1364,9 +1376,7 @@ async function main() {
       }
     }
 
-    console.log(
-      `\n  ${c.purple}✨ Done! Restart your AI client (Claude, Cursor, or Windsurf) to activate.${c.reset}\n`,
-    );
+    console.log(`\n  ${c.purple}✨ Done! Restart your AI client to activate.${c.reset}\n`);
     return;
   }
 

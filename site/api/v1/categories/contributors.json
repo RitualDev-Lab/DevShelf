@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-04T22:06:26.297Z",
+  "updatedAt": "2026-12-05T01:15:41.253Z",
   "slug": "contributors",
   "name": "Contributors Wanted / Up for Grabs",
   "count": 23,
@@ -15,7 +15,12 @@
       "language": "Rust",
       "type": "contributors",
       "section": "Contributors Wanted",
-      "alternativeTo": "Cursor / Sublime Text"
+      "alternativeTo": "Cursor / Sublime Text",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Biome",
@@ -26,7 +31,12 @@
       "goodFirstIssues": "https://github.com/biomejs/biome/labels/good%20first%20issue",
       "language": "Rust",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Nushell",
@@ -38,7 +48,12 @@
       "language": "Rust",
       "type": "contributors",
       "section": "Contributors Wanted",
-      "alternativeTo": "PowerShell / Zsh"
+      "alternativeTo": "PowerShell / Zsh",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Infisical",
@@ -49,7 +64,12 @@
       "goodFirstIssues": "https://github.com/Infisical/infisical/labels/good%20first%20issue",
       "language": "TypeScript / Go",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "ast-grep",
@@ -60,7 +80,12 @@
       "goodFirstIssues": "https://github.com/ast-grep/ast-grep/labels/good%20first%20issue",
       "language": "Rust",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cerbos",
@@ -71,7 +96,12 @@
       "goodFirstIssues": "https://github.com/cerbos/cerbos/labels/good%20first%20issue",
       "language": "Go",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Infracost",
@@ -82,7 +112,12 @@
       "goodFirstIssues": "https://github.com/infracost/infracost/labels/good%20first%20issue",
       "language": "Go",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "WezTerm",
@@ -94,7 +129,12 @@
       "language": "Rust / Lua",
       "type": "contributors",
       "section": "Contributors Wanted",
-      "alternativeTo": "iTerm2 / Warp Pro"
+      "alternativeTo": "iTerm2 / Warp Pro",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Casbin",
@@ -105,7 +145,12 @@
       "goodFirstIssues": "https://github.com/casbin/casbin/labels/good%20first%20issue",
       "language": "Go",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Source Ideas",
@@ -120,7 +165,12 @@
         "No Card Required"
       ],
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "Up-For-Grabs",
@@ -135,7 +185,12 @@
         "No Card Required"
       ],
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false
     },
     {
       "name": "freeCodeCamp",
@@ -146,7 +201,12 @@
       "goodFirstIssues": "https://github.com/freeCodeCamp/freeCodeCamp/labels/first%20timers%20only",
       "language": "TypeScript",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Excalidraw",
@@ -157,7 +217,12 @@
       "goodFirstIssues": "https://github.com/excalidraw/excalidraw/labels/good%20first%20issue",
       "language": "TypeScript",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Cal.com",
@@ -168,7 +233,12 @@
       "goodFirstIssues": "https://github.com/calcom/cal.com/labels/good%20first%20issue",
       "language": "TypeScript",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Documenso",
@@ -179,7 +249,12 @@
       "goodFirstIssues": "https://github.com/documenso/documenso/labels/good%20first%20issue",
       "language": "TypeScript",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Twenty",
@@ -192,7 +267,12 @@
       "type": "contributors",
       "section": "Contributors Wanted",
       "alternativeTo": "Salesforce / HubSpot CRM",
-      "dockerCompose": "services:\n  twenty:\n    image: twentycrm/twenty:latest\n    container_name: twenty\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\""
+      "dockerCompose": "services:\n  twenty:\n    image: twentycrm/twenty:latest\n    container_name: twenty\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\"",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Ghost",
@@ -203,7 +283,12 @@
       "goodFirstIssues": "https://github.com/TryGhost/Ghost/labels/good%20first%20issue",
       "language": "JavaScript",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Chatwoot",
@@ -214,7 +299,12 @@
       "goodFirstIssues": "https://github.com/chatwoot/chatwoot/labels/good%20first%20issue",
       "language": "Ruby / Vue",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "AppFlowy",
@@ -225,7 +315,12 @@
       "goodFirstIssues": "https://github.com/AppFlowy-IO/AppFlowy/labels/good%20first%20issue",
       "language": "Flutter / Rust",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Affine",
@@ -236,7 +331,12 @@
       "goodFirstIssues": "https://github.com/toeverything/AFFiNE/labels/good%20first%20issue",
       "language": "TypeScript / Rust",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Dub.co",
@@ -247,7 +347,12 @@
       "goodFirstIssues": "https://github.com/dubinc/dub/labels/good%20first%20issue",
       "language": "TypeScript",
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 100,
+      "compactedTokens": 35,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "Open Wearables",
@@ -268,7 +373,12 @@
         "python"
       ],
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     },
     {
       "name": "MCPShelf (Good First Issues)",
@@ -288,7 +398,12 @@
         "good-first-issue"
       ],
       "type": "contributors",
-      "section": "Contributors Wanted"
+      "section": "Contributors Wanted",
+      "tokenFootprint": 120,
+      "compactedTokens": 42,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true
     }
   ]
 }
