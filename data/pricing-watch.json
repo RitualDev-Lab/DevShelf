@@ -1,0 +1,2583 @@
+{
+  "updatedAt": "2026-12-05T02:16:15.951Z",
+  "baselineCount": 395,
+  "alertCount": 0,
+  "baselines": {
+    "PromptShield": {
+      "name": "PromptShield",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AgentShield": {
+      "name": "AgentShield",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "mcp-monetize": {
+      "name": "mcp-monetize",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MCPShelf": {
+      "name": "MCPShelf",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "HOL Guard": {
+      "name": "HOL Guard",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Ollama": {
+      "name": "Ollama",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Dify": {
+      "name": "Dify",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "vLLM": {
+      "name": "vLLM",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open-WebUI": {
+      "name": "Open-WebUI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "YYLO": {
+      "name": "YYLO",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LocalAI": {
+      "name": "LocalAI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AnythingLLM": {
+      "name": "AnythingLLM",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Flowise": {
+      "name": "Flowise",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Langflow": {
+      "name": "Langflow",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Jan": {
+      "name": "Jan",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LibreChat": {
+      "name": "LibreChat",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Fabric": {
+      "name": "Fabric",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Aider": {
+      "name": "Aider",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "OpenHands": {
+      "name": "OpenHands",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Continue": {
+      "name": "Continue",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "llama.cpp": {
+      "name": "llama.cpp",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LiteLLM": {
+      "name": "LiteLLM",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PrivateGPT": {
+      "name": "PrivateGPT",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GPT4All": {
+      "name": "GPT4All",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Tabby": {
+      "name": "Tabby",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Khoj": {
+      "name": "Khoj",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LlamaIndex": {
+      "name": "LlamaIndex",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LangChain": {
+      "name": "LangChain",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Instructor": {
+      "name": "Instructor",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MindsDB": {
+      "name": "MindsDB",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Chroma": {
+      "name": "Chroma",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Qdrant": {
+      "name": "Qdrant",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Milvus": {
+      "name": "Milvus",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Weaviate": {
+      "name": "Weaviate",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bark": {
+      "name": "Bark",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Whisper.cpp": {
+      "name": "Whisper.cpp",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ComfyUI": {
+      "name": "ComfyUI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SearXNG": {
+      "name": "SearXNG",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "RAGFlow": {
+      "name": "RAGFlow",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Mem0": {
+      "name": "Mem0",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open-Interpreter": {
+      "name": "Open-Interpreter",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "TGI (Text Generation Inference)": {
+      "name": "TGI (Text Generation Inference)",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SGLang": {
+      "name": "SGLang",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "TensorRT-LLM": {
+      "name": "TensorRT-LLM",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ExLlamaV2": {
+      "name": "ExLlamaV2",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "llamafile": {
+      "name": "llamafile",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Aphrodite Engine": {
+      "name": "Aphrodite Engine",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AutoGPT": {
+      "name": "AutoGPT",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CrewAI": {
+      "name": "CrewAI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AutoGen": {
+      "name": "AutoGen",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MetaGPT": {
+      "name": "MetaGPT",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ChatDev": {
+      "name": "ChatDev",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SuperAGI": {
+      "name": "SuperAGI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Unsloth": {
+      "name": "Unsloth",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Axolotl": {
+      "name": "Axolotl",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LLaMA-Factory": {
+      "name": "LLaMA-Factory",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AutoAWQ": {
+      "name": "AutoAWQ",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AutoGPTQ": {
+      "name": "AutoGPTQ",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "bitsandbytes": {
+      "name": "bitsandbytes",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PEFT": {
+      "name": "PEFT",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "TRL": {
+      "name": "TRL",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Ragas": {
+      "name": "Ragas",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "DeepEval": {
+      "name": "DeepEval",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "NeMo-Guardrails": {
+      "name": "NeMo-Guardrails",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Guidance": {
+      "name": "Guidance",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Outlines": {
+      "name": "Outlines",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Promptfoo": {
+      "name": "Promptfoo",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Stable Diffusion WebUI": {
+      "name": "Stable Diffusion WebUI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "InvokeAI": {
+      "name": "InvokeAI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Fooocus": {
+      "name": "Fooocus",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LLaVA": {
+      "name": "LLaVA",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Segment Anything (SAM)": {
+      "name": "Segment Anything (SAM)",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "YOLOv8": {
+      "name": "YOLOv8",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PaddleOCR": {
+      "name": "PaddleOCR",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Kokoro-TTS": {
+      "name": "Kokoro-TTS",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Piper TTS": {
+      "name": "Piper TTS",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ChatTTS": {
+      "name": "ChatTTS",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Faster-Whisper": {
+      "name": "Faster-Whisper",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "pgvector": {
+      "name": "pgvector",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Faiss": {
+      "name": "Faiss",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LanceDB": {
+      "name": "LanceDB",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Vespa": {
+      "name": "Vespa",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Annoy": {
+      "name": "Annoy",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "BabyAGI": {
+      "name": "BabyAGI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "OpenCodeInterpreter": {
+      "name": "OpenCodeInterpreter",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LMQL": {
+      "name": "LMQL",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AutoRound": {
+      "name": "AutoRound",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SWE-agent": {
+      "name": "SWE-agent",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "DSPy": {
+      "name": "DSPy",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "FastChat": {
+      "name": "FastChat",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GPTCache": {
+      "name": "GPTCache",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MCP Dubai": {
+      "name": "MCP Dubai",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Eigenwise Toolshed": {
+      "name": "Eigenwise Toolshed",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Tale": {
+      "name": "Tale",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SkillPrism": {
+      "name": "SkillPrism",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "DBShield": {
+      "name": "DBShield",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Pydantic AI": {
+      "name": "Pydantic AI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LangGraph": {
+      "name": "LangGraph",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Browser Use": {
+      "name": "Browser Use",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Smolagents": {
+      "name": "Smolagents",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Mastra": {
+      "name": "Mastra",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Docling": {
+      "name": "Docling",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MarkItDown": {
+      "name": "MarkItDown",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AI Image Cleaner": {
+      "name": "AI Image Cleaner",
+      "freeTier": "Free Forever (No Card Required, Guest & Daily Credits)",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "easi.run": {
+      "name": "easi.run",
+      "freeTier": "Free self-hosted software. Hosting and external agent/model costs are separate.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "npmscan": {
+      "name": "npmscan",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CloudGPU MCP": {
+      "name": "CloudGPU MCP",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open Agent API": {
+      "name": "Open Agent API",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GitHub MCP Server": {
+      "name": "GitHub MCP Server",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Postgres MCP Server": {
+      "name": "Postgres MCP Server",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Playwright MCP Server": {
+      "name": "Playwright MCP Server",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SQLite MCP Server": {
+      "name": "SQLite MCP Server",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Fetch MCP Server": {
+      "name": "Fetch MCP Server",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "OSTUM Desktop": {
+      "name": "OSTUM Desktop",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Selvedge": {
+      "name": "Selvedge",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Transformer.gg": {
+      "name": "Transformer.gg",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "LocalRAG-Kit": {
+      "name": "LocalRAG-Kit",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SmarToken MCP": {
+      "name": "SmarToken MCP",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Cloud Alter Ego": {
+      "name": "Cloud Alter Ego",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SocialMediaScraper MCP (Python)": {
+      "name": "SocialMediaScraper MCP (Python)",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Yuvin Consequence Layer": {
+      "name": "Yuvin Consequence Layer",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "megaworking": {
+      "name": "megaworking",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Agent Desk": {
+      "name": "Agent Desk",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Left Unsaid Public Site Information": {
+      "name": "Left Unsaid Public Site Information",
+      "rateLimit": "No fixed quota specified in the public OpenAPI document",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open-Meteo": {
+      "name": "Open-Meteo",
+      "rateLimit": "10,000 req/day",
+      "numericQuota": 10000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GroqCloud Free Tier": {
+      "name": "GroqCloud Free Tier",
+      "rateLimit": "30 req/min",
+      "numericQuota": 30,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "JSONPlaceholder": {
+      "name": "JSONPlaceholder",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Hugging Face Serverless Inference": {
+      "name": "Hugging Face Serverless Inference",
+      "rateLimit": "Free monthly tier",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ipapi.co": {
+      "name": "ipapi.co",
+      "rateLimit": "1,000 req/day",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CoinGecko Free API": {
+      "name": "CoinGecko Free API",
+      "rateLimit": "30 req/min",
+      "numericQuota": 30,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Rest Countries": {
+      "name": "Rest Countries",
+      "rateLimit": "1,000 req/mo",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PokeAPI": {
+      "name": "PokeAPI",
+      "rateLimit": "100 req/min",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open Library": {
+      "name": "Open Library",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ReqRes": {
+      "name": "ReqRes",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ipify": {
+      "name": "ipify",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "DummyJSON": {
+      "name": "DummyJSON",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Nominatim OpenStreetMap": {
+      "name": "Nominatim OpenStreetMap",
+      "rateLimit": "1 req/sec",
+      "numericQuota": 1,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ExchangeRate-API": {
+      "name": "ExchangeRate-API",
+      "rateLimit": "1,500 req/month",
+      "numericQuota": 1500,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Cat Facts": {
+      "name": "Cat Facts",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Dog API": {
+      "name": "Dog API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Frankfurter": {
+      "name": "Frankfurter",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "NASA Open APIs": {
+      "name": "NASA Open APIs",
+      "rateLimit": "1,000 req/hr",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open Food Facts": {
+      "name": "Open Food Facts",
+      "rateLimit": "100 req/min",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open Brewery DB": {
+      "name": "Open Brewery DB",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Rick and Morty API": {
+      "name": "Rick and Morty API",
+      "rateLimit": "10,000 req/day",
+      "numericQuota": 10000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Gutendex": {
+      "name": "Gutendex",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "7Timer!": {
+      "name": "7Timer!",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "IP-API": {
+      "name": "IP-API",
+      "rateLimit": "45 req/min",
+      "numericQuota": 45,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Dictionary API": {
+      "name": "Dictionary API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "RoboHash": {
+      "name": "RoboHash",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "DiceBear": {
+      "name": "DiceBear",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Universities List API": {
+      "name": "Universities List API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Zippopotam.us": {
+      "name": "Zippopotam.us",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Chuck Norris Jokes API": {
+      "name": "Chuck Norris Jokes API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bored API": {
+      "name": "Bored API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Agify.io": {
+      "name": "Agify.io",
+      "rateLimit": "1,000 req/day",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Genderize.io": {
+      "name": "Genderize.io",
+      "rateLimit": "1,000 req/day",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Nationalize.io": {
+      "name": "Nationalize.io",
+      "rateLimit": "1,000 req/day",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "RandomUser.me": {
+      "name": "RandomUser.me",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Httpbin.org": {
+      "name": "Httpbin.org",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "RequestBin": {
+      "name": "RequestBin",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Postman Echo": {
+      "name": "Postman Echo",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "JSONBin.io": {
+      "name": "JSONBin.io",
+      "rateLimit": "10,000 req/mo",
+      "numericQuota": 10000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Mocky.io": {
+      "name": "Mocky.io",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Beeceptor": {
+      "name": "Beeceptor",
+      "rateLimit": "50 req/day",
+      "numericQuota": 50,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Binlist": {
+      "name": "Binlist",
+      "rateLimit": "10 req/min",
+      "numericQuota": 10,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Hacker News Firebase API": {
+      "name": "Hacker News Firebase API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Dev.to API": {
+      "name": "Dev.to API",
+      "rateLimit": "30 req/30sec",
+      "numericQuota": 30,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Reddit JSON API": {
+      "name": "Reddit JSON API",
+      "rateLimit": "60 req/min",
+      "numericQuota": 60,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Wikipedia REST API": {
+      "name": "Wikipedia REST API",
+      "rateLimit": "200 req/sec",
+      "numericQuota": 200,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Wikidata SPARQL API": {
+      "name": "Wikidata SPARQL API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Archive.org API": {
+      "name": "Archive.org API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Geocode.xyz": {
+      "name": "Geocode.xyz",
+      "rateLimit": "1 req/sec",
+      "numericQuota": 1,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Sunrise-Sunset.org API": {
+      "name": "Sunrise-Sunset.org API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "USGS Earthquake API": {
+      "name": "USGS Earthquake API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "OpenSky Network API": {
+      "name": "OpenSky Network API",
+      "rateLimit": "100 req/day",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "TVMaze API": {
+      "name": "TVMaze API",
+      "rateLimit": "20 req/10sec",
+      "numericQuota": 20,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "The Movie Database (TMDB) API": {
+      "name": "The Movie Database (TMDB) API",
+      "rateLimit": "50 req/sec",
+      "numericQuota": 50,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AniList GraphQL API": {
+      "name": "AniList GraphQL API",
+      "rateLimit": "90 req/min",
+      "numericQuota": 90,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Jikan API": {
+      "name": "Jikan API",
+      "rateLimit": "60 req/min",
+      "numericQuota": 60,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open Trivia DB": {
+      "name": "Open Trivia DB",
+      "rateLimit": "1 req/5sec",
+      "numericQuota": 1,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "xkcd JSON API": {
+      "name": "xkcd JSON API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PoetryDB": {
+      "name": "PoetryDB",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Quotable API": {
+      "name": "Quotable API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Advice Slip API": {
+      "name": "Advice Slip API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Cataas (Cat as a service)": {
+      "name": "Cataas (Cat as a service)",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "RandomFox API": {
+      "name": "RandomFox API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Shibe.Online": {
+      "name": "Shibe.Online",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "FishWatch API": {
+      "name": "FishWatch API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SpaceX REST API": {
+      "name": "SpaceX REST API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Launch Library 2": {
+      "name": "Launch Library 2",
+      "rateLimit": "15 req/hr",
+      "numericQuota": 15,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Solar System OpenData API": {
+      "name": "Solar System OpenData API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "QR Code Generator API": {
+      "name": "QR Code Generator API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "URLhaus Malware API": {
+      "name": "URLhaus Malware API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Have I Been Pwned Pwned Passwords": {
+      "name": "Have I Been Pwned Pwned Passwords",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Coinpaprika API": {
+      "name": "Coinpaprika API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CryptoCompare API": {
+      "name": "CryptoCompare API",
+      "rateLimit": "100,000 req/mo",
+      "numericQuota": 100000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open-Meteo Air Quality": {
+      "name": "Open-Meteo Air Quality",
+      "rateLimit": "10,000 req/day",
+      "numericQuota": 10000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open Library Covers API": {
+      "name": "Open Library Covers API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Meme Generator API": {
+      "name": "Meme Generator API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "JokeAPI": {
+      "name": "JokeAPI",
+      "rateLimit": "120 req/min",
+      "numericQuota": 120,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Deck of Cards API": {
+      "name": "Deck of Cards API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Open Source Licenses API": {
+      "name": "Open Source Licenses API",
+      "rateLimit": "60 req/hr",
+      "numericQuota": 60,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "REST Countries v3": {
+      "name": "REST Countries v3",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Carbon Interface API": {
+      "name": "Carbon Interface API",
+      "rateLimit": "200 req/mo",
+      "numericQuota": 200,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Genderize API": {
+      "name": "Genderize API",
+      "rateLimit": "1,000 req/day",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Agify API": {
+      "name": "Agify API",
+      "rateLimit": "1,000 req/day",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Nationalize API": {
+      "name": "Nationalize API",
+      "rateLimit": "1,000 req/day",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Public APIs Index": {
+      "name": "Public APIs Index",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ipinfo.io Lite": {
+      "name": "ipinfo.io Lite",
+      "rateLimit": "50,000 req/mo",
+      "numericQuota": 50000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Big Data Cloud Free IP": {
+      "name": "Big Data Cloud Free IP",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Free Dictionary": {
+      "name": "Free Dictionary",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bored API Mirror": {
+      "name": "Bored API Mirror",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Corporate Bullshit Generator": {
+      "name": "Corporate Bullshit Generator",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Evil Insult Generator": {
+      "name": "Evil Insult Generator",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Geek Jokes API": {
+      "name": "Geek Jokes API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Kanye Rest": {
+      "name": "Kanye Rest",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Tronald Dump API": {
+      "name": "Tronald Dump API",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "FoxPics": {
+      "name": "FoxPics",
+      "rateLimit": "Unlimited",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Court Rules": {
+      "name": "Court Rules",
+      "rateLimit": "Generous Free Tier",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Arcmira: YouTube Transcript Search": {
+      "name": "Arcmira: YouTube Transcript Search",
+      "rateLimit": "60 requests per minute per key; 1,000 included credits per month. First five search passages per request use zero credits. The Free plan withholds the newest 30 days and later result pages. No card required; Free is not a time-limited trial. Premium transcripts and sponsor research use paid plans.\n\nCurrent limits: https://arcmira.com/docs/usage-and-billing",
+      "numericQuota": 60,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Caption-Pack API": {
+      "name": "Caption-Pack API",
+      "rateLimit": "5 req/hour (Playground)",
+      "numericQuota": 5,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Invokely": {
+      "name": "Invokely",
+      "rateLimit": "500 calls/month; MCP trial 25/day per IP",
+      "numericQuota": 500,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CurlShot": {
+      "name": "CurlShot",
+      "rateLimit": "100 screenshots/month (resets monthly), 10 requests/minute; failed renders and cache hits not counted",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CareJobs.Now Open Healthcare Jobs and Pay Data": {
+      "name": "CareJobs.Now Open Healthcare Jobs and Pay Data",
+      "rateLimit": "Unlimited (no key, read-only, cached static JSON)",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "QuelLLM": {
+      "name": "QuelLLM",
+      "rateLimit": "No numerical rate limit is published. Static, read-only JSON with no account, API key or card; consumers should cache responses.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "unicum.gg": {
+      "name": "unicum.gg",
+      "rateLimit": "No fixed quota, fair use. Every endpoint is free and keyless.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "AgentSandboxes": {
+      "name": "AgentSandboxes",
+      "rateLimit": "300 requests per 60 seconds",
+      "numericQuota": 300,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Agent Wallet Index": {
+      "name": "Agent Wallet Index",
+      "rateLimit": "300 requests per 60 seconds",
+      "numericQuota": 300,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CreditUnions": {
+      "name": "CreditUnions",
+      "rateLimit": "300 requests per 60 seconds",
+      "numericQuota": 300,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bucketlist.nl Dream of the Day": {
+      "name": "Bucketlist.nl Dream of the Day",
+      "rateLimit": "No numeric request quota or reset period is published in the official documentation. The selected content changes daily; that content schedule does not specify the number of permitted requests.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Datacircle": {
+      "name": "Datacircle",
+      "rateLimit": "60 calls/min",
+      "numericQuota": 60,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "链小知区块链 (Lianxiaozhi)": {
+      "name": "链小知区块链 (Lianxiaozhi)",
+      "rateLimit": "A fixed request quota is not published in the documentation reviewed. The API is currently free and anonymous; respect Cache-Control, ETag and Retry-After. This is not a claim of unlimited usage.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "BeliefState Company Coverage API": {
+      "name": "BeliefState Company Coverage API",
+      "rateLimit": "A fixed quota is not published. The coverage request is free and keyless.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Cloudbrowser REST API": {
+      "name": "Cloudbrowser REST API",
+      "rateLimit": "1 browser-hour per UTC calendar month, with 1 running browser at a time. Reaching that limit pauses the browser until the allowance resets or the user upgrades. There is no Free-plan overage charge.",
+      "numericQuota": 1,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Anansi Haven (hosted remote MCP server)": {
+      "name": "Anansi Haven (hosted remote MCP server)",
+      "rateLimit": "No published limit for the free tools (no key needed); intended for agent/server-side use",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MacroDial Public Knowledge API": {
+      "name": "MacroDial Public Knowledge API",
+      "rateLimit": "No published fixed quota",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "FairValid Customer API and MCP Integration": {
+      "name": "FairValid Customer API and MCP Integration",
+      "rateLimit": "Account credits and service limits apply; 300 shared free credits monthly",
+      "numericQuota": 300,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "HeightPair MCP": {
+      "name": "HeightPair MCP",
+      "rateLimit": "No published numeric request quota.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Melega Space Public Read API": {
+      "name": "Melega Space Public Read API",
+      "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "IQInsight MCP": {
+      "name": "IQInsight MCP",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Pool Care Calculators MCP": {
+      "name": "Pool Care Calculators MCP",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "WordSearchClub MCP": {
+      "name": "WordSearchClub MCP",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "JotOak MCP": {
+      "name": "JotOak MCP",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Raploom MCP": {
+      "name": "Raploom MCP",
+      "rateLimit": "No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bigger vs Measurements MCP": {
+      "name": "Bigger vs Measurements MCP",
+      "rateLimit": "Not published.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "FameMetric oEmbed": {
+      "name": "FameMetric oEmbed",
+      "rateLimit": "Not published. The comparison response advertises a five-minute public cache.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Nameidea MCP": {
+      "name": "Nameidea MCP",
+      "rateLimit": "Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.",
+      "numericQuota": 120,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Keenable": {
+      "name": "Keenable",
+      "rateLimit": "1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month",
+      "numericQuota": 1000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MAILALO Public Discovery API": {
+      "name": "MAILALO Public Discovery API",
+      "rateLimit": "No numeric quota verified for the public discovery GETs.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Giky API Model Catalog": {
+      "name": "Giky API Model Catalog",
+      "rateLimit": "No numeric rate limit published for the read-only catalog endpoint.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GimmeProxy": {
+      "name": "GimmeProxy",
+      "rateLimit": "50 requests per IP per day without an account or API key (Rate-Limit-Total: 50); higher limits available on keyed plans.",
+      "numericQuota": 50,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Supabase": {
+      "name": "Supabase",
+      "freeTier": "500MB DB, 50k monthly active users, 1GB storage",
+      "numericQuota": 500000000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Neon": {
+      "name": "Neon",
+      "freeTier": "0.5 GB storage, instant branching, scale-to-zero",
+      "numericQuota": 0.5,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Cloudflare Workers": {
+      "name": "Cloudflare Workers",
+      "freeTier": "100,000 requests/day, KV store, D1 SQL database",
+      "numericQuota": 100000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Clerk": {
+      "name": "Clerk",
+      "freeTier": "10,000 monthly active users, social logins, MFA",
+      "numericQuota": 10000000000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Resend": {
+      "name": "Resend",
+      "freeTier": "3,000 emails/month, 100 emails/day, 1 custom domain",
+      "numericQuota": 3000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PocketBase": {
+      "name": "PocketBase",
+      "freeTier": "100% Free & Open Source, single binary self-hostable",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Appwrite": {
+      "name": "Appwrite",
+      "freeTier": "Free Cloud Tier: 2 projects, 75k monthly active users, 2GB storage",
+      "numericQuota": 2,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Fly.io": {
+      "name": "Fly.io",
+      "freeTier": "Free allowance: up to 3 shared-cpu-1x VMs, 3GB persistent storage",
+      "numericQuota": 3,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Render": {
+      "name": "Render",
+      "freeTier": "Free static sites, free web services (750 hrs/mo), free PostgreSQL",
+      "numericQuota": 750,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Koyeb": {
+      "name": "Koyeb",
+      "freeTier": "Free Eco tier: 1 web service, 512MB RAM, global edge network",
+      "numericQuota": 1,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Auth.js": {
+      "name": "Auth.js",
+      "freeTier": "100% Free & Open Source, self-hostable with unlimited users",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Better Auth": {
+      "name": "Better Auth",
+      "freeTier": "100% Free & Open Source framework",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Lucia": {
+      "name": "Lucia",
+      "freeTier": "100% Free & Open Source",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SuperTokens": {
+      "name": "SuperTokens",
+      "freeTier": "Free self-hosted community edition; Free cloud tier up to 5,000 MAU",
+      "numericQuota": 5000000000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Logto": {
+      "name": "Logto",
+      "freeTier": "Free self-hosted version; Free cloud tier for up to 50k MAU",
+      "numericQuota": 50000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Coolify": {
+      "name": "Coolify",
+      "freeTier": "100% Free & Open Source self-hosted on your own server or VPS",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Dokku": {
+      "name": "Dokku",
+      "freeTier": "100% Free & Open Source",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CapRover": {
+      "name": "CapRover",
+      "freeTier": "100% Free & Open Source",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Easypanel": {
+      "name": "Easypanel",
+      "freeTier": "Free forever: up to 3 projects, unlimited services and deployments, basic monitoring. Requires your own server; hosting costs are separate.",
+      "numericQuota": 3,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Turso": {
+      "name": "Turso",
+      "freeTier": "Free Starter Tier: 9GB storage, 500 databases, and 1B row reads/mo",
+      "numericQuota": 9,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Upstash": {
+      "name": "Upstash",
+      "freeTier": "10,000 commands/day free for Redis, 10,000 messages/day for Kafka",
+      "numericQuota": 10000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PostHog": {
+      "name": "PostHog",
+      "freeTier": "1,000,000 events/month, 5,000 session recordings/month permanently free",
+      "numericQuota": 1000000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Umami": {
+      "name": "Umami",
+      "freeTier": "100% Free & Open Source self-hosted; Free cloud tier available",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Directus": {
+      "name": "Directus",
+      "freeTier": "100% Free & Open Source Community Edition",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Strapi": {
+      "name": "Strapi",
+      "freeTier": "100% Free & Open Source Community Edition",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MinIO": {
+      "name": "MinIO",
+      "freeTier": "100% Free & Open Source GNU AGPLv3",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GlitchTip": {
+      "name": "GlitchTip",
+      "freeTier": "100% Free & Open Source; Free hosted tier with 1,000 events/mo",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Meilisearch": {
+      "name": "Meilisearch",
+      "freeTier": "100% Free & Open Source MIT binary; Free trial on Meilisearch Cloud",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Typesense": {
+      "name": "Typesense",
+      "freeTier": "100% Free & Open Source GPLv3; Free sandbox environment",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Qdrant Cloud": {
+      "name": "Qdrant Cloud",
+      "freeTier": "1GB permanent free cluster with 0.5 vCPU on Qdrant Cloud; 100% Free Open Source",
+      "numericQuota": 1,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Railway": {
+      "name": "Railway",
+      "freeTier": "Free trial credit of $5 for new projects with zero setup",
+      "numericQuota": 5,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Oracle Cloud Always Free": {
+      "name": "Oracle Cloud Always Free",
+      "freeTier": "4 OCPU, 24GB RAM Arm compute, 2 AMD micro VMs, 200GB storage",
+      "numericQuota": 4,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Deno Deploy": {
+      "name": "Deno Deploy",
+      "freeTier": "1,000,000 requests/month, 100 GiB outbound transfer",
+      "numericQuota": 1000000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Vercel": {
+      "name": "Vercel",
+      "freeTier": "Free Hobby Plan: 100GB bandwidth, automated CI/CD previews, serverless functions",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Netlify": {
+      "name": "Netlify",
+      "freeTier": "Free Starter Tier: 100GB bandwidth/mo, 300 build minutes/mo",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Cloudflare Pages": {
+      "name": "Cloudflare Pages",
+      "freeTier": "Unlimited sites, unlimited requests, 500 builds per month",
+      "numericQuota": 500,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GitHub Pages": {
+      "name": "GitHub Pages",
+      "freeTier": "100% Free with 1GB repository size limit and 100GB bandwidth/mo",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "GitLab Pages": {
+      "name": "GitLab Pages",
+      "freeTier": "100% Free with custom domain support and Let's Encrypt SSL",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Glitch": {
+      "name": "Glitch",
+      "freeTier": "Free public hosting with auto-sleep after inactivity",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "deed.page": {
+      "name": "deed.page",
+      "freeTier": "Free plan: 25 sites, 25 MB per site, 60 publishes/hour, 10 retained versions, 1 custom domain",
+      "numericQuota": 25,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Sandscale": {
+      "name": "Sandscale",
+      "freeTier": "Free plan: 100 awake vCPU-hours/month, 3 boxes at once, 5 GB storage, one workspace",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Aiven Free Tier": {
+      "name": "Aiven Free Tier",
+      "freeTier": "Free tier PostgreSQL / MySQL single-node with 1GB RAM and 5GB storage",
+      "numericQuota": 1,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MongoDB Atlas": {
+      "name": "MongoDB Atlas",
+      "freeTier": "Shared M0 cluster with 512MB storage and shared RAM permanently free",
+      "numericQuota": 0,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Redis Cloud": {
+      "name": "Redis Cloud",
+      "freeTier": "Free 30MB database with high throughput and basic persistence",
+      "numericQuota": 30000000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CockroachDB Serverless": {
+      "name": "CockroachDB Serverless",
+      "freeTier": "Free tier with 10GB storage and 50M Request Units per month",
+      "numericQuota": 10,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "TiDB Serverless": {
+      "name": "TiDB Serverless",
+      "freeTier": "Free tier with 5GB row storage, 5GB columnar storage, and 50M RU/mo",
+      "numericQuota": 5,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Backblaze B2": {
+      "name": "Backblaze B2",
+      "freeTier": "10GB permanent free storage and 1GB/day free download bandwidth",
+      "numericQuota": 10,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Scaleway Stardust & Object Storage": {
+      "name": "Scaleway Stardust & Object Storage",
+      "freeTier": "75GB free Object Storage per month permanently",
+      "numericQuota": 75,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Keycloak": {
+      "name": "Keycloak",
+      "freeTier": "100% Free & Open Source Apache-2.0, self-hostable",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Authentik": {
+      "name": "Authentik",
+      "freeTier": "100% Free & Open Source GNU GPLv3",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Authelia": {
+      "name": "Authelia",
+      "freeTier": "100% Free & Open Source Apache-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Zitadel": {
+      "name": "Zitadel",
+      "freeTier": "100% Free Open Source self-hosted; Free cloud tier with 25k requests/mo",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "FusionAuth": {
+      "name": "FusionAuth",
+      "freeTier": "Free Community Edition with unlimited users and basic MFA",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Casdoor": {
+      "name": "Casdoor",
+      "freeTier": "100% Free & Open Source Apache-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Ory Kratos": {
+      "name": "Ory Kratos",
+      "freeTier": "100% Free & Open Source Apache-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Portainer Community": {
+      "name": "Portainer Community",
+      "freeTier": "100% Free & Open Source Community Edition",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Nginx Proxy Manager": {
+      "name": "Nginx Proxy Manager",
+      "freeTier": "100% Free & Open Source MIT",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Traefik Community": {
+      "name": "Traefik Community",
+      "freeTier": "100% Free & Open Source Apache-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Caddy Web Server": {
+      "name": "Caddy Web Server",
+      "freeTier": "100% Free & Open Source Apache-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "CasaOS": {
+      "name": "CasaOS",
+      "freeTier": "100% Free & Open Source Apache-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Umbrel": {
+      "name": "Umbrel",
+      "freeTier": "100% Free & Open Source",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "YunoHost": {
+      "name": "YunoHost",
+      "freeTier": "100% Free & Open Source GPL-3.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "RabbitMQ": {
+      "name": "RabbitMQ",
+      "freeTier": "100% Free & Open Source MPL-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Eclipse Mosquitto": {
+      "name": "Eclipse Mosquitto",
+      "freeTier": "100% Free & Open Source EPL-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "EMQX": {
+      "name": "EMQX",
+      "freeTier": "100% Free Open Source Community Edition; Free cloud tier",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Brevo (formerly Sendinblue)": {
+      "name": "Brevo (formerly Sendinblue)",
+      "freeTier": "300 emails/day permanently free with unlimited contacts",
+      "numericQuota": 300,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SendGrid Free Tier": {
+      "name": "SendGrid Free Tier",
+      "freeTier": "100 emails/day permanently free",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Mailgun Free Foundation": {
+      "name": "Mailgun Free Foundation",
+      "freeTier": "5,000 free emails for 1 month, then low pay-as-you-grow",
+      "numericQuota": 5000,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Plausible Analytics Self-Hosted": {
+      "name": "Plausible Analytics Self-Hosted",
+      "freeTier": "100% Free & Open Source AGPLv3 for self-hosters",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Grafana OSS": {
+      "name": "Grafana OSS",
+      "freeTier": "100% Free & Open Source AGPLv3 self-hosted",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Prometheus": {
+      "name": "Prometheus",
+      "freeTier": "100% Free & Open Source Apache-2.0",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Uptime Kuma": {
+      "name": "Uptime Kuma",
+      "freeTier": "100% Free & Open Source MIT",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Dragonfly": {
+      "name": "Dragonfly",
+      "freeTier": "100% Free & Open Source BSL",
+      "numericQuota": 100,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SiteWatcher": {
+      "name": "SiteWatcher",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MockForge AI": {
+      "name": "MockForge AI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Agent QA": {
+      "name": "Agent QA",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Playwright": {
+      "name": "Playwright",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Vitest": {
+      "name": "Vitest",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "k6": {
+      "name": "k6",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bruno": {
+      "name": "Bruno",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Hoppscotch": {
+      "name": "Hoppscotch",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Mockoon": {
+      "name": "Mockoon",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Artillery": {
+      "name": "Artillery",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Locust": {
+      "name": "Locust",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MSW (Mock Service Worker)": {
+      "name": "MSW (Mock Service Worker)",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Vegeta": {
+      "name": "Vegeta",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Cypress": {
+      "name": "Cypress",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Jest": {
+      "name": "Jest",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "WireMock": {
+      "name": "WireMock",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Prism": {
+      "name": "Prism",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Lighthouse CI": {
+      "name": "Lighthouse CI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Axe-core": {
+      "name": "Axe-core",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Faker": {
+      "name": "Faker",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Pact": {
+      "name": "Pact",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Stryker": {
+      "name": "Stryker",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Taiko": {
+      "name": "Taiko",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Autocannon": {
+      "name": "Autocannon",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Insomnia": {
+      "name": "Insomnia",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Trivy": {
+      "name": "Trivy",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Semgrep": {
+      "name": "Semgrep",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "SonarQube Community": {
+      "name": "SonarQube Community",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Newman": {
+      "name": "Newman",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "PactumJS": {
+      "name": "PactumJS",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Karate Framework": {
+      "name": "Karate Framework",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "RestAssured": {
+      "name": "RestAssured",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Dredd": {
+      "name": "Dredd",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Schemathesis": {
+      "name": "Schemathesis",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Puppeteer": {
+      "name": "Puppeteer",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Selenium": {
+      "name": "Selenium",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Appium": {
+      "name": "Appium",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Maestro": {
+      "name": "Maestro",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Detox": {
+      "name": "Detox",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "WebdriverIO": {
+      "name": "WebdriverIO",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Nightwatch.js": {
+      "name": "Nightwatch.js",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Gatling": {
+      "name": "Gatling",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "JMeter": {
+      "name": "JMeter",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Wrk": {
+      "name": "Wrk",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Hey": {
+      "name": "Hey",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Drill": {
+      "name": "Drill",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Checkov": {
+      "name": "Checkov",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Hadolint": {
+      "name": "Hadolint",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bandit": {
+      "name": "Bandit",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Brakeman": {
+      "name": "Brakeman",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Safety-CLI": {
+      "name": "Safety-CLI",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "OWASP ZAP": {
+      "name": "OWASP ZAP",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Nuclei": {
+      "name": "Nuclei",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Pa11y": {
+      "name": "Pa11y",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "BackstopJS": {
+      "name": "BackstopJS",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Pixelmatch": {
+      "name": "Pixelmatch",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Loki": {
+      "name": "Loki",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Lost-Pixel": {
+      "name": "Lost-Pixel",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "MockServer": {
+      "name": "MockServer",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "JSON-Server": {
+      "name": "JSON-Server",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Mimesis": {
+      "name": "Mimesis",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Bogus": {
+      "name": "Bogus",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Testcontainers": {
+      "name": "Testcontainers",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Clockshift": {
+      "name": "Clockshift",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "OutageFence by Slanta Cause": {
+      "name": "OutageFence by Slanta Cause",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Oh My Android": {
+      "name": "Oh My Android",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "web-sec-auditor": {
+      "name": "web-sec-auditor",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "VibeLocked LeakCheck": {
+      "name": "VibeLocked LeakCheck",
+      "freeTier": "Permanent free read-only scan; no account or card required. Not a trial.",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "Treseko Community": {
+      "name": "Treseko Community",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    },
+    "ShipWren mobile config checker": {
+      "name": "ShipWren mobile config checker",
+      "numericQuota": null,
+      "verifiedZeroPaywall": true,
+      "snapshotAt": "2026-12-05T02:16:15.951Z"
+    }
+  },
+  "alerts": {}
+}

@@ -1,6 +1,6 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-05T02:06:10.087Z",
+  "updatedAt": "2026-12-05T02:19:12.393Z",
   "slug": "ai",
   "name": "AI Agents & Local LLMs",
   "count": 123,
@@ -29,7 +29,13 @@
       "compactedTokens": 56,
       "sandboxScore": 9.6,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AgentShield",
@@ -55,7 +61,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.6,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "mcp-monetize",
@@ -78,7 +90,13 @@
       "compactedTokens": 56,
       "sandboxScore": 9.6,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "MCPShelf",
@@ -103,7 +121,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.6,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "HOL Guard",
@@ -122,7 +146,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Ollama",
@@ -146,7 +176,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Dify",
@@ -168,7 +204,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "vLLM",
@@ -191,7 +233,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Open-WebUI",
@@ -213,7 +261,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "YYLO",
@@ -235,7 +289,13 @@
       "compactedTokens": 65,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LocalAI",
@@ -259,7 +319,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AnythingLLM",
@@ -282,7 +348,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Flowise",
@@ -304,7 +376,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Langflow",
@@ -327,7 +405,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Jan",
@@ -349,7 +433,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LibreChat",
@@ -373,7 +463,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Fabric",
@@ -395,7 +491,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Aider",
@@ -417,7 +519,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "OpenHands",
@@ -440,7 +548,13 @@
       "compactedTokens": 65,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Continue",
@@ -462,7 +576,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "llama.cpp",
@@ -484,7 +604,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LiteLLM",
@@ -505,7 +631,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "PrivateGPT",
@@ -527,7 +659,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "GPT4All",
@@ -548,7 +686,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Tabby",
@@ -570,7 +714,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Khoj",
@@ -592,7 +742,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LlamaIndex",
@@ -613,7 +769,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LangChain",
@@ -635,7 +797,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Instructor",
@@ -656,7 +824,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "MindsDB",
@@ -677,7 +851,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Chroma",
@@ -698,7 +878,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Qdrant",
@@ -721,7 +907,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Milvus",
@@ -743,7 +935,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Weaviate",
@@ -765,7 +963,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Bark",
@@ -786,7 +990,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Whisper.cpp",
@@ -808,7 +1018,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "ComfyUI",
@@ -829,7 +1045,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SearXNG",
@@ -852,7 +1074,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "RAGFlow",
@@ -874,7 +1102,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Mem0",
@@ -896,7 +1130,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Open-Interpreter",
@@ -917,7 +1157,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "TGI (Text Generation Inference)",
@@ -939,7 +1185,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SGLang",
@@ -961,7 +1213,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "TensorRT-LLM",
@@ -983,7 +1241,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "ExLlamaV2",
@@ -1004,7 +1268,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "llamafile",
@@ -1025,7 +1295,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Aphrodite Engine",
@@ -1046,7 +1322,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AutoGPT",
@@ -1067,7 +1349,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "CrewAI",
@@ -1088,7 +1376,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AutoGen",
@@ -1109,7 +1403,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "MetaGPT",
@@ -1131,7 +1431,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "ChatDev",
@@ -1152,7 +1458,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SuperAGI",
@@ -1174,7 +1486,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Unsloth",
@@ -1196,7 +1514,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Axolotl",
@@ -1217,7 +1541,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LLaMA-Factory",
@@ -1238,7 +1568,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AutoAWQ",
@@ -1259,7 +1595,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AutoGPTQ",
@@ -1280,7 +1622,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "bitsandbytes",
@@ -1301,7 +1649,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "PEFT",
@@ -1322,7 +1676,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "TRL",
@@ -1343,7 +1703,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Ragas",
@@ -1365,7 +1731,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "DeepEval",
@@ -1386,7 +1758,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "NeMo-Guardrails",
@@ -1407,7 +1785,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Guidance",
@@ -1428,7 +1812,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Outlines",
@@ -1449,7 +1839,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Promptfoo",
@@ -1471,7 +1867,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Stable Diffusion WebUI",
@@ -1492,7 +1894,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "InvokeAI",
@@ -1513,7 +1921,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Fooocus",
@@ -1534,7 +1948,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LLaVA",
@@ -1555,7 +1975,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Segment Anything (SAM)",
@@ -1576,7 +2002,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "YOLOv8",
@@ -1597,7 +2029,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "PaddleOCR",
@@ -1619,7 +2057,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Kokoro-TTS",
@@ -1640,7 +2084,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Piper TTS",
@@ -1662,7 +2112,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "ChatTTS",
@@ -1683,7 +2139,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Faster-Whisper",
@@ -1704,7 +2166,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "pgvector",
@@ -1726,7 +2194,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Faiss",
@@ -1747,7 +2221,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LanceDB",
@@ -1769,7 +2249,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Vespa",
@@ -1790,7 +2276,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Annoy",
@@ -1811,7 +2303,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "BabyAGI",
@@ -1832,7 +2330,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "OpenCodeInterpreter",
@@ -1854,7 +2358,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LMQL",
@@ -1875,7 +2385,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AutoRound",
@@ -1896,7 +2412,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SWE-agent",
@@ -1918,7 +2440,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "DSPy",
@@ -1939,7 +2467,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "FastChat",
@@ -1960,7 +2494,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "GPTCache",
@@ -1981,7 +2521,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "MCP Dubai",
@@ -2002,7 +2548,13 @@
       "compactedTokens": 65,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Eigenwise Toolshed",
@@ -2018,7 +2570,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Tale",
@@ -2034,7 +2592,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SkillPrism",
@@ -2052,7 +2616,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.6,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "DBShield",
@@ -2071,7 +2641,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.6,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Pydantic AI",
@@ -2087,7 +2663,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LangGraph",
@@ -2103,7 +2685,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Browser Use",
@@ -2119,7 +2707,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Smolagents",
@@ -2135,7 +2729,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Mastra",
@@ -2151,7 +2751,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Docling",
@@ -2167,7 +2773,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "MarkItDown",
@@ -2183,7 +2795,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "AI Image Cleaner",
@@ -2201,7 +2819,13 @@
       "compactedTokens": 56,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "easi.run",
@@ -2223,7 +2847,13 @@
       "compactedTokens": 56,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "npmscan",
@@ -2244,7 +2874,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "CloudGPU MCP",
@@ -2260,7 +2896,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Open Agent API",
@@ -2276,7 +2918,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "GitHub MCP Server",
@@ -2297,7 +2945,13 @@
       "compactedTokens": 65,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Postgres MCP Server",
@@ -2318,7 +2972,13 @@
       "compactedTokens": 56,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Playwright MCP Server",
@@ -2339,7 +2999,13 @@
       "compactedTokens": 56,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SQLite MCP Server",
@@ -2360,7 +3026,13 @@
       "compactedTokens": 56,
       "sandboxScore": 7.9,
       "sandboxTier": "Safe-for-Agents",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Fetch MCP Server",
@@ -2381,7 +3053,13 @@
       "compactedTokens": 56,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "OSTUM Desktop",
@@ -2410,7 +3088,13 @@
       "compactedTokens": 72,
       "sandboxScore": 5.7,
       "sandboxTier": "Sandbox Caution",
-      "zeroLeakVerified": false
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Selvedge",
@@ -2434,7 +3118,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Transformer.gg",
@@ -2458,7 +3148,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "LocalRAG-Kit",
@@ -2482,7 +3178,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SmarToken MCP",
@@ -2505,7 +3207,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Cloud Alter Ego",
@@ -2529,7 +3237,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "SocialMediaScraper MCP (Python)",
@@ -2553,7 +3267,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Yuvin Consequence Layer",
@@ -2576,7 +3296,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "megaworking",
@@ -2602,7 +3328,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.4,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     },
     {
       "name": "Agent Desk",
@@ -2625,7 +3357,13 @@
       "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-05"
     }
   ]
 }

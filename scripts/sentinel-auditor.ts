@@ -12,12 +12,13 @@ import { execSync } from "node:child_process";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { normalizeCanonicalUrl } from "./fuzzy-duplicate-detector.js";
+import { detectPricingDrift, loadPricingWatchCache } from "./phase3-telemetry.js";
 
 export interface SentinelFlag {
   name: string;
   file: string;
   url: string;
-  issueType: "ARCHIVED_REPO" | "HTTP_DEAD" | "LICENSE_DRIFT" | "PAYWALL_TRAP";
+  issueType: "ARCHIVED_REPO" | "HTTP_DEAD" | "LICENSE_DRIFT" | "PAYWALL_TRAP" | "QUOTA_SHRINKAGE";
   severity: "critical" | "warning";
   details: string;
 }
@@ -101,6 +102,7 @@ export async function runSentinelAudit(options: { limit?: number; dryRun?: boole
   };
   if (token) headers.Authorization = `Bearer ${token}`;
 
+  const pricingWatch = loadPricingWatchCache(path.join(root, "data"));
   const files = await fs.readdir(shelfDir);
   const flags: SentinelFlag[] = [];
   let totalScanned = 0;
@@ -180,7 +182,7 @@ export async function runSentinelAudit(options: { limit?: number; dryRun?: boole
                 url: targetRepo,
                 issueType: "HTTP_DEAD",
                 severity: "critical",
-                details: `GitHub repository returned HTTP 404 (Not Found or made private).`,
+                details: "GitHub repository returned HTTP 404 (Not Found or made private).",
               });
             }
           } catch {
@@ -217,6 +219,23 @@ export async function runSentinelAudit(options: { limit?: number; dryRun?: boole
         } catch {
           // Network error or timeout
         }
+      }
+
+      const baseline = pricingWatch.baselines[item.name];
+      const pricingDrifts = detectPricingDrift(baseline, {
+        name: item.name,
+        freeTier: item.freeTier,
+        rateLimit: item.rateLimit || item.freeTierLimits,
+      });
+      for (const d of pricingDrifts) {
+        flags.push({
+          name: item.name,
+          file,
+          url: targetUrl || "",
+          issueType: d.type === "QUOTA_SHRINKAGE" ? "QUOTA_SHRINKAGE" : "PAYWALL_TRAP",
+          severity: d.severity,
+          details: d.summary,
+        });
       }
     }
   }

@@ -2704,14 +2704,33 @@ function createCardHtml(item) {
       : sandboxTier === "Safe-for-Agents"
         ? "bg-sky-950/80 text-sky-300 border-sky-500/40"
         : "bg-amber-950/80 text-amber-300 border-amber-500/40";
+  const mGrade = item.maintenanceGrade || "B";
+  const busFactorScore = typeof item.busFactorScore === "number" ? item.busFactorScore : 7;
+  const gradeTagClass =
+    mGrade === "A"
+      ? "border-emerald-500/40 bg-emerald-950/70 text-emerald-300"
+      : mGrade === "B"
+        ? "border-sky-500/40 bg-sky-950/70 text-sky-300"
+        : mGrade === "C"
+          ? "border-amber-500/40 bg-amber-950/70 text-amber-300"
+          : "border-rose-500/40 bg-rose-950/70 text-rose-300";
+  const driftAlerts = Array.isArray(item.driftAlerts) ? item.driftAlerts : [];
+  const driftTagHtml =
+    driftAlerts.length > 0
+      ? `<span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border border-rose-500/50 bg-rose-950/80 text-rose-300" title="${escapeHtml(driftAlerts.map((a) => a.summary || a.type).join(" | "))}">⚠️ Drift Alert</span>`
+      : "";
   const agentTrustTagsHtml = `
     <div class="flex items-center flex-wrap gap-1.5 mb-2">
       <span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border ${sandboxTagClass}" title="Agent Sandbox Verification Score: ${sandboxScore}/10">
         ${sandboxTier === "Zero-Leak Verified" ? "🔒" : "🛡️"} ${escapeHtml(sandboxTier)} (${sandboxScore})
       </span>
+      <span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border ${gradeTagClass}" title="Maintenance & Bus-Factor Score: ${busFactorScore}/10">
+        🩺 Grade ${escapeHtml(mGrade)}
+      </span>
       <span class="px-2 py-0.5 text-[10px] font-mono rounded-md border border-cyan-500/35 bg-cyan-950/70 text-cyan-300" title="Estimated Context Cost (~${compactedTokens} tokens with SkillPrism)">
         🪙 ~${tokenFootprint} tok · ${compactedTokens} SkillPrism
       </span>
+      ${driftTagHtml}
     </div>`;
 
   const detailsActionBtn = `
@@ -4446,6 +4465,14 @@ function initComparator() {
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">Agent Sandbox:</span>
                     <span class="font-bold ${isSigned ? "text-emerald-400" : "text-slate-300"}">${escapeHtml(item.sandboxTier || (isSigned ? "Zero-Leak Verified" : "Safe-for-Agents"))} (${item.sandboxScore || 9.0})</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">Maintenance Grade:</span>
+                    <span class="font-bold text-emerald-300">🩺 Grade ${escapeHtml(item.maintenanceGrade || "B")} (Bus ${item.busFactorScore || 7}/10)</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">Pricing Watch:</span>
+                    <span class="font-bold ${Array.isArray(item.driftAlerts) && item.driftAlerts.length > 0 ? "text-rose-400" : "text-emerald-400"}">${Array.isArray(item.driftAlerts) && item.driftAlerts.length > 0 ? `⚠️ ${escapeHtml(item.driftAlerts.map((a) => a.type).join(", "))}` : "✓ Stable Free Tier"}</span>
                   </div>
                   ${
                     item.dockerCompose

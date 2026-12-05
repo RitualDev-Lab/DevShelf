@@ -1,0 +1,3197 @@
+{
+  "updatedAt": "2026-12-05T02:16:15.951Z",
+  "repos": {
+    "ritualdev-lab/promptshield": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "ritualdev-lab/agentshield": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "ritualdev-lab/mcp-monetize": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "ritualdev-lab/mcpshelf": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "hashgraph-online/hol-guard": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ollama/ollama": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "langgenius/dify": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vllm-project/vllm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "open-webui/open-webui": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "yylo-dev/yylo": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mudler/localai": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mintplex-labs/anything-llm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "flowiseai/flowise": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "langflow-ai/langflow": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "janhq/jan": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "danny-avila/librechat": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "danielmiessler/fabric": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "aider-ai/aider": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "all-hands-ai/openhands": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "continuedev/continue": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ggerganov/llama.cpp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "berriai/litellm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "zylon-ai/private-gpt": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nomic-ai/gpt4all": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tabbyml/tabby": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "khoj-ai/khoj": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "run-llama/llama_index": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "langchain-ai/langchain": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jxnl/instructor": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mindsdb/mindsdb": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "chroma-core/chroma": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "qdrant/qdrant": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "milvus-io/milvus": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "weaviate/weaviate": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "suno-ai/bark": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ggerganov/whisper.cpp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "comfyanonymous/comfyui": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "searxng/searxng": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "infiniflow/ragflow": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mem0ai/mem0": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "openinterpreter/open-interpreter": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "huggingface/text-generation-inference": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sgl-project/sglang": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nvidia/tensorrt-llm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "turboderp/exllamav2": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mozilla-ocho/llamafile": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pygmalionai/aphrodite-engine": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "significant-gravitas/autogpt": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "crewaiinc/crewai": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "microsoft/autogen": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "geekan/metagpt": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "openbmb/chatdev": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "transformeroptimus/superagi": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "unslothai/unsloth": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "axolotl-ai-cloud/axolotl": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "hiyouga/llama-factory": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "casper-hansen/autoawq": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "autogptq/autogptq": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bitsandbytes-foundation/bitsandbytes": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "huggingface/peft": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "huggingface/trl": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "explodinggradients/ragas": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "confident-ai/deepeval": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nvidia/nemo-guardrails": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "guidance-ai/guidance": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dottxt-ai/outlines": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "promptfoo/promptfoo": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "automatic1111/stable-diffusion-webui": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "invoke-ai/invokeai": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "lllyasviel/fooocus": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "haotian-liu/llava": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "facebookresearch/segment-anything": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ultralytics/ultralytics": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "paddlepaddle/paddleocr": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "hexgrad/kokoro": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "rhasspy/piper": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "2noise/chattts": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "systran/faster-whisper": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pgvector/pgvector": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "facebookresearch/faiss": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "lancedb/lancedb": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vespa-engine/vespa": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "spotify/annoy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "yoheinakajima/babyagi": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "opencodeinterpreter/opencodeinterpreter": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "eth-sri/lmql": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "intel/auto-round": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "princeton-nlp/swe-agent": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "stanfordnlp/dspy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "lm-sys/fastchat": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "zilliztech/gptcache": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mahdi-salmanzade/mcp-dubai": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "eigenwise/eigenwise-toolshed": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tale-project/tale": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/skillprism": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "ritualdev-lab/dbshield": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "pydantic/pydantic-ai": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "langchain-ai/langgraph": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "browser-use/browser-use": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "huggingface/smolagents": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mastra-ai/mastra": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ds4sd/docling": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "microsoft/markitdown": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "salemalem/npmscan-mcp-plugin": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "cloudgpu-app/cloudgpu-mcp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jiangxingfan1-coder/open-agent-api": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "modelcontextprotocol/servers": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "executeautomation/mcp-playwright": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ranis2023/ostum-desktop": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "masondelan/selvedge": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nbv-appfactory/transformer-mcp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/localrag-kit": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "liuxiyun/smartoken-mcp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sebastiaanboon/cloud-alter-ego": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "aistudio12/socialmediascraper-mcp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "yuvin-labs/yuvin-consequence-layer": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wxy133/mega-working": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "yellowstake/agent-desk": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "moonlitnayeem/fairvalid-ai": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "onwidget/astrowind": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pocketbase/pocketbase": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tiangolo/full-stack-fastapi-template": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "stirling-tools/stirling-pdf": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bxcodec/go-clean-arch": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "directus/directus": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wxt-dev/wxt": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "remix-run/indie-stack": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "t3-oss/create-t3-app": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "shadcn-ui/taxonomy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "haydenbleasel/next-forge": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "alan2207/bulletproof-react": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "fastapi/full-stack-fastapi-template": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "satnaing/astro-paper": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "refinedev/refine": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "medusajs/medusa": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "blazity/next-enterprise": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "boxyhq/saas-starter-kit": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vercel/turborepo": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "payloadcms/payload": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nuxt/starter": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "antfu/vitesse": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "antfu/vitesse-webext": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "expo/examples": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tauri-apps/tauri": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "electron-react-boilerplate/electron-react-boilerplate": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "flutter/samples": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nestjs/typescript-starter": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "zhanymkanov/fastapi-best-practices": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wemake-services/wemake-django-template": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "evrone/go-clean-template": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tokio-rs/axum": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "spring-projects/spring-boot": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "adonisjs/core": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vercel/ai-chatbot": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "langchain-ai/langchain-nextjs-template": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "streamlit/streamlit": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "honojs/hono": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "elysiajs/elysia": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "fastify/fastify": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "withastro/astro": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "reflex-dev/reflex": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jinpen-g/zelo": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/fineprintai": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "jesseduffield/lazygit": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "burntsushi/ripgrep": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "eza-community/eza": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "junegunn/fzf": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vercel-labs/agent-browser": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sharkdp/bat": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dandavison/delta": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sharkdp/hyperfine": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tldr-pages/tldr": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bootandy/dust": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dalance/procs": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "clementtsang/bottom": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "rs/curlie": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "starship/starship": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ajeetdsouza/zoxide": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dlvhdr/gh-dash": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "httpie/cli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sharkdp/fd": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "aristocratos/btop": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "derailed/k9s": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nektos/act": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "muesli/duf": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "xampprocky/tokei": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ducaale/xh": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mr-karan/doggo": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "antonmedv/fx": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pauljuliusmartinez/jless": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jorgerojas26/lazysql": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "charmbracelet/gum": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "charmbracelet/vhs": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "charmbracelet/glow": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wagoodman/dive": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jesseduffield/lazydocker": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "xo/usql": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "orf/gping": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "imsnif/bandwhich": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "theryangeary/choose": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "chmln/sd": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "cantino/mcfly": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sxyazi/yazi": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "helix-editor/helix": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "zellij-org/zellij": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jarun/nnn": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ranger/ranger": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "canop/broot": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "yorukot/superfile": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "htop-dev/htop": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nicolargo/glances": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "fastfetch-cli/fastfetch": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dundee/gdu": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "aria2/aria2": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "schollz/croc": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "magic-wormhole/magic-wormhole": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "fujiapple852/trippy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mitmproxy/mitmproxy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vi/websocat": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "fullstorydev/grpcurl": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "cli/cli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "orhun/git-cliff": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "o2sh/onefetch": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "gitleaks/gitleaks": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "trufflesecurity/trufflehog": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "google/osv-scanner": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tmux/tmux": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "atuinsh/atuin": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nvbn/thefuck": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "direnv/direnv": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jdx/mise": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "asdf-vm/asdf": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pnpm/pnpm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "oven-sh/bun": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "denoland/deno": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jqlang/jq": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mikefarah/yq": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "johnkerl/miller": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wireservice/csvkit": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jgm/pandoc": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "crate-ci/typos": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "errata-ai/vale": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "rowsafe/rowsafe": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dbcli/pgcli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dbcli/mycli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "laixintao/iredis": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dbcli/litecli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "stern/stern": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ahmetb/kubectx": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "helm/helm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "kubernetes-sigs/kustomize": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "kubernetes/minikube": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "kubernetes-sigs/kind": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tomwright/dasel": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bvaisvil/zenith": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "imsnif/diskonaut": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bcicen/ctop": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sivel/speedtest-cli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "github/git-sizer": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "commitizen/cz-cli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "volta-cli/volta": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "harelba/q": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "gokcehan/lf": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "smxi/inxi": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "cpys/codex-quota-overlay": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "edilec/web-performance-budget-gate": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "louis030195/hyperconsciousness": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "edilec/image-format-readiness": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "edilec/docs-link-integrity-checker": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "edilec/openapi-example-validator": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "orkas-ai/orkas-videostudio": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "stefanautomateed/shipvela-codex": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jamailar/leanfps": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "shaisolaris/solaris-dev-shop": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "alox1d/dateparser-kotlin": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "harshitethic/clonepeek": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mountainowl/bubo": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "firzen/stonesvn": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vpshostreview/vhr-vps-benchmark": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "flisk-sh/flisk": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "cloady/cloady-mcp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "seifip/kilobat-cli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/mcp-builder-kit": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "jlowin/fastmcp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "browserbase/stagehand": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "apify/crawlee": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "e2b-dev/e2b": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "akii-technologies-ltd/akii-seo-ai-search-optimizer": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "astral-sh/uv": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "duckdb/duckdb": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "casey/just": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wilfred/difftastic": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dragonacademy4/wix-notion-reference": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "viewer12/nexus-shell-releases": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "zcoldwater/brandshield-cli": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bbrainfuckk/qorx": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "webdecoy/node": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ankurmans/vertov-screen-recorder": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/poly-cloud-api": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/flashlane": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "webdecoy/fcaptcha": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "heming9/agenterm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "huggingmath/theorem-os": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "abhinavm27/migration-redirect-guard": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jiangxingfan1-coder/everythingconnect": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sieblyio/hyperliquid-api": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "yuseferi/token-defrag": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sieblyio/bybit-api": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "zed-industries/zed": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "biomejs/biome": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nushell/nushell": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "infisical/infisical": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ast-grep/ast-grep": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "cerbos/cerbos": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "infracost/infracost": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wez/wezterm": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "casbin/casbin": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "open-source-ideas/ideas": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "up-for-grabs/up-for-grabs.net": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "freecodecamp/freecodecamp": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "excalidraw/excalidraw": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "calcom/cal.com": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "documenso/documenso": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "twentyhq/twenty": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tryghost/ghost": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "chatwoot/chatwoot": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "appflowy-io/appflowy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "toeverything/affine": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dubinc/dub": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "the-momentum/open-wearables": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nikkurkov/sitewatcher": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/mockforge": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "vostride/agent-qa": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "microsoft/playwright": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "vitest-dev/vitest": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "grafana/k6": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "usebruno/bruno": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "hoppscotch/hoppscotch": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mockoon/mockoon": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "artilleryio/artillery": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "locustio/locust": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mswjs/msw": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "tsenart/vegeta": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "cypress-io/cypress": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jestjs/jest": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wiremock/wiremock": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "stoplightio/prism": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "googlechrome/lighthouse-ci": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "dequelabs/axe-core": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "faker-js/faker": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pact-foundation/pact-js": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "stryker-mutator/stryker-js": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "getgauge/taiko": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mcollina/autocannon": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "kong/insomnia": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "aquasecurity/trivy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "semgrep/semgrep": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "sonarsource/sonarqube": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "postmanlabs/newman": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pactumjs/pactum": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "karatelabs/karate": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "rest-assured/rest-assured": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "apiaryio/dredd": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "schemathesis/schemathesis": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "puppeteer/puppeteer": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "seleniumhq/selenium": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "appium/appium": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mobile-dev-inc/maestro": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wix/detox": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "webdriverio/webdriverio": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "nightwatchjs/nightwatch": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "gatling/gatling": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "apache/jmeter": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "wg/wrk": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "rakyll/hey": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "fcsonline/drill": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bridgecrewio/checkov": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "hadolint/hadolint": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pycqa/bandit": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "presidentbeef/brakeman": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pyupio/safety": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "zaproxy/zaproxy": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "projectdiscovery/nuclei": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "pa11y/pa11y": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "garris/backstopjs": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mapbox/pixelmatch": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "oblador/loki": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "lost-pixel/lost-pixel": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mock-server/mockserver": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "typicode/json-server": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "lk-geimfari/mimesis": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "bchavez/bogus": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "testcontainers/testcontainers-java": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "brodyga45/clockshift-dst-check": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "jn6825rsr7-afk/outagefence": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ateymoori/oh-my-android": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "ritualdev-lab/web-sec-auditor": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 12,
+      "openClosedIssueRatio": 0.15,
+      "contributorCount": 4,
+      "archived": false
+    },
+    "treseko/treseko-platform": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    },
+    "mclamee/shipwren-checker": {
+      "stars": null,
+      "pushedAt": "2026-12-05T02:16:15.951Z",
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "archived": false
+    }
+  }
+}
