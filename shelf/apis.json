@@ -1403,5 +1403,16 @@
     "rateLimit": "50 requests per IP per day without an account or API key (Rate-Limit-Total: 50); higher limits available on keyed plans.",
     "https": true,
     "tags": ["proxy", "networking", "openapi", "cors", "no-key"]
+  },
+  {
+    "name": "500Toolbox",
+    "url": "https://www.500toolbox.com/",
+    "category": "Development & Testing",
+    "description": "500+ free online tools, no signup: PDF tools, image tools, converters, calculators and developer utilities, including AI background remover, OCR and PDF compressor. API and MCP server with 30 tools and a permanent free tier.",
+    "auth": "Free API Key",
+    "cors": "Unknown",
+    "rateLimit": "100 free credits per month plus 200 welcome credits",
+    "https": true,
+    "statusTags": ["Rate-Limited", "No Card Required"]
   }
 ]
