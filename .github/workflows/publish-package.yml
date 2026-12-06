@@ -46,7 +46,7 @@ jobs:
         run: |
           echo "@ritualdev-lab:registry=https://npm.pkg.github.com" > .npmrc
           echo "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >> .npmrc
-          npm publish release-artifacts/ritualdev-lab-devshelf-*.tgz --provenance=false
+          npm publish ./release-artifacts/ritualdev-lab-devshelf-*.tgz --provenance=false --registry=https://npm.pkg.github.com
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -104,7 +104,7 @@ jobs:
 
       - name: Publish scoped and unscoped tarballs to npm with Sigstore Provenance
         run: |
-          npm publish release-artifacts/ritualdev-lab-devshelf-*.tgz --access public --provenance
-          npm publish release-artifacts/devshelf-[0-9]*.tgz --access public --provenance
+          npm publish ./release-artifacts/ritualdev-lab-devshelf-*.tgz --access public --provenance
+          npm publish ./release-artifacts/devshelf-[0-9]*.tgz --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
