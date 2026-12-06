@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-11-29T11:19:18.504Z",
-  "totalScanned": 612,
-  "healthyCount": 574,
-  "flaggedCount": 38,
+  "timestamp": "2026-12-06T11:45:57.691Z",
+  "totalScanned": 654,
+  "healthyCount": 614,
+  "flaggedCount": 40,
   "flags": [
     {
       "name": "Flowise",
@@ -93,6 +93,14 @@
       "details": "Endpoint returned HTTP error code 405."
     },
     {
+      "name": "RequestBin",
+      "file": "apis.json",
+      "url": "https://requestbin.com",
+      "issueType": "HTTP_DEAD",
+      "severity": "warning",
+      "details": "Endpoint returned HTTP error code 503."
+    },
+    {
       "name": "Wikipedia REST API",
       "file": "apis.json",
       "url": "https://en.wikipedia.org/api/rest_v1",
@@ -147,6 +155,14 @@
       "issueType": "HTTP_DEAD",
       "severity": "warning",
       "details": "Endpoint returned HTTP error code 422."
+    },
+    {
+      "name": "Pool Care Calculators MCP",
+      "file": "apis.json",
+      "url": "https://poolcarecalculators.com/mcp",
+      "issueType": "HTTP_DEAD",
+      "severity": "warning",
+      "details": "Endpoint returned HTTP error code 405."
     },
     {
       "name": "PocketBase 1-Click Backend",
