@@ -1640,5 +1640,16 @@
     "license": "MIT",
     "featured": false,
     "tags": ["python", "cli", "environment-variables", "debugging", "offline"]
+  },
+  {
+    "name": "Poly",
+    "category": "Build Tools & Monorepo Caching",
+    "description": "Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution.",
+    "repo": "https://github.com/RitualDev-Lab/poly",
+    "url": "https://poly.ritualdev.in",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "featured": true,
+    "tags": ["monorepo", "polyglot", "cli", "build-system", "mcp", "remote-cache"]
   }
 ]

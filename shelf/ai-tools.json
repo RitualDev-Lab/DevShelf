@@ -1353,5 +1353,23 @@
     "license": "MIT (code), CC BY 4.0 (rules data)",
     "featured": false,
     "tags": ["mcp", "insurance", "compliance", "tcpa"]
+  },
+  {
+    "name": "Awesome AI Agent Security",
+    "category": "AI Agent Security & Guardrails",
+    "description": "Curated community directory of open-source AI agent security tools, MCP firewalls, runtime sandboxes, LLM guardrails, OWASP LLM Top 10 matrices, and defense frameworks.",
+    "repo": "https://github.com/RitualDev-Lab/awesome-ai-agent-security",
+    "url": "https://github.com/RitualDev-Lab/awesome-ai-agent-security",
+    "language": "Markdown / TypeScript",
+    "license": "CC0-1.0",
+    "featured": true,
+    "tags": [
+      "ai-security",
+      "awesome-list",
+      "mcp-security",
+      "llm-security",
+      "prompt-injection",
+      "sandboxing"
+    ]
   }
 ]

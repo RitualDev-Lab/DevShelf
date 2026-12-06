@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total AI Tools](https://img.shields.io/badge/AI_Tools-123_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total AI Tools](https://img.shields.io/badge/AI_Tools-124_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & Machine Learning](#ai-machine-learning) • [AI agent action verification](#ai-agent-action-verification) • [AI Agent Security & Defense](#ai-agent-security-defense) • [AI Agents & Autonomous Coding](#ai-agents-autonomous-coding) • [AI Agents & Local LLMs](#ai-agents-local-llms) • [AI Agents & MCP Servers](#ai-agents-mcp-servers) • [AI Coding & MCP](#ai-coding-mcp) • [AI Development & Local Retrieval](#ai-development-local-retrieval) • [AI memory in plain files](#ai-memory-in-plain-files) • [AI Workflow & Orchestration](#ai-workflow-orchestration) • [ai-tools](#ai-tools) • [Autonomous Coding & Agent Dev](#autonomous-coding-agent-dev) • [Compliance](#compliance) • [Decision memory for coding agents](#decision-memory-for-coding-agents) • [Local AI & Inference](#local-ai-inference) • [Local Coding Agent Handoffs](#local-coding-agent-handoffs) • [MCP / Offline Request Planning](#mcp-offline-request-planning) • [MCP Server & CLI for X Creator Sponsorships](#mcp-server-cli-for-x-creator-sponsorships) • [MCP server for model discovery and API access](#mcp-server-for-model-discovery-and-api-access) • [Offline Windows assistant for documents and meeting notes](#offline-windows-assistant-for-documents-and-meeting-notes) • [Web UI & Chat](#web-ui-chat)
+[AI & Machine Learning](#ai-machine-learning) • [AI agent action verification](#ai-agent-action-verification) • [AI Agent Security & Defense](#ai-agent-security-defense) • [AI Agent Security & Guardrails](#ai-agent-security-guardrails) • [AI Agents & Autonomous Coding](#ai-agents-autonomous-coding) • [AI Agents & Local LLMs](#ai-agents-local-llms) • [AI Agents & MCP Servers](#ai-agents-mcp-servers) • [AI Coding & MCP](#ai-coding-mcp) • [AI Development & Local Retrieval](#ai-development-local-retrieval) • [AI memory in plain files](#ai-memory-in-plain-files) • [AI Workflow & Orchestration](#ai-workflow-orchestration) • [ai-tools](#ai-tools) • [Autonomous Coding & Agent Dev](#autonomous-coding-agent-dev) • [Compliance](#compliance) • [Decision memory for coding agents](#decision-memory-for-coding-agents) • [Local AI & Inference](#local-ai-inference) • [Local Coding Agent Handoffs](#local-coding-agent-handoffs) • [MCP / Offline Request Planning](#mcp-offline-request-planning) • [MCP Server & CLI for X Creator Sponsorships](#mcp-server-cli-for-x-creator-sponsorships) • [MCP server for model discovery and API access](#mcp-server-for-model-discovery-and-api-access) • [Offline Windows assistant for documents and meeting notes](#offline-windows-assistant-for-documents-and-meeting-notes) • [Web UI & Chat](#web-ui-chat)
 
 ---
 
@@ -31,6 +31,12 @@
 | [**⭐ AgentShield**](https://github.com/RitualDev-Lab/AgentShield) <br/><sub>*(RitualDev Affiliated)*</sub> | `TypeScript / Node.js` | `Apache-2.0` | Zero-leak secret interception, deterministic Shannon entropy tokenization, AST shell command sandbox, and CI/CD security gate for Claude Code, Cursor, and autonomous AI agents. | [GitHub](https://github.com/RitualDev-Lab/AgentShield) |
 | [**HOL Guard**](https://github.com/hashgraph-online/hol-guard) | `Python` | `Apache-2.0` | Open-source policy and approval layer for AI coding agents that checks supported shell, file, package, and MCP actions before execution, with coverage limited by each agent's hooks. | [GitHub](https://github.com/hashgraph-online/hol-guard) |
 | [**npmscan**](https://github.com/salemalem/npmscan-mcp-plugin) | `TypeScript` | `MIT` | Free remote MCP server and agent skills that check npm packages before an AI coding agent installs them: known vulnerabilities, malware, typosquats, maintainer changes, provenance and install scripts. No API key. | [GitHub](https://github.com/salemalem/npmscan-mcp-plugin) |
+
+### <a id="ai-agent-security-guardrails"></a>AI Agent Security & Guardrails (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**⭐ Awesome AI Agent Security**](https://github.com/RitualDev-Lab/awesome-ai-agent-security) | `Markdown / TypeScript` | `CC0-1.0` | Curated community directory of open-source AI agent security tools, MCP firewalls, runtime sandboxes, LLM guardrails, OWASP LLM Top 10 matrices, and defense frameworks. | [GitHub](https://github.com/RitualDev-Lab/awesome-ai-agent-security) |
 
 ### <a id="ai-agents-autonomous-coding"></a>AI Agents & Autonomous Coding (9)
 
