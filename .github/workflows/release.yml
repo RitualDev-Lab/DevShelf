@@ -146,12 +146,12 @@ jobs:
           if npm view "@ritualdev-lab/devshelf@${PKG_VER}" version >/dev/null 2>&1; then
             echo "Skipping @ritualdev-lab/devshelf@${PKG_VER} (already published on npm)"
           else
-            npm publish release-artifacts/ritualdev-lab-devshelf-*.tgz --access public --provenance
+            npm publish ./release-artifacts/ritualdev-lab-devshelf-*.tgz --access public --provenance
           fi
           if npm view "devshelf@${PKG_VER}" version >/dev/null 2>&1; then
             echo "Skipping devshelf@${PKG_VER} (already published on npm)"
           else
-            npm publish release-artifacts/devshelf-[0-9]*.tgz --access public --provenance
+            npm publish ./release-artifacts/devshelf-[0-9]*.tgz --access public --provenance
           fi
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
@@ -164,7 +164,7 @@ jobs:
           if npm view "@ritualdev-lab/devshelf@${PKG_VER}" version --registry=https://npm.pkg.github.com >/dev/null 2>&1; then
             echo "Skipping @ritualdev-lab/devshelf@${PKG_VER} (already published on GitHub Packages)"
           else
-            npm publish release-artifacts/ritualdev-lab-devshelf-*.tgz --provenance=false
+            npm publish ./release-artifacts/ritualdev-lab-devshelf-*.tgz --provenance=false --registry=https://npm.pkg.github.com
           fi
           rm -f .npmrc
         env:
