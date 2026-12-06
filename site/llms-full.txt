@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 643 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 653 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1140,6 +1140,15 @@
 - **URL**: https://yellowstake.com/tools/agent-desk
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agent-desk.html
 - **Description**: Agent Desk is a free, open-source tool that tells US insurance agents whether they can call, autodial or text a lead, and cites the rule behind each answer.
+
+### Awesome AI Agent Security
+- **Category**: AI Agent Security & Guardrails
+- **Pricing Model**: See official site for free access and limits
+- **License**: CC0-1.0
+- **Language**: Markdown / TypeScript
+- **URL**: https://github.com/RitualDev-Lab/awesome-ai-agent-security
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/awesome-ai-agent-security.html
+- **Description**: Curated community directory of open-source AI agent security tools, MCP firewalls, runtime sandboxes, LLM guardrails, OWASP LLM Top 10 matrices, and defense frameworks.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
@@ -2519,6 +2528,15 @@
 - **URL**: https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcp-env-presence.html
 - **Description**: Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library.
+
+### Poly
+- **Category**: Build Tools & Monorepo Caching
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **URL**: https://poly.ritualdev.in
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/poly.html
+- **Description**: Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
@@ -5575,3 +5593,75 @@ This is a public Streamable...
 - **URL**: https://github.com/RitualDev-Lab/MCPShelf
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcpshelf-good-first-issues.html
 - **Description**: Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.
+
+### AgentShield (Good First Issues)
+- **Category**: AI Agent Security
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: TypeScript
+- **URL**: https://github.com/RitualDev-Lab/AgentShield/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agentshield-good-first-issues.html
+- **Description**: Enterprise runtime security firewall, zero-leak secret redactor, and OS kernel sandbox for autonomous AI agents and MCP servers.
+
+### DBShield (Good First Issues)
+- **Category**: Database Security
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript
+- **URL**: https://github.com/RitualDev-Lab/DBShield/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/dbshield-good-first-issues.html
+- **Description**: Wire-protocol database guardrail proxy preventing destructive SQL drops, PII leaks, and unindexed full-table scans from AI agents.
+
+### SkillPrism (Good First Issues)
+- **Category**: MCP Context Optimization
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: TypeScript
+- **URL**: https://github.com/RitualDev-Lab/SkillPrism/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/skillprism-good-first-issues.html
+- **Description**: Progressive skill disclosure and context compaction engine for autonomous coding agents using sub-ms BM25 search.
+
+### PromptShield (Good First Issues)
+- **Category**: AI Prompt Firewall & DLP
+- **Pricing Model**: See official site for free access and limits
+- **License**: Proprietary / Community
+- **Language**: JavaScript
+- **URL**: https://github.com/RitualDev-Lab/PromptShield/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/promptshield-good-first-issues.html
+- **Description**: In-browser AI Data Loss Prevention (DLP) extension, Node CLI, and Python SDK preventing credential leaks to LLM chats.
+
+### FinePrintAI (Good First Issues)
+- **Category**: Privacy-First Legal AI
+- **Pricing Model**: See official site for free access and limits
+- **License**: Proprietary / Community
+- **Language**: JavaScript
+- **URL**: https://github.com/RitualDev-Lab/FinePrintAI/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fineprintai-good-first-issues.html
+- **Description**: Air-gapped in-memory contract, NDA, and lease risk scanner CLI, Python/TypeScript examples, and CI redline gate.
+
+### mcp-builder-kit (Good First Issues)
+- **Category**: MCP Server Tooling
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: TypeScript
+- **URL**: https://github.com/RitualDev-Lab/mcp-builder-kit/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcp-builder-kit-good-first-issues.html
+- **Description**: OpenAPI-to-MCP scaffolding and production toolkit with schema validation, auth adapters, and security linting.
+
+### Poly (Good First Issues)
+- **Category**: Developer Utilities & CLI
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript
+- **URL**: https://github.com/RitualDev-Lab/poly/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/poly-good-first-issues.html
+- **Description**: Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go.
+
+### Awesome AI Agent Security (Good First Issues)
+- **Category**: AI Agent Security
+- **Pricing Model**: See official site for free access and limits
+- **License**: CC0-1.0
+- **Language**: TypeScript
+- **URL**: https://github.com/RitualDev-Lab/awesome-ai-agent-security/labels/good%20first%20issue
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/awesome-ai-agent-security-good-first-issues.html
+- **Description**: Curated community list of AI agent security tools, runtime sandboxes, LLM guardrails, and OWASP LLM Top 10 defenses.
