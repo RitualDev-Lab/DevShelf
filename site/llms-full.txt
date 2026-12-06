@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 640 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 641 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4749,6 +4749,13 @@ This is a public Streamable...
 - **URL**: https://github.com/nikkurkov/sitewatcher
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sitewatcher.html
 - **Description**: SiteWatcher is a self-hosted website monitor for uptime, response times, TLS certificates, and domain expiry, with public status pages. I'm the project maintainer.
+
+### LogBrew
+- **Category**: Observability & Analytics
+- **Pricing Model**: 100,000 errors, 50 GB of logs, and 50 million trace spans per month; unlimited team members and projects
+- **URL**: https://logbrew.co
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/logbrew.html
+- **Description**: Error monitoring with logs, tracing, and product analytics in one tool. Each error links to its stack trace, logs, slow requests, and release. AI agents can read and resolve issues through the hosted MCP server.
 
 ### JetBrains Free Open Source License
 - **Category**: Developer Tools & IDEs
