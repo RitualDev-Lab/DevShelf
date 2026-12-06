@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-06T05:43:29.067Z",
-  "totalCount": 641,
-  "reposCount": 408,
+  "updatedAt": "2026-12-06T05:48:49.599Z",
+  "totalCount": 642,
+  "reposCount": 409,
   "facets": {
-    "repos": 408
+    "repos": 409
   },
   "counts": {
     "aiTools": 123,
-    "cliTools": 149,
+    "cliTools": 150,
     "testingQa": 69,
     "apis": 129,
     "freeCloud": 75,
@@ -4798,6 +4798,34 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "curl",
+      "url": "https://curl.se/",
+      "repo": "https://github.com/curl/curl",
+      "category": "HTTP & Network",
+      "description": "Command-line tool and library for transferring data with URLs, supporting HTTP, HTTPS, FTP, and many other protocols.",
+      "language": "C",
+      "license": "curl",
+      "featured": false,
+      "goodFirstIssues": "https://github.com/curl/curl/issues",
+      "statusTags": [
+        "100% Offline-Friendly",
+        "No Card Required"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-06"
     },
     {
       "name": "aria2",
