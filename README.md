@@ -947,6 +947,57 @@ DevShelf is powered by the open-source community! We provide tailored issue temp
 
 ---
 
+## ⚡ GitHub Action (`RitualDev-Lab/DevShelf`)
+
+Keep your open-source developer tool or free public API automatically synchronized with **DevShelf** on every release or push using our reusable GitHub Action.
+
+1. Add a `.devshelf.yml` manifest at the root of your repository:
+
+```yaml
+name: FastLint CLI
+type: cli
+category: CLI & Developer Utilities
+description: Blazing fast open-source linter with zero paywalls.
+url: https://fastlint.example.dev
+repo: https://github.com/example/fastlint
+license: MIT
+freeTier: 100% Free & Open Source
+statusTags: [Open Source, Offline]
+```
+
+2. Add the workflow to `.github/workflows/devshelf-sync.yml`:
+
+```yaml
+name: Sync to DevShelf
+on:
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths: ['.devshelf.yml']
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: RitualDev-Lab/DevShelf@v1
+        with:
+          manifest_path: '.devshelf.yml'
+          # Optional: PAT with repo scope to open a direct PR (falls back to Edge API / Issue link)
+          # github_token: ${{ secrets.DEVSHELF_TOKEN }}
+```
+
+| Input / Output | Kind | Default | Description |
+| :--- | :---: | :--- | :--- |
+| `manifest_path` | Input | `.devshelf.yml` | Path to the manifest file in your repository |
+| `github_token` | Input | `""` | Optional PAT to open a direct PR on `RitualDev-Lab/DevShelf` |
+| `submission_endpoint` | Input | `https://mcp.ritualdev.in/api/v1/devshelf/submit` | Submission API fallback endpoint |
+| `dry_run` | Input | `false` | Validate and normalize manifest without network calls |
+| `tool_name`, `valid`, `sync_mode`, `pr_url`, `issue_url` | Output | — | Normalized metadata, sync mode, PR URL, and prefilled submission URL |
+
+---
+
 ## 🛠️ How to Contribute via Pull Request (PR)
 1. Fork this repository and clone your fork.
 2. Add your entry to the appropriate JSON file in the `shelf/` directory (`shelf/apis.json`, `shelf/cli-tools.json`, `shelf/ai-tools.json`, etc.).

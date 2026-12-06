@@ -1255,6 +1255,57 @@ DevShelf is powered by the open-source community! We provide tailored issue temp
 
 ---
 
+## ⚡ GitHub Action (${B}RitualDev-Lab/DevShelf${B})
+
+Keep your open-source developer tool or free public API automatically synchronized with **DevShelf** on every release or push using our reusable GitHub Action.
+
+1. Add a ${B}.devshelf.yml${B} manifest at the root of your repository:
+
+${BT}yaml
+name: FastLint CLI
+type: cli
+category: CLI & Developer Utilities
+description: Blazing fast open-source linter with zero paywalls.
+url: https://fastlint.example.dev
+repo: https://github.com/example/fastlint
+license: MIT
+freeTier: 100% Free & Open Source
+statusTags: [Open Source, Offline]
+${BT}
+
+2. Add the workflow to ${B}.github/workflows/devshelf-sync.yml${B}:
+
+${BT}yaml
+name: Sync to DevShelf
+on:
+  release:
+    types: [published]
+  push:
+    branches: [main]
+    paths: ['.devshelf.yml']
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: RitualDev-Lab/DevShelf@v1
+        with:
+          manifest_path: '.devshelf.yml'
+          # Optional: PAT with repo scope to open a direct PR (falls back to Edge API / Issue link)
+          # github_token: \${{ secrets.DEVSHELF_TOKEN }}
+${BT}
+
+| Input / Output | Kind | Default | Description |
+| :--- | :---: | :--- | :--- |
+| ${B}manifest_path${B} | Input | ${B}.devshelf.yml${B} | Path to the manifest file in your repository |
+| ${B}github_token${B} | Input | ${B}""${B} | Optional PAT to open a direct PR on ${B}RitualDev-Lab/DevShelf${B} |
+| ${B}submission_endpoint${B} | Input | ${B}https://mcp.ritualdev.in/api/v1/devshelf/submit${B} | Submission API fallback endpoint |
+| ${B}dry_run${B} | Input | ${B}false${B} | Validate and normalize manifest without network calls |
+| ${B}tool_name${B}, ${B}valid${B}, ${B}sync_mode${B}, ${B}pr_url${B}, ${B}issue_url${B} | Output | — | Normalized metadata, sync mode, PR URL, and prefilled submission URL |
+
+---
+
 ## 🛠️ How to Contribute via Pull Request (PR)
 1. Fork this repository and clone your fork.
 2. Add your entry to the appropriate JSON file in the ${B}shelf/${B} directory (${B}shelf/apis.json${B}, ${B}shelf/cli-tools.json${B}, ${B}shelf/ai-tools.json${B}, etc.).
