@@ -1224,6 +1224,73 @@ DevShelf is initiated by the team at [RitualDev Lab](https://github.com/RitualDe
       </a><br />
       <sub>🔀 megaworking (PR #352)</sub>
     </td>
+    <td align="center" width="160">
+      <a href="https://github.com/hdiesel323">
+        <img src="https://github.com/hdiesel323.png" width="70" style="border-radius: 50%;" alt="hdiesel323"/><br />
+        <sub><b>hdiesel323</b></sub>
+      </a><br />
+      <sub>🤖 Agent Desk (PR #360)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/KGKallasmaa">
+        <img src="https://github.com/KGKallasmaa.png" width="70" style="border-radius: 50%;" alt="KGKallasmaa"/><br />
+        <sub><b>KGKallasmaa</b></sub>
+      </a><br />
+      <sub>🔍 Keenable (PR #361)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/shisan12323">
+        <img src="https://github.com/shisan12323.png" width="70" style="border-radius: 50%;" alt="shisan12323"/><br />
+        <sub><b>shisan12323</b></sub>
+      </a><br />
+      <sub>🤖 Giky API Catalog (#366)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/dbbykerk">
+        <img src="https://github.com/dbbykerk.png" width="70" style="border-radius: 50%;" alt="dbbykerk"/><br />
+        <sub><b>dbbykerk</b></sub>
+      </a><br />
+      <sub>💬 Left Unsaid (PR #367)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/Nik5036350">
+        <img src="https://github.com/Nik5036350.png" width="70" style="border-radius: 50%;" alt="Nik5036350"/><br />
+        <sub><b>Nik5036350</b></sub>
+      </a><br />
+      <sub>🌐 GimmeProxy (#379)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/furkanerday">
+        <img src="https://github.com/furkanerday.png" width="70" style="border-radius: 50%;" alt="furkanerday"/><br />
+        <sub><b>furkanerday</b></sub>
+      </a><br />
+      <sub>🪵 LogBrew (PR #385)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/NginxL">
+        <img src="https://github.com/NginxL.png" width="70" style="border-radius: 50%;" alt="NginxL"/><br />
+        <sub><b>NginxL</b></sub>
+      </a><br />
+      <sub>🌐 curl CLI (PR #386)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/cooldk">
+        <img src="https://github.com/cooldk.png" width="70" style="border-radius: 50%;" alt="cooldk"/><br />
+        <sub><b>cooldk</b></sub>
+      </a><br />
+      <sub>🔐 MCP Env Presence (PR #389)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/roxprojects043-crypto">
+        <img src="https://github.com/roxprojects043-crypto.png" width="70" style="border-radius: 50%;" alt="roxprojects043-crypto"/><br />
+        <sub><b>roxprojects043-crypto</b></sub>
+      </a><br />
+      <sub>🧰 500Toolbox (PR #390)</sub>
+    </td>
   </tr>
 </table>
 
