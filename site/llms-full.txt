@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 639 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 641 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2502,6 +2502,15 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/siebly-bybit-javascript-sdk-bybit-api.html
 - **Description**: MIT-licensed Node.js and TypeScript SDK for the Bybit V5 API, with typed REST, WebSocket and WebSocket API clients, built-in request signing and automatic WebSocket reconnect and resubscribe. Runs in Node.js and the browser, with runnable examples and testnet support.
 
+### MCP Env Presence
+- **Category**: Developer Utilities
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python 3.9+
+- **URL**: https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcp-env-presence.html
+- **Description**: Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library.
+
 ### MockForge AI
 - **Category**: Browser & E2E Testing
 - **Pricing Model**: See official site for free access and limits
@@ -4740,6 +4749,13 @@ This is a public Streamable...
 - **URL**: https://github.com/nikkurkov/sitewatcher
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sitewatcher.html
 - **Description**: SiteWatcher is a self-hosted website monitor for uptime, response times, TLS certificates, and domain expiry, with public status pages. I'm the project maintainer.
+
+### LogBrew
+- **Category**: Observability & Analytics
+- **Pricing Model**: 100,000 errors, 50 GB of logs, and 50 million trace spans per month; unlimited team members and projects
+- **URL**: https://logbrew.co
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/logbrew.html
+- **Description**: Error monitoring with logs, tracing, and product analytics in one tool. Each error links to its stack trace, logs, slow requests, and release. AI agents can read and resolve issues through the hosted MCP server.
 
 ### JetBrains Free Open Source License
 - **Category**: Developer Tools & IDEs

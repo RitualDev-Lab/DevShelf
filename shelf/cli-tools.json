@@ -1629,5 +1629,16 @@
     "license": "MIT",
     "featured": false,
     "tags": ["bybit", "typescript", "nodejs", "sdk", "websocket", "api-client"]
+  },
+  {
+    "name": "MCP Env Presence",
+    "category": "Developer Utilities",
+    "description": "Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library.",
+    "repo": "https://github.com/cooldk/kunavo-examples",
+    "url": "https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence",
+    "language": "Python 3.9+",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["python", "cli", "environment-variables", "debugging", "offline"]
   }
 ]
