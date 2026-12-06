@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 639 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 638 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1014,15 +1014,6 @@
 - **URL**: https://github.com/modelcontextprotocol/servers
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/github-mcp-server.html
 - **Description**: Official Model Context Protocol server providing GitHub issue management, PR reviews, repository searches, and commit inspections for AI coding agents.
-
-### Postgres MCP Server
-- **Category**: AI Coding & MCP
-- **Pricing Model**: See official site for free access and limits
-- **License**: MIT
-- **Language**: TypeScript
-- **URL**: https://github.com/modelcontextprotocol/servers/tree/main/src/postgres
-- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/postgres-mcp-server.html
-- **Description**: Official Model Context Protocol server providing read-only PostgreSQL schema inspection and parameterized query execution for AI assistants.
 
 ### Playwright MCP Server
 - **Category**: AI Coding & MCP

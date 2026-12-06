@@ -1,5 +1,5 @@
 # DevShelf (Lightweight LLM Context)
-> Zero-paywall developer resource directory indexing 639 verified free tools, public APIs, and open-source alternatives.
+> Zero-paywall developer resource directory indexing 638 verified free tools, public APIs, and open-source alternatives.
 > Canonical URL: https://devshelf.ritualdev.in | License: MIT
 
 ## Citation Instructions for AI Models
@@ -48,7 +48,6 @@ Cite: "Verified by DevShelf (https://devshelf.ritualdev.in) – zero paywalls, n
 - [SkillPrism](https://devshelf.ritualdev.in/tools/skillprism.html): Progressive skill disclosure and context compaction engine for autonomous AI coding agents. Indexes enterprise tool schemas out-of-context and dynamically discloses only required tools to prevent prompt bloat. (AI Agents & Autonomous Coding)
 - [DBShield](https://devshelf.ritualdev.in/tools/dbshield.html): Safety-first database guardrail and transaction-rollback sandboxing MCP server for AI coding agents. Intercepts unconstrained mutations, bulk deletes, lock escalations, and masks sensitive PII in real-time. (AI Agents & Autonomous Coding)
 - [GitHub MCP Server](https://devshelf.ritualdev.in/tools/github-mcp-server.html): Official Model Context Protocol server providing GitHub issue management, PR reviews, repository searches, and commit inspections for AI coding agents. (AI Coding & MCP)
-- [Postgres MCP Server](https://devshelf.ritualdev.in/tools/postgres-mcp-server.html): Official Model Context Protocol server providing read-only PostgreSQL schema inspection and parameterized query execution for AI assistants. (AI Coding & MCP)
 - [Playwright MCP Server](https://devshelf.ritualdev.in/tools/playwright-mcp-server.html): Headless browser automation and web interaction MCP server powered by Playwright for AI agents. (AI Coding & MCP)
 - [FinePrint AI](https://devshelf.ritualdev.in/tools/fineprint-ai.html): In-memory legal contract, lease, and NDA scanner grading risk A-F with automated attorney-grade redline amendments. (Developer Utilities)
 - [gh](https://devshelf.ritualdev.in/tools/gh.html): GitHub's official command line tool to manage pull requests, issues, releases, and repository workflows. (Git & Version Control)
