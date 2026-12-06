@@ -143,7 +143,8 @@
     "category": "Open Source Sponsorship",
     "description": "Free team plan with increased build minutes, bandwidth, and preview deployments for eligible open-source projects.",
     "perkValue": "Free Netlify Pro Team tier",
-    "eligibility": "Non-commercial open source projects displaying a Netlify badge"
+    "eligibility": "Non-commercial open source projects displaying a Netlify badge",
+    "status": "Needs Maintenance"
   },
   {
     "name": "Vercel for Open Source",
