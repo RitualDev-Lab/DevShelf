@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 639 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 640 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2501,6 +2501,15 @@
 - **URL**: https://siebly.io/sdk/bybit/javascript
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/siebly-bybit-javascript-sdk-bybit-api.html
 - **Description**: MIT-licensed Node.js and TypeScript SDK for the Bybit V5 API, with typed REST, WebSocket and WebSocket API clients, built-in request signing and automatic WebSocket reconnect and resubscribe. Runs in Node.js and the browser, with runnable examples and testnet support.
+
+### MCP Env Presence
+- **Category**: Developer Utilities
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python 3.9+
+- **URL**: https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mcp-env-presence.html
+- **Description**: Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

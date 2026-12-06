@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-148_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-149_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [Automation & Browser Testing](#automation-browser-testing) • [Benchmarking & Performance](#benchmarking-performance) • [Build & Task Automation](#build-task-automation) • [Build Tools & Monorepo Caching](#build-tools-monorepo-caching) • [CLI & Developer Productivity](#cli-developer-productivity) • [Coding-agent context and token measurement](#coding-agent-context-and-token-measurement) • [Database & SQL](#database-sql) • [Dev Utilities & Libraries](#dev-utilities-libraries) • [Developer Toolkits & MCP](#developer-toolkits-mcp) • [Developer Tools](#developer-tools) • [Developer Utilities](#developer-utilities) • [DevOps & Containers](#devops-containers) • [DevOps & Infrastructure](#devops-infrastructure) • [Disk & Storage](#disk-storage) • [Free Domain, RDAP, USPTO Trademark & Typosquatting CLI](#free-domain-rdap-uspto-trademark-typosquatting-cli) • [Git & Version Control](#git-version-control) • [GitHub Workflow & TUI](#github-workflow-tui) • [HTTP & Network](#http-network) • [Lean 4 verification and research replay](#lean-4-verification-and-research-replay) • [Local agent tool gateway](#local-agent-tool-gateway) • [Local source-code retrieval](#local-source-code-retrieval) • [OS & Hardware Utilities](#os-hardware-utilities) • [OS Utilities & System Flashing](#os-utilities-system-flashing) • [Package Management & Runtimes](#package-management-runtimes) • [Remote Terminal MCP](#remote-terminal-mcp) • [Sandboxing & Cloud Execution](#sandboxing-cloud-execution) • [Screen recordings from the terminal](#screen-recordings-from-the-terminal) • [Self-hosted CAPTCHA verification for web developers](#self-hosted-captcha-verification-for-web-developers) • [System & Process Monitoring](#system-process-monitoring) • [Terminal & Search](#terminal-search) • [Terminal & Shell](#terminal-shell) • [Terminal Navigation](#terminal-navigation) • [TypeScript library for testing local bot-detection rules](#typescript-library-for-testing-local-bot-detection-rules) • [TypeScript SDK for the Bybit V5 REST and WebSocket APIs](#typescript-sdk-for-the-bybit-v5-rest-and-websocket-apis) • [TypeScript SDK for the Hyperliquid REST and WebSocket APIs](#typescript-sdk-for-the-hyperliquid-rest-and-websocket-apis) • [Web Scraping & Crawling](#web-scraping-crawling) • [Website migration redirect validation](#website-migration-redirect-validation) • [Wix and Notion workflow reference](#wix-and-notion-workflow-reference)
@@ -105,11 +105,12 @@
 | [**vale**](https://github.com/errata-ai/vale) | `Go` | `MIT` | Syntax-aware linter for prose and documentation supporting Google, Microsoft, and custom style guides. | [GitHub](https://github.com/errata-ai/vale) |
 | [**volta**](https://github.com/volta-cli/volta) | `Rust` | `BSD-2-Clause` | The hassle-free JavaScript tool manager that automatically switches Node.js and package manager versions per project. | [GitHub](https://github.com/volta-cli/volta) |
 
-### <a id="developer-utilities"></a>Developer Utilities (1)
+### <a id="developer-utilities"></a>Developer Utilities (2)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**⭐ FinePrint AI**](https://github.com/RitualDev-Lab/FinePrintAI) <br/><sub>*(RitualDev Affiliated)*</sub> | `TypeScript / Python` | `Proprietary / Community` | In-memory legal contract, lease, and NDA scanner grading risk A-F with automated attorney-grade redline amendments. | [GitHub](https://github.com/RitualDev-Lab/FinePrintAI) |
+| [**MCP Env Presence**](https://github.com/cooldk/kunavo-examples) | `Python 3.9+` | `MIT` | Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library. | [GitHub](https://github.com/cooldk/kunavo-examples) |
 
 ### <a id="devops-containers"></a>DevOps & Containers (12)
 
