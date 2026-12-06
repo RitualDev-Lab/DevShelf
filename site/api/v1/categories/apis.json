@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-06T07:58:01.741Z",
+  "updatedAt": "2026-12-06T09:40:11.998Z",
   "slug": "apis",
   "name": "Free Public APIs",
-  "count": 130,
+  "count": 131,
   "items": [
     {
       "name": "Left Unsaid Public Site Information",
@@ -3424,6 +3424,39 @@
       "section": "Free & Public APIs",
       "tokenFootprint": 135,
       "compactedTokens": 47,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-06"
+    },
+    {
+      "name": "G Maps Crawl Search API",
+      "category": "Other",
+      "description": "Search public Google Maps business listings by keyword and location via REST (POST https://gmapscrawl.com/api/v1/search) or hosted MCP returning up to 20 structured business records per request (OpenAPI at https://gmapscrawl.com/api/v1/openapi.json, docs at https://gmapscrawl.com/docs).",
+      "url": "https://gmapscrawl.com/google-maps-scraper-api",
+      "auth": "Free API Key",
+      "cors": "No",
+      "rateLimit": "20 requests per month, shared across REST and MCP. Each request returns up to 20 business records.",
+      "https": true,
+      "statusTags": [
+        "Rate-Limited",
+        "No Card Required"
+      ],
+      "tags": [
+        "maps",
+        "search",
+        "mcp",
+        "openapi"
+      ],
+      "type": "api",
+      "section": "Free & Public APIs",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,

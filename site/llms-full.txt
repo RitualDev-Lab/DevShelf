@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 653 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 654 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4229,6 +4229,14 @@ This is a public Streamable...
 - **URL**: https://www.500toolbox.com/
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/500toolbox.html
 - **Description**: 500+ free online tools, no signup: PDF tools, image tools, converters, calculators and developer utilities, including AI background remover, OCR and PDF compressor. API and MCP server with 30 tools and a permanent free tier.
+
+### G Maps Crawl Search API
+- **Category**: Other
+- **Pricing Model**: 20 requests per month, shared across REST and MCP. Each request returns up to 20 business records.
+- **Auth**: Free API Key
+- **URL**: https://gmapscrawl.com/google-maps-scraper-api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/g-maps-crawl-search-api.html
+- **Description**: Search public Google Maps business listings by keyword and location via REST (POST https://gmapscrawl.com/api/v1/search) or hosted MCP returning up to 20 structured business records per request (OpenAPI at https://gmapscrawl.com/api/v1/openapi.json, docs at https://gmapscrawl.com/docs).
 
 ### Supabase
 - **Category**: Databases & BaaS

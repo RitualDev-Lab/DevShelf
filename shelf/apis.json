@@ -1414,5 +1414,17 @@
     "rateLimit": "100 free credits per month plus 200 welcome credits",
     "https": true,
     "statusTags": ["Rate-Limited", "No Card Required"]
+  },
+  {
+    "name": "G Maps Crawl Search API",
+    "category": "Other",
+    "description": "Search public Google Maps business listings by keyword and location via REST (POST https://gmapscrawl.com/api/v1/search) or hosted MCP returning up to 20 structured business records per request (OpenAPI at https://gmapscrawl.com/api/v1/openapi.json, docs at https://gmapscrawl.com/docs).",
+    "url": "https://gmapscrawl.com/google-maps-scraper-api",
+    "auth": "Free API Key",
+    "cors": "No",
+    "rateLimit": "20 requests per month, shared across REST and MCP. Each request returns up to 20 business records.",
+    "https": true,
+    "statusTags": ["Rate-Limited", "No Card Required"],
+    "tags": ["maps", "search", "mcp", "openapi"]
   }
 ]
