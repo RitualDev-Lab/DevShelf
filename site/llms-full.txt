@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 641 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 642 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4194,6 +4194,14 @@ This is a public Streamable...
 - **URL**: https://gimmeproxy.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/gimmeproxy.html
 - **Description**: Public proxy API returning one recently checked proxy with optional country and protocol filters via GET https://gimmeproxy.com/api/getProxy (docs at https://gimmeproxy.com/docs, OpenAPI at https://gimmeproxy.com/openapi.json; no API key required).
+
+### 500Toolbox
+- **Category**: Development & Testing
+- **Pricing Model**: 100 free credits per month plus 200 welcome credits
+- **Auth**: Free API Key
+- **URL**: https://www.500toolbox.com/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/500toolbox.html
+- **Description**: 500+ free online tools, no signup: PDF tools, image tools, converters, calculators and developer utilities, including AI background remover, OCR and PDF compressor. API and MCP server with 30 tools and a permanent free tier.
 
 ### Supabase
 - **Category**: Databases & BaaS
