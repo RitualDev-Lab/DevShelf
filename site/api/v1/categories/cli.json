@@ -1,9 +1,9 @@
 {
   "version": "1.1.3",
-  "updatedAt": "2026-12-06T05:53:54.164Z",
+  "updatedAt": "2026-12-06T05:57:04.900Z",
   "slug": "cli",
   "name": "CLI & Developer Productivity",
-  "count": 149,
+  "count": 150,
   "items": [
     {
       "name": "FinePrint AI",
@@ -1427,6 +1427,34 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "curl",
+      "url": "https://curl.se/",
+      "repo": "https://github.com/curl/curl",
+      "category": "HTTP & Network",
+      "description": "Command-line tool and library for transferring data with URLs, supporting HTTP, HTTPS, FTP, and many other protocols.",
+      "language": "C",
+      "license": "curl",
+      "featured": false,
+      "goodFirstIssues": "https://github.com/curl/curl/issues",
+      "statusTags": [
+        "100% Offline-Friendly",
+        "No Card Required"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 130,
+      "compactedTokens": 46,
+      "sandboxScore": 7.8,
+      "sandboxTier": "Safe-for-Agents",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-06"
     },
     {
       "name": "aria2",

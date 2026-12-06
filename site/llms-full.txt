@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 642 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 643 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1624,6 +1624,15 @@
 - **URL**: https://github.com/dundee/gdu
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/gdu.html
 - **Description**: Fast console disk usage analyzer with console GUI written in Go, specifically optimized for SSDs.
+
+### curl
+- **Category**: HTTP & Network
+- **Pricing Model**: See official site for free access and limits
+- **License**: curl
+- **Language**: C
+- **URL**: https://curl.se/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/curl.html
+- **Description**: Command-line tool and library for transferring data with URLs, supporting HTTP, HTTPS, FTP, and many other protocols.
 
 ### aria2
 - **Category**: HTTP & Network

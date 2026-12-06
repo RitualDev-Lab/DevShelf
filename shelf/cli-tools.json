@@ -575,6 +575,18 @@
     "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
+    "name": "curl",
+    "url": "https://curl.se/",
+    "repo": "https://github.com/curl/curl",
+    "category": "HTTP & Network",
+    "description": "Command-line tool and library for transferring data with URLs, supporting HTTP, HTTPS, FTP, and many other protocols.",
+    "language": "C",
+    "license": "curl",
+    "featured": false,
+    "goodFirstIssues": "https://github.com/curl/curl/issues",
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
+  },
+  {
     "name": "aria2",
     "repo": "https://github.com/aria2/aria2",
     "category": "HTTP & Network",

@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-149_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-150_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [Automation & Browser Testing](#automation-browser-testing) • [Benchmarking & Performance](#benchmarking-performance) • [Build & Task Automation](#build-task-automation) • [Build Tools & Monorepo Caching](#build-tools-monorepo-caching) • [CLI & Developer Productivity](#cli-developer-productivity) • [Coding-agent context and token measurement](#coding-agent-context-and-token-measurement) • [Database & SQL](#database-sql) • [Dev Utilities & Libraries](#dev-utilities-libraries) • [Developer Toolkits & MCP](#developer-toolkits-mcp) • [Developer Tools](#developer-tools) • [Developer Utilities](#developer-utilities) • [DevOps & Containers](#devops-containers) • [DevOps & Infrastructure](#devops-infrastructure) • [Disk & Storage](#disk-storage) • [Free Domain, RDAP, USPTO Trademark & Typosquatting CLI](#free-domain-rdap-uspto-trademark-typosquatting-cli) • [Git & Version Control](#git-version-control) • [GitHub Workflow & TUI](#github-workflow-tui) • [HTTP & Network](#http-network) • [Lean 4 verification and research replay](#lean-4-verification-and-research-replay) • [Local agent tool gateway](#local-agent-tool-gateway) • [Local source-code retrieval](#local-source-code-retrieval) • [OS & Hardware Utilities](#os-hardware-utilities) • [OS Utilities & System Flashing](#os-utilities-system-flashing) • [Package Management & Runtimes](#package-management-runtimes) • [Remote Terminal MCP](#remote-terminal-mcp) • [Sandboxing & Cloud Execution](#sandboxing-cloud-execution) • [Screen recordings from the terminal](#screen-recordings-from-the-terminal) • [Self-hosted CAPTCHA verification for web developers](#self-hosted-captcha-verification-for-web-developers) • [System & Process Monitoring](#system-process-monitoring) • [Terminal & Search](#terminal-search) • [Terminal & Shell](#terminal-shell) • [Terminal Navigation](#terminal-navigation) • [TypeScript library for testing local bot-detection rules](#typescript-library-for-testing-local-bot-detection-rules) • [TypeScript SDK for the Bybit V5 REST and WebSocket APIs](#typescript-sdk-for-the-bybit-v5-rest-and-websocket-apis) • [TypeScript SDK for the Hyperliquid REST and WebSocket APIs](#typescript-sdk-for-the-hyperliquid-rest-and-websocket-apis) • [Web Scraping & Crawling](#web-scraping-crawling) • [Website migration redirect validation](#website-migration-redirect-validation) • [Wix and Notion workflow reference](#wix-and-notion-workflow-reference)
@@ -170,7 +170,7 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**gh-dash**](https://github.com/dlvhdr/gh-dash) | `Go` | `MIT` | Beautiful terminal user interface dashboard extension for GitHub CLI to manage pull requests and issues effortlessly. | [GitHub](https://github.com/dlvhdr/gh-dash) |
 
-### <a id="http-network"></a>HTTP & Network (14)
+### <a id="http-network"></a>HTTP & Network (15)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -180,6 +180,7 @@
 | [**doggo**](https://github.com/mr-karan/doggo) | `Go` | `GPL-3.0` | Modern command-line DNS client with colorful output, support for DoH, DoT, and DNSCrypt protocols. | [GitHub](https://github.com/mr-karan/doggo) |
 | [**gping**](https://github.com/orf/gping) | `Rust` | `MIT` | Ping, but with a live line graph rendering network latency trends right inside your terminal. | [GitHub](https://github.com/orf/gping) |
 | [**bandwhich**](https://github.com/imsnif/bandwhich) | `Rust` | `MIT` | Terminal bandwidth utilization tool that sniffs network packets to determine process bandwidth usage. | [GitHub](https://github.com/imsnif/bandwhich) |
+| [**curl**](https://github.com/curl/curl) | `C` | `curl` | Command-line tool and library for transferring data with URLs, supporting HTTP, HTTPS, FTP, and many other protocols. | [GitHub](https://github.com/curl/curl) |
 | [**aria2**](https://github.com/aria2/aria2) | `C++` | `GPL-2.0` | Ultra-fast multi-protocol and multi-source command-line download utility (HTTP, HTTPS, FTP, BitTorrent). | [GitHub](https://github.com/aria2/aria2) |
 | [**croc**](https://github.com/schollz/croc) | `Go` | `MIT` | Easily and securely send files or folders between any two computers using relay and end-to-end encryption. | [GitHub](https://github.com/schollz/croc) |
 | [**magic-wormhole**](https://github.com/magic-wormhole/magic-wormhole) | `Python` | `MIT` | Securely get things from one computer to another using short, human-pronounceable one-time codes. | [GitHub](https://github.com/magic-wormhole/magic-wormhole) |
