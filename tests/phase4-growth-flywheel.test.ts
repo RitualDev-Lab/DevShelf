@@ -17,6 +17,11 @@ test("Phase 4: Reusable GitHub Action & .devshelf.yml parser/validator work clea
   const actionRaw = fs.readFileSync(actionYmlPath, "utf8");
   assert.ok(actionRaw.includes("manifest_path"));
   assert.ok(actionRaw.includes("action-entry.mjs"));
+  assert.ok(actionRaw.includes("branding:"));
+  assert.ok(actionRaw.includes("icon: 'book-open'"));
+  assert.ok(actionRaw.includes("color: 'purple'"));
+  const readmeRaw = fs.readFileSync(path.resolve(process.cwd(), "README.md"), "utf8");
+  assert.ok(readmeRaw.includes("RitualDev-Lab/DevShelf@v1"));
 
   const sampleYaml = `
 # DevShelf Manifest
