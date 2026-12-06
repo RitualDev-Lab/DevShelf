@@ -1,6 +1,6 @@
 # DevShelf
 
-**A CI-audited, zero-paywall directory of 653 developer tools, free APIs, and MCP servers — searchable in your terminal, browser, or inside Claude/Cursor via MCP.**
+**A CI-audited, zero-paywall directory of 654 developer tools, free APIs, and MCP servers — searchable in your terminal, browser, or inside Claude/Cursor via MCP.**
 
 [![CI](https://github.com/RitualDev-Lab/DevShelf/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RitualDev-Lab/DevShelf/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@ritualdev-lab/devshelf.svg?style=flat-square&color=cb3837)](https://www.npmjs.com/package/@ritualdev-lab/devshelf)
@@ -12,7 +12,7 @@ No link rot. No "14-day free trial" bait. Unsigned native binaries are explicitl
 ### Try it in 5 seconds
 
 ```bash
-# Search 653 CI-audited tools directly from your terminal
+# Search 654 CI-audited tools directly from your terminal
 npx @ritualdev-lab/devshelf search "postgres"
 
 # Or plug the catalog into Claude Desktop / Cursor / Windsurf as an MCP server
@@ -21,7 +21,7 @@ npx @ritualdev-lab/devshelf mcp
 
 ```text
 $ npx @ritualdev-lab/devshelf search "postgres"
-📚 DevShelf CLI — 653 Curated Tools (CI Link & Binary-Trust Audited)
+📚 DevShelf CLI — 654 Curated Tools (CI Link & Binary-Trust Audited)
 
 [1] Neon (Database / Serverless)
     Serverless Postgres with branching and free tier (0.5 GB storage)
@@ -51,7 +51,7 @@ DevShelf is community-curated. Every merged PR automatically publishes your tool
 
 | 🌐 Free APIs | 🤖 AI & LLMs | ⚡ CLI Tools | 🧪 Testing & QA | ☁️ Free Cloud | 🤝 Up for Grabs | 🎁 Dev Perks | 🚀 1-Click Deploys |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `130` | `124` | `151` | `69` | `75` | `31` | `30` | `43` |
+| `131` | `124` | `151` | `69` | `75` | `31` | `30` | `43` |
 
 ---
 
@@ -151,11 +151,11 @@ npx devshelf stats
 
 ## 📂 Browse Catalog by Category
 
-Explore our curated collections of **653+ zero-paywall developer tools**, categorized into dedicated guides with subcategory indexing:
+Explore our curated collections of **654+ zero-paywall developer tools**, categorized into dedicated guides with subcategory indexing:
 
 | Category | Resources | Description & Subcategories | Guide |
 | :--- | :---: | :--- | :---: |
-| 🌐 **Free & Public APIs** | **130** | Weather, Finance, Mock/Dev APIs, Geocoding, AI/ML, Media, Entertainment | [**Browse APIs →**](docs/apis.md) |
+| 🌐 **Free & Public APIs** | **131** | Weather, Finance, Mock/Dev APIs, Geocoding, AI/ML, Media, Entertainment | [**Browse APIs →**](docs/apis.md) |
 | 🤖 **AI Agents & Local LLMs** | **124** | Local LLM Runtimes, Autonomous Agents, Coding Assistants, Orchestration | [**Browse AI Tools →**](docs/ai-tools.md) |
 | ⚡ **CLI & Productivity Tools** | **151** | Terminal Utilities, Git Power Tools, Docker & DevOps, Benchmarking, DBs | [**Browse CLI Tools →**](docs/cli-tools.md) |
 | 🧪 **Testing & QA Reliability** | **69** | E2E Testing, Mock Servers, Contract Testing, Security Auditing, Performance | [**Browse Testing Tools →**](docs/testing-qa.md) |
@@ -982,6 +982,13 @@ DevShelf is initiated by the team at [RitualDev Lab](https://github.com/RitualDe
         <sub><b>roxprojects043-crypto</b></sub>
       </a><br />
       <sub>🧰 500Toolbox (PR #390)</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/jianpingliu">
+        <img src="https://github.com/jianpingliu.png" width="70" style="border-radius: 50%;" alt="jianpingliu"/><br />
+        <sub><b>jianpingliu</b></sub>
+      </a><br />
+      <sub>🗺️ G Maps Crawl Search API (PR #394)</sub>
     </td>
   </tr>
 </table>
