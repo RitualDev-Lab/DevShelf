@@ -598,5 +598,14 @@
     "license": "MIT",
     "featured": false,
     "tags": ["uptime monitoring", "self-hosted", "status page"]
+  },
+  {
+    "name": "LogBrew",
+    "url": "https://logbrew.co",
+    "category": "Observability & Analytics",
+    "description": "Error monitoring with logs, tracing, and product analytics in one tool. Each error links to its stack trace, logs, slow requests, and release. AI agents can read and resolve issues through the hosted MCP server.",
+    "freeTier": "100,000 errors, 50 GB of logs, and 50 million trace spans per month; unlimited team members and projects",
+    "statusTags": ["No Card Required"],
+    "tags": ["error tracking", "logging", "tracing", "product analytics", "mcp"]
   }
 ]
