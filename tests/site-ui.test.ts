@@ -203,4 +203,37 @@ describe("DevShelf Site UI, A11y & Verification Architecture Suite", () => {
       "Only the item with verifiedZeroPaywall: true should show the Zero-Paywall Verified badge",
     );
   });
+
+  test("all core DevShelf site pages share unified Studio header tabs, mobile drawer, and full footer", () => {
+    const pages = [
+      "index.html",
+      "badges.html",
+      "directory.html",
+      "playground.html",
+      "sponsors.html",
+      "status.html",
+      "newsletter.html",
+    ];
+    for (const page of pages) {
+      const html = fs.readFileSync(path.join(root, "site", page), "utf8");
+      assert.ok(html.includes("bg-[#070A10]"), `${page} must use Studio obsidian background`);
+      assert.ok(html.includes('id="mobile-nav-drawer"'), `${page} must include mobile nav drawer`);
+      for (const link of [
+        "directory.html",
+        "playground.html",
+        "badges.html",
+        "status.html",
+        "newsletter.html",
+        "sponsors.html",
+        "llms.txt",
+      ]) {
+        assert.ok(html.includes(`href="${link}"`), `${page} must link to ${link}`);
+      }
+      const footerMatch = html.match(/<footer[\s\S]*?<\/footer>/i);
+      assert.ok(footerMatch, `${page} must include a <footer>`);
+      for (const footerLink of ["directory.html", "badges.html", "status.html", "sponsors.html"]) {
+        assert.ok(footerMatch[0].includes(footerLink), `${page} footer must include ${footerLink}`);
+      }
+    }
+  });
 });

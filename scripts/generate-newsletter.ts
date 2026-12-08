@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { renderStudioAmbientBg, renderStudioFooter, renderStudioHeader } from "./site-chrome.ts";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -246,30 +247,11 @@ export function generateNewsletterHtml(data: NewsletterData, sponsorsData?: any)
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="tailwind.min.css">
+  <link rel="stylesheet" href="style.css?v=5.2">
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-purple-500 selection:text-white">
-  <!-- Ambient Glow -->
-  <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
-    <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-purple-600/15 blur-[100px] rounded-full"></div>
-    <div class="absolute top-[600px] -left-32 w-[400px] h-[400px] bg-pink-600/10 blur-[100px] rounded-full"></div>
-  </div>
-
-  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur-md sticky top-0 z-50">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="./" class="flex items-center space-x-2 text-white font-extrabold text-lg hover:text-purple-400 transition">
-        <span>📚 DevShelf</span>
-      </a>
-      <div class="flex items-center space-x-3 text-xs font-mono">
-        <a href="feed.xml" target="_blank" class="px-2.5 py-1.5 rounded-lg bg-orange-950/80 hover:bg-orange-900 border border-orange-500/40 text-orange-300 font-bold transition flex items-center space-x-1">
-          <span>📡</span>
-          <span>RSS Feed</span>
-        </a>
-        <a href="#sponsor-kit" class="px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-950/80 to-teal-950/80 hover:from-emerald-900 border border-emerald-500/50 text-emerald-200 font-bold transition">
-          ⚡ Sponsor ($19)
-        </a>
-      </div>
-    </div>
-  </header>
+<body class="bg-[#070A10] text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-slate-950 relative overflow-x-hidden">
+${renderStudioAmbientBg()}
+${renderStudioHeader({ basePrefix: "", activeTab: "newsletter", pageBadge: "Weekly Digest" })}
 
   <main class="max-w-4xl mx-auto px-4 py-12 flex-1 w-full">
     <!-- Hero Header -->
@@ -392,18 +374,7 @@ export function generateNewsletterHtml(data: NewsletterData, sponsorsData?: any)
     </div>
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-900/40 py-6 text-center text-xs text-slate-400 space-y-2">
-    <div class="flex items-center justify-center flex-wrap gap-3 font-mono text-[11px] text-slate-400 mb-2">
-      <a href="./" class="hover:text-purple-300 transition">DevShelf Home</a>
-      <span>•</span>
-      <a href="directory.html" class="hover:text-purple-300 transition">All Tools Index</a>
-      <span>•</span>
-      <a href="feed.xml" class="hover:text-purple-300 transition">RSS Feed</a>
-      <span>•</span>
-      <a href="sponsors.html" class="hover:text-purple-300 transition">Sponsors &amp; Patrons</a>
-    </div>
-    <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
-  </footer>
+${renderStudioFooter({ basePrefix: "" })}
 </body>
 </html>
 `;
