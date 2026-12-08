@@ -4,19 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DevShelf Official README Badge Studio — Verified Zero-Paywall Badges (2026)</title>
-  <meta name="description" content="Generate official DevShelf badges for your GitHub repository README. Showcase your verified zero-paywall status, build developer trust, and drive discovery.">
+  <meta name="description" content="Generate official DevShelf SVG badges and GitHub Profile Stack Cards for your repository README. Showcase verified zero-paywall status, build developer trust, and drive AI discovery.">
   <link rel="canonical" href="https://devshelf.ritualdev.in/badges.html">
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#7928CA">
+  <meta name="theme-color" content="#10b981">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="DevShelf Badges">
-  <link rel="apple-touch-icon" href="favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 
   <!-- OpenGraph / Social Meta -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://devshelf.ritualdev.in/badges.html">
   <meta property="og:title" content="DevShelf Official README Badge Studio — Verified Zero-Paywall Badges">
-  <meta property="og:description" content="Generate official DevShelf badges for your GitHub repository README. Showcase your verified zero-paywall status, build developer trust, and drive discovery.">
+  <meta property="og:description" content="Generate official DevShelf SVG badges and GitHub Profile Stack Cards for your GitHub README.">
   <meta property="og:site_name" content="DevShelf">
   <meta property="og:image" content="https://devshelf.ritualdev.in/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -26,27 +26,19 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@RitualDevLab">
   <meta name="twitter:title" content="DevShelf Official README Badge Studio — Verified Zero-Paywall Badges">
-  <meta name="twitter:description" content="Generate official DevShelf badges for your GitHub repository README. Showcase your verified zero-paywall status, build developer trust, and drive discovery.">
+  <meta name="twitter:description" content="Generate official DevShelf SVG badges and Stack Cards for your repository README.">
   <meta name="twitter:image" content="https://devshelf.ritualdev.in/og-image.jpg">
 
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-  <meta name="keywords" content="devshelf badges, github readme badge, open source badges, verified free badge, zero paywall badge, developer tools shields, markdown badge generator">
+  <meta name="keywords" content="devshelf badges, github readme badge, open source badges, verified free badge, zero paywall badge, developer stack cards, markdown badge generator">
   <meta name="author" content="RitualDev Lab">
+  <link rel="alternate" type="text/plain" href="llms.txt" title="DevShelf LLMs.txt">
 
   <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-  <!-- Preconnect & Asynchronous Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap">
-  </noscript>
-
-  <link rel="stylesheet" href="tailwind.min.css">
+  <link rel="stylesheet" href="tailwind.min.css?v=1.0.0">
   <link rel="stylesheet" href="style.css?v=5.2">
 
   <script type="application/ld+json">
@@ -55,7 +47,7 @@
     "@type": "WebApplication",
     "name": "DevShelf README Badge Studio",
     "url": "https://devshelf.ritualdev.in/badges.html",
-    "description": "Interactive developer utility to generate and customize verified zero-paywall badges for GitHub and GitLab READMEs.",
+    "description": "Interactive developer studio to generate and customize verified zero-paywall SVG badges and GitHub Profile Stack Cards.",
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "All",
     "isAccessibleForFree": true,
@@ -72,52 +64,183 @@
   }
   </script>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-purple-500 selection:text-white">
+<body class="bg-[#070A10] text-slate-100 min-h-screen font-sans flex flex-col justify-between selection:bg-emerald-500 selection:text-slate-950 relative overflow-x-hidden">
 
-  <!-- Header -->
-  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur-md sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="./" class="flex items-center space-x-2 text-white font-extrabold text-lg hover:text-purple-400 transition">
-        <span>📚 DevShelf</span>
-      </a>
-      <div class="flex items-center space-x-3 text-xs font-semibold">
-        <a href="directory.html" class="hidden sm:inline-block text-slate-300 hover:text-white transition">Directory</a>
-        <a href="newsletter.html" class="hidden sm:inline-block text-purple-300 hover:text-purple-200 transition">Newsletter</a>
-        <a href="status.html" class="hidden sm:inline-block text-emerald-400 hover:text-emerald-300 transition">Status</a>
-        <a href="sponsors.html#mcp-sponsors" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-950/80 to-teal-950/80 hover:from-emerald-900 border border-emerald-500/50 text-emerald-200 transition">
-          ⚡ Promote Tool
+  <!-- Ambient Clean Gradient Backdrop (RitualDev Studio Aesthetic) -->
+  <div class="fixed inset-0 overflow-hidden pointer-events-none -z-10">
+    <div class="absolute top-12 left-1/2 -translate-x-1/2 w-[700px] h-[320px] bg-emerald-500/10 blur-[140px] rounded-full"></div>
+    <div class="absolute top-80 left-1/4 w-[420px] h-[300px] bg-cyan-500/10 blur-[120px] rounded-full"></div>
+  </div>
+
+  <!-- Top Navigation Bar (RitualDev Studio Unified Header) -->
+  <header class="border-b border-slate-800/90 bg-[#080d19]/90 backdrop-blur-xl sticky top-0 z-40 transition-colors">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Logo Lockup -->
+      <div class="flex items-center space-x-2.5 shrink-0">
+        <a href="https://ritualdev.in/" class="flex items-center gap-2.5 group">
+          <div class="w-8 h-8 rounded-xl bg-white border border-emerald-500/40 flex items-center justify-center overflow-hidden p-0.5 shrink-0">
+            <img src="ritualdev-logo-sm.png" alt="RitualDev Lab logo" width="28" height="28" class="w-full h-full object-contain rounded-lg">
+          </div>
+          <div class="hidden sm:flex items-center gap-1.5">
+            <span class="font-bold text-sm tracking-tight text-white group-hover:text-emerald-400 transition-colors">RitualDev</span>
+            <span class="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">STUDIO</span>
+          </div>
         </a>
-        <a href="./" class="px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white transition">
-          ← Interactive App
+        <span class="text-slate-700 hidden sm:inline">/</span>
+        <a href="index.html" class="text-lg font-extrabold tracking-tight text-white hover:text-cyan-300 transition whitespace-nowrap">DevShelf</a>
+        <span class="hidden md:inline-block px-2 py-0.5 text-[10px] font-mono font-bold rounded-full bg-cyan-500/10 text-cyan-300 border border-cyan-500/30 whitespace-nowrap">Badge Studio</span>
+      </div>
+
+      <!-- Desktop Navigation Tabs -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center space-x-1 text-xs font-mono font-semibold text-slate-300">
+        <a href="index.html" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800/60 hover:text-white text-slate-300 transition whitespace-nowrap">Catalog</a>
+        <a href="directory.html" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800/60 hover:text-white text-slate-300 transition whitespace-nowrap">Directory</a>
+        <a href="playground.html" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800/60 hover:text-white text-slate-300 transition whitespace-nowrap">Playground</a>
+        <a href="badges.html" class="px-2.5 py-1.5 rounded-lg bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 font-bold transition whitespace-nowrap">Badges</a>
+        <a href="status.html" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800/60 hover:text-white text-slate-300 transition whitespace-nowrap">Status</a>
+        <a href="newsletter.html" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800/60 hover:text-white text-slate-300 transition whitespace-nowrap">Newsletter</a>
+        <a href="sponsors.html" class="px-2.5 py-1.5 rounded-lg hover:bg-slate-800/60 hover:text-white text-slate-300 transition whitespace-nowrap">Sponsors</a>
+        <a href="https://ritualdev.in/partners" class="px-2.5 py-1.5 rounded-lg hover:bg-emerald-950/50 text-emerald-300 hover:text-white transition whitespace-nowrap">Partners</a>
+
+        <!-- More & Ecosystem Dropdown -->
+        <div class="relative group">
+          <button type="button" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg hover:bg-slate-900 text-slate-300 hover:text-white transition whitespace-nowrap" aria-haspopup="true" aria-expanded="false">
+            <span>More</span>
+            <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-transform group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+            </svg>
+          </button>
+
+          <div class="absolute right-0 mt-1.5 w-64 rounded-2xl bg-slate-950/98 border border-slate-800 shadow-2xl backdrop-blur-2xl p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150 z-50">
+            <div class="text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-400 px-2.5 py-1">DevShelf Discovery</div>
+            <a href="collections/free-weather-apis.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-xs font-semibold text-cyan-200 hover:bg-cyan-950/60 hover:text-white transition">
+              <span class="text-base">📂</span>
+              <div>
+                <div class="font-bold text-white">Curated Collections</div>
+                <div class="text-[10px] text-slate-400">Free APIs, AI agents &amp; DBs</div>
+              </div>
+            </a>
+            <a href="alternatives/postman.html" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-xs font-semibold text-amber-200 hover:bg-amber-950/60 hover:text-white transition">
+              <span class="text-base">⚡</span>
+              <div>
+                <div class="font-bold text-white">Free Alternatives</div>
+                <div class="text-[10px] text-slate-400">Open-source SaaS replacements</div>
+              </div>
+            </a>
+            <a href="api/v1/tools.json" target="_blank" rel="noreferrer" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-xs font-semibold text-emerald-200 hover:bg-emerald-950/60 hover:text-white transition">
+              <span class="text-base">🔌</span>
+              <div>
+                <div class="font-bold text-white">Public REST API</div>
+                <div class="text-[10px] text-slate-400">v1 JSON &amp; OpenAPI 3.1</div>
+              </div>
+            </a>
+            <a href="llms.txt" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-xs font-semibold text-purple-200 hover:bg-purple-950/60 hover:text-white transition">
+              <span class="text-base">🤖</span>
+              <div>
+                <div class="font-bold text-white">llms.txt &amp; MCP Spec</div>
+                <div class="text-[10px] text-slate-400">AI agent grounding context</div>
+              </div>
+            </a>
+            <a href="https://github.com/RitualDev-Lab/DevShelf/wiki" target="_blank" rel="noreferrer" class="flex items-center gap-2.5 px-2.5 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:bg-slate-900 hover:text-white transition">
+              <span class="text-base">📖</span>
+              <div>
+                <div class="font-bold text-white">Documentation &amp; Wiki</div>
+                <div class="text-[10px] text-slate-400">Guides &amp; contribution docs</div>
+              </div>
+            </a>
+            <div class="my-1.5 border-t border-slate-800"></div>
+            <div class="text-[10px] font-mono font-semibold uppercase tracking-wider text-slate-400 px-2.5 py-1">RitualDev Suite</div>
+            <a href="https://ritualdev.in/skillprism" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold text-indigo-200 hover:bg-indigo-950/60 hover:text-white transition">
+              <span class="text-base">💎</span>
+              <div><div class="font-bold text-white">SkillPrism</div><div class="text-[10px] text-slate-400">Context Compaction Engine</div></div>
+            </a>
+            <a href="https://ritualdev.in/agentshield" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold text-purple-200 hover:bg-purple-950/60 hover:text-white transition">
+              <span class="text-base">🛡️</span>
+              <div><div class="font-bold text-white">AgentShield</div><div class="text-[10px] text-slate-400">AI Secret Defense &amp; Sandbox</div></div>
+            </a>
+            <a href="https://ritualdev.in/mcp-builder" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold text-blue-200 hover:bg-blue-950/60 hover:text-white transition">
+              <span class="text-base">⚙️</span>
+              <div><div class="font-bold text-white">MCP Builder Kit</div><div class="text-[10px] text-slate-400">MCP SDK &amp; Templates</div></div>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Right Actions + Mobile Toggle -->
+      <div class="flex items-center space-x-2 shrink-0">
+        <a href="sponsors.html#mcp-sponsors" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-1.5 text-xs font-mono font-bold rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-slate-950 transition shadow-lg shadow-emerald-500/20 whitespace-nowrap">
+          <span>Feature Tool ($9+)</span>
         </a>
+        <a href="https://github.com/RitualDev-Lab/DevShelf/issues/new?template=01_submit_tool.yml" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 text-xs font-mono font-bold rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-200 hover:text-white transition whitespace-nowrap">
+          + Submit
+        </a>
+        <button type="button" onclick="var d=document.getElementById('mobile-nav-drawer'),h=document.getElementById('hamburger-icon'),c=document.getElementById('close-icon');if(d){d.classList.toggle('hidden');if(h&&c){h.classList.toggle('hidden');c.classList.toggle('hidden');}}" id="mobile-menu-toggle-btn" class="lg:hidden p-2 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-slate-300 hover:text-white transition focus:outline-none focus:ring-2 focus:ring-emerald-500" aria-label="Toggle Navigation Menu">
+          <svg id="hamburger-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+          <svg id="close-icon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile & Tablet Navigation Drawer -->
+    <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-800/80 bg-[#080d19]/98 backdrop-blur-2xl px-4 py-4 space-y-3">
+      <div class="grid grid-cols-2 gap-2 text-xs font-bold">
+        <a href="index.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>🏠 Interactive Catalog</span></a>
+        <a href="directory.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>📁 Directory Index</span></a>
+        <a href="playground.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>⚡ API Playground</span></a>
+        <a href="badges.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-emerald-950/60 border border-emerald-500/50 text-emerald-200 font-bold"><span>🏷️ README Badges</span></a>
+        <a href="status.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>🟢 Live Status</span></a>
+        <a href="newsletter.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>📬 Newsletter</span></a>
+        <a href="sponsors.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>💖 Sponsors</span></a>
+        <a href="collections/free-weather-apis.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>📂 Collections</span></a>
+        <a href="alternatives/postman.html" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-slate-200 border border-slate-800"><span>🔀 Alternatives</span></a>
+        <a href="api/v1/tools.json" target="_blank" rel="noreferrer" class="flex items-center space-x-2 p-2.5 rounded-xl bg-slate-900/80 hover:bg-slate-800 text-cyan-300 border border-slate-800"><span>🔌 REST API</span></a>
+      </div>
+      <div class="pt-2 border-t border-slate-800/80 grid grid-cols-3 gap-2">
+        <a href="https://ritualdev.in/skillprism" target="_blank" rel="noopener noreferrer" class="text-center py-2 px-1 text-xs font-bold rounded-xl bg-indigo-950/60 hover:bg-indigo-900 border border-indigo-500/40 text-indigo-200 transition">💎 SkillPrism</a>
+        <a href="https://ritualdev.in/agentshield" target="_blank" rel="noopener noreferrer" class="text-center py-2 px-1 text-xs font-bold rounded-xl bg-purple-950/60 hover:bg-purple-900 border border-purple-500/40 text-purple-200 transition">🛡️ AgentShield</a>
+        <a href="https://ritualdev.in/mcp-builder" target="_blank" rel="noopener noreferrer" class="text-center py-2 px-1 text-xs font-bold rounded-xl bg-blue-950/60 hover:bg-blue-900 border border-blue-500/40 text-blue-200 transition">⚙️ MCP Kit</a>
       </div>
     </div>
   </header>
 
   <!-- Main Container -->
-  <main class="max-w-5xl mx-auto px-4 py-12 flex-1 w-full">
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-1 w-full space-y-12">
 
-    <!-- Hero -->
-    <div class="text-center max-w-3xl mx-auto mb-12">
-      <div class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold bg-purple-950/80 border border-purple-500/40 text-purple-300 mb-4">
-        🏷️ DevShelf README Badge Studio
+    <!-- Studio Hero -->
+    <section class="text-center max-w-3xl mx-auto space-y-5">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full text-xs font-mono font-bold bg-emerald-500/10 border border-emerald-500/30 text-emerald-300">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>DevShelf README Badge Studio</span>
       </div>
-      <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-4 leading-tight">
-        The "Verified Free" Badge for Your GitHub README
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+        Verified Free Badges &amp;
+        <span class="bg-gradient-to-r from-emerald-400 via-cyan-300 to-teal-300 bg-clip-text text-transparent">GitHub Stack Cards</span>
       </h1>
       <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto">
-        Prove to users, architects, and open-source developers that your project is 100% free of paywalls, mandatory credit card traps, and tracking scripts.
+        Signal to engineers and AI coding agents that your repository has zero paywalls, no credit card traps, and clean open-source licensing.
       </p>
-    </div>
+      <div class="flex items-center justify-center flex-wrap gap-2.5 text-[11px] font-mono text-slate-300 pt-1">
+        <span class="px-3 py-1 rounded-xl bg-slate-900/90 border border-slate-800">⚡ &lt;1.5 KB Pure SVG</span>
+        <span class="px-3 py-1 rounded-xl bg-slate-900/90 border border-slate-800">🛡️ Zero Tracking Scripts</span>
+        <span class="px-3 py-1 rounded-xl bg-slate-900/90 border border-slate-800">🤖 Grounded via llms.txt</span>
+        <span class="px-3 py-1 rounded-xl bg-slate-900/90 border border-slate-800">📦 GitHub Camo Proxy Ready</span>
+      </div>
+    </section>
 
-    <!-- Interactive Badge Customizer Card -->
-    <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800 shadow-2xl mb-12">
-      <h2 class="text-lg font-bold text-white mb-6 flex items-center space-x-2">
-        <span>⚙️</span>
-        <span>Configure Your Badge</span>
-      </h2>
+    <!-- Interactive Badge Customizer Studio -->
+    <section class="p-6 sm:p-8 rounded-2xl bg-[#0B111E]/90 border border-slate-800/90 backdrop-blur-xl shadow-2xl space-y-8">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-slate-800/80">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-lg">🏷️</div>
+          <div>
+            <h2 class="text-lg font-bold text-white">Configure Your README Badge</h2>
+            <p class="text-xs text-slate-400">Pick a badge theme, bind your DevShelf slug, and copy Markdown, HTML, or reStructuredText.</p>
+          </div>
+        </div>
+        <a href="#stack-cards" class="text-xs font-mono font-bold text-cyan-300 hover:text-cyan-200 transition whitespace-nowrap">Jump to Stack Cards ↓</a>
+      </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div>
           <label for="tool-name-input" class="block text-xs font-mono font-bold text-slate-300 uppercase tracking-wider mb-2">
             Tool or Project Name
@@ -127,9 +250,9 @@
             id="tool-name-input"
             placeholder="e.g. Bruno, Yaak, SuperFile"
             value="Bruno API Client"
-            class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-400 font-mono"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#070A10] border border-slate-700/80 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-400 focus:ring-1 focus:ring-emerald-400/40 font-mono transition"
           >
-          <span class="text-[11px] text-slate-400 mt-1 block">Used in alt text and rich card title.</span>
+          <span class="text-[11px] text-slate-400 mt-1.5 block">Used in accessibility alt text and link titles.</span>
         </div>
 
         <div>
@@ -141,19 +264,19 @@
             id="tool-slug-input"
             placeholder="e.g. bruno (or full https://devshelf... URL)"
             value="bruno"
-            class="w-full px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-700 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-purple-400 font-mono"
+            class="w-full px-4 py-2.5 rounded-xl bg-[#070A10] border border-slate-700/80 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 focus:ring-1 focus:ring-cyan-400/40 font-mono transition"
           >
-          <span class="text-[11px] text-slate-400 mt-1 block">Clicking your badge takes users to this page.</span>
+          <span class="text-[11px] text-slate-400 mt-1.5 block">Clicking your badge links users directly to this dossier.</span>
         </div>
       </div>
 
       <!-- Badge Style Selector Buttons -->
-      <div class="mb-8">
+      <div>
         <label class="block text-xs font-mono font-bold text-slate-300 uppercase tracking-wider mb-3">
           Select Badge Style
         </label>
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5" id="style-selector">
-          <button data-style="featured" class="style-btn active px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-purple-950/80 border-purple-500 text-purple-200">
+          <button data-style="featured" class="style-btn active px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-emerald-950/70 border-emerald-500 text-emerald-200">
             ⭐ Featured
           </button>
           <button data-style="verified-free" class="style-btn px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-slate-900 border-slate-800 text-slate-300 hover:border-emerald-500/50">
@@ -165,21 +288,22 @@
           <button data-style="free-alternative" class="style-btn px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-slate-900 border-slate-800 text-slate-300 hover:border-amber-500/50">
             ⚡ Alternative
           </button>
-          <button data-style="featured-card" class="style-btn px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-slate-900 border-slate-800 text-slate-300 hover:border-indigo-500/50">
+          <button data-style="featured-card" class="style-btn px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-slate-900 border-slate-800 text-slate-300 hover:border-cyan-500/50">
             🎴 Rich Card
           </button>
-          <button data-style="shields-flat" class="style-btn px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-slate-900 border-slate-800 text-slate-300 hover:border-pink-500/50">
+          <button data-style="shields-flat" class="style-btn px-3 py-2.5 rounded-xl border text-xs font-bold font-mono transition text-center bg-slate-900 border-slate-800 text-slate-300 hover:border-purple-500/50">
             🛡️ Shields.io
           </button>
         </div>
       </div>
 
       <!-- Live Preview Area -->
-      <div class="mb-8 p-6 rounded-xl bg-slate-950 border border-slate-800/80 text-center">
-        <div class="text-[11px] font-mono font-bold text-slate-400 uppercase tracking-wider mb-4">
-          Live Badge Preview (Clickable)
+      <div class="p-6 sm:p-8 rounded-2xl bg-[#070A10] border border-slate-800/90 text-center space-y-4">
+        <div class="flex items-center justify-center gap-2 text-[11px] font-mono font-bold text-slate-400 uppercase tracking-wider">
+          <span class="w-1.5 h-1.5 rounded-full bg-cyan-400"></span>
+          <span>Live Clickable Badge Preview</span>
         </div>
-        <div id="preview-container" class="inline-flex items-center justify-center min-h-[60px] p-4 bg-slate-900/60 rounded-lg border border-slate-800">
+        <div id="preview-container" class="inline-flex items-center justify-center min-h-[76px] px-8 py-5 bg-slate-900/70 rounded-xl border border-slate-800/90 shadow-inner">
           <a id="preview-link" href="https://devshelf.ritualdev.in/tools/bruno.html" target="_blank" rel="noopener noreferrer">
             <img id="preview-img" src="api/v1/badges/featured.svg" alt="Featured on DevShelf" class="inline-block transition-transform hover:scale-105">
           </a>
@@ -187,69 +311,69 @@
       </div>
 
       <!-- Code Snippets Generator Tabs -->
-      <div>
-        <div class="flex items-center justify-between mb-3 flex-wrap gap-2">
+      <div class="space-y-3">
+        <div class="flex items-center justify-between flex-wrap gap-2">
           <div class="flex items-center space-x-2">
-            <button id="tab-md" class="code-tab active px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-purple-600 text-white transition">Markdown (README.md)</button>
-            <button id="tab-html" class="code-tab px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-slate-900 text-slate-400 hover:text-white transition">HTML</button>
-            <button id="tab-rst" class="code-tab px-3 py-1.5 rounded-lg text-xs font-mono font-bold bg-slate-900 text-slate-400 hover:text-white transition">reStructuredText</button>
+            <button id="tab-md" class="code-tab active px-3.5 py-1.5 rounded-xl text-xs font-mono font-bold bg-emerald-600 text-white transition">Markdown (README.md)</button>
+            <button id="tab-html" class="code-tab px-3.5 py-1.5 rounded-xl text-xs font-mono font-bold bg-slate-900 text-slate-400 hover:text-white border border-slate-800 transition">HTML</button>
+            <button id="tab-rst" class="code-tab px-3.5 py-1.5 rounded-xl text-xs font-mono font-bold bg-slate-900 text-slate-400 hover:text-white border border-slate-800 transition">reStructuredText</button>
           </div>
-          <button id="copy-btn" class="px-4 py-2 rounded-xl text-xs font-bold font-mono text-slate-950 bg-gradient-to-r from-emerald-400 to-teal-400 hover:from-emerald-300 hover:to-teal-300 transition shadow-lg shadow-emerald-500/20 active:scale-95 flex items-center space-x-1.5">
+          <button id="copy-btn" class="px-4 py-2 rounded-xl text-xs font-bold font-mono text-slate-950 bg-gradient-to-r from-emerald-400 to-cyan-400 hover:from-emerald-300 hover:to-cyan-300 transition shadow-lg shadow-emerald-500/20 active:scale-95 flex items-center space-x-1.5">
             <span>📋</span>
             <span id="copy-btn-text">Copy Snippet</span>
           </button>
         </div>
 
-        <pre id="code-output" class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-emerald-300 overflow-x-auto leading-relaxed select-all">Loading...</pre>
+        <pre id="code-output" class="p-4 rounded-xl bg-[#070A10] border border-slate-800 text-xs font-mono text-emerald-300 overflow-x-auto leading-relaxed select-all">Loading...</pre>
       </div>
-    </div>
+    </section>
 
     <!-- Embeddable GitHub Profile Stack Cards -->
-    <section class="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-slate-900 to-slate-950 border border-indigo-500/30 shadow-2xl mb-12 space-y-6" id="stack-cards">
-      <div class="flex items-center justify-between flex-wrap gap-3">
+    <section class="p-6 sm:p-8 rounded-2xl bg-[#0B111E]/90 border border-cyan-500/30 backdrop-blur-xl shadow-2xl space-y-6" id="stack-cards">
+      <div class="flex items-center justify-between flex-wrap gap-3 pb-4 border-b border-slate-800/80">
         <div>
-          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-purple-950/80 border border-purple-500/40 text-purple-300 mb-2">🪪 GitHub Profile Stack Cards</span>
+          <span class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-bold bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 mb-2">🪪 GitHub Profile Stack Cards</span>
           <h2 class="text-xl sm:text-2xl font-extrabold text-white">Embed Your Favorite DevShelf Stack on GitHub</h2>
           <p class="text-xs sm:text-sm text-slate-300 mt-1">Dark glassmorphic multi-item SVG Stack Cards built for your GitHub profile README.</p>
         </div>
-        <button id="copy-dyn-stack-btn" class="px-4 py-2 rounded-xl text-xs font-bold font-mono bg-purple-600 hover:bg-purple-500 text-white transition shadow-lg">📋 Copy Custom Card Markdown</button>
+        <button id="copy-dyn-stack-btn" class="px-4 py-2 rounded-xl text-xs font-bold font-mono bg-gradient-to-r from-emerald-500 to-cyan-500 hover:from-emerald-400 hover:to-cyan-400 text-slate-950 transition shadow-lg shadow-emerald-500/20">📋 Copy Custom Card Markdown</button>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs font-mono">
         <div>
-          <label for="stack-card-title-input" class="block text-slate-400 mb-1">Stack Card Title</label>
-          <input id="stack-card-title-input" type="text" value="My Zero-Paywall Indie Stack" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white" />
+          <label for="stack-card-title-input" class="block text-slate-300 font-bold mb-1.5">Stack Card Title</label>
+          <input id="stack-card-title-input" type="text" value="My Zero-Paywall Indie Stack" class="w-full px-3.5 py-2.5 rounded-xl bg-[#070A10] border border-slate-700/80 text-white focus:outline-none focus:border-cyan-400" />
         </div>
         <div>
-          <label for="stack-card-items-input" class="block text-slate-400 mb-1">Comma-Separated Tools</label>
-          <input id="stack-card-items-input" type="text" value="Supabase,Resend,Hono,Biome,Ollama" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-700 text-white" />
+          <label for="stack-card-items-input" class="block text-slate-300 font-bold mb-1.5">Comma-Separated Tools</label>
+          <input id="stack-card-items-input" type="text" value="Supabase,Resend,Hono,Biome,Ollama" class="w-full px-3.5 py-2.5 rounded-xl bg-[#070A10] border border-slate-700/80 text-white focus:outline-none focus:border-cyan-400" />
         </div>
       </div>
-      <div class="overflow-x-auto rounded-xl bg-slate-950 p-3 border border-slate-800">
-        <img id="dyn-stack-preview" src="api/v1/badges/stacks/custom.svg" alt="DevShelf Stack Card Preview" class="max-w-full h-auto rounded-lg" />
+      <div class="overflow-x-auto rounded-xl bg-[#070A10] p-4 border border-slate-800 text-center">
+        <img id="dyn-stack-preview" src="api/v1/badges/stacks/custom.svg" alt="DevShelf Stack Card Preview" class="max-w-full h-auto rounded-lg mx-auto" />
       </div>
-      <input id="dyn-stack-md" type="text" readonly value="[![My Zero-Paywall Indie Stack](https://mcp.ritualdev.in/api/v1/stack-card.svg?platform=devshelf&amp;title=My+Zero-Paywall+Indie+Stack&amp;items=Supabase%2CResend%2CHono%2CBiome%2COllama)](https://devshelf.ritualdev.in)" aria-label="Dynamic Stack Card Markdown" class="w-full px-3.5 py-2 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-emerald-300 select-all" />
+      <input id="dyn-stack-md" type="text" readonly value="[![My Zero-Paywall Indie Stack](https://mcp.ritualdev.in/api/v1/stack-card.svg?platform=devshelf&amp;title=My+Zero-Paywall+Indie+Stack&amp;items=Supabase%2CResend%2CHono%2CBiome%2COllama)](https://devshelf.ritualdev.in)" aria-label="Dynamic Stack Card Markdown" class="w-full px-3.5 py-2.5 rounded-xl bg-[#070A10] border border-slate-800 text-xs font-mono text-emerald-300 select-all" />
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2">
-        <div class="p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+        <div class="p-4 rounded-xl bg-[#070A10] border border-slate-800 hover:border-cyan-500/40 transition space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <span class="text-xs font-bold text-cyan-300">Zero-Cost Indie SaaS Stack</span>
-            <button type="button" data-copy-input="preset-md-saas" class="stack-card-copy-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 text-[11px] font-mono font-bold transition">📋 Copy Markdown</button>
+            <button type="button" data-copy-input="preset-md-saas" class="stack-card-copy-btn px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-emerald-300 text-[11px] font-mono font-bold transition">📋 Copy Markdown</button>
           </div>
           <img src="api/v1/badges/stacks/saas.svg" alt="Zero-Cost Indie SaaS Stack Card" class="w-full h-auto rounded-lg" loading="lazy" />
           <input id="preset-md-saas" type="text" readonly value="[![Zero-Cost Indie SaaS Stack](https://devshelf.ritualdev.in/api/v1/badges/stacks/saas.svg)](https://devshelf.ritualdev.in/?stackName=Zero-Cost%20SaaS%20Starter&amp;stack=supabase,resend,clerk,vercel)" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-[10px] font-mono text-slate-300 select-all" />
         </div>
-        <div class="p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+        <div class="p-4 rounded-xl bg-[#070A10] border border-slate-800 hover:border-emerald-500/40 transition space-y-2.5">
           <div class="flex items-center justify-between gap-2">
-            <span class="text-xs font-bold text-purple-300">Offline Local AI Agent Stack</span>
-            <button type="button" data-copy-input="preset-md-ai" class="stack-card-copy-btn px-2.5 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-emerald-300 text-[11px] font-mono font-bold transition">📋 Copy Markdown</button>
+            <span class="text-xs font-bold text-emerald-300">Offline Local AI Agent Stack</span>
+            <button type="button" data-copy-input="preset-md-ai" class="stack-card-copy-btn px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 border border-slate-700 text-emerald-300 text-[11px] font-mono font-bold transition">📋 Copy Markdown</button>
           </div>
           <img src="api/v1/badges/stacks/ai.svg" alt="Offline Local AI Agent Stack Card" class="w-full h-auto rounded-lg" loading="lazy" />
           <input id="preset-md-ai" type="text" readonly value="[![Offline Local AI Agent Stack](https://devshelf.ritualdev.in/api/v1/badges/stacks/ai.svg)](https://devshelf.ritualdev.in/?stackName=Local-First%20AI%20Agent%20Stack&amp;stack=ollama,agentshield,sqlite-mcp-server,playwright-mcp-server)" class="w-full px-2.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-[10px] font-mono text-slate-300 select-all" />
         </div>
       </div>
 
-      <div class="p-4 rounded-xl bg-slate-950 border border-emerald-500/30 space-y-2">
+      <div class="p-5 rounded-xl bg-[#070A10] border border-emerald-500/30 space-y-2.5">
         <div class="flex items-center justify-between flex-wrap gap-2">
           <span class="text-xs font-bold text-emerald-300 font-mono">🤖 Auto-Sync Releases via Reusable GitHub Action (.devshelf.yml)</span>
           <span class="text-[11px] text-slate-400 font-mono">uses: RitualDev-Lab/DevShelf@main</span>
@@ -264,18 +388,18 @@ repo: https://github.com/your-org/your-tool</pre>
     </section>
 
     <!-- Why Add the DevShelf Badge Flywheel -->
-    <section class="mb-14">
-      <div class="text-center max-w-2xl mx-auto mb-10">
+    <section>
+      <div class="text-center max-w-2xl mx-auto mb-8">
         <h2 class="text-2xl font-extrabold text-white tracking-tight mb-2">
           The README Badge Flywheel
         </h2>
         <p class="text-xs sm:text-sm text-slate-300">
-          How adding an official badge creates bidirectional discoverability and authority for your open-source project.
+          How adding an official verified badge creates bidirectional discoverability and authority for your open-source project.
         </p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <div class="p-6 rounded-2xl bg-[#0B111E]/85 border border-slate-800/90 hover:border-emerald-500/40 transition">
           <div class="text-2xl mb-3">🛡️</div>
           <h3 class="text-sm font-bold text-white mb-2">Instant Developer Trust</h3>
           <p class="text-xs text-slate-400 leading-relaxed">
@@ -283,55 +407,55 @@ repo: https://github.com/your-org/your-tool</pre>
           </p>
         </div>
 
-        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <div class="p-6 rounded-2xl bg-[#0B111E]/85 border border-slate-800/90 hover:border-cyan-500/40 transition">
           <div class="text-2xl mb-3">⚡</div>
           <h3 class="text-sm font-bold text-white mb-2">Google PageRank Flow</h3>
           <p class="text-xs text-slate-400 leading-relaxed">
-            Linking your GitHub README (DA 96) to your DevShelf tool page drives search crawler indexing, helping your project rank #1 for commercial alternative queries.
+            Linking your GitHub README (DA 96) to your DevShelf tool page drives search crawler indexing, helping your project rank for commercial alternative queries.
           </p>
         </div>
 
-        <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800">
+        <div class="p-6 rounded-2xl bg-[#0B111E]/85 border border-slate-800/90 hover:border-teal-500/40 transition">
           <div class="text-2xl mb-3">🤖</div>
           <h3 class="text-sm font-bold text-white mb-2">AI Agent Grounding</h3>
           <p class="text-xs text-slate-400 leading-relaxed">
-            AI coding agents (Claude, Cursor, Windsurf) crawl GitHub and DevShelf knowledge bases (<code class="text-purple-300">llms.txt</code>), recommending your tool inside IDE chats.
+            AI coding agents (Claude, Cursor, Windsurf) crawl GitHub and DevShelf knowledge bases (<code class="text-cyan-300">llms.txt</code>), recommending your tool inside IDE chats.
           </p>
         </div>
       </div>
     </section>
 
     <!-- Badge FAQs -->
-    <section class="mb-14 p-6 sm:p-8 rounded-2xl bg-slate-900 border border-slate-800">
-      <h3 class="text-sm font-mono font-bold text-purple-400 uppercase tracking-wider mb-6">💬 Frequently Asked Questions</h3>
+    <section class="p-6 sm:p-8 rounded-2xl bg-[#0B111E]/85 border border-slate-800/90">
+      <h3 class="text-sm font-mono font-bold text-emerald-400 uppercase tracking-wider mb-6">💬 Frequently Asked Questions</h3>
       <div class="space-y-4 text-xs sm:text-sm">
-        <details class="p-4 rounded-xl bg-slate-950 border border-slate-800/80 group" open>
+        <details class="p-4 rounded-xl bg-[#070A10] border border-slate-800/80 group" open>
           <summary class="font-bold text-slate-200 cursor-pointer flex items-center justify-between">
             <span>Can any developer or maintainer use this badge?</span>
-            <span class="text-purple-400 font-mono group-open:rotate-180 transition">▼</span>
+            <span class="text-emerald-400 font-mono group-open:rotate-180 transition">▼</span>
           </summary>
           <p class="mt-2 text-xs text-slate-400 leading-relaxed font-sans">
             Yes! If your tool is listed on DevShelf or if you maintain an open-source project that respects zero-paywall developer principles, you are free to embed this badge.
           </p>
         </details>
 
-        <details class="p-4 rounded-xl bg-slate-950 border border-slate-800/80 group">
+        <details class="p-4 rounded-xl bg-[#070A10] border border-slate-800/80 group">
           <summary class="font-bold text-slate-200 cursor-pointer flex items-center justify-between">
             <span>Do these SVG badges affect repository loading performance?</span>
-            <span class="text-purple-400 font-mono group-open:rotate-180 transition">▼</span>
+            <span class="text-emerald-400 font-mono group-open:rotate-180 transition">▼</span>
           </summary>
           <p class="mt-2 text-xs text-slate-400 leading-relaxed font-sans">
             Not at all. The SVGs are lightweight (&lt;1.5 KB), pure vector graphics with zero external scripts or tracking, and are served over HTTP/2 with full GitHub Camo proxy caching.
           </p>
         </details>
 
-        <details class="p-4 rounded-xl bg-slate-950 border border-slate-800/80 group">
+        <details class="p-4 rounded-xl bg-[#070A10] border border-slate-800/80 group">
           <summary class="font-bold text-slate-200 cursor-pointer flex items-center justify-between">
             <span>How do I get my tool listed on DevShelf if it's not indexed yet?</span>
-            <span class="text-purple-400 font-mono group-open:rotate-180 transition">▼</span>
+            <span class="text-emerald-400 font-mono group-open:rotate-180 transition">▼</span>
           </summary>
           <p class="mt-2 text-xs text-slate-400 leading-relaxed font-sans">
-            Simply submit a quick pull request to our GitHub repository (<a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-purple-400 underline font-bold">RitualDev-Lab/DevShelf</a>). Once merged, our automated CI/CD pipeline deploys your dossier within 60 seconds!
+            Simply submit a quick pull request or issue to <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-cyan-400 underline font-bold">RitualDev-Lab/DevShelf</a>. Once merged, our automated CI/CD pipeline deploys your dossier within 60 seconds!
           </p>
         </details>
       </div>
@@ -339,24 +463,46 @@ repo: https://github.com/your-org/your-tool</pre>
 
   </main>
 
-  <!-- Footer -->
-  <footer class="border-t border-slate-800 py-10 bg-slate-950 text-center text-xs text-slate-400">
+  <!-- Unified RitualDev Studio Footer -->
+  <footer class="border-t border-slate-800/90 py-12 bg-[#070A10] text-center text-xs text-slate-300">
     <div class="max-w-7xl mx-auto px-4 space-y-3">
       <div class="flex items-center justify-center space-x-2">
-        <span class="text-lg">📚</span>
+        <img src="ritualdev-logo-sm.png" alt="RitualDev Lab" width="20" height="20" class="w-5 h-5 rounded object-contain bg-white p-0.5">
         <span class="font-extrabold text-white text-sm">DevShelf</span>
         <span class="text-slate-600">•</span>
-        <a href="https://devshelf.ritualdev.in" class="text-purple-400 hover:underline font-mono font-bold">devshelf.ritualdev.in</a>
+        <a href="https://devshelf.ritualdev.in" class="text-emerald-400 hover:underline font-mono font-bold">devshelf.ritualdev.in</a>
       </div>
       <p>100% free and open-source community directory distributed under the <b>MIT License</b>.</p>
-      <div class="pt-2 flex items-center justify-center flex-wrap gap-4 text-slate-300 font-semibold">
-        <a href="directory.html" class="text-purple-400 hover:text-purple-300 transition">Directory Index</a>
+      <p>Built with ❤️ by <a href="https://github.com/RitualDev-Lab" target="_blank" rel="noreferrer" class="text-emerald-400 hover:underline font-bold">RitualDev-Lab</a> and global developers.</p>
+      <div class="pt-2 flex items-center justify-center flex-wrap gap-3 sm:gap-4 text-slate-300 font-semibold">
+        <a href="directory.html" class="text-cyan-300 hover:text-cyan-200 transition">📂 Directory Index (650+ Tools)</a>
         <span>•</span>
-        <a href="status.html" class="text-emerald-400 hover:text-emerald-300 transition">Live Status &amp; Audits</a>
+        <a href="playground.html" class="text-amber-300 hover:text-amber-200 transition">⚡ API Playground</a>
         <span>•</span>
-        <a href="newsletter.html" class="text-purple-400 hover:text-purple-300 transition">Newsletter</a>
+        <a href="badges.html" class="text-emerald-300 hover:text-emerald-200 transition">🏷️ README Badges</a>
         <span>•</span>
-        <a href="sponsors.html" class="text-pink-400 hover:text-pink-300 transition">Sponsors</a>
+        <a href="status.html" class="text-emerald-400 hover:text-emerald-300 transition">🟢 Live Status &amp; Audits</a>
+        <span>•</span>
+        <a href="newsletter.html" class="text-purple-300 hover:text-purple-200 transition">📬 Newsletter</a>
+        <span>•</span>
+        <a href="collections/free-weather-apis.html" class="hover:text-white transition">Collections</a>
+        <span>•</span>
+        <a href="alternatives/postman.html" class="hover:text-white transition">Free Alternatives</a>
+        <span>•</span>
+        <a href="https://ritualdev.in/agentshield" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 transition">🛡️ AgentShield Security</a>
+        <span>•</span>
+        <a href="llms.txt" class="text-slate-400 hover:text-white transition">llms.txt</a>
+        <span>•</span>
+        <a href="sponsors.html" class="text-pink-400 hover:text-pink-300 transition">💖 Sponsors &amp; Leaderboard</a>
+        <span>•</span>
+        <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-white transition">GitHub Repo</a>
+        <span>•</span>
+        <a href="https://github.com/RitualDev-Lab/DevShelf/wiki" target="_blank" rel="noreferrer" class="hover:text-white transition">Wiki</a>
+        <span>•</span>
+        <a href="api/v1/tools.json" target="_blank" rel="noreferrer" class="hover:text-cyan-300 transition">REST API</a>
+      </div>
+      <div class="pt-4 flex justify-center">
+        <iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe>
       </div>
     </div>
   </footer>
@@ -389,7 +535,6 @@ repo: https://github.com/your-org/your-tool</pre>
           .replace(/'/g, '&#39;');
       }
 
-      // Check URL query parameters with strict input sanitization
       const urlParams = new URLSearchParams(window.location.search);
       const rawTool = urlParams.get('tool') || '';
       const rawName = urlParams.get('name') || '';
@@ -437,7 +582,7 @@ repo: https://github.com/your-org/your-tool</pre>
         if (style === 'zero-paywall') return `${base}/api/v1/badges/zero-paywall.svg`;
         if (style === 'free-alternative') return `${base}/api/v1/badges/free-alternative.svg`;
         if (style === 'featured-card') return `${base}/api/v1/badges/featured-card.svg`;
-        if (style === 'shields-flat') return `https://img.shields.io/badge/Featured%20on-DevShelf-7928CA?style=flat-square&logo=googlechrome&logoColor=white`;
+        if (style === 'shields-flat') return `https://img.shields.io/badge/Verified%20Free-DevShelf-10b981?style=flat-square&logo=googlechrome&logoColor=white`;
         return `${base}/api/v1/badges/featured.svg`;
       }
 
@@ -451,7 +596,6 @@ repo: https://github.com/your-org/your-tool</pre>
         previewImg.alt = `${name} on DevShelf`;
         previewLink.href = targetUrl;
 
-        // Generate Code Snippet
         let snippet = '';
         if (currentFormat === 'md') {
           snippet = `[![Featured on DevShelf](${imgUrl})](${targetUrl})`;
@@ -464,28 +608,26 @@ repo: https://github.com/your-org/your-tool</pre>
         codeOutput.textContent = snippet;
       }
 
-      // Style Button handlers
       styleBtns.forEach(btn => {
         btn.addEventListener('click', () => {
           styleBtns.forEach(b => {
-            b.classList.remove('active', 'bg-purple-950/80', 'border-purple-500', 'text-purple-200');
+            b.classList.remove('active', 'bg-emerald-950/70', 'border-emerald-500', 'text-emerald-200');
             b.classList.add('bg-slate-900', 'border-slate-800', 'text-slate-300');
           });
-          btn.classList.add('active', 'bg-purple-950/80', 'border-purple-500', 'text-purple-200');
+          btn.classList.add('active', 'bg-emerald-950/70', 'border-emerald-500', 'text-emerald-200');
           btn.classList.remove('bg-slate-900', 'border-slate-800', 'text-slate-300');
           currentStyle = btn.getAttribute('data-style');
           updateAll();
         });
       });
 
-      // Format Tab handlers
       function setFormat(fmt, activeTab) {
         currentFormat = fmt;
         [tabMd, tabHtml, tabRst].forEach(t => {
-          t.classList.remove('active', 'bg-purple-600', 'text-white');
+          t.classList.remove('active', 'bg-emerald-600', 'text-white');
           t.classList.add('bg-slate-900', 'text-slate-400');
         });
-        activeTab.classList.add('active', 'bg-purple-600', 'text-white');
+        activeTab.classList.add('active', 'bg-emerald-600', 'text-white');
         activeTab.classList.remove('bg-slate-900', 'text-slate-400');
         updateAll();
       }
@@ -497,25 +639,18 @@ repo: https://github.com/your-org/your-tool</pre>
       toolNameInput.addEventListener('input', updateAll);
       toolSlugInput.addEventListener('input', updateAll);
 
-      // Copy Button
       copyBtn.addEventListener('click', () => {
         const text = codeOutput.textContent;
         navigator.clipboard.writeText(text).then(() => {
           copyBtnText.textContent = '✓ Copied!';
-          copyBtn.classList.remove('from-emerald-400', 'to-teal-400');
-          copyBtn.classList.add('from-purple-500', 'to-pink-500', 'text-white');
           setTimeout(() => {
             copyBtnText.textContent = 'Copy Snippet';
-            copyBtn.classList.remove('from-purple-500', 'to-pink-500', 'text-white');
-            copyBtn.classList.add('from-emerald-400', 'to-teal-400', 'text-slate-950');
           }, 2000);
         });
       });
 
-      // Initialize
       updateAll();
 
-      // Dynamic & Preset Stack Card handlers
       const scTitle = document.getElementById('stack-card-title-input');
       const scItems = document.getElementById('stack-card-items-input');
       const scPreview = document.getElementById('dyn-stack-preview');

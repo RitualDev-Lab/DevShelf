@@ -9,6 +9,7 @@ import {
   loadRepoHealthCache,
   parseGitHubOwnerRepo,
 } from "./phase3-telemetry.ts";
+import { renderStudioAmbientBg, renderStudioFooter, renderStudioHeader } from "./site-chrome.ts";
 
 function slugify(text: string): string {
   return (
@@ -846,23 +847,11 @@ async function generateSeo() {
   </noscript>
 
   <link rel="stylesheet" href="../tailwind.min.css">
+  <link rel="stylesheet" href="../style.css?v=5.2">
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-purple-500 selection:text-white">
-  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur-md sticky top-0 z-50">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="../" class="flex items-center space-x-2 text-white font-extrabold text-lg hover:text-purple-400 transition">
-        <span>📚 DevShelf</span>
-      </a>
-      <div class="flex items-center space-x-3">
-        <a href="../sponsors.html#mcp-sponsors" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-950/80 to-teal-950/80 hover:from-emerald-900 border border-emerald-500/50 text-emerald-200 transition">
-          ⚡ Promote Your Tool
-        </a>
-        <a href="../#directory" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white transition">
-          ← Browse ${resources.length} Tools
-        </a>
-      </div>
-    </div>
-  </header>
+<body class="bg-[#070A10] text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-slate-950 relative overflow-x-hidden">
+${renderStudioAmbientBg()}
+${renderStudioHeader({ basePrefix: "../", activeTab: "directory", pageBadge: "Verified Tool" })}
 
   <main class="max-w-4xl mx-auto px-4 py-12 flex-1 w-full">
     <nav class="text-xs text-slate-400 mb-6 flex items-center space-x-2 font-mono">
@@ -1026,20 +1015,7 @@ async function generateSeo() {
     </div>
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-900/40 py-6 text-center text-xs text-slate-400 space-y-2">
-    <div class="flex items-center justify-center flex-wrap gap-3 font-mono text-[11px] text-slate-400 mb-2">
-      <a href="../" class="hover:text-purple-300 transition">DevShelf Home</a>
-      <span>•</span>
-      <a href="../directory.html" class="hover:text-purple-300 transition">All Tools Index</a>
-      <span>•</span>
-      <a href="../collections/free-weather-apis.html" class="hover:text-purple-300 transition">Collections</a>
-      <span>•</span>
-      <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-purple-300 transition">GitHub</a>
-    </div>
-    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
-    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
-  </footer>
+${renderStudioFooter({ basePrefix: "../", toolsCountLabel: `${milestone} Tools` })}
   <script src="../outbound-tracker.js" defer></script>
 </body>
 </html>
@@ -1434,23 +1410,11 @@ async function generateSeo() {
   </noscript>
 
   <link rel="stylesheet" href="../tailwind.min.css">
+  <link rel="stylesheet" href="../style.css?v=5.2">
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-purple-500 selection:text-white">
-  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur-md sticky top-0 z-50">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="../" class="flex items-center space-x-2 text-white font-extrabold text-lg hover:text-purple-400 transition">
-        <span>📚 DevShelf</span>
-      </a>
-      <div class="flex items-center space-x-3">
-        <a href="../sponsors.html#mcp-sponsors" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-950/80 to-teal-950/80 hover:from-emerald-900 border border-emerald-500/50 text-emerald-200 transition">
-          ⚡ Promote Your Tool
-        </a>
-        <a href="../#directory" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white transition">
-          Browse Directory →
-        </a>
-      </div>
-    </div>
-  </header>
+<body class="bg-[#070A10] text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-slate-950 relative overflow-x-hidden">
+${renderStudioAmbientBg()}
+${renderStudioHeader({ basePrefix: "../", activeTab: "alternatives", pageBadge: "Alternatives Hub" })}
 
   <main class="max-w-4xl mx-auto px-4 py-12 flex-1 w-full">
     <nav class="text-xs text-slate-400 mb-6 flex items-center space-x-2 font-mono">
@@ -1536,20 +1500,7 @@ async function generateSeo() {
     </div>
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-900/40 py-6 text-center text-xs text-slate-400 space-y-2">
-    <div class="flex items-center justify-center flex-wrap gap-3 font-mono text-[11px] text-slate-400 mb-2">
-      <a href="../" class="hover:text-purple-300 transition">DevShelf Home</a>
-      <span>•</span>
-      <a href="../directory.html" class="hover:text-purple-300 transition">All Tools Index</a>
-      <span>•</span>
-      <a href="../collections/free-weather-apis.html" class="hover:text-purple-300 transition">Collections</a>
-      <span>•</span>
-      <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-purple-300 transition">GitHub</a>
-    </div>
-    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
-    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
-  </footer>
+${renderStudioFooter({ basePrefix: "../", toolsCountLabel: `${milestone} Tools` })}
   <script src="../outbound-tracker.js" defer></script>
 </body>
 </html>`;
@@ -1774,23 +1725,11 @@ async function generateSeo() {
   </noscript>
 
   <link rel="stylesheet" href="../tailwind.min.css">
+  <link rel="stylesheet" href="../style.css?v=5.2">
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-purple-500 selection:text-white">
-  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur-md sticky top-0 z-50">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="../" class="flex items-center space-x-2 text-white font-extrabold text-lg hover:text-purple-400 transition">
-        <span>📚 DevShelf</span>
-      </a>
-      <div class="flex items-center space-x-3">
-        <a href="../sponsors.html#mcp-sponsors" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-950/80 to-teal-950/80 hover:from-emerald-900 border border-emerald-500/50 text-emerald-200 transition">
-          ⚡ Promote Your Tool
-        </a>
-        <a href="../#directory" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white transition">
-          Browse Directory →
-        </a>
-      </div>
-    </div>
-  </header>
+<body class="bg-[#070A10] text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-slate-950 relative overflow-x-hidden">
+${renderStudioAmbientBg()}
+${renderStudioHeader({ basePrefix: "../", activeTab: "collections", pageBadge: "Collection" })}
 
   <main class="max-w-4xl mx-auto px-4 py-12 flex-1 w-full">
     <nav class="text-xs text-slate-400 mb-6 flex items-center space-x-2 font-mono">
@@ -1845,20 +1784,7 @@ async function generateSeo() {
     </div>
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-900/40 py-6 text-center text-xs text-slate-400 space-y-2">
-    <div class="flex items-center justify-center flex-wrap gap-3 font-mono text-[11px] text-slate-400 mb-2">
-      <a href="../" class="hover:text-purple-300 transition">DevShelf Home</a>
-      <span>•</span>
-      <a href="../directory.html" class="hover:text-purple-300 transition">All Tools Index</a>
-      <span>•</span>
-      <a href="../collections/free-weather-apis.html" class="hover:text-purple-300 transition">Collections</a>
-      <span>•</span>
-      <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-purple-300 transition">GitHub</a>
-    </div>
-    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
-    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
-  </footer>
+${renderStudioFooter({ basePrefix: "../", toolsCountLabel: `${milestone} Tools` })}
   <script src="../outbound-tracker.js" defer></script>
 </body>
 </html>`;
@@ -2066,23 +1992,11 @@ async function generateSeo() {
   </noscript>
 
   <link rel="stylesheet" href="tailwind.min.css">
+  <link rel="stylesheet" href="style.css?v=5.2">
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-purple-500 selection:text-white">
-  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur-md sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="./" class="flex items-center space-x-2 text-white font-extrabold text-lg hover:text-purple-400 transition">
-        <span>📚 DevShelf</span>
-      </a>
-      <div class="flex items-center space-x-3">
-        <a href="sponsors.html#mcp-sponsors" class="text-xs font-bold px-3 py-1.5 rounded-lg bg-gradient-to-r from-emerald-950/80 to-teal-950/80 hover:from-emerald-900 border border-emerald-500/50 text-emerald-200 transition">
-          ⚡ Promote Your Tool
-        </a>
-        <a href="./#directory" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white transition">
-          ← Interactive App
-        </a>
-      </div>
-    </div>
-  </header>
+<body class="bg-[#070A10] text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-emerald-500 selection:text-slate-950 relative overflow-x-hidden">
+${renderStudioAmbientBg()}
+${renderStudioHeader({ basePrefix: "", activeTab: "directory", pageBadge: "Master Index" })}
 
   <main class="max-w-7xl mx-auto px-4 py-12 flex-1 w-full">
     <div class="mb-12 text-center max-w-3xl mx-auto">
@@ -2157,20 +2071,7 @@ async function generateSeo() {
     ${directoryCategoriesHtml}
   </main>
 
-  <footer class="border-t border-slate-800 bg-slate-900/40 py-8 text-center text-xs text-slate-400 space-y-3">
-    <div class="flex items-center justify-center flex-wrap gap-4 font-mono text-[11px] text-slate-400">
-      <a href="./" class="hover:text-purple-300 transition">Interactive App</a>
-      <span>•</span>
-      <a href="directory.html" class="hover:text-purple-300 transition">Directory Index</a>
-      <span>•</span>
-      <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-purple-300 transition">GitHub Repo</a>
-      <span>•</span>
-      <a href="api/v1/tools.json" target="_blank" rel="noreferrer" class="hover:text-cyan-300 transition">REST API</a>
-    </div>
-    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
-    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
-  </footer>
+${renderStudioFooter({ basePrefix: "", toolsCountLabel: `${milestone} Tools` })}
   <script src="outbound-tracker.js" defer></script>
 </body>
 </html>`;
