@@ -4,7 +4,7 @@
   "mcpName": "io.github.RitualDev-Lab/devshelf",
   "private": false,
   "type": "module",
-  "description": "The open-source community directory for discovering 650+ developer tools, free APIs, AI agents, and open-source projects. Includes terminal CLI and MCP server.",
+  "description": "Zero-paywall developer tools, free APIs & AI agents directory (650+ curated resources) with CLI & MCP server.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -17,13 +17,17 @@
   "keywords": [
     "ai-agent-security",
     "mcp-server",
+    "mcp-registry",
     "sandbox",
     "developer-tools",
+    "dev-tools",
+    "api-directory",
+    "free-apis",
     "cursor-ide",
     "windsurf-ai",
     "claude-desktop",
+    "claude-code",
     "llm-security",
-    "free-apis",
     "open-source",
     "devtools-directory",
     "cli"

@@ -363,7 +363,7 @@ DevShelf is community-curated. Every merged PR automatically publishes your tool
 
 ---
 
-## 🥊 Why DevShelf Beats Legacy "Awesome Lists"
+## 🥊 Comparison: Why DevShelf Beats Legacy "Awesome Lists"
 
 Most developer resource lists (*public-apis*, *free-for-dev*) suffer from link rot, abandoned projects, and sneaky "free 14-day trials". DevShelf solves this with **3 unfair advantages**:
 
@@ -378,7 +378,7 @@ Most developer resource lists (*public-apis*, *free-for-dev*) suffer from link r
 
 ---
 
-## 🛡️ Independent Verification & Freshness Architecture
+## ✨ Features: Independent Verification & Freshness Architecture
 
 DevShelf does not rely on subjective claims or stale markdown lists. Catalog integrity is grounded in three separate, automated verification tiers and an explicit sponsor transparency policy:
 
@@ -402,7 +402,7 @@ DevShelf does not rely on subjective claims or stale markdown lists. Catalog int
 
 ---
 
-## 🤖 Official MCP Server for AI Agents
+## ⚙️ Configuration: Official MCP Server for AI Agents
 
 Turn your AI coding assistant into a free developer tool & API search engine! DevShelf implements the official **Model Context Protocol (MCP)** over stdio:
 
