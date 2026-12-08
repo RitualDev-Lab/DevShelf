@@ -2451,13 +2451,7 @@ ${topFeatured
   await fs.writeFile(path.join(siteDir, "llms-full.txt"), llmsFullLines.join("\n"), "utf8");
   console.log("✅ Generated site/llms-full.txt complete AI knowledge base.");
 
-  // Register llms.txt & llms-small.txt in sitemap
-  sitemapUrls.push(
-    `  <url>\n    <loc>${domain}/llms.txt</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`,
-    `  <url>\n    <loc>${domain}/llms-small.txt</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`,
-  );
-
-  // Generate site/sitemap.xml
+  // Generate site/sitemap.xml (HTML pages only; llms*.txt are linked in robots.txt and <head>)
   const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${sitemapUrls.join("\n")}
