@@ -7,6 +7,20 @@
   "author": "RitualDev-Lab",
   "categories": ["Developer Tools", "Productivity"],
   "license": "MIT",
+  "repository": "https://github.com/RitualDev-Lab/DevShelf",
+  "homepage": "https://devshelf.ritualdev.in",
+  "keywords": [
+    "developer-tools",
+    "free-apis",
+    "ai-agents",
+    "mcp",
+    "cli",
+    "open-source",
+    "productivity",
+    "raycast-extension",
+    "api-directory",
+    "devtools"
+  ],
   "commands": [
     {
       "name": "search-tools",

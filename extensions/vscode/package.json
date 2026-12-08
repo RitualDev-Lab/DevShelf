@@ -11,6 +11,28 @@
     "Other",
     "Snippets"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RitualDev-Lab/DevShelf.git"
+  },
+  "homepage": "https://devshelf.ritualdev.in",
+  "bugs": {
+    "url": "https://github.com/RitualDev-Lab/DevShelf/issues"
+  },
+  "keywords": [
+    "developer-tools",
+    "free-apis",
+    "ai-tools",
+    "mcp-servers",
+    "cli-tools",
+    "snippets",
+    "open-source",
+    "productivity",
+    "devtools",
+    "directory",
+    "devshelf",
+    "cursor"
+  ],
   "activationEvents": [
     "onCommand:devshelf.search",
     "onCommand:devshelf.random"
