@@ -477,6 +477,18 @@ function setupListeners() {
     }
   });
 
+  document.querySelectorAll(".quick-search-pill").forEach((pill) => {
+    pill.addEventListener("click", () => {
+      const q = pill.getAttribute("data-quicksearch") || "";
+      const input = document.getElementById("search-input");
+      if (input) {
+        input.value = q;
+        input.dispatchEvent(new Event("input", { bubbles: true }));
+        input.focus();
+      }
+    });
+  });
+
   document.getElementById("mobile-matchmaker-btn")?.addEventListener("click", (e) => {
     e.preventDefault();
     closeMobileMenu();
