@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-11-30T17:36:06.557Z",
-  "totalProjects": 22,
-  "totalOpenIssues": 40,
-  "activeProjects": 21,
+  "updatedAt": "2026-12-07T18:38:26.026Z",
+  "totalProjects": 31,
+  "totalOpenIssues": 79,
+  "activeProjects": 30,
   "staleProjects": 1,
   "projects": [
     {
@@ -24,12 +24,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 96058,
-      "forks": 11934,
-      "pushedAt": "2026-11-30T17:13:48Z",
-      "lastActivityRelative": "22m ago",
+      "stars": 96514,
+      "forks": 12046,
+      "pushedAt": "2026-12-07T18:04:16Z",
+      "lastActivityRelative": "34m ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Biome",
@@ -50,12 +52,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 26273,
-      "forks": 1538,
-      "pushedAt": "2026-11-30T17:31:24Z",
-      "lastActivityRelative": "4m ago",
+      "stars": 26401,
+      "forks": 1516,
+      "pushedAt": "2026-12-07T18:36:45Z",
+      "lastActivityRelative": "just now",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Nushell",
@@ -91,12 +95,14 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 41199,
-      "forks": 2374,
-      "pushedAt": "2026-11-29T21:56:58Z",
-      "lastActivityRelative": "19h ago",
+      "stars": 41345,
+      "forks": 2385,
+      "pushedAt": "2026-12-07T13:52:23Z",
+      "lastActivityRelative": "4h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Infisical",
@@ -158,12 +164,14 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 30911,
-      "forks": 2466,
-      "pushedAt": "2026-11-30T17:30:30Z",
-      "lastActivityRelative": "5m ago",
+      "stars": 32980,
+      "forks": 2871,
+      "pushedAt": "2026-12-07T18:36:28Z",
+      "lastActivityRelative": "just now",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "ast-grep",
@@ -184,12 +192,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 16788,
-      "forks": 520,
-      "pushedAt": "2026-11-30T12:38:58Z",
-      "lastActivityRelative": "4h ago",
+      "stars": 16970,
+      "forks": 533,
+      "pushedAt": "2026-12-07T13:08:56Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Cerbos",
@@ -210,12 +220,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 4676,
-      "forks": 226,
-      "pushedAt": "2026-11-30T09:08:42Z",
-      "lastActivityRelative": "8h ago",
+      "stars": 4679,
+      "forks": 227,
+      "pushedAt": "2026-12-03T12:46:27Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 4,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Infracost",
@@ -236,12 +248,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 12634,
+      "stars": 12635,
       "forks": 702,
-      "pushedAt": "2026-11-27T09:28:12Z",
-      "lastActivityRelative": "3d ago",
+      "pushedAt": "2026-12-03T10:20:46Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 3
+      "daysInactive": 4,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "WezTerm",
@@ -266,12 +280,14 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 29753,
-      "forks": 1924,
-      "pushedAt": "2026-11-30T10:35:54Z",
-      "lastActivityRelative": "7h ago",
+      "stars": 29848,
+      "forks": 1959,
+      "pushedAt": "2026-12-07T05:13:48Z",
+      "lastActivityRelative": "13h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Casbin",
@@ -292,12 +308,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 20522,
-      "forks": 1775,
-      "pushedAt": "2026-11-25T18:28:32Z",
-      "lastActivityRelative": "4d ago",
+      "stars": 20535,
+      "forks": 1774,
+      "pushedAt": "2026-12-06T15:11:47Z",
+      "lastActivityRelative": "yesterday",
       "staleWarning": false,
-      "daysInactive": 4
+      "daysInactive": 1,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Open Source Ideas",
@@ -318,13 +336,15 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6823,
-      "forks": 231,
+      "stars": 6824,
+      "forks": 230,
       "pushedAt": "2025-09-24T14:59:31Z",
       "lastActivityRelative": "1y ago",
       "staleWarning": true,
-      "daysInactive": 432,
-      "staleReason": "Repository inactive for 432 days (>6 months)"
+      "daysInactive": 439,
+      "staleReason": "Repository inactive for 439 days (>6 months)",
+      "maintenanceGrade": "D",
+      "busFactorScore": 4.6
     },
     {
       "name": "Up-For-Grabs",
@@ -345,12 +365,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6046,
-      "forks": 2573,
-      "pushedAt": "2026-11-30T13:24:58Z",
-      "lastActivityRelative": "4h ago",
+      "stars": 6049,
+      "forks": 2625,
+      "pushedAt": "2026-12-07T13:24:26Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "freeCodeCamp",
@@ -371,12 +393,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 459766,
-      "forks": 47355,
-      "pushedAt": "2026-11-30T15:28:16Z",
+      "stars": 460030,
+      "forks": 47389,
+      "pushedAt": "2026-12-07T16:18:24Z",
       "lastActivityRelative": "2h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Excalidraw",
@@ -426,7 +450,7 @@
           "title": "canvas search results unstable",
           "url": "https://github.com/excalidraw/excalidraw/issues/9503",
           "createdAt": "2025-05-10T10:59:42Z",
-          "comments": 11,
+          "comments": 13,
           "labels": [
             "good first issue"
           ],
@@ -443,12 +467,14 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 136604,
-      "forks": 16376,
-      "pushedAt": "2026-11-30T16:43:47Z",
-      "lastActivityRelative": "52m ago",
+      "stars": 137052,
+      "forks": 16523,
+      "pushedAt": "2026-12-07T17:35:02Z",
+      "lastActivityRelative": "1h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Cal.com",
@@ -469,12 +495,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 50502,
-      "forks": 15804,
+      "stars": 50643,
+      "forks": 15847,
       "pushedAt": "2026-11-13T19:35:07Z",
-      "lastActivityRelative": "16d ago",
+      "lastActivityRelative": "23d ago",
       "staleWarning": false,
-      "daysInactive": 16
+      "daysInactive": 23,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Documenso",
@@ -495,12 +523,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 15961,
-      "forks": 3556,
-      "pushedAt": "2026-11-30T03:23:04Z",
-      "lastActivityRelative": "14h ago",
+      "stars": 16025,
+      "forks": 3574,
+      "pushedAt": "2026-12-07T13:10:04Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Twenty",
@@ -521,12 +551,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 61702,
-      "forks": 10244,
-      "pushedAt": "2026-11-30T17:35:35Z",
+      "stars": 61975,
+      "forks": 10334,
+      "pushedAt": "2026-12-07T18:36:40Z",
       "lastActivityRelative": "just now",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Ghost",
@@ -564,12 +596,14 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 55962,
-      "forks": 12094,
-      "pushedAt": "2026-11-30T17:35:04Z",
-      "lastActivityRelative": "just now",
+      "stars": 55994,
+      "forks": 12084,
+      "pushedAt": "2026-12-07T18:31:53Z",
+      "lastActivityRelative": "6m ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Chatwoot",
@@ -647,12 +681,14 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 40828,
-      "forks": 9950,
-      "pushedAt": "2026-11-30T17:18:31Z",
-      "lastActivityRelative": "17m ago",
+      "stars": 41138,
+      "forks": 10038,
+      "pushedAt": "2026-12-07T16:10:15Z",
+      "lastActivityRelative": "2h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "AppFlowy",
@@ -673,12 +709,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 79805,
-      "forks": 6407,
-      "pushedAt": "2026-11-15T11:08:51Z",
-      "lastActivityRelative": "15d ago",
+      "stars": 80104,
+      "forks": 6446,
+      "pushedAt": "2026-12-07T04:06:47Z",
+      "lastActivityRelative": "14h ago",
       "staleWarning": false,
-      "daysInactive": 15
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Affine",
@@ -699,12 +737,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 80722,
-      "forks": 6024,
-      "pushedAt": "2026-11-30T17:35:25Z",
-      "lastActivityRelative": "just now",
+      "stars": 82573,
+      "forks": 6169,
+      "pushedAt": "2026-12-07T18:22:32Z",
+      "lastActivityRelative": "15m ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Dub.co",
@@ -725,12 +765,14 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 25248,
-      "forks": 3420,
-      "pushedAt": "2026-10-27T02:24:37Z",
-      "lastActivityRelative": "1mo ago",
+      "stars": 25258,
+      "forks": 3423,
+      "pushedAt": "2026-12-06T01:47:08Z",
+      "lastActivityRelative": "yesterday",
       "staleWarning": false,
-      "daysInactive": 34
+      "daysInactive": 1,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     },
     {
       "name": "Open Wearables",
@@ -800,12 +842,621 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 2831,
-      "forks": 556,
-      "pushedAt": "2026-11-30T14:54:46Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 2863,
+      "forks": 561,
+      "pushedAt": "2026-12-07T13:32:45Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
-      "daysInactive": 0
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "MCPShelf (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/MCPShelf",
+      "category": "AI & MCP Registries",
+      "language": "TypeScript",
+      "seeking": "5-line community server drop-ins, Goose/Continue client config adapters, trust audit fixtures, and starter docs",
+      "description": "Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.",
+      "openGoodFirstIssuesCount": 9,
+      "issues": [
+        {
+          "title": "Render category intro and FAQ blurbs when category filters are active on mcp.ritualdev.in",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/55",
+          "createdAt": "2026-12-04T10:18:09Z",
+          "comments": 0,
+          "labels": [
+            "documentation",
+            "good first issue",
+            "help wanted",
+            "frontend"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Python SDK category & min_trust filter helpers with unittest coverage",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/54",
+          "createdAt": "2026-12-04T10:18:07Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "help wanted"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Expand data/community/README.md recipes (npx, uvx, docker) and schema fixture tests",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/53",
+          "createdAt": "2026-12-04T10:18:05Z",
+          "comments": 0,
+          "labels": [
+            "documentation",
+            "good first issue",
+            "help wanted"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add rate-limited dead-link and archived-repo health check script (scripts/check-links.ts)",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/52",
+          "createdAt": "2026-12-04T10:18:03Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "help wanted",
+            "automation",
+            "devops"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add --category and --min-trust filter flags to mcpshelf search CLI",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/51",
+          "createdAt": "2026-12-04T10:18:00Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue",
+            "help wanted",
+            "cli"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 1,
+      "forks": 1,
+      "pushedAt": "2026-12-07T11:20:46Z",
+      "lastActivityRelative": "7h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "AgentShield (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/AgentShield",
+      "category": "AI Agent Security",
+      "language": "TypeScript",
+      "seeking": "New DLP secret signatures, framework hook examples, sandbox profiles, and test cases",
+      "description": "Enterprise runtime security firewall, zero-leak secret redactor, and OS kernel sandbox for autonomous AI agents and MCP servers.",
+      "openGoodFirstIssuesCount": 5,
+      "issues": [
+        {
+          "title": "Add .npmrc, ~/.kube/config, and Terraform .tfstate read protection tests",
+          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/77",
+          "createdAt": "2026-11-18T05:16:56Z",
+          "comments": 1,
+          "labels": [
+            "good first issue",
+            "security"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Fish and Zsh interactive shell hook installer to agentshield hook",
+          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/76",
+          "createdAt": "2026-11-18T05:16:54Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Aider and OpenHands integration starter examples under examples/",
+          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/75",
+          "createdAt": "2026-11-18T05:16:53Z",
+          "comments": 1,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add --format github-annotations output mode to agentshield ci for inline PR diff warnings",
+          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/74",
+          "createdAt": "2026-11-18T05:16:52Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add linear-time secret detectors for Cloudflare API tokens, Vercel tokens, and Supabase service_role keys",
+          "url": "https://github.com/RitualDev-Lab/AgentShield/issues/73",
+          "createdAt": "2026-11-18T05:16:50Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 6,
+      "forks": 5,
+      "pushedAt": "2026-12-07T10:13:48Z",
+      "lastActivityRelative": "8h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "DBShield (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/DBShield",
+      "category": "Database Security",
+      "language": "TypeScript",
+      "seeking": "PostgreSQL/MySQL query pattern fixtures, ORM dialect tests, and ChatOps templates",
+      "description": "Wire-protocol database guardrail proxy preventing destructive SQL drops, PII leaks, and unindexed full-table scans from AI agents.",
+      "openGoodFirstIssuesCount": 5,
+      "issues": [
+        {
+          "title": "Add ready-to-import Grafana dashboard JSON for DBShield Prometheus metrics",
+          "url": "https://github.com/RitualDev-Lab/DBShield/issues/70",
+          "createdAt": "2026-11-18T05:17:04Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Block PostgreSQL COPY ... TO/FROM PROGRAM and pg_read_file() RCE vectors in STRICT tier",
+          "url": "https://github.com/RitualDev-Lab/DBShield/issues/69",
+          "createdAt": "2026-11-18T05:17:03Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "security"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Drizzle ORM and Prisma integration examples demonstrating Extended Query DROP/DELETE blocking",
+          "url": "https://github.com/RitualDev-Lab/DBShield/issues/68",
+          "createdAt": "2026-11-18T05:17:02Z",
+          "comments": 0,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Discord webhook notifier reusing ReplayProofApprovalTokenManager alongside Slack & MS Teams",
+          "url": "https://github.com/RitualDev-Lab/DBShield/issues/67",
+          "createdAt": "2026-11-18T05:17:00Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add MySQL COM_STMT_PREPARE / COM_STMT_EXECUTE binary framing parity with PostgreSQL Extended Query",
+          "url": "https://github.com/RitualDev-Lab/DBShield/issues/66",
+          "createdAt": "2026-11-18T05:16:59Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushedAt": "2026-12-07T11:12:37Z",
+      "lastActivityRelative": "7h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "SkillPrism (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/SkillPrism",
+      "category": "MCP Context Optimization",
+      "language": "TypeScript",
+      "seeking": "Skill index adapters, token benchmark fixtures, MCP client guides, and unit tests",
+      "description": "Progressive skill disclosure and context compaction engine for autonomous coding agents using sub-ms BM25 search.",
+      "openGoodFirstIssuesCount": 5,
+      "issues": [
+        {
+          "title": "Add Prometheus /metrics Grafana starter dashboard for token savings and Redis failover events",
+          "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/28",
+          "createdAt": "2026-11-18T05:17:23Z",
+          "comments": 1,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add --dry-run inspection mode to skillprism init showing MCP config diff before writing",
+          "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/27",
+          "createdAt": "2026-11-18T05:17:21Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Extend benchmarks/token-compaction.ts with 500-tool and 1,000-tool MCP catalog stress scenarios",
+          "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/26",
+          "createdAt": "2026-11-18T05:17:20Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Zed Editor and Windsurf MCP proxy configuration docs and auto-config helper",
+          "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/25",
+          "createdAt": "2026-11-18T05:17:18Z",
+          "comments": 1,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add custom prompt-injection rule pack loader for src/prompt-guard.ts",
+          "url": "https://github.com/RitualDev-Lab/SkillPrism/issues/24",
+          "createdAt": "2026-11-18T05:17:17Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 3,
+      "forks": 3,
+      "pushedAt": "2026-12-07T06:37:28Z",
+      "lastActivityRelative": "12h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "PromptShield (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/PromptShield",
+      "category": "AI Prompt Firewall & DLP",
+      "language": "JavaScript",
+      "seeking": "New credential detection rules, provider DOM selector tests, and TypeScript/Python examples",
+      "description": "In-browser AI Data Loss Prevention (DLP) extension, Node CLI, and Python SDK preventing credential leaks to LLM chats.",
+      "openGoodFirstIssuesCount": 4,
+      "issues": [
+        {
+          "title": "Add visual toast notification showing which secret category was redacted before send",
+          "url": "https://github.com/RitualDev-Lab/PromptShield/issues/5",
+          "createdAt": "2026-11-18T05:18:38Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add user-configurable domain allowlist/denylist in the extension popup UI",
+          "url": "https://github.com/RitualDev-Lab/PromptShield/issues/4",
+          "createdAt": "2026-11-18T05:18:37Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Firefox WebExtensions (Manifest V3) build target and packaging script",
+          "url": "https://github.com/RitualDev-Lab/PromptShield/issues/3",
+          "createdAt": "2026-11-18T05:18:35Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Playwright DOM selector canary coverage for Perplexity, DeepSeek, and GitHub Copilot Chat",
+          "url": "https://github.com/RitualDev-Lab/PromptShield/issues/2",
+          "createdAt": "2026-11-18T05:18:34Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 2,
+      "forks": 1,
+      "pushedAt": "2026-12-06T08:16:32Z",
+      "lastActivityRelative": "yesterday",
+      "staleWarning": false,
+      "daysInactive": 1,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "FinePrintAI (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/FinePrintAI",
+      "category": "Privacy-First Legal AI",
+      "language": "JavaScript",
+      "seeking": "Sample anonymised contract fixtures, clause risk signatures, and CLI redline formatter tests",
+      "description": "Air-gapped in-memory contract, NDA, and lease risk scanner CLI, Python/TypeScript examples, and CI redline gate.",
+      "openGoodFirstIssuesCount": 5,
+      "issues": [
+        {
+          "title": "Add plain-text and DOCX contract parser alongside PDF input",
+          "url": "https://github.com/RitualDev-Lab/FinePrintAI/issues/7",
+          "createdAt": "2026-11-18T05:18:23Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add local Ollama / llama.cpp optional backend alongside --offline AST and --allow-cloud-egress Gemini",
+          "url": "https://github.com/RitualDev-Lab/FinePrintAI/issues/6",
+          "createdAt": "2026-11-18T05:18:21Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Markdown and SARIF report exporters for CI/CD vendor-contract review gates",
+          "url": "https://github.com/RitualDev-Lab/FinePrintAI/issues/5",
+          "createdAt": "2026-11-18T05:18:20Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add AI/LLM Training Rights & Perpetual Model-Weight License clause detector",
+          "url": "https://github.com/RitualDev-Lab/FinePrintAI/issues/4",
+          "createdAt": "2026-11-18T05:18:18Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add GDPR Data Processing Addendum (DPA) clause detector rules for local offline AST analysis",
+          "url": "https://github.com/RitualDev-Lab/FinePrintAI/issues/3",
+          "createdAt": "2026-11-18T05:18:17Z",
+          "comments": 0,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushedAt": "2026-12-06T08:16:35Z",
+      "lastActivityRelative": "yesterday",
+      "staleWarning": false,
+      "daysInactive": 1,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "mcp-builder-kit (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/mcp-builder-kit",
+      "category": "MCP Server Tooling",
+      "language": "TypeScript",
+      "seeking": "OpenAPI starter specs, transport adapter examples, and MCP schema linter rules",
+      "description": "OpenAPI-to-MCP scaffolding and production toolkit with schema validation, auth adapters, and security linting.",
+      "openGoodFirstIssuesCount": 4,
+      "issues": [
+        {
+          "title": "Add Streamable HTTP live E2E test verifying Mcp-Session-Id header lifecycle (POST + DELETE)",
+          "url": "https://github.com/RitualDev-Lab/mcp-builder-kit/issues/21",
+          "createdAt": "2026-11-18T05:17:31Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add OpenAPI 3.1 webhook and nullable union type conversion tests in from-openapi",
+          "url": "https://github.com/RitualDev-Lab/mcp-builder-kit/issues/20",
+          "createdAt": "2026-11-18T05:17:30Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add Go MCP server scaffolding template (--lang go) for stdio and Streamable HTTP",
+          "url": "https://github.com/RitualDev-Lab/mcp-builder-kit/issues/19",
+          "createdAt": "2026-11-18T05:17:28Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add --with-dbshield scaffolding flag for SQL-backed MCP servers",
+          "url": "https://github.com/RitualDev-Lab/mcp-builder-kit/issues/18",
+          "createdAt": "2026-11-18T05:17:27Z",
+          "comments": 1,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 3,
+      "forks": 5,
+      "pushedAt": "2026-12-07T10:02:31Z",
+      "lastActivityRelative": "8h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "Poly (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/poly",
+      "category": "Developer Utilities & CLI",
+      "language": "TypeScript",
+      "seeking": "Shell completion scripts, poly doctor JSON tests, outdated formatting, and MCP examples",
+      "description": "Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go.",
+      "openGoodFirstIssuesCount": 1,
+      "issues": [
+        {
+          "title": "good first issue: Add Fish shell completion script in src/completion",
+          "url": "https://github.com/RitualDev-Lab/poly/issues/10",
+          "createdAt": "2026-12-06T07:50:04Z",
+          "comments": 1,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 3,
+      "forks": 3,
+      "pushedAt": "2026-12-07T14:00:08Z",
+      "lastActivityRelative": "4h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "Awesome AI Agent Security (Good First Issues)",
+      "repo": "https://github.com/RitualDev-Lab/awesome-ai-agent-security",
+      "category": "AI Agent Security",
+      "language": "TypeScript",
+      "seeking": "Verified open-source security tools, research papers, benchmarks, and category descriptions",
+      "description": "Curated community list of AI agent security tools, runtime sandboxes, LLM guardrails, and OWASP LLM Top 10 defenses.",
+      "openGoodFirstIssuesCount": 5,
+      "issues": [
+        {
+          "title": "Expand benchmarks/ adversarial test vectors for indirect MCP tool-description poisoning",
+          "url": "https://github.com/RitualDev-Lab/awesome-ai-agent-security/issues/17",
+          "createdAt": "2026-11-18T05:18:14Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "security"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add MicroVM & Cloud Sandbox Comparison Matrix (E2B, Daytona, Firecracker, gVisor, Kata, Bubblewrap)",
+          "url": "https://github.com/RitualDev-Lab/awesome-ai-agent-security/issues/16",
+          "createdAt": "2026-11-18T05:18:13Z",
+          "comments": 0,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add curated section for MCP Server Security Advisories & Real-World Agent Incident Postmortems",
+          "url": "https://github.com/RitualDev-Lab/awesome-ai-agent-security/issues/15",
+          "createdAt": "2026-11-18T05:18:11Z",
+          "comments": 0,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add MITRE ATLAS technique IDs alongside OWASP LLM Top 10 (2025) Defense Matrix",
+          "url": "https://github.com/RitualDev-Lab/awesome-ai-agent-security/issues/14",
+          "createdAt": "2026-11-18T05:18:10Z",
+          "comments": 0,
+          "labels": [
+            "documentation",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "[Submissions] Propose an open-source AI agent security tool, benchmark, or paper",
+          "url": "https://github.com/RitualDev-Lab/awesome-ai-agent-security/issues/13",
+          "createdAt": "2026-11-18T05:18:08Z",
+          "comments": 0,
+          "labels": [
+            "good first issue",
+            "help wanted"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 0,
+      "forks": 4,
+      "pushedAt": "2026-12-07T17:55:58Z",
+      "lastActivityRelative": "42m ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
     }
   ]
 }
