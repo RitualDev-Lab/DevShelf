@@ -221,8 +221,8 @@
           <span class="text-cyan-300 font-semibold">~130 tok (46 SkillPrism)</span>
         </div>
         <div>
-          <span class="text-slate-500 block mb-1">Agent Sandbox</span>
-          <span class="text-sky-300 font-semibold">Safe-for-Agents (7.8/10)</span>
+          <span class="text-slate-500 block mb-1">Agent Sandbox (DevShelf Heuristic)</span>
+          <span class="text-sky-300 font-semibold" title="Derived deterministically by DevShelf metadata heuristic; not an independent security audit">Safe-for-Agents (7.8/10)</span>
         </div>
         <div>
           <span class="text-slate-500 block mb-1">Maintenance &amp; Bus Factor</span>
@@ -303,20 +303,21 @@
             <input type="text" readonly value="[![Context Footprint: ~130 tok](https://devshelf.ritualdev.in/api/v1/badges/tokens/aria2.svg)](https://devshelf.ritualdev.in/tools/aria2.html)" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-cyan-300 border border-slate-800 select-all">
           </div>
 
-          <!-- Agent Sandbox Verification Badge -->
+          <!-- Agent Sandbox Verification Badge (DevShelf Heuristic) -->
           <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
-              <span class="text-xs font-bold text-emerald-300 font-mono">Style 5: Agent Sandbox Score</span>
+              <span class="text-xs font-bold text-emerald-300 font-mono">Style 5: Sandbox Heuristic Score</span>
               <button onclick="navigator.clipboard.writeText(this.closest('div').parentElement.querySelector('input').value); this.innerText = '✓ Copied!'; setTimeout(() => this.innerText = 'Copy', 2000);" class="px-2.5 py-1 text-xs font-bold font-mono rounded bg-emerald-600 hover:bg-emerald-500 text-white transition">
                 Copy
               </button>
             </div>
             <div class="mb-2">
               <a href="https://devshelf.ritualdev.in/tools/aria2.html" target="_blank" rel="noopener noreferrer">
-                <img src="../api/v1/badges/sandbox/aria2.svg" alt="Safe-for-Agents (7.8/10)" class="h-6 inline-block" loading="lazy">
+                <img src="../api/v1/badges/sandbox/aria2.svg" alt="Safe-for-Agents (7.8/10 — DevShelf Heuristic)" class="h-6 inline-block" loading="lazy">
               </a>
             </div>
             <input type="text" readonly value="[![Safe-for-Agents (7.8/10)](https://devshelf.ritualdev.in/api/v1/badges/sandbox/aria2.svg)](https://devshelf.ritualdev.in/tools/aria2.html)" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-emerald-300 border border-slate-800 select-all">
+            <p class="mt-2 text-[10px] text-slate-500 font-sans">DevShelf metadata heuristic — not an independent security audit.</p>
           </div>
         </div>
       </div>

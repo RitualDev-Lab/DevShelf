@@ -388,6 +388,14 @@ async function generateSeo() {
     const badgeTokensMd = `[![Context Footprint: ~${agentMetrics.tokenFootprint} tok](${domain}/api/v1/badges/tokens/${badgeSlug}.svg)](${pageUrl})`;
     const badgeSandboxMd = `[![${agentMetrics.sandboxTier} (${agentMetrics.sandboxScore}/10)](${domain}/api/v1/badges/sandbox/${badgeSlug}.svg)](${pageUrl})`;
 
+    const hasUnverifiedQuota = /no numeric (quota|rate limit)/i.test(pricing);
+    const badgeScopeCopy =
+      item.name === "MAILALO Public Discovery API"
+        ? "DevShelf lists two public, read-only discovery endpoints that require no API key. A numeric quota has not been verified."
+        : hasUnverifiedQuota
+          ? `<strong>${name}</strong> is listed with public free access where documented; a numeric quota has not been verified.`
+          : `Showcase to developers that <strong>${name}</strong> is verified zero-paywall with no credit card traps or hidden limits.`;
+
     const badgeSectionHtml = `
       <div class="mt-8 p-6 rounded-2xl bg-gradient-to-b from-slate-950 to-slate-900 border border-slate-800">
         <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
@@ -400,7 +408,7 @@ async function generateSeo() {
           </a>
         </div>
         <p class="text-xs text-slate-400 mb-4 leading-relaxed">
-          Showcase to developers that <strong>${name}</strong> is verified zero-paywall with no credit card traps or hidden limits. Paste directly into your project's <code class="text-purple-300 font-mono">README.md</code>:
+          ${badgeScopeCopy} Paste directly into your project's <code class="text-purple-300 font-mono">README.md</code>:
         </p>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <!-- Featured Badge -->
@@ -470,20 +478,21 @@ async function generateSeo() {
             <input type="text" readonly value="${escapeHtml(badgeTokensMd)}" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-cyan-300 border border-slate-800 select-all">
           </div>
 
-          <!-- Agent Sandbox Verification Badge -->
+          <!-- Agent Sandbox Verification Badge (DevShelf Heuristic) -->
           <div class="p-4 rounded-xl bg-slate-950/80 border border-slate-800">
             <div class="flex items-center justify-between mb-2">
-              <span class="text-xs font-bold text-emerald-300 font-mono">Style 5: Agent Sandbox Score</span>
+              <span class="text-xs font-bold text-emerald-300 font-mono">Style 5: Sandbox Heuristic Score</span>
               <button onclick="navigator.clipboard.writeText(this.closest('div').parentElement.querySelector('input').value); this.innerText = '✓ Copied!'; setTimeout(() => this.innerText = 'Copy', 2000);" class="px-2.5 py-1 text-xs font-bold font-mono rounded bg-emerald-600 hover:bg-emerald-500 text-white transition">
                 Copy
               </button>
             </div>
             <div class="mb-2">
               <a href="${pageUrl}" target="_blank" rel="noopener noreferrer">
-                <img src="../api/v1/badges/sandbox/${badgeSlug}.svg" alt="${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)" class="h-6 inline-block" loading="lazy">
+                <img src="../api/v1/badges/sandbox/${badgeSlug}.svg" alt="${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10 — DevShelf Heuristic)" class="h-6 inline-block" loading="lazy">
               </a>
             </div>
             <input type="text" readonly value="${escapeHtml(badgeSandboxMd)}" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-emerald-300 border border-slate-800 select-all">
+            <p class="mt-2 text-[10px] text-slate-500 font-sans">DevShelf metadata heuristic — not an independent security audit.</p>
           </div>
         </div>
       </div>`;
@@ -969,8 +978,8 @@ async function generateSeo() {
           <span class="text-cyan-300 font-semibold">~${agentMetrics.tokenFootprint} tok (${agentMetrics.compactedTokens} SkillPrism)</span>
         </div>
         <div>
-          <span class="text-slate-500 block mb-1">Agent Sandbox</span>
-          <span class="${agentMetrics.zeroLeakVerified ? "text-emerald-400" : "text-sky-300"} font-semibold">${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)</span>
+          <span class="text-slate-500 block mb-1">Agent Sandbox (DevShelf Heuristic)</span>
+          <span class="${agentMetrics.zeroLeakVerified ? "text-emerald-400" : "text-sky-300"} font-semibold" title="Derived deterministically by DevShelf metadata heuristic; not an independent security audit">${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)</span>
         </div>
         <div>
           <span class="text-slate-500 block mb-1">Maintenance &amp; Bus Factor</span>
@@ -1006,7 +1015,7 @@ async function generateSeo() {
           </a>
           <span class="text-slate-600">•</span>
           <span class="text-slate-500">
-            Verified Zero-Paywall Resource
+            ${hasUnverifiedQuota ? "Scoped Public Listing · Heuristic Metadata" : "Verified Zero-Paywall Resource"}
           </span>
         </div>
       </div>
