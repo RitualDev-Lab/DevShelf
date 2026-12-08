@@ -123,6 +123,8 @@ module.exports = async function postMergeCelebration({ github, context }) {
     "---",
     "",
     "### 📢 Amplify & Get Discovered",
+    "PS — if DevShelf gave your launch a boost, leaving a **⭐ Star** on [**RitualDev-Lab/DevShelf**](https://github.com/RitualDev-Lab/DevShelf) takes 1 click and keeps the directory growing!",
+    "",
     `- 🐦 **[Click here to share the news on X / Twitter](${tweetUrl})** to get amplified by @RitualDevLab`,
     "- ⭐ Give **[RitualDev-Lab/DevShelf](https://github.com/RitualDev-Lab/DevShelf)** a star on GitHub to help more developers discover great open-source tools!",
     "",

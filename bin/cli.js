@@ -903,6 +903,9 @@ async function main() {
         `  1-Click Boilerplates: ${c.green}${data.counts.boilerplates || "40+"}${c.reset}`,
       );
     }
+    console.log(
+      `\n  ${c.gray}⭐ Enjoying DevShelf? Star us at https://github.com/RitualDev-Lab/DevShelf${c.reset}`,
+    );
     return;
   }
 

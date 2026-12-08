@@ -1023,8 +1023,9 @@ async function generateSeo() {
       <span>•</span>
       <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-purple-300 transition">GitHub</a>
     </div>
-    <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
+    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
+    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
+    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
   </footer>
   <script src="../outbound-tracker.js" defer></script>
 </body>
@@ -1532,8 +1533,9 @@ async function generateSeo() {
       <span>•</span>
       <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-purple-300 transition">GitHub</a>
     </div>
-    <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
+    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
+    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
+    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
   </footer>
   <script src="../outbound-tracker.js" defer></script>
 </body>
@@ -1840,8 +1842,9 @@ async function generateSeo() {
       <span>•</span>
       <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="hover:text-purple-300 transition">GitHub</a>
     </div>
-    <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
+    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
+    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
+    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
   </footer>
   <script src="../outbound-tracker.js" defer></script>
 </body>
@@ -2151,8 +2154,9 @@ async function generateSeo() {
       <span>•</span>
       <a href="api/v1/tools.json" target="_blank" rel="noreferrer" class="hover:text-cyan-300 transition">REST API</a>
     </div>
-    <p>Curated with ❤️ by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> and the global open-source community.</p>
-    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a></p>
+    <p>Powered by <a href="https://github.com/RitualDev-Lab" class="text-purple-400 hover:underline">RitualDev-Lab</a> &bull; <a href="https://github.com/RitualDev-Lab/DevShelf" target="_blank" rel="noreferrer" class="text-amber-300 hover:text-amber-200 font-semibold transition">⭐ Star DevShelf on GitHub</a></p>
+    <p><a href="https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold transition">💖 Support DevShelf via Dodo Payments</a> &bull; <a href="https://github.com/sponsors/RitualDev-Lab" target="_blank" rel="noopener noreferrer" class="text-pink-300 hover:text-pink-200 font-semibold transition">❤️ GitHub Sponsors</a></p>
+    <div class="pt-1 flex justify-center"><iframe src="https://github.com/sponsors/RitualDev-Lab/button" title="Sponsor RitualDev-Lab" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe></div>
   </footer>
   <script src="outbound-tracker.js" defer></script>
 </body>
