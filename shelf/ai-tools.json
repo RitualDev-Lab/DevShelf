@@ -1371,5 +1371,18 @@
       "prompt-injection",
       "sandboxing"
     ]
+  },
+  {
+    "name": "Muxflow",
+    "category": "Remote-first tmux IDE for coding agents",
+    "description": "Muxflow runs Claude Code, Codex and pi in persistent tmux sessions on local and SSH hosts, with desktop and Android notifications, voice replies, and screenshot paste over SSH.",
+    "repo": "https://github.com/gal064/muxflow",
+    "url": "https://gal064.github.io/muxflow",
+    "language": "Rust",
+    "license": "MIT",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": true,
+    "tags": ["tmux", "ssh", "coding-agents", "rust", "terminal"]
   }
 ]
