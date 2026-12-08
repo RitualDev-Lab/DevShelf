@@ -368,10 +368,19 @@ export function generateSandboxBadgeSvg(
   const safeName = escapeXml(toolName);
   const score = Number.isFinite(sandboxScore) ? Math.round(sandboxScore * 10) / 10 : 9.0;
   const tier = sandboxTier || "Safe-for-Agents";
+  const isHeuristicOnly = tier === "DevShelf heuristic score";
+  let leftLabel = "🔒 Sandbox";
+  let leftWidth = 82;
   let startColor = "#0284c7";
   let endColor = "#0ea5e9";
   let borderColor = "rgba(14, 165, 233, 0.45)";
-  if (tier === "Zero-Leak Verified") {
+  if (isHeuristicOnly) {
+    leftLabel = "📊 Score";
+    leftWidth = 74;
+    startColor = "#334155";
+    endColor = "#475569";
+    borderColor = "rgba(148, 163, 184, 0.45)";
+  } else if (tier === "Zero-Leak Verified") {
     startColor = "#059669";
     endColor = "#10b981";
     borderColor = "rgba(16, 185, 129, 0.45)";
@@ -381,13 +390,17 @@ export function generateSandboxBadgeSvg(
     borderColor = "rgba(245, 158, 11, 0.45)";
   }
 
-  const leftWidth = 82;
-  const rightText = escapeXml(`${tier} ${score.toFixed(1)}`);
-  const rightWidth = Math.max(128, rightText.length * 7 + 16);
+  const rightText = escapeXml(
+    isHeuristicOnly ? `${tier} (${score.toFixed(1)}/10)` : `${tier} ${score.toFixed(1)}`,
+  );
+  const ariaValue = isHeuristicOnly ? rightText : `${rightText}/10`;
+  const rightWidth = isHeuristicOnly
+    ? Math.max(128, Math.ceil(rightText.length * 6.8 + 20))
+    : Math.max(128, rightText.length * 7 + 16);
   const totalWidth = leftWidth + rightWidth;
   const textX = leftWidth + rightWidth / 2;
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalWidth}" height="24" viewBox="0 0 ${totalWidth} 24" role="img" aria-label="${safeName}: ${rightText}/10">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${totalWidth}" height="24" viewBox="0 0 ${totalWidth} 24" role="img" aria-label="${safeName}: ${ariaValue}">
   <defs>
     <clipPath id="sandbox-clip">
       <rect width="${totalWidth}" height="24" rx="5" fill="#fff"/>
@@ -403,7 +416,7 @@ export function generateSandboxBadgeSvg(
     <rect width="${totalWidth}" height="24" fill="none" stroke="${borderColor}" stroke-width="1.5"/>
   </g>
   <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="11" font-weight="700">
-    <text x="${leftWidth / 2}" y="16" fill="#e2e8f0">🔒 Sandbox</text>
+    <text x="${leftWidth / 2}" y="16" fill="#e2e8f0">${leftLabel}</text>
     <text x="${textX}" y="16" fill="#ffffff">${rightText}</text>
   </g>
 </svg>`;

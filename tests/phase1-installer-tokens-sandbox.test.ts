@@ -159,5 +159,13 @@ describe("Phase 1: IDE Auto-Installer (Zed/VS Code/Backup), Token Footprint & Sa
     assert.ok(fs.existsSync(path.join(badgesDir, "sandbox.svg")));
     assert.ok(fs.existsSync(path.join(badgesDir, "tokens", "agentshield.svg")));
     assert.ok(fs.existsSync(path.join(badgesDir, "sandbox", "agentshield.svg")));
+
+    const heuristicSvg = generateSandboxBadgeSvg(
+      "MAILALO Public Discovery API",
+      9.3,
+      "DevShelf heuristic score",
+    );
+    assert.ok(heuristicSvg.includes("DevShelf heuristic score (9.3/10)"));
+    assert.equal(heuristicSvg.includes("Zero-Leak Verified"), false);
   });
 });
