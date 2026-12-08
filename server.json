@@ -3,7 +3,7 @@
   "name": "io.github.RitualDev-Lab/devshelf",
   "title": "DevShelf Developer Directory & Tool Discovery MCP Server",
   "description": "Discover 570+ developer tools, free APIs, AI agents, and open-source libraries.",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "status": "active",
   "repository": {
     "url": "https://github.com/RitualDev-Lab/DevShelf",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "@ritualdev-lab/devshelf",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "transport": {
         "type": "stdio"
       }
