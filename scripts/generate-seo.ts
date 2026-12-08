@@ -386,6 +386,10 @@ async function generateSeo() {
       ? `[![Free ${escapeHtml(item.alternativeTo)} Alternative](${domain}/api/v1/badges/free-alternative.svg)](${pageUrl})`
       : "";
     const badgeTokensMd = `[![Context Footprint: ~${agentMetrics.tokenFootprint} tok](${domain}/api/v1/badges/tokens/${badgeSlug}.svg)](${pageUrl})`;
+    const sandboxImgAlt =
+      agentMetrics.sandboxTier === "DevShelf heuristic score"
+        ? `${agentMetrics.sandboxTier} (${agentMetrics.sandboxScore}/10)`
+        : `${agentMetrics.sandboxTier} (${agentMetrics.sandboxScore}/10 — DevShelf Heuristic)`;
     const badgeSandboxMd = `[![${agentMetrics.sandboxTier} (${agentMetrics.sandboxScore}/10)](${domain}/api/v1/badges/sandbox/${badgeSlug}.svg)](${pageUrl})`;
 
     const hasUnverifiedQuota = /no numeric (quota|rate limit)/i.test(pricing);
@@ -488,7 +492,7 @@ async function generateSeo() {
             </div>
             <div class="mb-2">
               <a href="${pageUrl}" target="_blank" rel="noopener noreferrer">
-                <img src="../api/v1/badges/sandbox/${badgeSlug}.svg" alt="${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10 — DevShelf Heuristic)" class="h-6 inline-block" loading="lazy">
+                <img src="../api/v1/badges/sandbox/${badgeSlug}.svg" alt="${escapeHtml(sandboxImgAlt)}" class="h-6 inline-block" loading="lazy">
               </a>
             </div>
             <input type="text" readonly value="${escapeHtml(badgeSandboxMd)}" class="w-full text-xs font-mono bg-slate-900 px-3 py-1.5 rounded text-emerald-300 border border-slate-800 select-all">
@@ -878,7 +882,7 @@ async function generateSeo() {
             <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-purple-950/80 border border-purple-500/40 text-purple-300">
               ${category}
             </span>
-            <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border ${agentMetrics.zeroLeakVerified ? "bg-emerald-950/80 border-emerald-500/40 text-emerald-300" : agentMetrics.sandboxTier === "Safe-for-Agents" ? "bg-sky-950/80 border-sky-500/40 text-sky-300" : "bg-amber-950/80 border-amber-500/40 text-amber-300"}">
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border ${agentMetrics.zeroLeakVerified ? "bg-emerald-950/80 border-emerald-500/40 text-emerald-300" : agentMetrics.sandboxTier === "DevShelf heuristic score" ? "bg-slate-800/90 border-slate-500/40 text-slate-200" : agentMetrics.sandboxTier === "Safe-for-Agents" ? "bg-sky-950/80 border-sky-500/40 text-sky-300" : "bg-amber-950/80 border-amber-500/40 text-amber-300"}">
               ${agentMetrics.zeroLeakVerified ? "🔒" : "🛡️"} ${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)
             </span>
             <span class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold border ${telemetry.maintenanceGrade === "A" ? "bg-emerald-950/80 border-emerald-500/40 text-emerald-300" : telemetry.maintenanceGrade === "B" ? "bg-sky-950/80 border-sky-500/40 text-sky-300" : telemetry.maintenanceGrade === "C" ? "bg-amber-950/80 border-amber-500/40 text-amber-300" : "bg-rose-950/80 border-rose-500/40 text-rose-300"}">
@@ -979,7 +983,7 @@ async function generateSeo() {
         </div>
         <div>
           <span class="text-slate-500 block mb-1">Agent Sandbox (DevShelf Heuristic)</span>
-          <span class="${agentMetrics.zeroLeakVerified ? "text-emerald-400" : "text-sky-300"} font-semibold" title="Derived deterministically by DevShelf metadata heuristic; not an independent security audit">${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)</span>
+          <span class="${agentMetrics.zeroLeakVerified ? "text-emerald-400" : agentMetrics.sandboxTier === "DevShelf heuristic score" ? "text-slate-200" : "text-sky-300"} font-semibold" title="Derived deterministically by DevShelf metadata heuristic; not an independent security audit">${escapeHtml(agentMetrics.sandboxTier)} (${agentMetrics.sandboxScore}/10)</span>
         </div>
         <div>
           <span class="text-slate-500 block mb-1">Maintenance &amp; Bus Factor</span>

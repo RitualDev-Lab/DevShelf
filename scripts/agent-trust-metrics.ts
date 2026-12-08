@@ -1,4 +1,8 @@
-export type SandboxTier = "Zero-Leak Verified" | "Safe-for-Agents" | "Sandbox Caution";
+export type SandboxTier =
+  | "Zero-Leak Verified"
+  | "Safe-for-Agents"
+  | "Sandbox Caution"
+  | "DevShelf heuristic score";
 
 /**
  * Derive a deterministic filesystem-safe badge slug matching DevShelf's badges generator.

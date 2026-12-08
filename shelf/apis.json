@@ -1380,7 +1380,12 @@
     "cors": "No",
     "rateLimit": "No numeric quota verified for the public discovery GETs.",
     "https": true,
-    "tags": ["openapi", "discovery", "email", "specification"]
+    "tags": ["openapi", "discovery", "email", "specification"],
+    "securityAudit": {
+      "sandboxScore": 9.3,
+      "sandboxTier": "DevShelf heuristic score",
+      "zeroLeakVerified": false
+    }
   },
   {
     "name": "Giky API Model Catalog",
