@@ -22,6 +22,8 @@ module.exports = async function postSubmissionComment({ github, context, prUrl, 
     "[![Featured on DevShelf](https://img.shields.io/badge/Featured%20on-DevShelf-7928CA?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devshelf.ritualdev.in/)",
     "```",
     "",
+    "> ⭐ **Quick favor:** While CI validates your listing, please consider starring [**RitualDev-Lab/DevShelf**](https://github.com/RitualDev-Lab/DevShelf) so more developers discover zero-paywall tools!",
+    "",
     "Thank you for powering the zero-paywall open-source movement! 🚀",
   ].join("\n");
 

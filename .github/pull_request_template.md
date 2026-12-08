@@ -1,25 +1,23 @@
+> ⭐ **Enjoying DevShelf?** If this directory helped you discover tools or get visibility for your project, please consider starring [`RitualDev-Lab/DevShelf`](https://github.com/RitualDev-Lab/DevShelf) so other builders can find it too!
+
 ## 📝 Summary of Changes
 
-<!-- Provide a concise description of what this PR does and why it is needed. -->
+<!-- Provide a concise description of the tool, API, boilerplate, or fix added in this PR. -->
 
-## 🛡️ Enterprise Security & Quality Checklist
+## ✅ DevShelf Submission & Quality Checklist
 
-Before submitting this Pull Request, please confirm all requirements below:
+Before submitting this Pull Request, please confirm:
 
-- [ ] **Zero-Leak Secret Defense**: Verified no unmasked API keys, tokens, or environment credentials exist in the diff (`agentshield ci --enforce`).
-- [ ] **ReDoS Safety**: Any new regular expressions are bounded with finite character classes and tested for catastrophic backtracking.
-- [ ] **Automated Tests**: Unit tests added or updated to cover new logic (`npm test` passes 100%).
-- [ ] **Code Quality**: Linter and code formatting checks pass (`npm run lint` / `npx biome check .`).
-- [ ] **Air-Gapped Isolation**: Verified code operates 100% locally when `AGENTSHIELD_AIR_GAPPED=1` (zero outbound phone-homes).
-- [ ] **Documentation**: Updated README.md, CLI `--help`, or `docs/` where applicable.
+- [ ] **Zero-Paywall / Free Tier Verified**: Tool has a permanent free tier or is 100% open-source (no credit-card-required trials).
+- [ ] **Live Public URL**: Target URL / GitHub repository is publicly reachable (`https://...`) with an active README and license.
+- [ ] **JSON Schema Valid**: Entry fits cleanly in the matching `shelf/*.json` file without duplicates.
+- [ ] **Formatting & Tests Pass**: Ran `pnpm run validate`, `pnpm run build`, and `pnpm test` locally where applicable.
 
 ---
 
 ## 🏷️ Change Category
 
-- [ ] 🐛 **Bug Fix** (non-breaking fix resolving an issue)
-- [ ] ✨ **New Feature** (non-breaking functional enhancement)
-- [ ] 🔒 **Security Hardening** (patch for potential vulnerability or evasion)
-- [ ] ⚡ **Performance Optimization** (latency, memory, or throughput improvement)
-- [ ] 💥 **Breaking Change** (fix or feature requiring API / configuration migration)
-- [ ] 📚 **Documentation** (typo fix, architecture guide, or examples)
+- [ ] ➕ **New Tool / API / Resource Submission**
+- [ ] 🐛 **Broken Link / Metadata Fix**
+- [ ] ⚡ **CLI / Web / Automation Enhancement**
+- [ ] 📚 **Documentation Update**
