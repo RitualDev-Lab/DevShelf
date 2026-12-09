@@ -11,12 +11,15 @@ No link rot. No "14-day free trial" bait. Unsigned native binaries are explicitl
 
 ### Try it in 5 seconds
 
+- **Supported Runtimes & Platforms:** Node.js `>= 20.0.0` on Linux, macOS, and Windows.
+- **Install vs Zero-Install:** Run once with `npx @ritualdev-lab/devshelf search "postgres"`, install globally (`npm install -g @ritualdev-lab/devshelf`), or wire as a project MCP config.
+
 ```bash
 # Search 655 CI-audited tools directly from your terminal
 npx @ritualdev-lab/devshelf search "postgres"
 
-# Or plug the catalog into Claude Desktop / Cursor / Windsurf as an MCP server
-npx @ritualdev-lab/devshelf mcp
+# Minimal Claude Desktop / Cursor MCP config (~/.cursor/mcp.json):
+# { "mcpServers": { "devshelf": { "command": "npx", "args": ["-y", "@ritualdev-lab/devshelf", "mcp"] } } }
 ```
 
 ```text
