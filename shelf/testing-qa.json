@@ -693,5 +693,16 @@
     "license": "MIT",
     "featured": false,
     "tags": ["expo", "ios", "android", "mobile", "release", "testing"]
+  },
+  {
+    "name": "Backend Failure Atlas",
+    "category": "Backend Reliability & Regression Testing",
+    "description": "Backend Failure Atlas is an Apache-2.0 collection of deterministic backend reliability labs by Parsa Emami. Reproduce a failure, run the same invariant against the fix, and compare JSON evidence or browse the no-install demo. Development preview.",
+    "repo": "https://github.com/parsa-emami/backend-failure-atlas",
+    "url": "https://parsa-emami.github.io/backend-failure-atlas",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "featured": false,
+    "tags": ["backend", "reliability", "regression-testing", "python"]
   }
 ]

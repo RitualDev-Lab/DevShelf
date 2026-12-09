@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3190,6 +3190,15 @@
 - **URL**: https://shipwren.dev
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shipwren-mobile-config-checker.html
 - **Description**: Checks Expo, iOS and Android config files for issues such as missing foreground-service permissions and vague permission prompts. Runs in the browser or offline without uploading files; findings need confirmation in the built app.
+
+### Backend Failure Atlas
+- **Category**: Backend Reliability & Regression Testing
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: Python
+- **URL**: https://parsa-emami.github.io/backend-failure-atlas
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/backend-failure-atlas.html
+- **Description**: Backend Failure Atlas is an Apache-2.0 collection of deterministic backend reliability labs by Parsa Emami. Reproduce a failure, run the same invariant against the fix, and compare JSON evidence or browse the no-install demo. Development preview.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other

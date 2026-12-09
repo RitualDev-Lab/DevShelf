@@ -1,9 +1,9 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-09T06:07:18.834Z",
+  "updatedAt": "2026-12-09T07:24:37.647Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
-  "count": 69,
+  "count": 70,
   "items": [
     {
       "name": "MockForge AI",
@@ -1637,6 +1637,35 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "Backend Failure Atlas",
+      "category": "Backend Reliability & Regression Testing",
+      "description": "Backend Failure Atlas is an Apache-2.0 collection of deterministic backend reliability labs by Parsa Emami. Reproduce a failure, run the same invariant against the fix, and compare JSON evidence or browse the no-install demo. Development preview.",
+      "repo": "https://github.com/parsa-emami/backend-failure-atlas",
+      "url": "https://parsa-emami.github.io/backend-failure-atlas",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "featured": false,
+      "tags": [
+        "backend",
+        "reliability",
+        "regression-testing",
+        "python"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-09"
     }
   ]
 }
