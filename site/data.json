@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-09T06:07:18.834Z",
-  "totalCount": 655,
-  "reposCount": 420,
+  "updatedAt": "2026-12-09T12:48:56.722Z",
+  "totalCount": 656,
+  "reposCount": 421,
   "facets": {
-    "repos": 420
+    "repos": 421
   },
   "counts": {
-    "aiTools": 125,
+    "aiTools": 126,
     "cliTools": 151,
     "testingQa": 69,
     "apis": 131,
@@ -3432,6 +3432,41 @@
       "sandboxScore": 9.4,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-09"
+    },
+    {
+      "name": "ProPR",
+      "category": "Self-hosted AI coding orchestration",
+      "description": "ProPR runs Claude Code, Codex, OpenCode, and Mistral Vibe in parallel, with a Docker container and Git worktree per task. It turns labeled GitHub issues into reviewable pull requests.",
+      "repo": "https://github.com/integry/propr",
+      "url": "https://propr.dev",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "tags": [
+        "coding agents",
+        "docker",
+        "git worktrees",
+        "github",
+        "self-hosted"
+      ],
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs",
+      "tokenFootprint": 205,
+      "compactedTokens": 72,
+      "sandboxScore": 5.7,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6,
       "commitVelocity": 5,

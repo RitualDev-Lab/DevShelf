@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1158,6 +1158,15 @@
 - **URL**: https://gal064.github.io/muxflow
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/muxflow.html
 - **Description**: Muxflow runs Claude Code, Codex and pi in persistent tmux sessions on local and SSH hosts, with desktop and Android notifications, voice replies, and screenshot paste over SSH.
+
+### ProPR
+- **Category**: Self-hosted AI coding orchestration
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: TypeScript
+- **URL**: https://propr.dev
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/propr.html
+- **Description**: ProPR runs Claude Code, Codex, OpenCode, and Mistral Vibe in parallel, with a Docker container and Git worktree per task. It turns labeled GitHub issues into reviewable pull requests.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
