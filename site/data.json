@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-09T06:07:18.834Z",
-  "totalCount": 655,
-  "reposCount": 420,
+  "updatedAt": "2026-12-09T12:52:30.250Z",
+  "totalCount": 656,
+  "reposCount": 421,
   "facets": {
-    "repos": 420
+    "repos": 421
   },
   "counts": {
     "aiTools": 125,
-    "cliTools": 151,
+    "cliTools": 152,
     "testingQa": 69,
     "apis": 131,
     "freeCloud": 75,
@@ -7502,6 +7502,35 @@
       "section": "CLI & Productivity Tools",
       "tokenFootprint": 185,
       "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-09"
+    },
+    {
+      "name": "Event JSON-LD Checker",
+      "category": "Structured data command-line checker",
+      "description": "A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.",
+      "repo": "https://github.com/rrishijain/event-jsonld-checker",
+      "language": "JavaScript / Node.js",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "json-ld",
+        "schema-org",
+        "event",
+        "cli",
+        "nodejs"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,

@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2546,6 +2546,15 @@
 - **URL**: https://poly.ritualdev.in
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/poly.html
 - **Description**: Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution.
+
+### Event JSON-LD Checker
+- **Category**: Structured data command-line checker
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: JavaScript / Node.js
+- **URL**: https://github.com/rrishijain/event-jsonld-checker
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/event-json-ld-checker.html
+- **Description**: A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
