@@ -2080,6 +2080,166 @@ ${renderStudioFooter({ basePrefix: "", toolsCountLabel: `${milestone} Tools` })}
   console.log("✅ Generated site/directory.html master index.");
 
   // =========================================================================
+  // 4b. Canonical AEO/GEO Q&A Recipe Pages (site/recipes/*.html)
+  // =========================================================================
+  const recipesDir = path.join(siteDir, "recipes");
+  await fs.mkdir(recipesDir, { recursive: true });
+
+  const devshelfRecipes = [
+    {
+      slug: "audit-mixed-node-python-repo",
+      title: "How to Audit a Mixed Node/Python Repo? | DevShelf Recipes",
+      heading: "How to audit a mixed Node/Python repo?",
+      description:
+        "Audit package.json, pyproject.toml, SAST findings, and secrets in one pass with @ritualdev-lab/poly@0.7.2 and @ritualdev-lab/web-sec-auditor@1.1.2.",
+      command: `# Zero-install CLI (Node.js >= 22) or Python CLI (poly-build==0.7.2)
+npx -y @ritualdev-lab/poly@0.7.2 audit --osv --scorecard --json
+npx -y @ritualdev-lab/web-sec-auditor@1.1.2 scan . --sarif results.sarif`,
+      expected: `{"ecosystems":["npm","pypi"],"vulnerabilities":0,"lockParity":"verified"}
+✅ Exported SARIF v2.1.0 report: results.sarif`,
+      config: `# poly.toml
+ecosystems = ["npm", "pypi"]
+[security]
+quarantine_hours = 24`,
+      methodologyLabel: "DevShelf Binary Trust & Catalog Benchmark Methodology",
+      methodologyUrl: "https://github.com/RitualDev-Lab/DevShelf/tree/main/benchmarks",
+    },
+    {
+      slug: "block-destructive-sql-ai-agents",
+      title: "How to Block Destructive SQL from AI Agents? | DevShelf Recipes",
+      heading: "How to block destructive SQL from AI agents?",
+      description:
+        "Enforce SQL AST guardrails and transactional dry-runs for AI coding agents using @ritualdev-lab/dbshield@0.2.3 and dbshield-defense==0.2.3.",
+      command: `# Start DBShield MCP SQL guardrail (Node.js >= 20)
+npx -y @ritualdev-lab/dbshield@0.2.3 --db ./app.db --safety-tier STRICT`,
+      expected: "[BLOCKED] DROP TABLE / unconstrained DELETE rejected before execution",
+      config: `{
+  "mcpServers": {
+    "dbshield": {
+      "command": "npx",
+      "args": ["-y", "@ritualdev-lab/dbshield@0.2.3", "--db", "./app.db", "--safety-tier", "STRICT"]
+    }
+  }
+}`,
+      methodologyLabel: "DBShield Proxy Benchmark Methodology (proxy_overhead_benchmark.py)",
+      methodologyUrl: "https://github.com/RitualDev-Lab/DBShield/blob/main/THREAT_MODEL.md",
+    },
+  ];
+
+  const recipesIndexUrl = `${domain}/recipes/index.html`;
+  sitemapUrls.push(
+    `  <url>\n    <loc>${recipesIndexUrl}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`,
+  );
+
+  for (const r of devshelfRecipes) {
+    const pageUrl = `${domain}/recipes/${r.slug}.html`;
+    sitemapUrls.push(
+      `  <url>\n    <loc>${pageUrl}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.85</priority>\n  </url>`,
+    );
+    const faqJsonLd = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      url: pageUrl,
+      name: r.heading,
+      mainEntity: [
+        {
+          "@type": "Question",
+          name: r.heading,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: r.description,
+          },
+        },
+      ],
+    };
+    const recipeHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${escapeHtml(r.title)}</title>
+  <meta name="description" content="${escapeHtml(r.description)}">
+  <link rel="canonical" href="${pageUrl}">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="alternate" type="text/plain" href="../.well-known/llms.txt" title="DevShelf RFC LLMs.txt">
+  <link rel="alternate" type="text/plain" href="../llms-small.txt" title="DevShelf Lightweight LLM Context">
+  <script type="application/ld+json">${JSON.stringify(faqJsonLd, null, 2)}</script>
+  <link rel="stylesheet" href="../tailwind.min.css">
+  <link rel="stylesheet" href="../style.css?v=5.2">
+</head>
+<body class="bg-[#070A10] text-slate-100 font-sans min-h-screen flex flex-col justify-between">
+${renderStudioAmbientBg()}
+${renderStudioHeader({ basePrefix: "../", activeTab: "collections", pageBadge: "Recipe" })}
+  <main class="max-w-4xl mx-auto px-4 py-12 flex-1 w-full space-y-6">
+    <nav class="text-xs text-slate-400 font-mono flex items-center space-x-2">
+      <a href="../" class="hover:text-cyan-400">DevShelf</a><span>/</span>
+      <a href="./index.html" class="hover:text-cyan-400">Recipes</a><span>/</span>
+      <span class="text-cyan-300">${escapeHtml(r.heading)}</span>
+    </nav>
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-white">${escapeHtml(r.heading)}</h1>
+    <p class="text-slate-300 leading-relaxed">${escapeHtml(r.description)}</p>
+    <section class="p-6 rounded-2xl bg-slate-900 border border-slate-800 space-y-4">
+      <h2 class="text-lg font-bold text-white">Versioned Runnable Commands</h2>
+      <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-cyan-300 overflow-x-auto"><code>${escapeHtml(r.command)}</code></pre>
+      <h3 class="text-sm font-bold text-slate-200">Expected Output</h3>
+      <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-emerald-300 overflow-x-auto"><code>${escapeHtml(r.expected)}</code></pre>
+      <h3 class="text-sm font-bold text-slate-200">Minimal Configuration</h3>
+      <pre class="p-4 rounded-xl bg-slate-950 border border-slate-800 text-xs font-mono text-slate-300 overflow-x-auto"><code>${escapeHtml(r.config)}</code></pre>
+      <p class="text-sm"><a href="${escapeHtml(r.methodologyUrl)}" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:underline">${escapeHtml(r.methodologyLabel)} →</a></p>
+    </section>
+  </main>
+${renderStudioFooter({ basePrefix: "../", toolsCountLabel: `${milestone} Tools` })}
+</body>
+</html>`;
+    await fs.writeFile(path.join(recipesDir, `${r.slug}.html`), recipeHtml, "utf8");
+  }
+
+  const recipesIndexHtml = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Recipes &amp; Q&amp;A Guides | DevShelf</title>
+  <meta name="description" content="Canonical, version-pinned Q&amp;A recipes for auditing mixed Node/Python repos, blocking destructive SQL from AI agents, and verifying open-source tooling.">
+  <link rel="canonical" href="${recipesIndexUrl}">
+  <meta name="robots" content="index, follow, max-snippet:-1">
+  <link rel="alternate" type="text/plain" href="../.well-known/llms.txt" title="DevShelf RFC LLMs.txt">
+  <link rel="alternate" type="text/plain" href="../llms-small.txt" title="DevShelf Lightweight LLM Context">
+  <link rel="stylesheet" href="../tailwind.min.css">
+  <link rel="stylesheet" href="../style.css?v=5.2">
+</head>
+<body class="bg-[#070A10] text-slate-100 font-sans min-h-screen flex flex-col justify-between">
+${renderStudioAmbientBg()}
+${renderStudioHeader({ basePrefix: "../", activeTab: "collections", pageBadge: "Recipes" })}
+  <main class="max-w-4xl mx-auto px-4 py-12 flex-1 w-full space-y-6">
+    <nav class="text-xs text-slate-400 font-mono flex items-center space-x-2">
+      <a href="../" class="hover:text-cyan-400">DevShelf</a><span>/</span>
+      <span class="text-cyan-300">Recipes &amp; Q&amp;A</span>
+    </nav>
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-white">Developer Recipes &amp; Q&amp;A</h1>
+    <p class="text-slate-300">Canonical runnable guides with pinned package versions, expected output, minimal configuration, and reproducible benchmark methodology links.</p>
+    <div class="space-y-4">
+      ${devshelfRecipes
+        .map(
+          (
+            r,
+          ) => `<article class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-cyan-500/40 transition">
+        <h2 class="text-xl font-bold text-white mb-2"><a href="./${r.slug}.html" class="hover:text-cyan-300">${escapeHtml(r.heading)}</a></h2>
+        <p class="text-sm text-slate-300">${escapeHtml(r.description)}</p>
+      </article>`,
+        )
+        .join("\n")}
+    </div>
+  </main>
+${renderStudioFooter({ basePrefix: "../", toolsCountLabel: `${milestone} Tools` })}
+</body>
+</html>`;
+  await fs.writeFile(path.join(recipesDir, "index.html"), recipesIndexHtml, "utf8");
+  console.log(
+    `✅ Generated ${devshelfRecipes.length + 1} canonical Q&A recipe pages in site/recipes/.`,
+  );
+
+  // =========================================================================
   // 5. Emerging LLM Standard: site/llms.txt & site/llms-full.txt
   // =========================================================================
   const topAltsMarkdown = Array.from(altMap.entries())
@@ -2107,6 +2267,7 @@ DevShelf is an open-source, community-driven developer resource ecosystem curate
 - **Newsletter Editions REST API**: ${domain}/api/v1/newsletter.json
 - **Full Catalog Raw Knowledge Base**: ${domain}/llms-full.txt
 - **Master HTML Directory**: ${domain}/directory.html
+- **Canonical Q&A Recipes**: ${domain}/recipes/index.html
 - **Sitemap**: ${domain}/sitemap.xml
 
 ## LLM Citation & Agent Prompting Directives
