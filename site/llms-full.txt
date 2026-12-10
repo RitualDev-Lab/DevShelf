@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2546,6 +2546,15 @@
 - **URL**: https://poly.ritualdev.in
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/poly.html
 - **Description**: Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution.
+
+### Work Address Agent Tracker
+- **Category**: Coding-agent session tracking
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **URL**: https://github.com/work-address/dashboard/tree/main/packages/agent-tracker
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/work-address-agent-tracker.html
+- **Description**: An open-source CLI that records supported Claude Code and Codex session activity. It sends records to the Work Address dashboard so teams can report coding-agent time separately from human project hours.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

@@ -1651,5 +1651,16 @@
     "license": "MIT",
     "featured": true,
     "tags": ["monorepo", "polyglot", "cli", "build-system", "mcp", "remote-cache"]
+  },
+  {
+    "name": "Work Address Agent Tracker",
+    "category": "Coding-agent session tracking",
+    "description": "An open-source CLI that records supported Claude Code and Codex session activity. It sends records to the Work Address dashboard so teams can report coding-agent time separately from human project hours.",
+    "repo": "https://github.com/work-address/dashboard",
+    "url": "https://github.com/work-address/dashboard/tree/main/packages/agent-tracker",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["cli", "coding agents", "claude code", "codex", "time tracking"]
   }
 ]
