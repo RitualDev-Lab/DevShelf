@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1158,6 +1158,16 @@
 - **URL**: https://gal064.github.io/muxflow
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/muxflow.html
 - **Description**: Muxflow runs Claude Code, Codex and pi in persistent tmux sessions on local and SSH hosts, with desktop and Android notifications, voice replies, and screenshot paste over SSH.
+
+### AX Engine SGLang
+- **Category**: Local LLM serving and speculative decoding
+- **Pricing Model**: Open-source local deployment with no subscription. Requires a supported NVIDIA GPU and separate target and draft weights.
+- **License**: Apache-2.0
+- **Language**: Python, CUDA, SGLang
+- **Auth**: No hosted API key is required for local serving.
+- **URL**: https://github.com/defai-digital/ax-engine-sglang/blob/main/results/sglang_v1_stock_vs_ax_thor_2026-12-10/report.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/ax-engine-sglang.html
+- **Description**: SGLang 1.0.0 add-on for replay and tree verification. At 8 clients on Jetson Thor with Qwen3.8-27B NVFP4, AX replay measured 139.96 tok/s vs. 114.76 stock DFlash2. [Chart](https://global.discourse-cdn.com/nvidia/original/4X/4/d/7/4d726afc4fcc12fda3dfb3aa0b5595c0dd140a2d.jpeg).
 
 ### FinePrint AI
 - **Category**: Developer Utilities
