@@ -1,0 +1,35 @@
+name: Broken Link Checker (scheduled)
+
+# P1 from the org audit: DevShelf ingests thousands of external tool/repository
+# links via data PRs. This weekly lychee job catches link rot in the catalog
+# data + site so dead entries don't accumulate silently.
+
+on:
+  schedule:
+    - cron: '30 6 * * 1' # Mondays 06:30 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  link-check:
+    name: Lychee over catalog data + docs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Restore lychee cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .lycheecache
+          key: lychee-cache-${{ github.sha }}
+          restore-keys: lychee-cache-
+
+      - name: Check links in data + markdown
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.3.0
+        with:
+          args: --cache --max-cache-age 1d --max-retries 2 --timeout 20 --verbose --no-progress 'data/**/*.json' 'README.md' 'site/**/*.html'
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
