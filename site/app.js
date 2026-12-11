@@ -1811,9 +1811,7 @@ function generateWizardJsonOutput() {
     auth,
     freeTier: freetier,
     nativeBinary: nativeBinary.startsWith("Yes"),
-    ...(nativeBinary.startsWith("Yes")
-      ? { codeSigned: nativeBinary.includes("Code Signed") }
-      : {}),
+    ...(nativeBinary.startsWith("Yes") ? { codeSigned: nativeBinary.includes("Code Signed") } : {}),
     ...(tags.length > 0 ? { statusTags: tags } : {}),
   };
 
@@ -1928,7 +1926,8 @@ function getListingHealthHtml(item) {
     if (endpoint && (endpoint.healthStatus || typeof endpoint.ok === "boolean")) {
       health = {
         status: endpoint.healthStatus || (endpoint.ok ? "healthy" : "degraded"),
-        checkedAt: endpoint.lastVerifiedAt || endpoint.lastCheckedAt || uptimeData.lastChecked || "",
+        checkedAt:
+          endpoint.lastVerifiedAt || endpoint.lastCheckedAt || uptimeData.lastChecked || "",
         httpStatus: endpoint.status,
       };
     }
@@ -2006,7 +2005,11 @@ function getHealthBarsHtml(item) {
   const parsedCheck = checkedAt ? new Date(checkedAt) : null;
   const validCheck = parsedCheck && !Number.isNaN(parsedCheck.getTime());
   const ageDays = validCheck ? (Date.now() - parsedCheck.getTime()) / 86_400_000 : Infinity;
-  const freshness = !validCheck ? "check date unavailable" : ageDays < 0 || ageDays > 30 ? "stale check" : "current check";
+  const freshness = !validCheck
+    ? "check date unavailable"
+    : ageDays < 0 || ageDays > 30
+      ? "stale check"
+      : "current check";
   const tooltipText = !isAudited
     ? "Not checked"
     : `${uptimePercent !== null ? `${uptimePercent}% audited uptime` : "Status recorded"}${latencyMs !== null ? ` · ${latencyMs}ms latency` : ""} · ${freshness}${validCheck ? ` (${parsedCheck.toISOString().slice(0, 10)})` : ""}`;
@@ -2811,12 +2814,12 @@ function createCardHtml(item) {
     mGrade === "Not checked"
       ? "border-slate-700 bg-slate-800 text-slate-400"
       : mGrade === "A"
-      ? "border-emerald-500/40 bg-emerald-950/70 text-emerald-300"
-      : mGrade === "B"
-        ? "border-sky-500/40 bg-sky-950/70 text-sky-300"
-        : mGrade === "C"
-          ? "border-amber-500/40 bg-amber-950/70 text-amber-300"
-          : "border-rose-500/40 bg-rose-950/70 text-rose-300";
+        ? "border-emerald-500/40 bg-emerald-950/70 text-emerald-300"
+        : mGrade === "B"
+          ? "border-sky-500/40 bg-sky-950/70 text-sky-300"
+          : mGrade === "C"
+            ? "border-amber-500/40 bg-amber-950/70 text-amber-300"
+            : "border-rose-500/40 bg-rose-950/70 text-rose-300";
   const driftAlerts = Array.isArray(item.driftAlerts) ? item.driftAlerts : [];
   const driftTagHtml =
     driftAlerts.length > 0
@@ -3797,7 +3800,7 @@ function showToast(msg) {
 
 function escapeHtml(str) {
   if (!str) return "";
-  return str.replace(
+  return String(str).replace(
     /[&<>'"]/g,
     (tag) =>
       ({
@@ -4450,7 +4453,8 @@ function buildCorrectionIssueUrl(item) {
     report_reason: "Incorrect listing details / correction",
     explanation: `Correction requested for this DevShelf listing.\n\nListing: ${item.name} (${item.url || item.repo || ""})\n\nField to correct:\n\nCurrent value:\n\nSuggested value:\n\nSource / evidence URL:`,
     recommended_action: "Update description with explicit limitations",
-    "acknowledgment[]": "I confirm that this report is submitted in good faith to protect the developer community.",
+    "acknowledgment[]":
+      "I confirm that this report is submitted in good faith to protect the developer community.",
   });
   return `https://github.com/RitualDev-Lab/DevShelf/issues/new?${params.toString()}`;
 }
@@ -4597,7 +4601,9 @@ function initComparator() {
   }
 
   function renderComparison() {
-    const selectedNames = [...new Set([select1.value, select2.value, select3?.value].filter(Boolean))].slice(0, 3);
+    const selectedNames = [
+      ...new Set([select1.value, select2.value, select3?.value].filter(Boolean)),
+    ].slice(0, 3);
     myCompareList = selectedNames;
     saveCompareToHash(selectedNames);
     updateCompareDockUi();
@@ -4756,7 +4762,9 @@ function initComparator() {
 
   if (navCompareBtn) navCompareBtn.addEventListener("click", openModal);
   document.getElementById("share-compare-btn")?.addEventListener("click", () => {
-    const names = [...new Set([select1.value, select2.value, select3?.value].filter(Boolean))].slice(0, 3);
+    const names = [
+      ...new Set([select1.value, select2.value, select3?.value].filter(Boolean)),
+    ].slice(0, 3);
     if (names.length < 2) {
       showToast("Select at least 2 tools to share a comparison.");
       return;
@@ -4764,7 +4772,10 @@ function initComparator() {
     myCompareList = names;
     saveCompareToHash(names);
     const url = new URL(window.location.href);
-    copyToClipboard(`${url.origin}${url.pathname}#${getHashParams(url.hash).toString()}`, "Shareable comparison link copied!");
+    copyToClipboard(
+      `${url.origin}${url.pathname}#${getHashParams(url.hash).toString()}`,
+      "Shareable comparison link copied!",
+    );
   });
   if (closeCompareBtn) closeCompareBtn.addEventListener("click", closeModal);
   compareModal.addEventListener("click", (e) => {
