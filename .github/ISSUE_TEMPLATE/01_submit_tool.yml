@@ -86,6 +86,22 @@ body:
     validations:
       required: true
 
+  - type: input
+    id: auth
+    attributes:
+      label: Authentication Requirement
+      placeholder: e.g. No key required, free API key, OAuth2
+    validations:
+      required: true
+
+  - type: input
+    id: free_tier
+    attributes:
+      label: Free Tier Allowance / Quota
+      placeholder: Describe verified free-tier or open-source access terms.
+    validations:
+      required: true
+
   - type: dropdown
     id: native_binary
     attributes:

@@ -1,6 +1,6 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-09T06:07:18.834Z",
+  "updatedAt": "2026-12-11T05:41:56.628Z",
   "slug": "perks",
   "name": "Developer Perks & Startup Credits",
   "count": 30,
@@ -14,6 +14,16 @@
       "eligibility": "Active open-source project (3+ months, non-commercial)",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.724Z",
+        "latencyMs": 192,
+        "redirectUrl": "https://www.jetbrains.com/community/opensource/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.724Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -24,7 +34,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Sentry for Open Source",
@@ -36,6 +46,16 @@
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
       "alternativeTo": "Datadog APM / Bugsnag",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.025Z",
+        "latencyMs": 369,
+        "redirectUrl": "https://sentry.io/for/open-source/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.025Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -46,7 +66,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "GitHub for Startups",
@@ -57,6 +77,15 @@
       "eligibility": "Series A or earlier startups",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.885Z",
+        "latencyMs": 200,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.885Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -67,7 +96,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "AWS Activate Founders",
@@ -78,6 +107,16 @@
       "eligibility": "Self-funded or early-stage startups",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.872Z",
+        "latencyMs": 148,
+        "redirectUrl": "https://aws.amazon.com/startups/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.872Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -88,7 +127,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Google Cloud for Startups",
@@ -99,6 +138,15 @@
       "eligibility": "Early-stage bootstrap / funded startups",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.059Z",
+        "latencyMs": 254,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.059Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -109,7 +157,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "DigitalOcean Open Source Sponsorship",
@@ -120,6 +168,15 @@
       "eligibility": "Public open-source projects with active community",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.874Z",
+        "latencyMs": 47,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.874Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -130,7 +187,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Postman Open Source Sponsorship",
@@ -141,6 +198,15 @@
       "eligibility": "Public API open-source projects",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.904Z",
+        "latencyMs": 71,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.904Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -151,7 +217,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Datadog for Open Source",
@@ -162,6 +228,16 @@
       "eligibility": "Non-commercial OSI-approved open source projects",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.219Z",
+        "latencyMs": 347,
+        "redirectUrl": "https://www.datadoghq.com/partner/open-source/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.219Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -172,7 +248,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "BrowserStack Open Source",
@@ -183,6 +259,15 @@
       "eligibility": "Public open-source repository with active development",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.933Z",
+        "latencyMs": 59,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.933Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -193,7 +278,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Docker Open Source Community",
@@ -204,6 +289,16 @@
       "eligibility": "Active OSI-compliant open-source projects",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.048Z",
+        "latencyMs": 163,
+        "redirectUrl": "https://www.docker.com/community/open-source/application/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.048Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -214,7 +309,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "JetBrains Mono",
@@ -225,6 +320,15 @@
       "eligibility": "Free for personal and commercial use under OFL 1.1",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.231Z",
+        "latencyMs": 327,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.231Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -235,7 +339,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Fira Code",
@@ -246,6 +350,15 @@
       "eligibility": "Free to use under OFL 1.1",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.306Z",
+        "latencyMs": 372,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.306Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -256,7 +369,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Cascadia Code",
@@ -267,6 +380,15 @@
       "eligibility": "Free to use under OFL 1.1",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.440Z",
+        "latencyMs": 414,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.440Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -277,7 +399,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "GitHub Student Developer Pack",
@@ -288,6 +410,15 @@
       "eligibility": "Verified students aged 13+ with school-issued email or proof of enrollment",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.387Z",
+        "latencyMs": 2339,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.387Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -298,7 +429,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Microsoft for Startups Founders Hub",
@@ -309,6 +440,16 @@
       "eligibility": "Software or AI startups building a product (no funding required)",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.554Z",
+        "latencyMs": 4495,
+        "redirectUrl": "https://www.microsoft.com/en-us/startups",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.554Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -319,7 +460,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Cloudflare for Open Source",
@@ -331,6 +472,16 @@
       "status": "Needs Maintenance",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "SOFT_404",
+        "checkedAt": "2026-11-22T04:56:29.689Z",
+        "latencyMs": 470,
+        "redirectUrl": "https://www.cloudflare.com/open-source-sponsorship/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.689Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -341,7 +492,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "1Password for Open Source",
@@ -353,6 +504,15 @@
       "status": "Needs Maintenance",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "SOFT_404",
+        "checkedAt": "2026-11-22T04:56:29.392Z",
+        "latencyMs": 161,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.392Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -363,7 +523,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Netlify for Open Source",
@@ -375,6 +535,16 @@
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
       "alternativeTo": "AWS Amplify",
+      "linkHealth": {
+        "status": "degraded",
+        "ok": false,
+        "httpStatus": "PARKED_DOMAIN",
+        "checkedAt": "2026-11-22T04:56:29.597Z",
+        "latencyMs": 291,
+        "redirectUrl": "https://www.netlify.com/open-source/",
+        "consecutiveFailures": 1
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.597Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -385,7 +555,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Vercel for Open Source",
@@ -397,6 +567,16 @@
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
       "alternativeTo": "AWS Amplify",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.642Z",
+        "latencyMs": 271,
+        "redirectUrl": "https://vercel.com/docs/plans/pro-plan",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.642Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -407,7 +587,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "GitLab for Open Source",
@@ -418,6 +598,16 @@
       "eligibility": "Public open-source projects with OSI-approved licenses",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.476Z",
+        "latencyMs": 84,
+        "redirectUrl": "https://about.gitlab.com/solutions/open-source/join/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.476Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -428,7 +618,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Atlassian Open Source Project Licensing",
@@ -439,6 +629,15 @@
       "eligibility": "Active open-source projects with public repositories and standard licenses",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.684Z",
+        "latencyMs": 244,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.684Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -449,7 +648,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "JetBrains Student Pack",
@@ -460,6 +659,16 @@
       "eligibility": "Students and teachers with valid educational email address",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.560Z",
+        "latencyMs": 84,
+        "redirectUrl": "https://www.jetbrains.com/academy/student-pack/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.560Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -470,7 +679,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Notion for Education",
@@ -481,6 +690,16 @@
       "eligibility": "Students and teachers with school email address",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.799Z",
+        "latencyMs": 238,
+        "redirectUrl": "https://www.notion.com/product/notion-for-education",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.799Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -491,7 +710,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Twilio Startups Program",
@@ -503,6 +722,15 @@
       "status": "Needs Maintenance",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "SOFT_404",
+        "checkedAt": "2026-11-22T04:56:29.741Z",
+        "latencyMs": 143,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.741Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -513,7 +741,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Figma for Education",
@@ -524,6 +752,16 @@
       "eligibility": "Verified students and faculty in recognized educational institutions",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.084Z",
+        "latencyMs": 442,
+        "redirectUrl": "https://www.figma.com/education/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.084Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -534,7 +772,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "MongoDB for Startups",
@@ -545,6 +783,16 @@
       "eligibility": "Startups from ideation to Series A stage",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.774Z",
+        "latencyMs": 1089,
+        "redirectUrl": "https://www.mongodb.com/solutions/startups",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.774Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -555,7 +803,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Codecov for Open Source",
@@ -566,6 +814,16 @@
       "eligibility": "Public open-source projects with open GitHub repositories",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.246Z",
+        "latencyMs": 557,
+        "redirectUrl": "https://about.codecov.io/pricing/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.246Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -576,7 +834,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Crowdin for Open Source",
@@ -588,6 +846,15 @@
       "status": "Needs Maintenance",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "SOFT_404",
+        "checkedAt": "2026-11-22T04:56:30.003Z",
+        "latencyMs": 262,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.003Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -598,7 +865,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Termius for Students",
@@ -609,6 +876,15 @@
       "eligibility": "Students verified through GitHub Student Developer Pack",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.881Z",
+        "latencyMs": 82,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.881Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -619,7 +895,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Snyk for Open Source",
@@ -630,6 +906,16 @@
       "eligibility": "Public open-source repositories",
       "type": "perks",
       "section": "Developer Discounts & Startup Perks",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.555Z",
+        "latencyMs": 674,
+        "redirectUrl": "https://snyk.io/plans/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.555Z",
       "tokenFootprint": 95,
       "compactedTokens": 33,
       "sandboxScore": 9,
@@ -640,7 +926,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     }
   ]
 }

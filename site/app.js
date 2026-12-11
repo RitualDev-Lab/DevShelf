@@ -178,6 +178,7 @@ function applyData(data) {
   updateStatsAndPills(data);
   updateMatrixCounts();
   loadStackFromStorageAndUrl();
+  loadCompareFromHash();
   loadBookmarksFromStorage();
   renderSpotlight();
   render();
@@ -352,6 +353,14 @@ function updateStatsAndPills(data) {
   }
 }
 
+function getHashParams(hash = window.location.hash) {
+  try {
+    return new URLSearchParams(String(hash || "").replace(/^#/, ""));
+  } catch (_e) {
+    return new URLSearchParams();
+  }
+}
+
 function setElText(id, val) {
   const el = document.getElementById(id);
   if (el) el.textContent = val;
@@ -440,6 +449,14 @@ function setupListeners() {
   closeWizardModal();
   closeSnippetDrawer();
   closeStackModal();
+
+  // Apply pasted share links (#collection=... / #compare=...) without a reload.
+  // saveStack/saveCompare use history.replaceState, which does not fire this event.
+  window.addEventListener("hashchange", () => {
+    loadStackFromStorageAndUrl();
+    loadCompareFromHash();
+    render();
+  });
 
   // Mobile Navigation Drawer Toggle
   const mobileToggleBtn = document.getElementById("mobile-menu-toggle-btn");
@@ -644,7 +661,7 @@ function setupListeners() {
 
     if (e.target.closest("#wizard-next-btn")) {
       e.preventDefault();
-      if (wizardState.step < 4) {
+      if (wizardState.step < 4 && validateWizardStep(wizardState.step)) {
         setWizardStep(wizardState.step + 1);
       }
       return;
@@ -1739,19 +1756,42 @@ function setWizardStep(step) {
   }
 }
 
+function validateWizardStep(step) {
+  const fieldsByStep = {
+    1: ["wz-name", "wz-subcategory", "wz-url", "wz-repo"],
+    2: ["wz-desc", "wz-lang", "wz-license", "wz-auth", "wz-freetier", "wz-native-binary"],
+  };
+  for (const id of fieldsByStep[step] || []) {
+    const field = document.getElementById(id);
+    if (!field) continue;
+    field.setCustomValidity(field.value.trim() ? "" : "Please complete this field.");
+    if (id === "wz-desc" && field.value.trim().length > 300) {
+      field.setCustomValidity("Keep the description to 300 characters or fewer.");
+    } else if (id === "wz-desc" && field.value.trim().length < 10) {
+      field.setCustomValidity("Enter at least 10 characters.");
+    }
+    if (!field.checkValidity()) {
+      setWizardStep(step);
+      field.reportValidity();
+      field.focus();
+      return false;
+    }
+  }
+  return true;
+}
+
 function generateWizardJsonOutput() {
-  const name = document.getElementById("wz-name")?.value?.trim() || "My Developer Tool";
+  const name = document.getElementById("wz-name")?.value?.trim() || "";
   const shelf = document.getElementById("wz-shelf")?.value || "apis";
-  const url = document.getElementById("wz-url")?.value?.trim() || "https://example.com";
+  const url = document.getElementById("wz-url")?.value?.trim() || "";
   const repo = document.getElementById("wz-repo")?.value?.trim() || undefined;
-  const desc =
-    document.getElementById("wz-desc")?.value?.trim() ||
-    "A fast, community-vetted developer utility.";
+  const desc = document.getElementById("wz-desc")?.value?.trim() || "";
   const lang = document.getElementById("wz-lang")?.value?.trim() || undefined;
   const license = document.getElementById("wz-license")?.value?.trim() || undefined;
-  const auth = document.getElementById("wz-auth")?.value || "No Key";
-  const freetier =
-    document.getElementById("wz-freetier")?.value?.trim() || "100% Free Forever (No Card Required)";
+  const category = document.getElementById("wz-subcategory")?.value?.trim() || "";
+  const auth = document.getElementById("wz-auth")?.value || "";
+  const nativeBinary = document.getElementById("wz-native-binary")?.value || "";
+  const freetier = document.getElementById("wz-freetier")?.value?.trim() || "";
 
   const tags = [];
   if (document.getElementById("wz-tag-offline")?.checked) tags.push("100% Offline-Friendly");
@@ -1763,13 +1803,15 @@ function generateWizardJsonOutput() {
     name,
     url,
     description: desc,
-    category: shelf,
+    category,
     section: shelf,
     ...(repo ? { repo } : {}),
     ...(lang ? { language: lang } : {}),
     ...(license ? { license } : {}),
     auth,
     freeTier: freetier,
+    nativeBinary: nativeBinary.startsWith("Yes"),
+    ...(nativeBinary.startsWith("Yes") ? { codeSigned: nativeBinary.includes("Code Signed") } : {}),
     ...(tags.length > 0 ? { statusTags: tags } : {}),
   };
 
@@ -1781,11 +1823,10 @@ function generateWizardJsonOutput() {
 }
 
 function submitWizardToGithub() {
+  if (!validateWizardStep(1) || !validateWizardStep(2)) return;
   const data = generateWizardJsonOutput();
-  const title = `[Resource Submission]: ${data.name}`;
-  const body = `### Resource Name\n${data.name}\n\n### Target Shelf\n${data.category}.json\n\n### Website / Repo\n- Website: ${data.url}\n${data.repo ? `- GitHub Repo: ${data.repo}\n` : ""}\n### Description\n${data.description}\n\n### Validated JSON Schema Block\n\`\`\`json\n${JSON.stringify(data, null, 2)}\n\`\`\`\n\n---\n*Generated by DevShelf Contribution Wizard*`;
-  const ghUrl = `https://github.com/RitualDev-Lab/DevShelf/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
-  window.open(ghUrl, "_blank", "noreferrer");
+  const nativeBinaryLabel = document.getElementById("wz-native-binary")?.value || "";
+  window.open(buildSubmitToolIssueUrl(data, nativeBinaryLabel), "_blank", "noopener,noreferrer");
 }
 
 function generateSnippets(item) {
@@ -1873,11 +1914,61 @@ function updateDrawerSnippet() {
   }
 }
 
+function getListingHealthHtml(item) {
+  let health = item.linkHealth;
+  if ((!health || !health.checkedAt) && uptimeData?.endpoints) {
+    const endpoint = uptimeData.endpoints.find(
+      (ep) =>
+        ep.name === item.name ||
+        (item.url && ep.url === item.url) ||
+        (item.repo && ep.url === item.repo),
+    );
+    if (endpoint && (endpoint.healthStatus || typeof endpoint.ok === "boolean")) {
+      health = {
+        status: endpoint.healthStatus || (endpoint.ok ? "healthy" : "degraded"),
+        checkedAt:
+          endpoint.lastVerifiedAt || endpoint.lastCheckedAt || uptimeData.lastChecked || "",
+        httpStatus: endpoint.status,
+      };
+    }
+  }
+  if (!health || !health.checkedAt) {
+    return '<span class="text-[10px] font-mono text-slate-500">Link health: not checked yet</span>';
+  }
+  const labels = {
+    healthy: "Reachable",
+    redirected: "Redirected",
+    bot_challenge: "Bot protection",
+    degraded: "Degraded",
+    down: "Unreachable",
+  };
+  const colors = {
+    healthy: "text-emerald-300",
+    redirected: "text-cyan-300",
+    bot_challenge: "text-amber-300",
+    degraded: "text-amber-300",
+    down: "text-rose-300",
+  };
+  const status = labels[health.status] || "Unknown";
+  const checked = new Date(health.checkedAt);
+  const validDate = !Number.isNaN(checked.getTime());
+  const date = validDate ? checked.toISOString().slice(0, 10) : "unknown date";
+  const ageDays = validDate ? Math.floor((Date.now() - checked.getTime()) / 86_400_000) : Infinity;
+  const freshness = !validDate ? "unknown" : ageDays < 0 || ageDays > 30 ? "stale" : "checked";
+  const displayStatus = freshness === "stale" || freshness === "unknown" ? "Not current" : status;
+  const color =
+    freshness === "stale" || freshness === "unknown"
+      ? "text-amber-300"
+      : colors[health.status] || "text-slate-400";
+  return `<span class="text-[10px] font-mono ${color}" title="Last recorded: ${escapeHtml(status)}${health.httpStatus ? ` · HTTP ${escapeHtml(health.httpStatus)}` : ""}">Link ${escapeHtml(displayStatus)} · ${freshness} ${escapeHtml(date)}</span>`;
+}
+
 function getHealthBarsHtml(item) {
   let isAudited = false;
-  let history = [1, 1, 1, 1, 1, 1, 1];
+  let history = [];
   let uptimePercent = null;
   let latencyMs = null;
+  let checkedAt = "";
 
   if (uptimeData?.endpoints) {
     const endpoint = uptimeData.endpoints.find(
@@ -1887,19 +1978,15 @@ function getHealthBarsHtml(item) {
         (item.repo && ep.url === item.repo),
     );
     if (endpoint) {
-      isAudited = true;
-      if (Array.isArray(endpoint.history) && endpoint.history.length > 0) {
-        history = endpoint.history;
-      }
-      if (typeof endpoint.uptimePercent === "number") {
-        uptimePercent = endpoint.uptimePercent;
-      }
-      if (typeof endpoint.latencyMs === "number") {
-        latencyMs = endpoint.latencyMs;
-      }
+      isAudited = typeof endpoint.ok === "boolean" || Boolean(endpoint.healthStatus);
+      if (Array.isArray(endpoint.history)) history = endpoint.history;
+      if (typeof endpoint.uptimePercent === "number") uptimePercent = endpoint.uptimePercent;
+      if (typeof endpoint.latencyMs === "number") latencyMs = endpoint.latencyMs;
+      checkedAt = endpoint.lastVerifiedAt || endpoint.lastCheckedAt || uptimeData.lastChecked || "";
     }
   }
 
+  if (!isAudited || history.length === 0) history = Array(7).fill(null);
   const segmentsHtml = history
     .slice(-7)
     .map((val) => {
@@ -1908,18 +1995,27 @@ function getHealthBarsHtml(item) {
           ? "health-segment-up"
           : val === 0
             ? "health-segment-down"
-            : "health-segment-degraded";
+            : val === null || val === undefined
+              ? "health-segment-unknown"
+              : "health-segment-degraded";
       return `<span class="health-segment ${cls}"></span>`;
     })
     .join("");
 
-  const tooltipText =
-    isAudited && uptimePercent !== null
-      ? `${uptimePercent}% Audited Uptime • ${latencyMs ?? 45}ms latency (7-day timeline)`
-      : "● Active • CI Verified (Link & Status OK)";
+  const parsedCheck = checkedAt ? new Date(checkedAt) : null;
+  const validCheck = parsedCheck && !Number.isNaN(parsedCheck.getTime());
+  const ageDays = validCheck ? (Date.now() - parsedCheck.getTime()) / 86_400_000 : Infinity;
+  const freshness = !validCheck
+    ? "check date unavailable"
+    : ageDays < 0 || ageDays > 30
+      ? "stale check"
+      : "current check";
+  const tooltipText = !isAudited
+    ? "Not checked"
+    : `${uptimePercent !== null ? `${uptimePercent}% audited uptime` : "Status recorded"}${latencyMs !== null ? ` · ${latencyMs}ms latency` : ""} · ${freshness}${validCheck ? ` (${parsedCheck.toISOString().slice(0, 10)})` : ""}`;
 
   return `
-    <div class="health-bars" role="img" title="${tooltipText}" aria-label="7-day operational status: ${tooltipText}">
+    <div class="health-bars" role="img" title="${tooltipText}" aria-label="Operational status: ${tooltipText}">
       ${segmentsHtml}
       <span class="health-tooltip">${tooltipText}</span>
     </div>
@@ -2626,7 +2722,7 @@ function createCardHtml(item) {
 
   const inCompare = isItemInCompare(item.name);
   const compareActionBtn = `
-    <button data-compare-name="${escapeHtml(item.name)}" class="compare-toggle-btn inline-flex items-center space-x-1 px-2 py-1 rounded-md text-[11px] font-semibold ${inCompare ? "bg-amber-500 text-slate-950 font-bold border-amber-400" : "bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border-slate-700"} transition border shadow-sm" title="${inCompare ? "Remove from Comparison" : "Compare Side-by-Side (2 to 4 tools)"}">
+    <button data-compare-name="${escapeHtml(item.name)}" class="compare-toggle-btn inline-flex items-center space-x-1 px-2 py-1 rounded-md text-[11px] font-semibold ${inCompare ? "bg-amber-500 text-slate-950 font-bold border-amber-400" : "bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border-slate-700"} transition border shadow-sm" title="${inCompare ? "Remove from Comparison" : "Compare Side-by-Side (2 to 3 tools)"}">
       <span>${inCompare ? "✓ Compare" : "⚖️ Compare"}</span>
     </button>
   `;
@@ -2702,30 +2798,28 @@ function createCardHtml(item) {
     : "";
 
   const toolSlug = slugify(item.name);
-  const tokenFootprint = typeof item.tokenFootprint === "number" ? item.tokenFootprint : 120;
-  const compactedTokens =
-    typeof item.compactedTokens === "number"
-      ? item.compactedTokens
-      : Math.max(20, Math.round(tokenFootprint * 0.35));
-  const sandboxScore = typeof item.sandboxScore === "number" ? item.sandboxScore : 9.0;
-  const sandboxTier =
-    item.sandboxTier || (sandboxScore >= 9.0 ? "Zero-Leak Verified" : "Safe-for-Agents");
+  const tokenFootprint = typeof item.tokenFootprint === "number" ? item.tokenFootprint : null;
+  const compactedTokens = typeof item.compactedTokens === "number" ? item.compactedTokens : null;
+  const sandboxScore = typeof item.sandboxScore === "number" ? item.sandboxScore : null;
+  const sandboxTier = item.sandboxTier || "Not checked";
   const sandboxTagClass =
     sandboxTier === "Zero-Leak Verified"
       ? "bg-emerald-950/80 text-emerald-300 border-emerald-500/40"
       : sandboxTier === "Safe-for-Agents"
         ? "bg-sky-950/80 text-sky-300 border-sky-500/40"
-        : "bg-amber-950/80 text-amber-300 border-amber-500/40";
-  const mGrade = item.maintenanceGrade || "B";
-  const busFactorScore = typeof item.busFactorScore === "number" ? item.busFactorScore : 7;
+        : "bg-slate-800 text-slate-400 border-slate-700";
+  const mGrade = item.maintenanceGrade || "Not checked";
+  const busFactorScore = typeof item.busFactorScore === "number" ? item.busFactorScore : null;
   const gradeTagClass =
-    mGrade === "A"
-      ? "border-emerald-500/40 bg-emerald-950/70 text-emerald-300"
-      : mGrade === "B"
-        ? "border-sky-500/40 bg-sky-950/70 text-sky-300"
-        : mGrade === "C"
-          ? "border-amber-500/40 bg-amber-950/70 text-amber-300"
-          : "border-rose-500/40 bg-rose-950/70 text-rose-300";
+    mGrade === "Not checked"
+      ? "border-slate-700 bg-slate-800 text-slate-400"
+      : mGrade === "A"
+        ? "border-emerald-500/40 bg-emerald-950/70 text-emerald-300"
+        : mGrade === "B"
+          ? "border-sky-500/40 bg-sky-950/70 text-sky-300"
+          : mGrade === "C"
+            ? "border-amber-500/40 bg-amber-950/70 text-amber-300"
+            : "border-rose-500/40 bg-rose-950/70 text-rose-300";
   const driftAlerts = Array.isArray(item.driftAlerts) ? item.driftAlerts : [];
   const driftTagHtml =
     driftAlerts.length > 0
@@ -2733,14 +2827,14 @@ function createCardHtml(item) {
       : "";
   const agentTrustTagsHtml = `
     <div class="flex items-center flex-wrap gap-1.5 mb-2">
-      <span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border ${sandboxTagClass}" title="Agent Sandbox Verification Score: ${sandboxScore}/10">
-        ${sandboxTier === "Zero-Leak Verified" ? "🔒" : "🛡️"} ${escapeHtml(sandboxTier)} (${sandboxScore})
+      <span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border ${sandboxTagClass}" title="Agent Sandbox Verification Score${sandboxScore !== null ? `: ${sandboxScore}/10` : " unavailable"}">
+        ${sandboxTier === "Zero-Leak Verified" ? "🔒" : "🛡️"} ${escapeHtml(sandboxTier)}${sandboxScore !== null ? ` (${sandboxScore})` : ""}
       </span>
-      <span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border ${gradeTagClass}" title="Maintenance & Bus-Factor Score: ${busFactorScore}/10">
-        🩺 Grade ${escapeHtml(mGrade)}
+      <span class="px-2 py-0.5 text-[10px] font-mono font-bold rounded-md border ${gradeTagClass}" title="Maintenance & Bus-Factor Score${busFactorScore !== null ? `: ${busFactorScore}/10` : " unavailable"}">
+        ${mGrade === "Not checked" ? "🩺 Not checked" : `🩺 Grade ${escapeHtml(mGrade)}`}
       </span>
-      <span class="px-2 py-0.5 text-[10px] font-mono rounded-md border border-cyan-500/35 bg-cyan-950/70 text-cyan-300" title="Estimated Context Cost (~${compactedTokens} tokens with SkillPrism)">
-        🪙 ~${tokenFootprint} tok · ${compactedTokens} SkillPrism
+      <span class="px-2 py-0.5 text-[10px] font-mono rounded-md border border-cyan-500/35 bg-cyan-950/70 text-cyan-300" title="Estimated Context Cost${compactedTokens !== null ? ` (~${compactedTokens} tokens with SkillPrism)` : " unavailable"}">
+        ${tokenFootprint !== null && compactedTokens !== null ? `🪙 ~${tokenFootprint} tok · ${compactedTokens} SkillPrism` : "🪙 Context cost: not checked"}
       </span>
       ${driftTagHtml}
     </div>`;
@@ -2803,6 +2897,10 @@ function createCardHtml(item) {
             ${escapeHtml(item.category || item.section)}
           </div>
           ${alternativeTagHtml}
+        </div>
+        <div class="flex items-center justify-between gap-2 flex-wrap mb-2">
+          ${getListingHealthHtml(item)}
+          <a href="${escapeHtml(buildCorrectionIssueUrl(item))}" class="text-[10px] font-semibold text-amber-300 hover:text-amber-200" target="_blank" rel="noopener noreferrer">Suggest correction</a>
         </div>
         ${flaggedNotice}
         ${statusTagsHtml}
@@ -2904,7 +3002,15 @@ function loadStackFromStorageAndUrl() {
       const nameInput = document.getElementById("stack-blueprint-name");
       if (nameInput) nameInput.value = activeStackName;
     }
-    const stackParam = urlParams.get("stack");
+    const hashParams = getHashParams();
+    const collectionName = hashParams.get("collectionName");
+    if (collectionName?.trim()) {
+      activeStackName = collectionName.trim();
+      const nameInput = document.getElementById("stack-blueprint-name");
+      if (nameInput) nameInput.value = activeStackName;
+    }
+    const collectionParam = hashParams.get("collection");
+    const stackParam = collectionParam || urlParams.get("stack");
     if (stackParam) {
       myStack.clear();
       const slugs = stackParam
@@ -2933,21 +3039,22 @@ function saveStackToStorage() {
     localStorage.setItem("devshelf_my_stack", JSON.stringify([...myStack]));
   } catch (_e) {}
 
-  // Synchronize stack state to URL query parameter without page reload
+  // Keep stacks shareable as a compact, copyable URL hash without a server-side save.
   try {
     const url = new URL(window.location.href);
+    const hashParams = getHashParams(url.hash);
     if (myStack.size > 0) {
-      const slugs = [...myStack].map((name) => escapeSlug(name)).join(",");
-      url.searchParams.set("stack", slugs);
+      hashParams.set("collection", [...myStack].map((name) => escapeSlug(name)).join(","));
       if (activeStackName && activeStackName !== "Custom DevShelf Stack") {
-        url.searchParams.set("stackName", activeStackName);
+        hashParams.set("collectionName", activeStackName);
       } else {
-        url.searchParams.delete("stackName");
+        hashParams.delete("collectionName");
       }
     } else {
-      url.searchParams.delete("stack");
-      url.searchParams.delete("stackName");
+      hashParams.delete("collection");
+      hashParams.delete("collectionName");
     }
+    url.hash = hashParams.toString();
     window.history.replaceState({}, "", url.toString());
   } catch (_e) {}
 }
@@ -3168,11 +3275,11 @@ function setStackTab(tab) {
 function getStackShareUrl() {
   const params = new URLSearchParams();
   const slugs = [...myStack].map((n) => escapeSlug(n)).join(",");
-  if (slugs) params.set("stack", slugs);
+  if (slugs) params.set("collection", slugs);
   if (activeStackName && activeStackName !== "Custom DevShelf Stack") {
-    params.set("stackName", activeStackName);
+    params.set("collectionName", activeStackName);
   }
-  return `https://devshelf.ritualdev.in/?${params.toString()}`;
+  return `https://devshelf.ritualdev.in/#${params.toString()}`;
 }
 
 function renderStackDiagramSvg(stackName, items) {
@@ -3349,7 +3456,7 @@ function renderStackExport() {
           name: i.name,
           category: i.category || i.section,
           url: i.url || i.repo || i.deployUrl,
-          freeTier: i.freeTier || i.freeTierCost || "100% Free Open Source",
+          freeTier: i.freeTier || i.freeTierCost || "Not listed",
           license: i.license || null,
         })),
       },
@@ -3693,7 +3800,7 @@ function showToast(msg) {
 
 function escapeHtml(str) {
   if (!str) return "";
-  return str.replace(
+  return String(str).replace(
     /[&<>'"]/g,
     (tag) =>
       ({
@@ -4311,6 +4418,83 @@ function generateStackMcpConfig(items) {
 
 /* ── Interactive Stack & Tool Comparator (VS feature) ───────── */
 
+function loadCompareFromHash() {
+  const value = getHashParams().get("compare");
+  if (!value) return;
+  myCompareList = value
+    .split(",")
+    .map((slug) => allResources.find((item) => escapeSlug(item.name) === slug.toLowerCase()))
+    .filter(Boolean)
+    .slice(0, 3)
+    .map((item) => item.name);
+  updateCompareDockUi();
+  if (myCompareList.length >= 2) {
+    window.setTimeout(() => document.getElementById("nav-compare-btn")?.click(), 0);
+  }
+}
+
+function saveCompareToHash(names = myCompareList) {
+  try {
+    const url = new URL(window.location.href);
+    const params = getHashParams(url.hash);
+    const slugs = names.slice(0, 3).map((name) => escapeSlug(name));
+    if (slugs.length > 0) params.set("compare", slugs.join(","));
+    else params.delete("compare");
+    url.hash = params.toString();
+    window.history.replaceState({}, "", url.toString());
+  } catch (_e) {}
+}
+
+function buildCorrectionIssueUrl(item) {
+  const params = new URLSearchParams({
+    template: "07_content_report.yml",
+    title: `[Correction]: ${item.name}`,
+    resource_name: `${item.name} — ${item.url || item.repo || ""}`,
+    report_reason: "Incorrect listing details / correction",
+    explanation: `Correction requested for this DevShelf listing.\n\nListing: ${item.name} (${item.url || item.repo || ""})\n\nField to correct:\n\nCurrent value:\n\nSuggested value:\n\nSource / evidence URL:`,
+    recommended_action: "Update description with explicit limitations",
+    "acknowledgment[]":
+      "I confirm that this report is submitted in good faith to protect the developer community.",
+  });
+  return `https://github.com/RitualDev-Lab/DevShelf/issues/new?${params.toString()}`;
+}
+
+function buildSubmitToolIssueUrl(data = {}, nativeBinaryLabel = "") {
+  const shelfLabels = {
+    "ai-tools": "ai-tools.json (AI Agents, Local LLMs & MCP Servers)",
+    "cli-tools": "cli-tools.json (Terminal, CLI & Developer Utilities)",
+    apis: "apis.json (Free Public APIs & REST/GraphQL Endpoints)",
+    "testing-qa": "testing-qa.json (Testing, Mocking & Reliability Frameworks)",
+    "free-cloud": "free-cloud.json (Cloud Databases, BaaS & Serverless Free Tiers)",
+    "contributors-wanted": "contributors-wanted.json (FOSS Projects Seeking Contributors)",
+    perks: "perks.json (Verified Student, Startup & Maintainer Deals)",
+    boilerplates: "boilerplates.json (Production Starters & Boilerplates)",
+  };
+  const params = new URLSearchParams({
+    template: "01_submit_tool.yml",
+    title: `[Submit Tool]: ${data.name || ""}`,
+    name: data.name || "",
+    repo: data.repo || "",
+    website: data.url || "",
+    target_shelf: shelfLabels[data.section] || shelfLabels.apis,
+    category: data.category || "",
+    description: data.description || "",
+    language: data.language || "",
+    license: data.license || "",
+    auth: data.auth || "",
+    free_tier: data.freeTier || "",
+    // GitHub issue-form dropdowns only pre-fill on an exact option-label match,
+    // so pass the wizard's raw select label rather than the JSON boolean.
+    native_binary:
+      nativeBinaryLabel ||
+      (data.nativeBinary
+        ? "Yes (Windows .exe / macOS .dmg - Unsigned)"
+        : "No (Script, CLI package, or Web-based)"),
+    tags: (data.statusTags || []).join(", "),
+  });
+  return `https://github.com/RitualDev-Lab/DevShelf/issues/new?${params.toString()}`;
+}
+
 function isItemInCompare(name) {
   return myCompareList.includes(name);
 }
@@ -4321,13 +4505,14 @@ function toggleCompareItem(name) {
     myCompareList.splice(idx, 1);
     showToast(`Removed ${name} from comparison`);
   } else {
-    if (myCompareList.length >= 4) {
-      showToast("Maximum 4 tools can be compared side-by-side!");
+    if (myCompareList.length >= 3) {
+      showToast("Compare up to 3 tools side-by-side.");
       return;
     }
     myCompareList.push(name);
-    showToast(`Added ${name} to comparison matrix! (${myCompareList.length}/4) ⚖️`);
+    showToast(`Added ${name} to comparison matrix! (${myCompareList.length}/3) ⚖️`);
   }
+  saveCompareToHash();
   updateCompareDockUi();
   updateCompareButtons(name);
 }
@@ -4346,7 +4531,7 @@ function updateCompareButtons(name) {
         btn.className =
           "compare-toggle-btn inline-flex items-center space-x-1 px-2 py-1 rounded-md text-[11px] font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white border-slate-700 transition border shadow-sm";
         btn.innerHTML = "<span>⚖️ Compare</span>";
-        btn.title = "Compare Side-by-Side (2 to 4 tools)";
+        btn.title = "Compare Side-by-Side (2 to 3 tools)";
       }
     }
   }
@@ -4359,7 +4544,7 @@ function updateCompareDockUi() {
 
   if (myCompareList.length > 0) {
     dock.classList.remove("hidden");
-    if (countBadge) countBadge.textContent = `${myCompareList.length}/4`;
+    if (countBadge) countBadge.textContent = `${myCompareList.length}/3`;
   } else {
     dock.classList.add("hidden");
   }
@@ -4368,6 +4553,7 @@ function updateCompareDockUi() {
 function clearCompareList() {
   const prev = [...myCompareList];
   myCompareList = [];
+  saveCompareToHash();
   updateCompareDockUi();
   for (const n of prev) updateCompareButtons(n);
   showToast("Cleared comparison selection.");
@@ -4385,7 +4571,6 @@ function initComparator() {
   const select1 = document.getElementById("compare-select-1");
   const select2 = document.getElementById("compare-select-2");
   const select3 = document.getElementById("compare-select-3");
-  const select4 = document.getElementById("compare-select-4");
 
   if (!compareModal || !select1 || !select2) return;
 
@@ -4406,7 +4591,6 @@ function initComparator() {
     select1.innerHTML = optionsHtml;
     select2.innerHTML = optionsHtml;
     if (select3) select3.innerHTML = optionalOptionsHtml;
-    if (select4) select4.innerHTML = optionalOptionsHtml;
 
     const defaultA = sorted.find((i) => i.name.toLowerCase().includes("supabase")) || sorted[0];
     const defaultB = sorted.find((i) => i.name.toLowerCase().includes("pocketbase")) || sorted[1];
@@ -4414,13 +4598,15 @@ function initComparator() {
     select1.value = myCompareList[0] || (defaultA ? defaultA.name : "");
     select2.value = myCompareList[1] || (defaultB ? defaultB.name : "");
     if (select3) select3.value = myCompareList[2] || "";
-    if (select4) select4.value = myCompareList[3] || "";
   }
 
   function renderComparison() {
-    const selectedNames = [select1.value, select2.value, select3?.value, select4?.value].filter(
-      Boolean,
-    );
+    const selectedNames = [
+      ...new Set([select1.value, select2.value, select3?.value].filter(Boolean)),
+    ].slice(0, 3);
+    myCompareList = selectedNames;
+    saveCompareToHash(selectedNames);
+    updateCompareDockUi();
 
     const items = selectedNames
       .map((name) => allResources.find((i) => i.name === name))
@@ -4430,11 +4616,11 @@ function initComparator() {
     if (!container || items.length === 0) return;
 
     const colWidth =
-      items.length === 2
-        ? "grid-cols-1 md:grid-cols-2"
-        : items.length === 3
-          ? "grid-cols-1 md:grid-cols-3"
-          : "grid-cols-1 md:grid-cols-2 lg:grid-cols-4";
+      items.length === 3
+        ? "grid-cols-1 md:grid-cols-3"
+        : items.length === 2
+          ? "grid-cols-1 md:grid-cols-2"
+          : "grid-cols-1";
     const colors = [
       "text-purple-400 border-purple-500/40",
       "text-cyan-400 border-cyan-500/40",
@@ -4452,10 +4638,15 @@ function initComparator() {
             const isOffline = (item.statusTags || []).some((t) =>
               t.toLowerCase().includes("offline"),
             );
-            const isFoss = Boolean(
-              item.repo && !item.license?.toLowerCase().includes("proprietary"),
-            );
             const isSigned = item.codeSigned === true;
+            const health = item.linkHealth;
+            const lastCommit = item.lastCommit || "";
+            const maintenance = item.archived
+              ? "Archived"
+              : item.maintenanceGrade && lastCommit
+                ? `Grade ${item.maintenanceGrade} · updated ${lastCommit.slice(0, 10)}`
+                : "Not checked";
+            const correctionUrl = buildCorrectionIssueUrl(item);
 
             return `
             <div class="p-4 rounded-2xl bg-slate-950/80 border ${borderColor} flex flex-col justify-between space-y-4">
@@ -4477,8 +4668,8 @@ function initComparator() {
                   <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">
                     ⚡ Free Tier & Limits:
                   </div>
-                  <div class="font-bold text-emerald-400">
-                    ${escapeHtml(item.freeTierCost || item.freeTier || "100% Free Open Source")}
+                  <div class="font-bold text-slate-300">
+                    ${escapeHtml(item.freeTierCost || item.freeTier || "Not listed")}
                   </div>
                   ${item.rateLimit ? `<div class="text-[11px] text-slate-400">Rate Limit: ${escapeHtml(item.rateLimit)}</div>` : ""}
                 </div>
@@ -4486,35 +4677,47 @@ function initComparator() {
                 <div class="space-y-1.5 text-[11px] font-mono">
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">GitHub Stars:</span>
-                    <span class="font-bold text-amber-300">${escapeHtml(item.githubStars || item.stars ? `★ ${Number(item.githubStars || item.stars).toLocaleString()}` : item.repo ? "FOSS Repo" : "Hosted API")}</span>
+                    <span class="font-bold text-amber-300">${escapeHtml(item.githubStars || item.stars ? `★ ${Number(item.githubStars || item.stars).toLocaleString()}` : item.repo ? "Repo available" : "Not listed")}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
-                    <span class="text-slate-400">Last Commit:</span>
-                    <span class="font-bold text-slate-200">${escapeHtml((item.lastCommit || item.lastVerifiedAt || item.lastCheckedAt || item.pricingVerifiedAt || "").slice(0, 10) || (item.repo ? "Maintained" : "Active"))}</span>
+                    <span class="text-slate-400">Maintenance:</span>
+                    <span class="font-bold text-slate-200">${escapeHtml(maintenance)}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">License:</span>
-                    <span class="font-bold text-slate-200">${escapeHtml(item.license || (isFoss ? "Open Source" : "Free Plan"))}</span>
+                    <span class="font-bold text-slate-200">${escapeHtml(item.license || "Not listed")}</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">Stack:</span>
+                    <span class="font-bold text-slate-200">${escapeHtml(item.language || item.stack || item.type || "Not listed")}</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">MCP support:</span>
+                    <span class="font-bold text-slate-200">${isMcpTool(item) ? "Yes" : "Not listed"}</span>
+                  </div>
+                  <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
+                    <span class="text-slate-400">Link check:</span>
+                    <span class="font-bold text-slate-200">${health?.checkedAt ? `${escapeHtml(health.status)} · ${escapeHtml(health.checkedAt.slice(0, 10))}${!Number.isFinite(Date.parse(health.checkedAt)) || Date.now() - Date.parse(health.checkedAt) > 30 * 86400000 || Date.parse(health.checkedAt) > Date.now() ? " · stale" : ""}` : "Not checked"}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">Self-Hosting:</span>
-                    <span class="font-bold ${isOffline || item.dockerCompose || (item.statusTags || []).some((t) => /self-host/i.test(t)) ? "text-emerald-400" : "text-slate-300"}">${isOffline || item.dockerCompose || (item.statusTags || []).some((t) => /self-host/i.test(t)) ? "🐳 Self-Hostable" : "☁️ Cloud / API"}</span>
+                    <span class="font-bold ${isOffline || item.dockerCompose || (item.statusTags || []).some((t) => /self-host/i.test(t)) ? "text-emerald-400" : "text-slate-300"}">${isOffline || item.dockerCompose || (item.statusTags || []).some((t) => /self-host/i.test(t)) ? "🐳 Self-Hostable" : item.url && !item.repo ? "Hosted endpoint" : "Not listed"}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">Free-Tier Limit:</span>
-                    <span class="font-bold text-cyan-300 truncate max-w-[160px]" title="${escapeHtml(item.rateLimit || item.freeTierLimits || item.freeTier || "Open Source")}">${escapeHtml(item.rateLimit || item.freeTierLimits || item.freeTier || "Unlimited / FOSS")}</span>
+                    <span class="font-bold text-cyan-300 truncate max-w-[160px]" title="${escapeHtml(item.rateLimit || item.freeTierLimits || item.freeTier || "Not listed")}">${escapeHtml(item.rateLimit || item.freeTierLimits || item.freeTier || "Not listed")}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">Agent Sandbox:</span>
-                    <span class="font-bold ${isSigned ? "text-emerald-400" : "text-slate-300"}">${escapeHtml(item.sandboxTier || (isSigned ? "Zero-Leak Verified" : "Safe-for-Agents"))} (${item.sandboxScore || 9.0})</span>
+                    <span class="font-bold ${isSigned ? "text-emerald-400" : "text-slate-300"}">${escapeHtml(item.sandboxTier || (isSigned ? "Zero-Leak Verified" : "Not checked"))}${typeof item.sandboxScore === "number" ? ` (${item.sandboxScore})` : ""}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">Maintenance Grade:</span>
-                    <span class="font-bold text-emerald-300">🩺 Grade ${escapeHtml(item.maintenanceGrade || "B")} (Bus ${item.busFactorScore || 7}/10)</span>
+                    <span class="font-bold text-emerald-300">${item.maintenanceGrade ? `🩺 Grade ${escapeHtml(item.maintenanceGrade)} (Bus ${item.busFactorScore ?? "—"}/10)` : "Not checked"}</span>
                   </div>
                   <div class="flex items-center justify-between p-2 rounded-lg bg-slate-900/60 border border-slate-800/80">
                     <span class="text-slate-400">Pricing Watch:</span>
-                    <span class="font-bold ${Array.isArray(item.driftAlerts) && item.driftAlerts.length > 0 ? "text-rose-400" : "text-emerald-400"}">${Array.isArray(item.driftAlerts) && item.driftAlerts.length > 0 ? `⚠️ ${escapeHtml(item.driftAlerts.map((a) => a.type).join(", "))}` : "✓ Stable Free Tier"}</span>
+                    <span class="font-bold ${Array.isArray(item.driftAlerts) && item.driftAlerts.length > 0 ? "text-rose-400" : item.pricingVerifiedAt ? "text-emerald-400" : "text-slate-400"}">${Array.isArray(item.driftAlerts) && item.driftAlerts.length > 0 ? `⚠️ ${escapeHtml(item.driftAlerts.map((a) => a.type).join(", "))}` : item.pricingVerifiedAt ? "✓ Stable at last check" : "Not checked"}</span>
                   </div>
                   ${
                     item.dockerCompose
@@ -4532,9 +4735,8 @@ function initComparator() {
                 <button data-stack-name="${escapeHtml(item.name)}" class="stack-toggle-btn flex-1 py-1.5 px-2 rounded-xl text-xs font-bold ${isItemInStack(item.name) ? "bg-cyan-500 text-slate-950" : "bg-slate-800 text-cyan-300 border border-slate-700"} transition text-center">
                   ${isItemInStack(item.name) ? "✓ In Stack" : "🔀 +Stack"}
                 </button>
-                <a href="${escapeHtml(item.url || item.repo)}" target="_blank" rel="noopener noreferrer" class="py-1.5 px-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition text-center shadow">
-                  ↗
-                </a>
+                <a href="${escapeHtml(correctionUrl)}" target="_blank" rel="noopener noreferrer" class="py-1.5 px-3 rounded-xl bg-slate-800 hover:bg-amber-700 text-amber-200 font-bold text-xs transition text-center shadow" title="Suggest a correction">Suggest correction</a>
+                <a href="${escapeHtml(item.url || item.repo)}" target="_blank" rel="noopener noreferrer" class="py-1.5 px-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-bold text-xs transition text-center shadow">↗</a>
               </div>
             </div>
           `;
@@ -4559,6 +4761,22 @@ function initComparator() {
   }
 
   if (navCompareBtn) navCompareBtn.addEventListener("click", openModal);
+  document.getElementById("share-compare-btn")?.addEventListener("click", () => {
+    const names = [
+      ...new Set([select1.value, select2.value, select3?.value].filter(Boolean)),
+    ].slice(0, 3);
+    if (names.length < 2) {
+      showToast("Select at least 2 tools to share a comparison.");
+      return;
+    }
+    myCompareList = names;
+    saveCompareToHash(names);
+    const url = new URL(window.location.href);
+    copyToClipboard(
+      `${url.origin}${url.pathname}#${getHashParams(url.hash).toString()}`,
+      "Shareable comparison link copied!",
+    );
+  });
   if (closeCompareBtn) closeCompareBtn.addEventListener("click", closeModal);
   compareModal.addEventListener("click", (e) => {
     if (e.target === compareModal) closeModal();
@@ -4567,7 +4785,7 @@ function initComparator() {
   select1.addEventListener("change", renderComparison);
   select2.addEventListener("change", renderComparison);
   if (select3) select3.addEventListener("change", renderComparison);
-  if (select4) select4.addEventListener("change", renderComparison);
+  if (myCompareList.length >= 2) openModal();
 
   // Preset matchup buttons
   document.querySelectorAll(".compare-preset-btn").forEach((btn) => {
@@ -4579,7 +4797,6 @@ function initComparator() {
       if (matchA) select1.value = matchA.name;
       if (matchB) select2.value = matchB.name;
       if (select3) select3.value = "";
-      if (select4) select4.value = "";
       renderComparison();
     });
   });

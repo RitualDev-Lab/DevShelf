@@ -1,6 +1,6 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-09T06:07:18.834Z",
+  "updatedAt": "2026-12-11T05:41:56.628Z",
   "slug": "cloud",
   "name": "Free Cloud & Databases",
   "count": 75,
@@ -19,6 +19,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Firebase / AWS RDS",
       "dockerCompose": "services:\n  supabase-db:\n    image: supabase/postgres:15.1.1.78\n    container_name: supabase-db\n    restart: unless-stopped\n    ports:\n      - \"5432:5432\"\n    environment:\n      POSTGRES_PASSWORD: postgres",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.342Z",
+        "latencyMs": 105,
+        "redirectUrl": "https://supabase.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.342Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -29,7 +39,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Neon",
@@ -44,6 +54,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "AWS Aurora Serverless",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.557Z",
+        "latencyMs": 213,
+        "redirectUrl": "https://neon.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.557Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -54,7 +74,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Cloudflare Workers",
@@ -68,6 +88,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.651Z",
+        "latencyMs": 239,
+        "redirectUrl": "https://www.cloudflare.com/products/workers/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.651Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -78,7 +108,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Clerk",
@@ -92,6 +122,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.598Z",
+        "latencyMs": 174,
+        "redirectUrl": "https://clerk.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.598Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -102,7 +142,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Resend",
@@ -116,6 +156,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.684Z",
+        "latencyMs": 209,
+        "redirectUrl": "https://resend.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.684Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -126,7 +176,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "PocketBase",
@@ -142,6 +192,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Firebase",
       "dockerCompose": "services:\n  pocketbase:\n    image: ghcr.io/muchobien/pocketbase:latest\n    container_name: pocketbase\n    restart: unless-stopped\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./pb_data:/pb/pb_data",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.515Z",
+        "latencyMs": 1036,
+        "redirectUrl": "https://pocketbase.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.515Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -152,7 +212,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Appwrite",
@@ -167,6 +227,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Firebase",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.294Z",
+        "latencyMs": 776,
+        "redirectUrl": "https://appwrite.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.294Z",
       "tokenFootprint": 150,
       "compactedTokens": 53,
       "sandboxScore": 9,
@@ -177,7 +247,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Fly.io",
@@ -191,6 +261,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.677Z",
+        "latencyMs": 156,
+        "redirectUrl": "https://fly.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.677Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -201,7 +281,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Render",
@@ -216,6 +296,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Heroku",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.646Z",
+        "latencyMs": 89,
+        "redirectUrl": "https://render.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.646Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -226,7 +316,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Koyeb",
@@ -241,6 +331,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Heroku / Render Paid",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.203Z",
+        "latencyMs": 604,
+        "redirectUrl": "https://www.koyeb.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.203Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -251,7 +351,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Auth.js",
@@ -265,6 +365,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.816Z",
+        "latencyMs": 172,
+        "redirectUrl": "https://authjs.dev/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.816Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -275,7 +385,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Better Auth",
@@ -289,6 +399,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.830Z",
+        "latencyMs": 184,
+        "redirectUrl": "https://better-auth.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.830Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -299,7 +419,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Lucia",
@@ -314,6 +434,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.926Z",
+        "latencyMs": 275,
+        "redirectUrl": "https://lucia-auth.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.926Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -324,7 +454,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "SuperTokens",
@@ -340,6 +470,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / Clerk",
       "dockerCompose": "services:\n  supertokens:\n    image: registry.supertokens.io/supertokens/supertokens-postgresql:latest\n    container_name: supertokens\n    ports:\n      - \"3567:3567\"",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.919Z",
+        "latencyMs": 242,
+        "redirectUrl": "https://supertokens.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.919Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -350,7 +490,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Logto",
@@ -365,6 +505,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / Clerk",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.900Z",
+        "latencyMs": 215,
+        "redirectUrl": "https://logto.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.900Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -375,7 +525,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Coolify",
@@ -391,6 +541,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Vercel / Heroku",
       "dockerCompose": "# 60-Second Coolify Quick-Install\n# Run in bash:\n# curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.680Z",
+        "latencyMs": 864,
+        "redirectUrl": "https://coolify.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.680Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -401,7 +561,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Dokku",
@@ -417,6 +577,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Heroku / Vercel",
       "dockerCompose": "# 60-Second Dokku Quick-Install\n# Run in bash:\n# wget -NP . https://dokku.com/bootstrap.sh && sudo DOKKU_TAG=v0.34.8 bash bootstrap.sh",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.235Z",
+        "latencyMs": 405,
+        "redirectUrl": "https://dokku.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.235Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -427,7 +597,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "CapRover",
@@ -442,6 +612,16 @@
       "status": "Needs Maintenance",
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "SOFT_404",
+        "checkedAt": "2026-11-22T04:56:26.053Z",
+        "latencyMs": 153,
+        "redirectUrl": "https://caprover.com/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.053Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -452,7 +632,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Easypanel",
@@ -466,6 +646,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.024Z",
+        "latencyMs": 1105,
+        "redirectUrl": "https://easypanel.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.024Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -476,7 +666,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Turso",
@@ -491,6 +681,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "PlanetScale",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.021Z",
+        "latencyMs": 95,
+        "redirectUrl": "https://turso.tech/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.021Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -501,7 +701,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Upstash",
@@ -516,6 +716,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Redis Enterprise / AWS DynamoDB",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.117Z",
+        "latencyMs": 96,
+        "redirectUrl": "https://upstash.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.117Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -526,7 +736,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "PostHog",
@@ -542,6 +752,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Mixpanel / Segment / Amplitude",
       "dockerCompose": "services:\n  posthog:\n    image: posthog/posthog:latest\n    container_name: posthog\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\"",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.171Z",
+        "latencyMs": 118,
+        "redirectUrl": "https://posthog.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.171Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -552,7 +772,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Umami",
@@ -568,6 +788,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Google Analytics",
       "dockerCompose": "services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    container_name: umami\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\"\n    environment:\n      - DATABASE_URL=postgresql://umami:umami@db:5432/umami\n      - DATABASE_TYPE=postgresql\n      - APP_SECRET=devshelf-secret-replace-me",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.510Z",
+        "latencyMs": 393,
+        "redirectUrl": "https://umami.is/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.510Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -578,7 +808,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Directus",
@@ -592,6 +822,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.550Z",
+        "latencyMs": 379,
+        "redirectUrl": "https://directus.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.550Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -602,7 +842,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Strapi",
@@ -617,6 +857,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Contentful / Strapi Cloud",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.280Z",
+        "latencyMs": 77,
+        "redirectUrl": "https://strapi.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.280Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -627,7 +877,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "MinIO",
@@ -643,6 +893,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "AWS S3",
       "dockerCompose": "services:\n  minio:\n    image: minio/minio:latest\n    container_name: minio\n    restart: unless-stopped\n    command: server /data --console-address \":9001\"\n    ports:\n      - \"9000:9000\"\n      - \"9001:9001\"\n    environment:\n      - MINIO_ROOT_USER=admin\n      - MINIO_ROOT_PASSWORD=password123\n    volumes:\n      - ./minio_data:/data",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.666Z",
+        "latencyMs": 431,
+        "redirectUrl": "https://www.min.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.666Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -653,7 +913,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "GlitchTip",
@@ -669,6 +929,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Datadog / Sentry SaaS",
       "dockerCompose": "services:\n  glitchtip:\n    image: glitchtip/glitchtip:latest\n    container_name: glitchtip\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\"",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.370Z",
+        "latencyMs": 90,
+        "redirectUrl": "https://glitchtip.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.370Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -679,7 +949,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Meilisearch",
@@ -695,6 +965,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Algolia",
       "dockerCompose": "services:\n  meilisearch:\n    image: getmeili/meilisearch:latest\n    container_name: meilisearch\n    restart: unless-stopped\n    ports:\n      - \"7700:7700\"\n    environment:\n      - MEILI_MASTER_KEY=masterKey123\n    volumes:\n      - ./meili_data:/meili_data",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.410Z",
+        "latencyMs": 116,
+        "redirectUrl": "https://www.meilisearch.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.410Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -705,7 +985,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Typesense",
@@ -721,6 +1001,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Algolia",
       "dockerCompose": "services:\n  typesense:\n    image: typesense/typesense:26.0\n    container_name: typesense\n    restart: unless-stopped\n    ports:\n      - \"8108:8108\"\n    volumes:\n      - ./typesense_data:/data\n    command: '--data-dir /data --api-key=xyz --enable-cors'",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.416Z",
+        "latencyMs": 46,
+        "redirectUrl": "https://typesense.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.416Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -731,7 +1021,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Qdrant Cloud",
@@ -747,6 +1037,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Pinecone",
       "dockerCompose": "services:\n  qdrant:\n    image: qdrant/qdrant:latest\n    container_name: qdrant\n    restart: unless-stopped\n    ports:\n      - \"6333:6333\"\n      - \"6334:6334\"\n    volumes:\n      - ./qdrant_storage:/qdrant/storage",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.608Z",
+        "latencyMs": 197,
+        "redirectUrl": "https://qdrant.tech/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.608Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -757,7 +1057,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Railway",
@@ -773,6 +1073,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Heroku",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "PARKED_DOMAIN",
+        "checkedAt": "2026-11-22T04:56:26.712Z",
+        "latencyMs": 296,
+        "redirectUrl": "https://railway.com/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.712Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -783,7 +1093,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Oracle Cloud Always Free",
@@ -797,6 +1107,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.787Z",
+        "latencyMs": 277,
+        "redirectUrl": "https://www.oracle.com/cloud/free/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.787Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -807,7 +1127,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Deno Deploy",
@@ -821,6 +1141,15 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.869Z",
+        "latencyMs": 354,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.869Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -831,7 +1160,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Vercel",
@@ -845,6 +1174,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.669Z",
+        "latencyMs": 118,
+        "redirectUrl": "https://vercel.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.669Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -855,7 +1194,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Netlify",
@@ -869,6 +1208,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "degraded",
+        "ok": false,
+        "httpStatus": "PARKED_DOMAIN",
+        "checkedAt": "2026-11-22T04:56:26.863Z",
+        "latencyMs": 255,
+        "redirectUrl": "https://www.netlify.com/",
+        "consecutiveFailures": 1
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.863Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -879,7 +1228,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Cloudflare Pages",
@@ -893,6 +1242,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.035Z",
+        "latencyMs": 368,
+        "redirectUrl": "https://www.cloudflare.com/products/pages/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.035Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -903,7 +1262,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "GitHub Pages",
@@ -917,6 +1276,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.699Z",
+        "latencyMs": 30,
+        "redirectUrl": "https://pages.github.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.699Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -927,7 +1296,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "GitLab Pages",
@@ -941,6 +1310,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.804Z",
+        "latencyMs": 123,
+        "redirectUrl": "https://docs.gitlab.com/user/project/pages/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.804Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -951,7 +1330,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Glitch",
@@ -965,6 +1344,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:26.908Z",
+        "latencyMs": 209,
+        "redirectUrl": "https://blog.glitch.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:26.908Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -975,7 +1364,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "deed.page",
@@ -988,6 +1377,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.199Z",
+        "latencyMs": 487,
+        "redirectUrl": "https://deed.page/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.199Z",
       "tokenFootprint": 150,
       "compactedTokens": 53,
       "sandboxScore": 9,
@@ -998,7 +1397,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Sandscale",
@@ -1019,7 +1418,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Aiven Free Tier",
@@ -1034,6 +1433,15 @@
       "status": "Needs Maintenance",
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": 404,
+        "checkedAt": "2026-11-22T04:56:27.122Z",
+        "latencyMs": 335,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.122Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1044,7 +1452,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "MongoDB Atlas",
@@ -1059,6 +1467,15 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "AWS DocumentDB",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.160Z",
+        "latencyMs": 1356,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.160Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1069,7 +1486,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Redis Cloud",
@@ -1084,6 +1501,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "AWS ElastiCache",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.538Z",
+        "latencyMs": 675,
+        "redirectUrl": "https://redis.io/cloud/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.538Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1094,7 +1521,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "CockroachDB Serverless",
@@ -1108,6 +1535,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.712Z",
+        "latencyMs": 842,
+        "redirectUrl": "https://www.cockroachlabs.com/pricing/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.712Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1118,7 +1555,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "TiDB Serverless",
@@ -1133,6 +1570,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Google Cloud Spanner",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.054Z",
+        "latencyMs": 1146,
+        "redirectUrl": "https://www.pingcap.com/tidb-cloud-starter/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.054Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1143,7 +1590,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Backblaze B2",
@@ -1157,6 +1604,15 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.161Z",
+        "latencyMs": 136,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.161Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1167,7 +1623,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Scaleway Stardust & Object Storage",
@@ -1181,6 +1637,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.117Z",
+        "latencyMs": 4082,
+        "redirectUrl": "https://www.scaleway.com/en/pricing/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.117Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1191,7 +1657,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Keycloak",
@@ -1207,6 +1673,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / Okta",
       "dockerCompose": "services:\n  keycloak:\n    image: quay.io/keycloak/keycloak:latest\n    container_name: keycloak\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\"\n    environment:\n      - KEYCLOAK_ADMIN=admin\n      - KEYCLOAK_ADMIN_PASSWORD=admin\n    command: start-dev",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.329Z",
+        "latencyMs": 207,
+        "redirectUrl": "https://www.keycloak.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.329Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1217,7 +1693,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Authentik",
@@ -1231,6 +1707,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.343Z",
+        "latencyMs": 182,
+        "redirectUrl": "https://goauthentik.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.343Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1241,7 +1727,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Authelia",
@@ -1255,6 +1741,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.382Z",
+        "latencyMs": 183,
+        "redirectUrl": "https://www.authelia.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.382Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1265,7 +1761,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Zitadel",
@@ -1281,6 +1777,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / Okta",
       "dockerCompose": "services:\n  zitadel:\n    image: ghcr.io/zitadel/zitadel:latest\n    container_name: zitadel\n    ports:\n      - \"8080:8080\"\n    command: 'start-from-init --masterkey \"MasterkeyNeedsToHave32Characters\" --tlsMode disabled'",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.658Z",
+        "latencyMs": 329,
+        "redirectUrl": "https://zitadel.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.658Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1291,7 +1797,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "FusionAuth",
@@ -1305,6 +1811,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.388Z",
+        "latencyMs": 45,
+        "redirectUrl": "https://fusionauth.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.388Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1315,7 +1831,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Casdoor",
@@ -1329,6 +1845,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:29.370Z",
+        "latencyMs": 1988,
+        "redirectUrl": "https://casdoor.ai/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:29.370Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1339,7 +1865,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Ory Kratos",
@@ -1354,6 +1880,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Auth0 / AWS Cognito",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.814Z",
+        "latencyMs": 425,
+        "redirectUrl": "https://www.ory.com/kratos",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.814Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1364,7 +1900,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Portainer Community",
@@ -1380,6 +1916,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Docker Desktop GUI",
       "dockerCompose": "services:\n  portainer:\n    image: portainer/portainer-ce:latest\n    container_name: portainer\n    restart: always\n    ports:\n      - \"9000:9000\"\n      - \"9443:9443\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - portainer_data:/data\n\nvolumes:\n  portainer_data:",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.623Z",
+        "latencyMs": 85,
+        "redirectUrl": "https://www.portainer.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.623Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1390,7 +1936,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Nginx Proxy Manager",
@@ -1406,6 +1952,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Cloudflare Pro / Traefik Enterprise",
       "dockerCompose": "services:\n  app:\n    image: jc21/nginx-proxy-manager:latest\n    container_name: npm\n    restart: unless-stopped\n    ports:\n      - '80:80'\n      - '81:81'\n      - '443:443'\n    volumes:\n      - ./data:/data\n      - ./letsencrypt:/etc/letsencrypt",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.796Z",
+        "latencyMs": 173,
+        "redirectUrl": "https://nginxproxymanager.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.796Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1416,7 +1972,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Traefik Community",
@@ -1431,6 +1987,15 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "NGINX Plus / AWS ALB",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.833Z",
+        "latencyMs": 175,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.833Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1441,7 +2006,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Caddy Web Server",
@@ -1455,6 +2020,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.839Z",
+        "latencyMs": 126,
+        "redirectUrl": "https://caddyserver.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.839Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1465,7 +2040,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "CasaOS",
@@ -1480,6 +2055,16 @@
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Docker Desktop / Umbrel",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.371Z",
+        "latencyMs": 575,
+        "redirectUrl": "https://casaos.zimaspace.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.371Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1490,7 +2075,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Umbrel",
@@ -1504,6 +2089,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.930Z",
+        "latencyMs": 115,
+        "redirectUrl": "https://umbrel.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.930Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1514,7 +2109,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "YunoHost",
@@ -1528,6 +2123,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.654Z",
+        "latencyMs": 821,
+        "redirectUrl": "https://yunohost.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.654Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1538,7 +2143,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "RabbitMQ",
@@ -1552,6 +2157,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:27.890Z",
+        "latencyMs": 51,
+        "redirectUrl": "https://www.rabbitmq.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:27.890Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1562,7 +2177,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Eclipse Mosquitto",
@@ -1576,6 +2191,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.531Z",
+        "latencyMs": 641,
+        "redirectUrl": "https://mosquitto.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.531Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1586,7 +2211,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "EMQX",
@@ -1600,6 +2225,15 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.164Z",
+        "latencyMs": 234,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.164Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1610,7 +2244,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Brevo (formerly Sendinblue)",
@@ -1624,6 +2258,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.293Z",
+        "latencyMs": 239,
+        "redirectUrl": "https://www.brevo.com/pricing/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.293Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1634,7 +2278,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "SendGrid Free Tier",
@@ -1648,6 +2292,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.685Z",
+        "latencyMs": 525,
+        "redirectUrl": "https://www.twilio.com/en-us/sendgrid",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.685Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1658,7 +2312,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Mailgun Free Foundation",
@@ -1673,6 +2327,16 @@
       "status": "Needs Maintenance",
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "PARKED_DOMAIN",
+        "checkedAt": "2026-11-22T04:56:28.400Z",
+        "latencyMs": 236,
+        "redirectUrl": "https://www.mailgun.com/pricing/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.400Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1683,7 +2347,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Plausible Analytics Self-Hosted",
@@ -1700,6 +2364,15 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Google Analytics",
       "dockerCompose": "services:\n  plausible:\n    image: ghcr.io/plausible/community-edition:latest\n    container_name: plausible\n    restart: unless-stopped\n    ports:\n      - \"8000:8000\"",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "SOFT_404",
+        "checkedAt": "2026-11-22T04:56:28.519Z",
+        "latencyMs": 226,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.519Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1710,7 +2383,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Grafana OSS",
@@ -1724,6 +2397,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.805Z",
+        "latencyMs": 434,
+        "redirectUrl": "https://grafana.com/oss/grafana/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.805Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1734,7 +2417,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Prometheus",
@@ -1750,6 +2433,16 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Datadog Metrics",
       "dockerCompose": "services:\n  prometheus:\n    image: prom/prometheus:latest\n    container_name: prometheus\n    restart: unless-stopped\n    ports:\n      - \"9090:9090\"",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.469Z",
+        "latencyMs": 69,
+        "redirectUrl": "https://prometheus.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.469Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1760,7 +2453,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Uptime Kuma",
@@ -1776,6 +2469,15 @@
       "section": "Free Cloud & Developer Tiers",
       "alternativeTo": "Datadog / Better Uptime",
       "dockerCompose": "services:\n  uptime-kuma:\n    image: louislam/uptime-kuma:1\n    container_name: uptime-kuma\n    restart: always\n    ports:\n      - \"3001:3001\"\n    volumes:\n      - ./uptime-kuma-data:/app/data",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.833Z",
+        "latencyMs": 364,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.833Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1786,7 +2488,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Dragonfly",
@@ -1800,6 +2502,16 @@
       ],
       "type": "cloud",
       "section": "Free Cloud & Developer Tiers",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:28.826Z",
+        "latencyMs": 307,
+        "redirectUrl": "https://www.dragonflydb.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:28.826Z",
       "tokenFootprint": 125,
       "compactedTokens": 44,
       "sandboxScore": 9,
@@ -1810,7 +2522,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "SiteWatcher",
@@ -1868,7 +2580,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-09T06:07:18.834Z",
+  "updatedAt": "2026-12-11T05:41:56.628Z",
   "slug": "cli",
   "name": "CLI & Developer Productivity",
   "count": 151,
@@ -22,6 +22,15 @@
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.342Z",
+        "latencyMs": 389,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.342Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 9.6,
@@ -32,7 +41,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "lazygit",
@@ -49,6 +58,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.726Z",
+        "latencyMs": 681,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.726Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -77,6 +95,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Grep",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.447Z",
+        "latencyMs": 339,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.447Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -87,7 +114,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "eza",
@@ -105,6 +132,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Ls",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.595Z",
+        "latencyMs": 392,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.595Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -133,6 +169,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Command-T / QuickOpen",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.806Z",
+        "latencyMs": 494,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.806Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -160,6 +205,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.765Z",
+        "latencyMs": 441,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.765Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 7.8,
@@ -188,6 +242,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Cat",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.871Z",
+        "latencyMs": 544,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.871Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -215,6 +278,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.740Z",
+        "latencyMs": 398,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.740Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -242,6 +314,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.901Z",
+        "latencyMs": 454,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.901Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -269,6 +350,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.074Z",
+        "latencyMs": 478,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.074Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -296,6 +386,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.002Z",
+        "latencyMs": 356,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.002Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -323,6 +422,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.145Z",
+        "latencyMs": 419,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.145Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -350,6 +458,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.232Z",
+        "latencyMs": 491,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.232Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -360,7 +477,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "curlie",
@@ -377,6 +494,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.131Z",
+        "latencyMs": 366,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.131Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -405,6 +531,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Oh My Zsh",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.179Z",
+        "latencyMs": 372,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.179Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -433,6 +568,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Autojump",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.192Z",
+        "latencyMs": 320,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.192Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -460,6 +604,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.270Z",
+        "latencyMs": 369,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.270Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -487,6 +640,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.343Z",
+        "latencyMs": 341,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.343Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -514,6 +676,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.479Z",
+        "latencyMs": 404,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.479Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -542,6 +713,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Activity Monitor / Datadog Agent",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.545Z",
+        "latencyMs": 414,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.545Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -570,6 +750,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Lens Kubernetes IDE",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.524Z",
+        "latencyMs": 379,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.524Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -597,6 +786,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.553Z",
+        "latencyMs": 374,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.553Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -625,6 +823,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Df Command",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.618Z",
+        "latencyMs": 426,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.618Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -653,6 +860,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "CLOC Enterprise",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.602Z",
+        "latencyMs": 370,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.602Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -663,7 +879,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "xh",
@@ -681,6 +897,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "HTTPie / Postman CLI",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.605Z",
+        "latencyMs": 334,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.605Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -708,6 +933,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.849Z",
+        "latencyMs": 506,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.849Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -735,6 +969,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.840Z",
+        "latencyMs": 361,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.840Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -762,6 +1005,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.818Z",
+        "latencyMs": 294,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.818Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -772,7 +1024,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "lazysql",
@@ -789,6 +1041,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.995Z",
+        "latencyMs": 450,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.995Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -816,6 +1077,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.885Z",
+        "latencyMs": 331,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.885Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -843,6 +1113,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.993Z",
+        "latencyMs": 391,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.993Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -870,6 +1149,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.070Z",
+        "latencyMs": 464,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.070Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -897,6 +1185,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:18.984Z",
+        "latencyMs": 366,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:18.984Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -925,6 +1222,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Docker Desktop",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.240Z",
+        "latencyMs": 422,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.240Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -952,6 +1258,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.385Z",
+        "latencyMs": 544,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.385Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -979,6 +1294,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.232Z",
+        "latencyMs": 382,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.232Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1006,6 +1330,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.276Z",
+        "latencyMs": 390,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.276Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1033,6 +1366,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.330Z",
+        "latencyMs": 346,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.330Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1060,6 +1402,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.364Z",
+        "latencyMs": 371,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.364Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1088,6 +1439,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Shell History Pro",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.352Z",
+        "latencyMs": 357,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.352Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1116,6 +1476,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Mac Finder / TotalFinder",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.440Z",
+        "latencyMs": 369,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.440Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1143,6 +1512,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.549Z",
+        "latencyMs": 317,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.549Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1170,6 +1548,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.632Z",
+        "latencyMs": 392,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.632Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1197,6 +1584,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.629Z",
+        "latencyMs": 353,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.629Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1224,6 +1620,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.642Z",
+        "latencyMs": 311,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.642Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1251,6 +1656,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.666Z",
+        "latencyMs": 314,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.666Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1261,7 +1675,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "superfile",
@@ -1279,6 +1693,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "TotalFinder / Directory Opus",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.768Z",
+        "latencyMs": 403,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.768Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1306,6 +1729,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.774Z",
+        "latencyMs": 388,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.774Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1333,6 +1765,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.793Z",
+        "latencyMs": 353,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.793Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1360,6 +1801,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.904Z",
+        "latencyMs": 355,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.904Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1389,6 +1839,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Disk Inventory X / DaisyDisk",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "DNS_OR_NETWORK",
+        "checkedAt": "2026-11-22T04:56:24.005Z",
+        "latencyMs": 251,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.005Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1399,7 +1858,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "gdu",
@@ -1416,6 +1875,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.985Z",
+        "latencyMs": 352,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.985Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1454,7 +1922,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "aria2",
@@ -1471,6 +1939,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:19.983Z",
+        "latencyMs": 341,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:19.983Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1498,6 +1975,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.102Z",
+        "latencyMs": 436,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.102Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1525,6 +2011,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.073Z",
+        "latencyMs": 304,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.073Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1553,6 +2048,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Traceroute Pro",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.168Z",
+        "latencyMs": 393,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.168Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1581,6 +2085,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Charles Proxy / Fiddler Everywhere",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.153Z",
+        "latencyMs": 360,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.153Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1608,6 +2121,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.420Z",
+        "latencyMs": 516,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.420Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1635,6 +2157,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.309Z",
+        "latencyMs": 325,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.309Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1662,6 +2193,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.350Z",
+        "latencyMs": 364,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.350Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1689,6 +2229,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.482Z",
+        "latencyMs": 409,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.482Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1699,7 +2248,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "git-cliff",
@@ -1716,6 +2265,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.494Z",
+        "latencyMs": 392,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.494Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1744,6 +2302,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Neofetch Pro",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.497Z",
+        "latencyMs": 343,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.497Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1771,6 +2338,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.543Z",
+        "latencyMs": 375,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.543Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1799,6 +2375,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "GitGuardian",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.734Z",
+        "latencyMs": 425,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.734Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1827,6 +2412,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Snyk Open Source",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.766Z",
+        "latencyMs": 416,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.766Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1854,6 +2448,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.835Z",
+        "latencyMs": 415,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.835Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1881,6 +2484,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.927Z",
+        "latencyMs": 444,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.927Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1909,6 +2521,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Shell Error Corrector",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.868Z",
+        "latencyMs": 374,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.868Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1936,6 +2557,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.845Z",
+        "latencyMs": 348,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.845Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1964,6 +2594,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "ASDF",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:20.910Z",
+        "latencyMs": 367,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:20.910Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -1991,6 +2630,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.092Z",
+        "latencyMs": 357,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.092Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2018,6 +2666,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.173Z",
+        "latencyMs": 406,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.173Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2045,6 +2702,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.254Z",
+        "latencyMs": 418,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.254Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2072,6 +2738,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.203Z",
+        "latencyMs": 357,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.203Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2099,6 +2774,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.244Z",
+        "latencyMs": 375,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.244Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2126,6 +2810,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.274Z",
+        "latencyMs": 364,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.274Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2153,6 +2846,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.246Z",
+        "latencyMs": 318,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.246Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2180,6 +2882,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.673Z",
+        "latencyMs": 580,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.673Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2207,6 +2918,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.530Z",
+        "latencyMs": 357,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.530Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2234,6 +2954,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.522Z",
+        "latencyMs": 319,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.522Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2262,6 +2991,16 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Grammarly Business",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.677Z",
+        "latencyMs": 432,
+        "redirectUrl": "https://github.com/vale-cli/vale",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.677Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2285,6 +3024,16 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.403Z",
+        "latencyMs": 156,
+        "redirectUrl": "https://rowsafe.sh/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.403Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -2312,6 +3061,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.740Z",
+        "latencyMs": 486,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.740Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2339,6 +3097,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.572Z",
+        "latencyMs": 298,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.572Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2366,6 +3133,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.916Z",
+        "latencyMs": 513,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.916Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2393,6 +3169,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.827Z",
+        "latencyMs": 305,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.827Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2421,6 +3206,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Kubernetes Log Viewers",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.894Z",
+        "latencyMs": 363,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.894Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2449,6 +3243,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Kubernetes Context Switchers",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:21.925Z",
+        "latencyMs": 352,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:21.925Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2476,6 +3279,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.028Z",
+        "latencyMs": 355,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.028Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2503,6 +3315,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.046Z",
+        "latencyMs": 369,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.046Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2531,6 +3352,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "Docker Desktop Kubernetes",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.131Z",
+        "latencyMs": 391,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.131Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2559,6 +3389,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "EKS / GKE Local",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.179Z",
+        "latencyMs": 352,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.179Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2586,6 +3425,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.300Z",
+        "latencyMs": 406,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.300Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2596,7 +3444,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "zenith",
@@ -2613,6 +3461,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.344Z",
+        "latencyMs": 428,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.344Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2640,6 +3497,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.362Z",
+        "latencyMs": 436,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.362Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2667,6 +3533,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.371Z",
+        "latencyMs": 342,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.371Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2694,6 +3569,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.422Z",
+        "latencyMs": 376,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.422Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2721,6 +3605,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.512Z",
+        "latencyMs": 381,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.512Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2748,6 +3641,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.539Z",
+        "latencyMs": 359,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.539Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2776,6 +3678,15 @@
       "type": "cli",
       "section": "CLI & Productivity Tools",
       "alternativeTo": "NVM",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.635Z",
+        "latencyMs": 334,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.635Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2803,6 +3714,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.681Z",
+        "latencyMs": 337,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.681Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2830,6 +3750,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.768Z",
+        "latencyMs": 406,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.768Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2857,6 +3786,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.697Z",
+        "latencyMs": 325,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.697Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -2879,6 +3817,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:22.773Z",
+        "latencyMs": 350,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:22.773Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -2901,6 +3848,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.167Z",
+        "latencyMs": 655,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.167Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -2923,6 +3879,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.039Z",
+        "latencyMs": 499,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.039Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -2945,6 +3910,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.168Z",
+        "latencyMs": 533,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.168Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -2967,6 +3941,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.196Z",
+        "latencyMs": 515,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.196Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -2989,6 +3972,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.247Z",
+        "latencyMs": 549,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.247Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3011,6 +4003,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.505Z",
+        "latencyMs": 736,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.505Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3021,7 +4022,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Shipvela publishing plugin and skills",
@@ -3033,6 +4034,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.285Z",
+        "latencyMs": 512,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.285Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3059,6 +4069,16 @@
       "securityWarning": "[UNVERIFIED BINARY - UNSIGNED]",
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.146Z",
+        "latencyMs": 107,
+        "redirectUrl": "https://leanfps.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.146Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 6.8,
@@ -3069,7 +4089,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Solaris Dev Shop",
@@ -3082,6 +4102,15 @@
       "status": "Needs Maintenance",
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "SOFT_404",
+        "checkedAt": "2026-11-22T04:56:23.283Z",
+        "latencyMs": 137,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.283Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3092,7 +4121,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "DateParser Kotlin",
@@ -3104,6 +4133,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.650Z",
+        "latencyMs": 483,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.650Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3114,7 +4152,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "ClonePeek",
@@ -3126,6 +4164,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.936Z",
+        "latencyMs": 768,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.936Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3148,6 +4195,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.750Z",
+        "latencyMs": 554,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.750Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3170,6 +4226,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.035Z",
+        "latencyMs": 788,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.035Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3180,7 +4245,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "vhr-bench",
@@ -3193,6 +4258,15 @@
       "goodFirstIssues": "https://github.com/vpshostreview/vhr-vps-benchmark/issues",
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.773Z",
+        "latencyMs": 490,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.773Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3220,6 +4294,15 @@
       "goodFirstIssues": "https://github.com/flisk-sh/flisk/issues",
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.790Z",
+        "latencyMs": 505,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.790Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 9,
@@ -3242,6 +4325,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.968Z",
+        "latencyMs": 463,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.968Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3252,7 +4344,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Kilobat CLI",
@@ -3264,6 +4356,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:23.960Z",
+        "latencyMs": 310,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:23.960Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3288,6 +4389,15 @@
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.554Z",
+        "latencyMs": 803,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.554Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9.6,
@@ -3298,7 +4408,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "FastMCP",
@@ -3310,6 +4420,16 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.198Z",
+        "latencyMs": 424,
+        "redirectUrl": "https://github.com/PrefectHQ/fastmcp",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.198Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3332,6 +4452,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.113Z",
+        "latencyMs": 322,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.113Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3354,6 +4483,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.365Z",
+        "latencyMs": 429,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.365Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3376,6 +4514,15 @@
       "featured": false,
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.329Z",
+        "latencyMs": 368,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.329Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3386,7 +4533,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Akii: SEO & AI Search Optimizer",
@@ -3405,6 +4552,15 @@
       "installDocsLabel": "Official installation instructions",
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.368Z",
+        "latencyMs": 399,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.368Z",
       "tokenFootprint": 155,
       "compactedTokens": 54,
       "sandboxScore": 9,
@@ -3432,6 +4588,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.375Z",
+        "latencyMs": 368,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.375Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -3459,6 +4624,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.356Z",
+        "latencyMs": 321,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.356Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -3486,6 +4660,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.474Z",
+        "latencyMs": 360,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.474Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -3513,6 +4696,15 @@
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.505Z",
+        "latencyMs": 307,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.505Z",
       "tokenFootprint": 130,
       "compactedTokens": 46,
       "sandboxScore": 7.8,
@@ -3523,7 +4715,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Wix to Notion Reference Connector",
@@ -3580,7 +4772,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "BrandShield",
@@ -3736,7 +4928,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "FlashLane",
@@ -3766,7 +4958,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "FCaptcha",
@@ -4045,7 +5237,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     },
     {
       "name": "Poly",
@@ -4076,7 +5268,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-11"
     }
   ]
 }
