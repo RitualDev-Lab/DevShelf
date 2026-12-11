@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { assembleCatalogFromShelf } from "../bin/lib/catalog-assembler.js";
 import { writeOutboundTrackerFile } from "./analytics.js";
+import { attachLinkHealth, readLinkHealthIndex } from "./link-health.js";
 import { computeToolAgentMetrics } from "./agent-trust-metrics.js";
 import {
   computeMaintenanceGrade,
@@ -20,7 +21,10 @@ async function buildSiteData() {
   const pricingWatch = loadPricingWatchCache(dataDir);
 
   const payload = assembleCatalogFromShelf(shelfDir);
-  const allResources = payload.resources.map((item: any) => {
+  const uptimePath = path.join(siteDir, "uptime.json");
+  const linkHealth = readLinkHealthIndex(uptimePath);
+  const resourcesWithLinkHealth = attachLinkHealth(payload.resources, linkHealth);
+  const allResources = resourcesWithLinkHealth.map((item: any) => {
     const metrics = computeToolAgentMetrics(item);
     const parsedRepo = parseGitHubOwnerRepo(item.repo || item.repository || item.url);
     const repoKey = parsedRepo ? `${parsedRepo.owner}/${parsedRepo.repo}` : "";

@@ -25,6 +25,7 @@ body:
         - "Malicious Software / Suspicious Binary / Phishing"
         - "Crypto / NFT / Affiliate Referral Spam"
         - "License Violation / Stolen Intellectual Property"
+        - "Incorrect listing details / correction"
         - "Code of Conduct Violation / Harassment"
         - "Other"
     validations:
