@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-69_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-70_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing)
@@ -55,7 +55,7 @@
 | [**Loki**](https://github.com/oblador/loki) | `JavaScript` | `MIT` | Visual regression testing for Storybook stories across Chrome and Android with Git diffs. | [GitHub](https://github.com/oblador/loki) |
 | [**Lost-Pixel**](https://github.com/lost-pixel/lost-pixel) | `TypeScript` | `MIT` | Open source visual regression testing engine for Storybook, Next.js, Ladle, and standalone websites. | [GitHub](https://github.com/lost-pixel/lost-pixel) |
 
-### <a id="contract-schema-testing"></a>Contract & Schema Testing (5)
+### <a id="contract-schema-testing"></a>Contract & Schema Testing (6)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -64,6 +64,7 @@
 | [**Karate Framework**](https://github.com/karatelabs/karate) | `Java` | `MIT` | Unified open-source test automation framework combining API testing, mocks, performance testing, and UI automation. | [GitHub](https://github.com/karatelabs/karate) |
 | [**Dredd**](https://github.com/apiaryio/dredd) | `JavaScript` | `MIT` | Language-agnostic command-line tool for validating API description documents against backend implementation. | [GitHub](https://github.com/apiaryio/dredd) |
 | [**Schemathesis**](https://github.com/schemathesis/schemathesis) | `Python` | `MIT` | Modern API testing tool that finds crashes and bugs using property-based testing and OpenAPI specifications. | [GitHub](https://github.com/schemathesis/schemathesis) |
+| [**Sprite Atlas PNG & JSON Validator**](undefined) | `` | `` | Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser. | [GitHub](undefined) |
 
 ### <a id="mobile-device-testing"></a>Mobile & Device Testing (1)
 

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T09:55:46.159Z",
-  "totalCount": 656,
+  "updatedAt": "2026-12-12T10:40:10.690Z",
+  "totalCount": 657,
   "reposCount": 420,
   "facets": {
     "repos": 420
@@ -8,7 +8,7 @@
   "counts": {
     "aiTools": 125,
     "cliTools": 151,
-    "testingQa": 69,
+    "testingQa": 70,
     "apis": 132,
     "freeCloud": 75,
     "perks": 30,
@@ -11978,6 +11978,34 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "Sprite Atlas PNG & JSON Validator",
+      "url": "https://spritesheetmaker.io/sprite-atlas-png-json-validator",
+      "category": "Contract & Schema Testing",
+      "description": "Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser.",
+      "auth": "No account or key",
+      "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
+      "featured": false,
+      "tags": [
+        "game development",
+        "sprite atlases",
+        "json validation",
+        "browser tool"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Left Unsaid Public Site Information",
