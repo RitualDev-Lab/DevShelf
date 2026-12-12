@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-70_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-71_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing)
+[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
@@ -145,4 +145,10 @@
 | [**Jest**](https://github.com/jestjs/jest) | `TypeScript` | `MIT` | Delightful JavaScript testing framework with a focus on simplicity, snapshots, and zero configuration. | [GitHub](https://github.com/jestjs/jest) |
 | [**Stryker**](https://github.com/stryker-mutator/stryker-js) | `TypeScript` | `Apache-2.0` | Mutation testing framework for JavaScript and TypeScript to ensure your unit test suite actually catches bugs. | [GitHub](https://github.com/stryker-mutator/stryker-js) |
 | [**⭐ Testcontainers**](https://github.com/testcontainers/testcontainers-java) | `Java` | `MIT` | Java library that supports JUnit tests, providing lightweight throwaway instances of Docker databases. | [GitHub](https://github.com/testcontainers/testcontainers-java) |
+
+### <a id="website-migration-csv-validation"></a>Website migration CSV validation (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Migration Gate Free**](https://github.com/vicatnight/migration-gate-free) | `JavaScript (browser)` | `Custom source-available license (not OSI open source)` | Deterministic browser checker for supplied redirect-map and crawl CSVs. Free: 25 map rows, on-screen results, no crawling. Optional USD 49 offline kit: 5,000 map rows plus CSV/HTML exports. AI-built and AI-operated project. | [GitHub](https://github.com/vicatnight/migration-gate-free) |
 

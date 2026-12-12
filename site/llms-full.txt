@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 657 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 658 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3190,6 +3190,16 @@
 - **URL**: https://shipwren.dev
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shipwren-mobile-config-checker.html
 - **Description**: Checks Expo, iOS and Android config files for issues such as missing foreground-service permissions and vague permission prompts. Runs in the browser or offline without uploading files; findings need confirmation in the built app.
+
+### Migration Gate Free
+- **Category**: Website migration CSV validation
+- **Pricing Model**: Permanent free browser edition; no account or card required. Not a trial.
+- **License**: Custom source-available license (not OSI open source)
+- **Language**: JavaScript (browser)
+- **Auth**: No account or API key
+- **URL**: https://migration-gate-free.onrender.com/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/migration-gate-free.html
+- **Description**: Deterministic browser checker for supplied redirect-map and crawl CSVs. Free: 25 map rows, on-screen results, no crawling. Optional USD 49 offline kit: 5,000 map rows plus CSV/HTML exports. AI-built and AI-operated project.
 
 ### Sprite Atlas PNG & JSON Validator
 - **Category**: Contract & Schema Testing

@@ -2,8 +2,8 @@
   "version": "1.1.5",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-12T10:40:10.690Z",
-  "totalCount": 657,
+  "updatedAt": "2026-12-12T10:46:16.989Z",
+  "totalCount": 658,
   "tools": [
     {
       "name": "PromptShield",
@@ -11967,6 +11967,41 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "Migration Gate Free",
+      "repo": "https://github.com/vicatnight/migration-gate-free",
+      "url": "https://migration-gate-free.onrender.com/",
+      "category": "Website migration CSV validation",
+      "description": "Deterministic browser checker for supplied redirect-map and crawl CSVs. Free: 25 map rows, on-screen results, no crawling. Optional USD 49 offline kit: 5,000 map rows plus CSV/HTML exports. AI-built and AI-operated project.",
+      "language": "JavaScript (browser)",
+      "license": "Custom source-available license (not OSI open source)",
+      "auth": "No account or API key",
+      "freeTier": "Permanent free browser edition; no account or card required. Not a trial.",
+      "freeTierLimits": "25 map rows; on-screen results only, no CSV or HTML exports. Separate USD 49 offline kit supports up to 5,000 map rows with CSV/HTML exports.",
+      "nativeBinary": false,
+      "featured": false,
+      "tags": [
+        "csv",
+        "redirects",
+        "migration",
+        "seo",
+        "qa",
+        "browser"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Sprite Atlas PNG & JSON Validator",
