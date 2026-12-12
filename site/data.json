@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-12T10:56:50.027Z",
-  "totalCount": 666,
-  "reposCount": 427,
+  "updatedAt": "2026-12-12T11:03:08.712Z",
+  "totalCount": 667,
+  "reposCount": 428,
   "facets": {
-    "repos": 427
+    "repos": 428
   },
   "counts": {
     "aiTools": 127,
     "cliTools": 153,
     "testingQa": 73,
-    "apis": 133,
+    "apis": 134,
     "freeCloud": 75,
     "perks": 31,
     "boilerplates": 43,
@@ -16798,6 +16798,44 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
+      "lastCommit": "2026-12-12"
+    },
+    {
+      "name": "Onyxcine PDF API",
+      "url": "https://onyxcine.com/pdf",
+      "category": "Development & Testing",
+      "description": "Generate PDF invoices, AI reports, screenshots, and 1200x630 OG cards from HTML, Markdown, URLs, or JSON templates via REST API or MCP server. Free tier includes 50 renders/month with 2x rollover and no credit card required.",
+      "auth": "Free API Key",
+      "cors": "Yes",
+      "repo": "https://github.com/THANGHYPER/onyxcine-pdf-mcp",
+      "tags": [
+        "pdf",
+        "html-to-pdf",
+        "screenshot",
+        "og-image",
+        "markdown",
+        "mcp"
+      ],
+      "rateLimit": "50 renders/mo (no card required)",
+      "https": true,
+      "verifiedZeroPaywall": true,
+      "freeTierLimits": "50 free renders/month with up to 2x rollover, no credit card required",
+      "statusTags": [
+        "Rate-Limited",
+        "No Card Required"
+      ],
+      "type": "api",
+      "section": "Free & Public APIs",
+      "tokenFootprint": 165,
+      "compactedTokens": 58,
+      "sandboxScore": 9.2,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
       "lastCommit": "2026-12-12"
     },
     {
