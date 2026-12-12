@@ -1451,5 +1451,20 @@
     "cors": "Yes",
     "rateLimit": "No numeric quota published for this endpoint. One successful anonymous GET verified. Unlimited access is unverified.",
     "https": true
+  },
+  {
+    "name": "Onyxcine PDF API",
+    "url": "https://onyxcine.com/pdf",
+    "category": "Development & Testing",
+    "description": "Generate PDF invoices, AI reports, screenshots, and 1200x630 OG cards from HTML, Markdown, URLs, or JSON templates via REST API or MCP server. Free tier includes 50 renders/month with 2x rollover and no credit card required.",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "repo": "https://github.com/THANGHYPER/onyxcine-pdf-mcp",
+    "tags": ["pdf", "html-to-pdf", "screenshot", "og-image", "markdown", "mcp"],
+    "rateLimit": "50 renders/mo (no card required)",
+    "https": true,
+    "verifiedZeroPaywall": true,
+    "freeTierLimits": "50 free renders/month with up to 2x rollover, no credit card required",
+    "statusTags": ["Rate-Limited", "No Card Required"]
   }
 ]
