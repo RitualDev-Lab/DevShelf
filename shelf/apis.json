@@ -1441,5 +1441,15 @@
     "cors": "No cross-origin access observed for an ordinary GET from https://example.org (no Access-Control-Allow-Origin response header). Use a server-side client.",
     "rateLimit": "No numeric quota is published in the linked API notes. No API key, wallet or payment is required to read the snapshot; this is not a claim of unlimited requests.",
     "https": true
+  },
+  {
+    "name": "MARCO Connect public SDK descriptor",
+    "category": "Development & Testing",
+    "description": "Read-only JSON descriptor for developers integrating the MARCO Connect SDK. It exposes the published configuration fields, installation modes, event and state names, and links to the SDK artifacts. This listing covers the no-key descriptor GET. Wallet connection and Passport resolution are...",
+    "url": "https://marco.melega.ai/api/public/machine/connect",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "No numeric quota published for this endpoint. One successful anonymous GET verified. Unlimited access is unverified.",
+    "https": true
   }
 ]

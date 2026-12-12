@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 659 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 666 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1158,6 +1158,25 @@
 - **URL**: https://gal064.github.io/muxflow
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/muxflow.html
 - **Description**: Muxflow runs Claude Code, Codex and pi in persistent tmux sessions on local and SSH hosts, with desktop and Android notifications, voice replies, and screenshot paste over SSH.
+
+### AX Engine SGLang
+- **Category**: Local LLM serving and speculative decoding
+- **Pricing Model**: Open-source local deployment with no subscription. Requires a supported NVIDIA GPU and separate target and draft weights.
+- **License**: Apache-2.0
+- **Language**: Python, CUDA, SGLang
+- **Auth**: No hosted API key is required for local serving.
+- **URL**: https://github.com/defai-digital/ax-engine-sglang/blob/main/results/sglang_v1_stock_vs_ax_thor_2026-12-10/report.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/ax-engine-sglang.html
+- **Description**: SGLang 1.0.0 add-on for replay and tree verification. At 8 clients on Jetson Thor with Qwen3.8-27B NVFP4, AX replay measured 139.96 tok/s vs. 114.76 stock DFlash2. [Chart](https://global.discourse-cdn.com/nvidia/original/4X/4/d/7/4d726afc4fcc12fda3dfb3aa0b5595c0dd140a2d.jpeg).
+
+### ProPR
+- **Category**: Self-hosted AI coding orchestration
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: TypeScript
+- **URL**: https://propr.dev
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/propr.html
+- **Description**: ProPR runs Claude Code, Codex, OpenCode, and Mistral Vibe in parallel, with a Docker container and Git worktree per task. It turns labeled GitHub issues into reviewable pull requests.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
@@ -2547,6 +2566,24 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/poly.html
 - **Description**: Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution.
 
+### Work Address Agent Tracker
+- **Category**: Coding-agent session tracking
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **URL**: https://github.com/work-address/dashboard/tree/main/packages/agent-tracker
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/work-address-agent-tracker.html
+- **Description**: An open-source CLI that records supported Claude Code and Codex session activity. It sends records to the Work Address dashboard so teams can report coding-agent time separately from human project hours.
+
+### Event JSON-LD Checker
+- **Category**: Structured data command-line checker
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: JavaScript / Node.js
+- **URL**: https://github.com/rrishijain/event-jsonld-checker
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/event-json-ld-checker.html
+- **Description**: A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.
+
 ### MockForge AI
 - **Category**: Browser & E2E Testing
 - **Pricing Model**: See official site for free access and limits
@@ -3208,6 +3245,25 @@
 - **URL**: https://spritesheetmaker.io/sprite-atlas-png-json-validator
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sprite-atlas-png-json-validator.html
 - **Description**: Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser.
+
+### Telemetry Tracker
+- **Category**: Error tracking and application observability
+- **Pricing Model**: MIT-licensed self-hosting on your own infrastructure. The separate hosted service has a non-expiring free tier with usage limits.
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **Auth**: An app-specific key is required to send events. Hosted use requires an account; self-hosting does not require a hosted account.
+- **URL**: https://telemetry-tracker.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/telemetry-tracker.html
+- **Description**: Telemetry Tracker collects application errors and events and displays them in a dashboard. The MIT-licensed server can be self-hosted with PostgreSQL; an optional free hosted tier is available for side projects.
+
+### Backend Failure Atlas
+- **Category**: Backend Reliability & Regression Testing
+- **Pricing Model**: See official site for free access and limits
+- **License**: Apache-2.0
+- **Language**: Python
+- **URL**: https://parsa-emami.github.io/backend-failure-atlas
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/backend-failure-atlas.html
+- **Description**: Backend Failure Atlas is an Apache-2.0 collection of deterministic backend reliability labs by Parsa Emami. Reproduce a failure, run the same invariant against the fix, and compare JSON evidence or browse the no-install demo. Development preview.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
@@ -4272,6 +4328,14 @@ This is a public Streamable...
 - **URL**: https://tronix.rent/tron-energy-api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tronixrent-tron-resource-quotes.html
 - **Description**: Read current TRON Energy and Bandwidth package sizes, availability and rental estimates in TRX before a USDT (TRC-20) transfer. Reading a quote is free; it does not place an order, rent resources or send funds.
+
+### MARCO Connect public SDK descriptor
+- **Category**: Development & Testing
+- **Pricing Model**: No numeric quota published for this endpoint. One successful anonymous GET verified. Unlimited access is unverified.
+- **Auth**: No Key
+- **URL**: https://marco.melega.ai/api/public/machine/connect
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/marco-connect-public-sdk-descriptor.html
+- **Description**: Read-only JSON descriptor for developers integrating the MARCO Connect SDK. It exposes the published configuration fields, installation modes, event and state names, and links to the SDK artifacts. This listing covers the no-key descriptor GET. Wallet connection and Passport resolution are...
 
 ### Supabase
 - **Category**: Databases & BaaS

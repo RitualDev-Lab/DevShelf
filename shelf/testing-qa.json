@@ -718,5 +718,29 @@
     "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
     "featured": false,
     "tags": ["game development", "sprite atlases", "json validation", "browser tool"]
+  },
+  {
+    "name": "Telemetry Tracker",
+    "category": "Error tracking and application observability",
+    "description": "Telemetry Tracker collects application errors and events and displays them in a dashboard. The MIT-licensed server can be self-hosted with PostgreSQL; an optional free hosted tier is available for side projects.",
+    "repo": "https://github.com/telemetry-tracker/telemetry-tracker",
+    "url": "https://telemetry-tracker.com",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "auth": "An app-specific key is required to send events. Hosted use requires an account; self-hosting does not require a hosted account.",
+    "freeTier": "MIT-licensed self-hosting on your own infrastructure. The separate hosted service has a non-expiring free tier with usage limits.",
+    "featured": false,
+    "tags": ["error tracking", "observability", "typescript", "self-hosted", "postgresql"]
+  },
+  {
+    "name": "Backend Failure Atlas",
+    "category": "Backend Reliability & Regression Testing",
+    "description": "Backend Failure Atlas is an Apache-2.0 collection of deterministic backend reliability labs by Parsa Emami. Reproduce a failure, run the same invariant against the fix, and compare JSON evidence or browse the no-install demo. Development preview.",
+    "repo": "https://github.com/parsa-emami/backend-failure-atlas",
+    "url": "https://parsa-emami.github.io/backend-failure-atlas",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "featured": false,
+    "tags": ["backend", "reliability", "regression-testing", "python"]
   }
 ]
