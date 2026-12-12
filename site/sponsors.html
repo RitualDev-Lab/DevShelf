@@ -1785,7 +1785,27 @@
       };
 
       // Persist order intent only (NOT rendered as a patron). Used post-payment to drive confirmation.
-      try { localStorage.setItem('devshelf_pending_sponsor_v1', JSON.stringify(newEntry)); } catch (e) {}
+      // Never store PII (name/email/billing/tax id) in localStorage: keep only
+      // non-sensitive display + tool fields needed for reconciliation.
+      const pendingIntent = {
+        id: newEntry.id,
+        github: newEntry.github,
+        avatar: newEntry.avatar,
+        url: newEntry.url,
+        amountUSD: newEntry.amountUSD,
+        amountINR: newEntry.amountINR,
+        tier: newEntry.tier,
+        toolName: newEntry.toolName,
+        toolUrl: newEntry.toolUrl,
+        toolCategory: newEntry.toolCategory,
+        toolAlt: newEntry.toolAlt,
+        toolPitch: newEntry.toolPitch,
+        toolNotes: newEntry.toolNotes,
+        date: newEntry.date,
+        comment: newEntry.comment,
+        status: newEntry.status
+      };
+      try { localStorage.setItem('devshelf_pending_sponsor_v1', JSON.stringify(pendingIntent)); } catch (e) {}
 
       // Register partner order & trigger Slack/Discord alert on RitualDev Cloudflare Function
       try {
@@ -2862,9 +2882,25 @@
         // Phase 5: a bare ?status=success return URL is NOT proof of
         // payment (anyone can craft one). Never add a wall entry or a
         // "Verified Backer" celebration from it; patrons are created
-        // only after webhook/manual confirmation. Keep the entry aside
-        // as unconfirmed intent for reconciliation.
-        try { localStorage.setItem('devshelf_unconfirmed_return_v1', JSON.stringify(verifiedEntry)); } catch (e) {}
+        // only after webhook/manual confirmation. Keep only non-sensitive
+        // display fields aside (never name/email/billing) for reconciliation.
+        const unconfirmedIntent = {
+          github: verifiedEntry.github,
+          avatar: verifiedEntry.avatar,
+          url: verifiedEntry.url,
+          amountUSD: verifiedEntry.amountUSD,
+          amountINR: verifiedEntry.amountINR,
+          tier: verifiedEntry.tier,
+          toolName: verifiedEntry.toolName,
+          toolUrl: verifiedEntry.toolUrl,
+          toolCategory: verifiedEntry.toolCategory,
+          toolAlt: verifiedEntry.toolAlt,
+          toolPitch: verifiedEntry.toolPitch,
+          toolNotes: verifiedEntry.toolNotes,
+          date: verifiedEntry.date,
+          comment: verifiedEntry.comment
+        };
+        try { localStorage.setItem('devshelf_unconfirmed_return_v1', JSON.stringify(unconfirmedIntent)); } catch (e) {}
         return;
 
         // Fire confirmation email dispatch on return
