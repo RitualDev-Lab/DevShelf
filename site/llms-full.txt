@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 657 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3191,6 +3191,14 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shipwren-mobile-config-checker.html
 - **Description**: Checks Expo, iOS and Android config files for issues such as missing foreground-service permissions and vague permission prompts. Runs in the browser or offline without uploading files; findings need confirmation in the built app.
 
+### Sprite Atlas PNG & JSON Validator
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: The browser-based PNG and JSON validator can be used without an account or payment.
+- **Auth**: No account or key
+- **URL**: https://spritesheetmaker.io/sprite-atlas-png-json-validator
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sprite-atlas-png-json-validator.html
+- **Description**: Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser.
+
 ### Left Unsaid Public Site Information
 - **Category**: Other
 - **Pricing Model**: No fixed quota specified in the public OpenAPI document
@@ -4246,6 +4254,14 @@ This is a public Streamable...
 - **URL**: https://gmapscrawl.com/google-maps-scraper-api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/g-maps-crawl-search-api.html
 - **Description**: Search public Google Maps business listings by keyword and location via REST (POST https://gmapscrawl.com/api/v1/search) or hosted MCP returning up to 20 structured business records per request (OpenAPI at https://gmapscrawl.com/api/v1/openapi.json, docs at https://gmapscrawl.com/docs).
+
+### TronixRent TRON Resource Quotes
+- **Category**: Finance & Crypto
+- **Pricing Model**: No numeric quota is published in the linked API notes. No API key, wallet or payment is required to read the snapshot; this is not a claim of unlimited requests.
+- **Auth**: No Key
+- **URL**: https://tronix.rent/tron-energy-api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tronixrent-tron-resource-quotes.html
+- **Description**: Read current TRON Energy and Bandwidth package sizes, availability and rental estimates in TRX before a USDT (TRC-20) transfer. Reading a quote is free; it does not place an order, rent resources or send funds.
 
 ### Supabase
 - **Category**: Databases & BaaS

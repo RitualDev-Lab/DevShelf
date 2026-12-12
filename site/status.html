@@ -148,15 +148,15 @@
         </div>
 
         <!-- Global Status Pill -->
-        <div id="global-status-pill" class="self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 font-mono text-sm font-semibold glow-green">
-          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          <span id="global-status-text">All Systems 100% Operational</span>
+        <div id="global-status-pill" class="self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/60 border border-slate-700 text-slate-300 font-mono text-sm font-semibold">
+          <span class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>
+          <span id="global-status-text">Checking endpoint telemetry</span>
         </div>
       </div>
 
       <div class="text-xs font-mono text-slate-500 flex items-center gap-2 pt-1">
         <span>🕒 Last verification check:</span>
-        <span id="last-checked-timestamp" class="text-slate-400">Continuous CI Validation</span>
+        <span id="last-checked-timestamp" class="text-slate-400">Not checked</span>
       </div>
     </header>
 
@@ -164,20 +164,20 @@
     <section class="grid grid-cols-2 md:grid-cols-4 gap-4">
       <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-5 backdrop-blur-sm">
         <span class="text-xs font-mono uppercase tracking-wider text-slate-400">Total Monitored</span>
-        <div class="text-2xl sm:text-3xl font-extrabold text-white mt-1" id="stat-total-monitored">533</div>
-        <p class="text-xs text-slate-500 mt-1">Verified endpoints</p>
+        <div class="text-2xl sm:text-3xl font-extrabold text-white mt-1" id="stat-total-monitored">—</div>
+        <p class="text-xs text-slate-500 mt-1">Endpoints in latest report</p>
       </div>
 
       <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-5 backdrop-blur-sm">
         <span class="text-xs font-mono uppercase tracking-wider text-slate-400">Operational Uptime</span>
-        <div class="text-2xl sm:text-3xl font-extrabold text-emerald-400 mt-1" id="stat-uptime-ratio">100.0%</div>
+        <div class="text-2xl sm:text-3xl font-extrabold text-slate-300 mt-1" id="stat-uptime-ratio">—</div>
         <p class="text-xs text-slate-500 mt-1">Reachability health</p>
       </div>
 
       <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-5 backdrop-blur-sm">
         <span class="text-xs font-mono uppercase tracking-wider text-slate-400">Zero-Paywall Audited</span>
-        <div class="text-2xl sm:text-3xl font-extrabold text-purple-300 mt-1" id="stat-zeropaywall-verified">100%</div>
-        <p class="text-xs text-slate-500 mt-1">0 trial-bait traps detected</p>
+        <div class="text-2xl sm:text-3xl font-extrabold text-slate-300 mt-1" id="stat-zeropaywall-verified">—</div>
+        <p class="text-xs text-slate-500 mt-1">Pricing telemetry not shown here</p>
       </div>
 
       <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-5 backdrop-blur-sm">
@@ -207,6 +207,7 @@
           <button class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono transition bg-slate-800 text-slate-400 hover:text-white" data-filter="bot_challenge">Bot Challenges (<span id="count-challenges">0</span>)</button>
           <button class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono transition bg-slate-800 text-slate-400 hover:text-white" data-filter="redirected">Redirects (<span id="count-redirects">0</span>)</button>
           <button class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono transition bg-slate-800 text-slate-400 hover:text-white" data-filter="degraded">Watchlist (<span id="count-watchlist">0</span>)</button>
+          <button class="filter-btn px-3 py-1.5 rounded-lg text-xs font-mono transition bg-slate-800 text-slate-400 hover:text-white" data-filter="unchecked">Not checked (<span id="count-unchecked">0</span>)</button>
         </div>
       </div>
 
@@ -394,6 +395,8 @@
       let currentFilter = "all";
       let searchQuery = "";
       let endpoints = [];
+      let reportCheckedAt = "";
+      let telemetryReportFresh = false;
 
       try {
         const res = await fetch("uptime.json");
@@ -401,18 +404,26 @@
           const report = await res.json();
           endpoints = report.endpoints || [];
 
-          if (report.lastChecked) {
+          if (report.lastChecked && !Number.isNaN(new Date(report.lastChecked).getTime())) {
             document.getElementById("last-checked-timestamp").textContent = new Date(report.lastChecked).toLocaleString();
           }
-          if (report.healthPercent !== undefined) {
-            document.getElementById("stat-uptime-ratio").textContent = `${report.healthPercent}%`;
+          reportCheckedAt = report.lastChecked || "";
+          const reportCheckedDate = reportCheckedAt ? new Date(reportCheckedAt) : null;
+          const reportAgeDays = reportCheckedDate && !Number.isNaN(reportCheckedDate.getTime())
+            ? (Date.now() - reportCheckedDate.getTime()) / (24 * 60 * 60 * 1000)
+            : Infinity;
+          telemetryReportFresh = reportAgeDays >= 0 && reportAgeDays <= 30;
+          if (telemetryReportFresh && typeof report.healthPercent === "number" && Number.isFinite(report.healthPercent)) {
+            const ratio = document.getElementById("stat-uptime-ratio");
+            ratio.textContent = `${report.healthPercent}%`;
+            ratio.className = `text-2xl sm:text-3xl font-extrabold mt-1 ${report.healthPercent < 98 ? "text-amber-300" : "text-emerald-400"}`;
             if (report.healthPercent < 98) {
               const pill = document.getElementById("global-status-pill");
               pill.className = "self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-950/40 border border-amber-500/30 text-amber-300 font-mono text-sm font-semibold";
               document.getElementById("global-status-text").textContent = "Degraded Endpoint Performance";
             }
           }
-          if (report.totalChecked) {
+          if (telemetryReportFresh && typeof report.totalChecked === "number" && Number.isFinite(report.totalChecked)) {
             document.getElementById("stat-total-monitored").textContent = report.totalChecked;
           }
         }
@@ -420,35 +431,58 @@
         console.warn("Could not load local uptime.json telemetry, rendering fallback index:", err);
       }
 
-      // If empty or fetch failed, fallback gracefully from site/data.js or placeholder
-      if (endpoints.length === 0 && window.DEVSHELF_DATA?.resources) {
-        endpoints = window.DEVSHELF_DATA.resources.map(r => ({
-          name: r.name,
-          url: r.url || r.repo,
-          status: 200,
-          ok: true,
-          healthStatus: "healthy",
-          latencyMs: 85,
-          uptimePercent: 100,
-          history: [1, 1, 1, 1, 1, 1, 1],
-          verifiedZeroPaywall: true,
-          lastVerifiedAt: new Date().toISOString()
-        }));
-      }
+      // Do not infer endpoint health from catalog presence when telemetry is missing.
 
       // Update counters
       const totalCount = endpoints.length;
-      const healthyCount = endpoints.filter(e => e.healthStatus === "healthy" || e.ok).length;
+      const hasHealthTelemetry = (endpoint) =>
+        typeof endpoint.ok === "boolean" || Boolean(endpoint.healthStatus);
+      const healthyCount = endpoints.filter(e => e.healthStatus === "healthy" || e.ok === true).length;
       const challengeCount = endpoints.filter(e => e.healthStatus === "bot_challenge" || e.status === 403 || e.status === 429).length;
       const redirectCount = endpoints.filter(e => e.healthStatus === "redirected" || (e.redirectUrl && e.redirectUrl !== e.url)).length;
-      const watchlistCount = endpoints.filter(e => !e.ok || e.healthStatus === "degraded" || e.healthStatus === "down").length;
+      const watchlistCount = endpoints.filter(e => e.ok === false || e.healthStatus === "degraded" || e.healthStatus === "down").length;
+      const uncheckedCount = endpoints.filter(e => !hasHealthTelemetry(e)).length;
+      const staleCutoff = Date.now() - 30 * 24 * 60 * 60 * 1000;
+      const staleCount = endpoints.filter(e => {
+        const checked = e.lastVerifiedAt || e.lastCheckedAt || reportCheckedAt;
+        const checkedMs = checked ? new Date(checked).getTime() : NaN;
+        return Number.isFinite(checkedMs) && (checkedMs > Date.now() || checkedMs < staleCutoff);
+      }).length;
+      const undatedCount = endpoints.filter(e => {
+        const checked = e.lastVerifiedAt || e.lastCheckedAt || reportCheckedAt;
+        return !checked || !Number.isFinite(new Date(checked).getTime());
+      }).length;
 
       document.getElementById("count-all").textContent = totalCount;
       document.getElementById("count-healthy").textContent = healthyCount;
       document.getElementById("count-challenges").textContent = challengeCount;
       document.getElementById("count-redirects").textContent = redirectCount;
       document.getElementById("count-watchlist").textContent = watchlistCount;
+      document.getElementById("count-unchecked").textContent = uncheckedCount;
       document.getElementById("stat-watchlist-count").textContent = watchlistCount;
+      if (endpoints.length > 0 && !telemetryReportFresh) {
+        const pill = document.getElementById("global-status-pill");
+        pill.className = "self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-950/40 border border-amber-500/30 text-amber-300 font-mono text-sm font-semibold";
+        document.getElementById("global-status-text").textContent = "Telemetry report is stale or undated";
+      } else if (staleCount > 0) {
+        const pill = document.getElementById("global-status-pill");
+        pill.className = "self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-950/40 border border-amber-500/30 text-amber-300 font-mono text-sm font-semibold";
+        document.getElementById("global-status-text").textContent = `${staleCount} endpoint checks are stale or future-dated`;
+      } else if (watchlistCount > 0) {
+        const pill = document.getElementById("global-status-pill");
+        pill.className = "self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-rose-950/40 border border-rose-500/30 text-rose-300 font-mono text-sm font-semibold";
+        document.getElementById("global-status-text").textContent = `${watchlistCount} endpoint${watchlistCount === 1 ? " needs" : "s need"} attention`;
+      } else if (uncheckedCount > 0 || undatedCount > 0) {
+        const pill = document.getElementById("global-status-pill");
+        pill.className = "self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-900/60 border border-slate-700 text-slate-300 font-mono text-sm font-semibold";
+        document.getElementById("global-status-text").textContent = `${uncheckedCount} unchecked · ${undatedCount} undated`;
+      } else if (endpoints.length > 0) {
+        const pill = document.getElementById("global-status-pill");
+        pill.className = "self-start sm:self-auto flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-emerald-300 font-mono text-sm font-semibold";
+        document.getElementById("global-status-text").textContent = "Endpoint checks are current";
+      } else {
+        document.getElementById("global-status-text").textContent = "No endpoint telemetry available";
+      }
 
       function escapeHtml(value) {
         if (value === null || value === undefined) return "";
@@ -473,10 +507,11 @@
       function renderEndpoints() {
         const filtered = endpoints.filter(item => {
           // Filter check
-          if (currentFilter === "healthy" && !item.ok) return false;
+          if (currentFilter === "healthy" && item.ok !== true && item.healthStatus !== "healthy") return false;
           if (currentFilter === "bot_challenge" && item.healthStatus !== "bot_challenge" && item.status !== 403 && item.status !== 429) return false;
           if (currentFilter === "redirected" && item.healthStatus !== "redirected" && (!item.redirectUrl || item.redirectUrl === item.url)) return false;
-          if (currentFilter === "degraded" && item.ok && item.healthStatus !== "degraded" && item.healthStatus !== "down") return false;
+          if (currentFilter === "degraded" && item.ok !== false && item.healthStatus !== "degraded" && item.healthStatus !== "down") return false;
+          if (currentFilter === "unchecked" && hasHealthTelemetry(item)) return false;
 
           // Search check
           if (searchQuery) {
@@ -498,9 +533,30 @@
         }
 
         endpointsContainer.innerHTML = filtered.map(item => {
-          const isUp = item.ok;
-          const statusClass = isUp ? "text-emerald-400 bg-emerald-500/10 border-emerald-500/20" : "text-rose-400 bg-rose-500/10 border-rose-500/20";
-          const statusLabel = item.healthStatus === "bot_challenge" ? "CDN Bot Challenge (Reachable)" : (isUp ? `${item.status || 200} OK` : `Error ${item.status || 'Down'}`);
+          const isUp = item.ok === true || ["healthy", "redirected", "bot_challenge"].includes(item.healthStatus);
+          const hasHealth = typeof item.ok === "boolean" || Boolean(item.healthStatus);
+          const checkedAt = item.lastVerifiedAt || item.lastCheckedAt || reportCheckedAt;
+          const checkedMs = checkedAt ? new Date(checkedAt).getTime() : NaN;
+          const hasCheckedDate = Number.isFinite(checkedMs);
+          const checkIsCurrent = telemetryReportFresh && hasCheckedDate && checkedMs <= Date.now() && Date.now() - checkedMs <= 30 * 24 * 60 * 60 * 1000;
+          const statusClass = !hasHealth
+            ? "text-slate-400 bg-slate-800/60 border-slate-700"
+            : !checkIsCurrent
+              ? "text-amber-300 bg-amber-950/40 border-amber-500/30"
+              : isUp
+                ? "text-emerald-400 bg-emerald-500/10 border-emerald-500/20"
+                : "text-rose-400 bg-rose-500/10 border-rose-500/20";
+          const statusLabel = !hasHealth
+            ? "Not checked"
+            : !checkIsCurrent
+              ? hasCheckedDate ? "Stale check" : "Undated check"
+              : item.healthStatus === "bot_challenge"
+                ? "CDN Bot Challenge (Reachable)"
+                : item.healthStatus === "redirected"
+                  ? "Redirected"
+                  : isUp
+                    ? `${item.status || 200} OK`
+                    : `Error ${item.status || "Down"}`;
           const safeName = escapeHtml(item.name || "Unnamed Resource");
           const safeStatusLabel = escapeHtml(statusLabel);
           const safeHttpUrl = sanitizeHttpUrl(item.url);
@@ -508,14 +564,27 @@
           const safeRedirectHttpUrl = sanitizeHttpUrl(item.redirectUrl);
           const safeRedirectDisplay = escapeHtml(item.redirectUrl || "");
           const safeGraceDays = escapeHtml(item.gracePeriodDaysRemaining !== undefined ? item.gracePeriodDaysRemaining : 14);
-          const safeLatency = escapeHtml(item.latencyMs || 95);
+          const safeLatency = item.latencyMs != null ? escapeHtml(item.latencyMs) : "—";
+          const checkedDate = checkedAt && !Number.isNaN(new Date(checkedAt).getTime())
+            ? new Date(checkedAt).toISOString().slice(0, 10)
+            : "Not checked";
+          const safeCheckedDate = escapeHtml(checkedDate);
+          const safeHealthLabel = item.healthStatus
+            ? escapeHtml(item.healthStatus.replaceAll("_", " "))
+            : !hasHealth
+              ? "Not checked"
+              : isUp
+                ? `${escapeHtml(item.status || 200)} OK`
+                : `Error ${escapeHtml(item.status || "Down")}`;
 
           // Render 7-day history pips
-          const history = Array.isArray(item.history) && item.history.length > 0 ? item.history : [1, 1, 1, 1, 1, 1, 1];
-          const pipsHtml = history.map(h => {
-            const pipColor = h === 1 ? "bg-emerald-500" : "bg-rose-500";
-            return `<span class="history-pip ${pipColor}" title="${h === 1 ? 'Reachable' : 'Outage / Fail'}"></span>`;
-          }).join("");
+          const history = Array.isArray(item.history) ? item.history : [];
+          const pipsHtml = history.length > 0
+            ? history.map(h => {
+                const pipColor = h === 1 ? "bg-emerald-500" : "bg-rose-500";
+                return `<span class="history-pip ${pipColor}" title="${h === 1 ? 'Reachable' : 'Outage / Fail'}"></span>`;
+              }).join("")
+            : `<span class="text-[10px] font-mono text-slate-500">No history</span>`;
 
           const nameLinkHtml = safeHttpUrl
             ? `<a href="${escapeHtml(safeHttpUrl)}" target="_blank" rel="noopener" class="font-bold text-white hover:text-purple-300 transition text-base">${safeName}</a>`
@@ -540,7 +609,7 @@
             </div>
           ` : "";
 
-          const gracePeriodHtml = !isUp ? `
+          const gracePeriodHtml = hasHealth && checkIsCurrent && !isUp ? `
             <div class="text-[11px] font-mono text-amber-300 mt-1">
               ⚠️ Sunset Grace: ${safeGraceDays} days remaining before delisting PR
             </div>
@@ -551,8 +620,8 @@
               <div class="space-y-1">
                 <div class="flex items-center gap-2.5 flex-wrap">
                   ${nameLinkHtml}
-                  <span class="text-xs px-2 py-0.5 rounded-md font-mono border ${statusClass}">
-                    ${safeStatusLabel}
+                  <span class="text-xs px-2 py-0.5 rounded-md font-mono border ${hasHealth ? statusClass : "text-slate-400 bg-slate-800/60 border-slate-700"}">
+                    ${hasHealth ? safeStatusLabel : safeHealthLabel}
                   </span>
                   ${zeroPaywallBadgeHtml}
                 </div>
@@ -568,8 +637,12 @@
                   ${pipsHtml}
                 </div>
                 <div class="text-right">
-                  <div class="text-xs font-mono font-bold text-slate-300">${safeLatency}ms</div>
+                  <div class="text-xs font-mono font-bold text-slate-300">${safeLatency === "—" ? safeLatency : `${safeLatency}ms`}</div>
                   <div class="text-[11px] font-mono text-slate-500">Latency</div>
+                </div>
+                <div class="text-right">
+                  <div class="text-xs font-mono font-bold text-slate-300">${safeCheckedDate}</div>
+                  <div class="text-[11px] font-mono text-slate-500">Last checked</div>
                 </div>
               </div>
             </div>

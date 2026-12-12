@@ -37,6 +37,32 @@ describe("DevShelf Site UI, A11y & Verification Architecture Suite", () => {
     );
   });
 
+  test("freshness, comparison, collections, and submission flows avoid implied verification", () => {
+    const html = fs.readFileSync(indexPath, "utf8");
+    const code = fs.readFileSync(appJsPath, "utf8");
+    const statusHtml = fs.readFileSync(statusPath, "utf8");
+
+    assert.match(code, /function getListingHealthHtml[\s\S]*?Link health: not checked yet/);
+    assert.match(code, /ageDays < 0 \|\| ageDays > 30 \? "stale"/);
+    assert.match(code, /myCompareList\.length >= 3/);
+    assert.match(code, /params\.set\("compare", slugs\.join\(","\)\)/);
+    assert.match(code, /hashParams\.set\("collection",/);
+    assert.match(code, /function validateWizardStep\(step\)/);
+    assert.match(code, /template: "01_submit_tool\.yml"/);
+    assert.match(code, /template: "07_content_report\.yml"/);
+    assert.match(code, /recommended_action: "Update description with explicit limitations"/);
+    assert.match(code, /"acknowledgment\[\]":/);
+    assert.match(html, /id="wz-subcategory"/);
+    const noCardCheckbox = html.match(/<input[^>]*id="wz-tag-nocard"[^>]*>/);
+    assert.ok(noCardCheckbox);
+    assert.doesNotMatch(noCardCheckbox[0], /\bchecked\b/);
+    assert.match(code, /Not checked/);
+    assert.match(statusHtml, /stale or future-dated/);
+    assert.match(statusHtml, /undatedCount/);
+    assert.match(statusHtml, /Stale check/);
+    assert.match(statusHtml, /Undated check/);
+  });
+
   test("site/index.html provides category filters and links to status dashboard", () => {
     const html = fs.readFileSync(indexPath, "utf8");
 

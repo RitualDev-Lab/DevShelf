@@ -1,9 +1,9 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-09T06:07:18.834Z",
+  "updatedAt": "2026-12-12T10:40:10.690Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
-  "count": 69,
+  "count": 70,
   "items": [
     {
       "name": "MockForge AI",
@@ -18,6 +18,15 @@
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.513Z",
+        "latencyMs": 510,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.513Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9.6,
@@ -28,7 +37,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Agent QA",
@@ -41,6 +50,15 @@
       "goodFirstIssues": "https://github.com/vostride/agent-qa/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.546Z",
+        "latencyMs": 462,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.546Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -64,6 +82,15 @@
       "goodFirstIssues": "https://github.com/microsoft/playwright/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.589Z",
+        "latencyMs": 342,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.589Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -87,6 +114,15 @@
       "goodFirstIssues": "https://github.com/vitest-dev/vitest/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.920Z",
+        "latencyMs": 407,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.920Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -111,6 +147,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "LoadRunner / Gatling Enterprise",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.967Z",
+        "latencyMs": 420,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.967Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -135,6 +180,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.993Z",
+        "latencyMs": 438,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.993Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -160,6 +214,15 @@
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman",
       "dockerCompose": "services:\n  hoppscotch:\n    image: hoppscotch/hoppscotch:latest\n    container_name: hoppscotch\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\"",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:30.949Z",
+        "latencyMs": 359,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:30.949Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -185,6 +248,15 @@
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman Mock Server",
       "dockerCompose": "services:\n  mockoon:\n    image: mockoon/cli:latest\n    container_name: mockoon\n    ports:\n      - \"3000:3000\"",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.243Z",
+        "latencyMs": 468,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.243Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -208,6 +280,15 @@
       "goodFirstIssues": "https://github.com/artilleryio/artillery/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.241Z",
+        "latencyMs": 321,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.241Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -232,6 +313,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "LoadRunner / Artillery Pro",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.341Z",
+        "latencyMs": 392,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.341Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -256,6 +346,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman Mocks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.280Z",
+        "latencyMs": 312,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.280Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -279,6 +378,15 @@
       "goodFirstIssues": "https://github.com/tsenart/vegeta/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.379Z",
+        "latencyMs": 385,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.379Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -302,6 +410,15 @@
       "goodFirstIssues": "https://github.com/cypress-io/cypress/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.591Z",
+        "latencyMs": 474,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.591Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -325,6 +442,15 @@
       "goodFirstIssues": "https://github.com/jestjs/jest/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.574Z",
+        "latencyMs": 332,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.574Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -350,6 +476,15 @@
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman Mock Server",
       "dockerCompose": "services:\n  wiremock:\n    image: wiremock/wiremock:latest\n    container_name: wiremock\n    restart: unless-stopped\n    ports:\n      - \"8080:8080\"",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.621Z",
+        "latencyMs": 378,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.621Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -374,6 +509,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Stoplight / Postman Mocks",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.687Z",
+        "latencyMs": 406,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.687Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -397,6 +541,15 @@
       "goodFirstIssues": "https://github.com/GoogleChrome/lighthouse-ci/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.680Z",
+        "latencyMs": 339,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.680Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -407,7 +560,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Axe-core",
@@ -420,6 +573,15 @@
       "goodFirstIssues": "https://github.com/dequelabs/axe-core/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.824Z",
+        "latencyMs": 445,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.824Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -443,6 +605,15 @@
       "goodFirstIssues": "https://github.com/faker-js/faker/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.781Z",
+        "latencyMs": 394,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.781Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -466,6 +637,15 @@
       "goodFirstIssues": "https://github.com/pact-foundation/pact-js/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.065Z",
+        "latencyMs": 491,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.065Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -489,6 +669,15 @@
       "goodFirstIssues": "https://github.com/stryker-mutator/stryker-js/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:31.955Z",
+        "latencyMs": 364,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:31.955Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -512,6 +701,15 @@
       "goodFirstIssues": "https://github.com/getgauge/taiko/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.117Z",
+        "latencyMs": 495,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.117Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -535,6 +733,15 @@
       "goodFirstIssues": "https://github.com/mcollina/autocannon/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.148Z",
+        "latencyMs": 468,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.148Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -558,6 +765,15 @@
       "goodFirstIssues": "https://github.com/Kong/insomnia/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.062Z",
+        "latencyMs": 374,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.062Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -568,7 +784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Trivy",
@@ -582,6 +798,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Snyk Container",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.150Z",
+        "latencyMs": 369,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.150Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -606,6 +831,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Veracode / Checkmarx",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.206Z",
+        "latencyMs": 381,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.206Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -630,6 +864,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Snyk Code / Veracode",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.318Z",
+        "latencyMs": 363,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.318Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -640,7 +883,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Newman",
@@ -654,6 +897,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman CLI",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.428Z",
+        "latencyMs": 366,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.428Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -678,6 +930,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman / Newman",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.450Z",
+        "latencyMs": 384,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.450Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -702,6 +963,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Postman / RestAssured",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.537Z",
+        "latencyMs": 420,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.537Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -726,6 +996,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Commercial API Testers",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.502Z",
+        "latencyMs": 353,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.502Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -749,6 +1028,15 @@
       "goodFirstIssues": "https://github.com/apiaryio/dredd/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.474Z",
+        "latencyMs": 324,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.474Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -773,6 +1061,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "API Fuzzing Commercial Tools",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.598Z",
+        "latencyMs": 392,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.598Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -796,6 +1093,15 @@
       "goodFirstIssues": "https://github.com/puppeteer/puppeteer/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.646Z",
+        "latencyMs": 328,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.646Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -819,6 +1125,15 @@
       "goodFirstIssues": "https://github.com/SeleniumHQ/selenium/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.856Z",
+        "latencyMs": 428,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.856Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -829,7 +1144,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Appium",
@@ -842,6 +1157,15 @@
       "goodFirstIssues": "https://github.com/appium/appium/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.858Z",
+        "latencyMs": 408,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.858Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -865,6 +1189,15 @@
       "goodFirstIssues": "https://github.com/mobile-dev-inc/maestro/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.860Z",
+        "latencyMs": 386,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.860Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -888,6 +1221,15 @@
       "goodFirstIssues": "https://github.com/wix/Detox/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.862Z",
+        "latencyMs": 360,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.862Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -898,7 +1240,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "WebdriverIO",
@@ -911,6 +1253,15 @@
       "goodFirstIssues": "https://github.com/webdriverio/webdriverio/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.150Z",
+        "latencyMs": 613,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.150Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -934,6 +1285,15 @@
       "goodFirstIssues": "https://github.com/nightwatchjs/nightwatch/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:32.992Z",
+        "latencyMs": 394,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:32.992Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -957,6 +1317,15 @@
       "goodFirstIssues": "https://github.com/gatling/gatling/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.026Z",
+        "latencyMs": 380,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.026Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -980,6 +1349,15 @@
       "goodFirstIssues": "https://github.com/apache/jmeter/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.219Z",
+        "latencyMs": 363,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.219Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1004,6 +1382,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "LoadRunner",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.251Z",
+        "latencyMs": 393,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.251Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1027,6 +1414,15 @@
       "goodFirstIssues": "https://github.com/rakyll/hey/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.188Z",
+        "latencyMs": 327,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.188Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1050,6 +1446,15 @@
       "goodFirstIssues": "https://github.com/fcsonline/drill/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.347Z",
+        "latencyMs": 484,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.347Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1074,6 +1479,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Bridgecrew / Prisma Cloud",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.390Z",
+        "latencyMs": 398,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.390Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1098,6 +1512,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Docker Linter Pro",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.378Z",
+        "latencyMs": 352,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.378Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1121,6 +1544,15 @@
       "goodFirstIssues": "https://github.com/PyCQA/bandit/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.463Z",
+        "latencyMs": 313,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.463Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1131,7 +1563,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Brakeman",
@@ -1144,6 +1576,15 @@
       "goodFirstIssues": "https://github.com/presidentbeef/brakeman/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.587Z",
+        "latencyMs": 399,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.587Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1167,6 +1608,15 @@
       "goodFirstIssues": "https://github.com/pyupio/safety/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.610Z",
+        "latencyMs": 390,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.610Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1191,6 +1641,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Burp Suite Professional",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.637Z",
+        "latencyMs": 385,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.637Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1215,6 +1674,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Acunetix / Nessus Scanner",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.763Z",
+        "latencyMs": 416,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.763Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1238,6 +1706,15 @@
       "goodFirstIssues": "https://github.com/pa11y/pa11y/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.891Z",
+        "latencyMs": 513,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.891Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1261,6 +1738,15 @@
       "goodFirstIssues": "https://github.com/garris/BackstopJS/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.851Z",
+        "latencyMs": 461,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.851Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1271,7 +1757,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Pixelmatch",
@@ -1284,6 +1770,15 @@
       "goodFirstIssues": "https://github.com/mapbox/pixelmatch/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.931Z",
+        "latencyMs": 468,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.931Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1308,6 +1803,15 @@
       "type": "testing",
       "section": "Testing & QA Reliability",
       "alternativeTo": "Datadog Logs / Splunk",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.113Z",
+        "latencyMs": 559,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.113Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1331,6 +1835,15 @@
       "goodFirstIssues": "https://github.com/lost-pixel/lost-pixel/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.986Z",
+        "latencyMs": 399,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.986Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1354,6 +1867,16 @@
       "goodFirstIssues": "https://github.com/mock-server/mockserver/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.186Z",
+        "latencyMs": 575,
+        "redirectUrl": "https://github.com/mock-server/mockserver-monorepo",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.186Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1377,6 +1900,15 @@
       "goodFirstIssues": "https://github.com/typicode/json-server/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:33.956Z",
+        "latencyMs": 319,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:33.956Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1400,6 +1932,15 @@
       "goodFirstIssues": "https://github.com/lk-geimfari/mimesis/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:36.439Z",
+        "latencyMs": 2676,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:36.439Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1423,6 +1964,15 @@
       "goodFirstIssues": "https://github.com/bchavez/Bogus/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.219Z",
+        "latencyMs": 368,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.219Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1433,7 +1983,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Testcontainers",
@@ -1446,6 +1996,15 @@
       "goodFirstIssues": "https://github.com/testcontainers/testcontainers-java/issues",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.256Z",
+        "latencyMs": 365,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.256Z",
       "tokenFootprint": 145,
       "compactedTokens": 51,
       "sandboxScore": 9,
@@ -1468,6 +2027,15 @@
       "featured": false,
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.488Z",
+        "latencyMs": 557,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.488Z",
       "tokenFootprint": 170,
       "compactedTokens": 59,
       "sandboxScore": 9,
@@ -1490,6 +2058,15 @@
       "featured": false,
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.521Z",
+        "latencyMs": 565,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.521Z",
       "tokenFootprint": 170,
       "compactedTokens": 59,
       "sandboxScore": 9,
@@ -1512,6 +2089,15 @@
       "featured": false,
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.366Z",
+        "latencyMs": 379,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.366Z",
       "tokenFootprint": 170,
       "compactedTokens": 59,
       "sandboxScore": 9,
@@ -1536,6 +2122,15 @@
       "editorialNote": "RitualDev Studio First-Party / Affiliated Project",
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.669Z",
+        "latencyMs": 556,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.669Z",
       "tokenFootprint": 170,
       "compactedTokens": 59,
       "sandboxScore": 9.6,
@@ -1546,7 +2141,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -1564,6 +2159,16 @@
       "featured": false,
       "type": "testing",
       "section": "Testing & QA Reliability",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:34.391Z",
+        "latencyMs": 205,
+        "redirectUrl": "https://vibelocked.com/leakcheck/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:34.391Z",
       "tokenFootprint": 170,
       "compactedTokens": 59,
       "sandboxScore": 9.3,
@@ -1574,7 +2179,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Treseko Community",
@@ -1637,6 +2242,34 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "Sprite Atlas PNG & JSON Validator",
+      "url": "https://spritesheetmaker.io/sprite-atlas-png-json-validator",
+      "category": "Contract & Schema Testing",
+      "description": "Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser.",
+      "auth": "No account or key",
+      "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
+      "featured": false,
+      "tags": [
+        "game development",
+        "sprite atlases",
+        "json validation",
+        "browser tool"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-12"
     }
   ]
 }

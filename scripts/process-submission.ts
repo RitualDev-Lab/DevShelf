@@ -334,6 +334,7 @@ async function run() {
     item.auth =
       (embedded?.auth as string) ||
       formData["authentication required"] ||
+      formData["authentication requirement"] ||
       formData.auth ||
       "No Key";
     item.cors =
@@ -344,6 +345,7 @@ async function run() {
     item.rateLimit =
       (embedded?.rateLimit as string) ||
       formData["free tier rate limit"] ||
+      formData["free tier allowance / quota"] ||
       formData.rateLimit ||
       "Unlimited";
     item.https = (cleanWebsite || cleanRepo).startsWith("https://");
@@ -360,6 +362,19 @@ async function run() {
       "TypeScript";
     item.license =
       (embedded?.license as string) || formData["open source license"] || formData.license || "MIT";
+    const authText =
+      (embedded?.auth as string) ||
+      formData["authentication requirement"] ||
+      formData["authentication required"] ||
+      formData.auth ||
+      "";
+    if (authText) item.auth = authText;
+    const freeTierText =
+      (embedded?.freeTier as string) ||
+      formData["free tier allowance / quota"] ||
+      formData["free tier"] ||
+      "";
+    if (freeTierText) item.freeTier = freeTierText;
     item.featured = false;
   }
 
