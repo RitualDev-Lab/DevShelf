@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3190,6 +3190,16 @@
 - **URL**: https://shipwren.dev
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shipwren-mobile-config-checker.html
 - **Description**: Checks Expo, iOS and Android config files for issues such as missing foreground-service permissions and vague permission prompts. Runs in the browser or offline without uploading files; findings need confirmation in the built app.
+
+### Telemetry Tracker
+- **Category**: Error tracking and application observability
+- **Pricing Model**: MIT-licensed self-hosting on your own infrastructure. The separate hosted service has a non-expiring free tier with usage limits.
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **Auth**: An app-specific key is required to send events. Hosted use requires an account; self-hosting does not require a hosted account.
+- **URL**: https://telemetry-tracker.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/telemetry-tracker.html
+- **Description**: Telemetry Tracker collects application errors and events and displays them in a dashboard. The MIT-licensed server can be self-hosted with PostgreSQL; an optional free hosted tier is available for side projects.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other

@@ -693,5 +693,18 @@
     "license": "MIT",
     "featured": false,
     "tags": ["expo", "ios", "android", "mobile", "release", "testing"]
+  },
+  {
+    "name": "Telemetry Tracker",
+    "category": "Error tracking and application observability",
+    "description": "Telemetry Tracker collects application errors and events and displays them in a dashboard. The MIT-licensed server can be self-hosted with PostgreSQL; an optional free hosted tier is available for side projects.",
+    "repo": "https://github.com/telemetry-tracker/telemetry-tracker",
+    "url": "https://telemetry-tracker.com",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "auth": "An app-specific key is required to send events. Hosted use requires an account; self-hosting does not require a hosted account.",
+    "freeTier": "MIT-licensed self-hosting on your own infrastructure. The separate hosted service has a non-expiring free tier with usage limits.",
+    "featured": false,
+    "tags": ["error tracking", "observability", "typescript", "self-hosted", "postgresql"]
   }
 ]
