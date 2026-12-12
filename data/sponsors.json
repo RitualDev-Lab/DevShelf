@@ -10,6 +10,7 @@
     "bronzeCount": 0
   },
   "patrons": [],
+  "activationNote": "Patrons appear in the public ledger only after payment is confirmed (webhook / manual reconciliation). Checkout alone never creates a patron entry. Monthly packages lapse at their activeUntil date and stop rendering.",
   "sponsorPackages": {
     "starter": {
       "id": "pkg-starter",
@@ -21,11 +22,12 @@
       "features": [
         "Verified Tool Listing on devshelf.ritualdev.in directory",
         "Indexed in DevShelf CLI (npx devshelf search)",
-        "Official 'Verified Free' Green Quality Badge",
+        "Official 'Verified Free' Green Quality Badge (after review)",
         "Embeddable Shields / SVG Sponsor Badge for GitHub README",
         "Direct do-follow clickouts to your documentation & signup"
       ],
-      "checkoutUrl": "https://devshelf.ritualdev.in/sponsors.html?tier=starter&amount=9&currency=USD"
+      "checkoutUrl": "https://checkout.dodopayments.com/buy/pdt_0NrFSkF5XLgBppfQRxgXN?metadata_tier=starter_9&metadata_product=DevShelf%20Starter&redirect_url=https%3A%2F%2Fdevshelf.ritualdev.in%2Fsponsors.html%3Fstatus%3Dsuccess",
+      "productId": "pdt_0NrFSkF5XLgBppfQRxgXN"
     },
     "mcpPro": {
       "id": "pkg-mcp-pro",
@@ -39,9 +41,10 @@
         "Featured spotlight placement in community newsletter and web directory",
         "Editorial neutrality guaranteed: search ranking and recommendations remain 100% organic",
         "Direct context injection into AI developer sessions without hallucinations",
-        "Zero-Paywall editorial audit and attestation badge"
+        "Editorial review before publication; no attestation claimed until review completes"
       ],
-      "checkoutUrl": "https://devshelf.ritualdev.in/sponsors.html?tier=mcp-pro&amount=49&currency=USD"
+      "checkoutUrl": "https://checkout.dodopayments.com/buy/pdt_0NrFWlIkkreo5fOBIJWxI?metadata_tier=leader_49&metadata_product=DevShelf%20MCP%20Pro&redirect_url=https%3A%2F%2Fdevshelf.ritualdev.in%2Fsponsors.html%3Fstatus%3Dsuccess",
+      "productId": "pdt_0NrFWlIkkreo5fOBIJWxI"
     },
     "categoryTakeover": {
       "id": "pkg-category-takeover",
@@ -56,7 +59,9 @@
         "DevShelf Weekly developer digest category spotlight inclusion",
         "100% money-back guarantee if rejected during review"
       ],
-      "checkoutUrl": "https://devshelf.ritualdev.in/sponsors.html?tier=category-takeover&amount=39&currency=USD"
+      "checkoutUrl": "https://checkout.dodopayments.com/buy/pdt_0NpjONGugY5QkrFDUaPva?amount=39&paymentAmount=39&currency=USD&paymentCurrency=USD&singlePage=true&product_type=digital&shipping_required=false&metadata_tier=category_39&metadata_product=DevShelf%20Category%20Takeover&redirect_url=https%3A%2F%2Fdevshelf.ritualdev.in%2Fsponsors.html%3Fstatus%3Dsuccess",
+      "productId": "pdt_0NpjONGugY5QkrFDUaPva",
+      "flexAmountUsd": 39
     },
     "newsletterSpotlight": {
       "id": "pkg-newsletter-spotlight",
@@ -72,7 +77,8 @@
         "Direct lead clickouts with verified CTA link",
         "24-hour review & confirmation preview before publication"
       ],
-      "checkoutUrl": "https://devshelf.ritualdev.in/sponsors.html?tier=newsletter-spotlight&amount=19&currency=USD"
+      "checkoutUrl": "https://checkout.dodopayments.com/buy/pdt_0NpjONLXnMYR9e2SUlYJt?metadata_tier=spotlight_19&metadata_product=DevShelf%20Newsletter%20Spotlight&redirect_url=https%3A%2F%2Fdevshelf.ritualdev.in%2Fsponsors.html%3Fstatus%3Dsuccess",
+      "productId": "pdt_0NpjONLXnMYR9e2SUlYJt"
     },
     "enterprise": {
       "id": "pkg-enterprise",
@@ -85,10 +91,11 @@
         "Top-of-page Headline Spotlight on devshelf.ritualdev.in homepage",
         "Full AI agent grounding in npx devshelf-mcp recommendations",
         "Permanent Wall of Patrons marquee entry with corporate logo & do-follow link",
-        "Priority placement across category directories and alternative roundups",
+        "Priority placement across category directories (placement only; search ranking stays organic)",
         "Dedicated email & Slack support with RitualDev engineering team"
       ],
-      "checkoutUrl": "https://devshelf.ritualdev.in/sponsors.html?tier=enterprise&amount=79&currency=USD"
+      "checkoutUrl": "https://checkout.dodopayments.com/buy/pdt_0NrFSmrXT8zU2u5BKGJ7y?metadata_tier=combo_79&metadata_product=DevShelf%20Enterprise%20Partner&redirect_url=https%3A%2F%2Fdevshelf.ritualdev.in%2Fsponsors.html%3Fstatus%3Dsuccess",
+      "productId": "pdt_0NrFSmrXT8zU2u5BKGJ7y"
     }
   },
   "categorySponsors": {

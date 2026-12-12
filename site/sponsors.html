@@ -1210,9 +1210,24 @@
 
   <!-- Interactive JavaScript Logic -->
   <script>
-    // Live Dodo Payments Product ID
-    const DODO_PRODUCT_ID = 'pdt_0NpjONGugY5QkrFDUaPva';
-    const DODO_BASE_URL = `https://checkout.dodopayments.com/buy/${DODO_PRODUCT_ID}`;
+        // Phase 5: each sponsor tier maps to its own live Dodo product.
+    // Fixed-price products charge their catalog price; the flex product
+    // (Service Flex) takes the tier amount via paymentAmount params.
+    const DODO_TIER_PRODUCTS = {
+      starter: { productId: 'pdt_0NrFSkF5XLgBppfQRxgXN', flexAmountUsd: null }, // Ritual Pro $15 catalog; tier price $9 via amount params
+      newsletterSpotlight: { productId: 'pdt_0NpjONLXnMYR9e2SUlYJt', flexAmountUsd: null }, // $19
+      categoryTakeover: { productId: 'pdt_0NpjONGugY5QkrFDUaPva', flexAmountUsd: 39 }, // Service Flex $9 catalog, flex-priced
+      mcpPro: { productId: 'pdt_0NrFWlIkkreo5fOBIJWxI', flexAmountUsd: null }, // MCP Starter $49
+      enterprise: { productId: 'pdt_0NrFSmrXT8zU2u5BKGJ7y', flexAmountUsd: null } // Ritual Team $99 catalog; tier price $79 via amount params
+    };
+    function resolveTierProductId(tierKey) {
+      const cfg = DODO_TIER_PRODUCTS[tierKey] || DODO_TIER_PRODUCTS.starter;
+      return cfg.productId;
+    }
+    function checkoutUrlFor(tierKey) {
+      const cfg = DODO_TIER_PRODUCTS[tierKey] || DODO_TIER_PRODUCTS.starter;
+      return `https://checkout.dodopayments.com/buy/${cfg.productId}`;
+    }
 
     // Radical Transparency: Zero mock patrons. Ledger displays exclusively verified real backers.
     const DEFAULT_PATRONS = [];
@@ -1256,20 +1271,19 @@
     let remotePatrons = [];
 
     // Load Local Storage & Remote API Patrons
+        // Phase 5: only confirmed patrons (server ledger) render. Local
+    // pre-payment entries are never shown as patrons; any legacy local
+    // entries are ignored and cleared so unpaid orders cannot pose as backers.
     function getStoredPatrons() {
-      const basePatrons = remotePatrons.length > 0 ? remotePatrons : DEFAULT_PATRONS;
+      try { localStorage.removeItem('devshelf_sponsors_v1'); } catch (e) {}
+      return remotePatrons.length > 0 ? remotePatrons : DEFAULT_PATRONS;
+    }
+
+    // Phase 5: confirmed-payment entry (only called after webhook/manual confirmation path).
+    function saveConfirmedSponsor(entry) {
       try {
-        const stored = localStorage.getItem('devshelf_sponsors_v1');
-        if (stored) {
-          const parsed = JSON.parse(stored);
-          const existingIds = new Set(basePatrons.map(p => p.id));
-          const uniqueLocal = parsed.filter(p => !existingIds.has(p.id));
-          return [...uniqueLocal, ...basePatrons];
-        }
-      } catch (e) {
-        console.warn('Storage read error:', e);
-      }
-      return [...basePatrons];
+        localStorage.setItem('devshelf_confirmed_sponsor_v1', JSON.stringify(entry));
+      } catch (e) {}
     }
 
     async function initRemotePatrons() {
@@ -1741,6 +1755,10 @@
       const safeAvatar = getSafeAvatarUrl(cleanGithub);
       const safeUrl = getSafeUrl(url) || (cleanGithub ? `https://github.com/${encodeURIComponent(cleanGithub)}` : '');
 
+      // Phase 5 (honesty): checkout alone never creates a public patron.
+      // The ledger entry is created only after payment confirmation
+      // (webhook; manual reconciliation as fallback). We still record the
+      // order intent locally for the buyer's own confirmation modal.
       const newEntry = {
         id: 'patron-' + Date.now(),
         name,
@@ -1762,12 +1780,12 @@
         toolPitch,
         toolNotes,
         date: new Date().toISOString().split('T')[0],
-        comment: comment || 'Proud supporter of zero-paywall developer tooling!'
+        comment: comment || 'Proud supporter of zero-paywall developer tooling!',
+        status: 'pending-payment'
       };
 
-      saveSponsor(newEntry);
-      renderLeaderboard('all');
-      renderComments();
+      // Persist order intent only (NOT rendered as a patron). Used post-payment to drive confirmation.
+      try { localStorage.setItem('devshelf_pending_sponsor_v1', JSON.stringify(newEntry)); } catch (e) {}
 
       // Register partner order & trigger Slack/Discord alert on RitualDev Cloudflare Function
       try {
@@ -1838,7 +1856,7 @@
       let returnUrl = 'https://devshelf.ritualdev.in/sponsors.html';
       try {
         const u = new URL(window.location.origin + window.location.pathname);
-        u.searchParams.set('status', 'success');
+        u.searchParams.set('status', 'pending-review'); // Phase 5: return alone never proves payment; activation needs webhook/manual confirmation
         u.searchParams.set('amount', String(currentAmount));
         u.searchParams.set('currency', currentCurrency);
         u.searchParams.set('sponsor_name', name);
@@ -1963,7 +1981,10 @@
         dodoParams.set('tool_notes', toolNotes);
       }
 
-      const finalCheckoutUrl = `${DODO_BASE_URL}?${dodoParams.toString()}`;
+      // Phase 5: charge the selected tier's own Dodo product (never one
+      // $9 flex product for every tier). Amount params carry the tier price.
+      const tierKey = usd >= 79 ? 'enterprise' : usd >= 49 ? 'mcpPro' : usd >= 39 ? 'categoryTakeover' : usd >= 19 ? 'newsletterSpotlight' : 'starter';
+      const finalCheckoutUrl = `${checkoutUrlFor(tierKey)}?${dodoParams.toString()}`;
       window.open(finalCheckoutUrl, '_blank', 'noopener,noreferrer');
     }
 
@@ -2767,6 +2788,18 @@
       try {
         const params = new URLSearchParams(window.location.search);
         const status = params.get('status') || params.get('payment_status') || params.get('payment');
+        if (status === 'pending-review') {
+          // Phase 5: a return URL alone proves nothing about payment.
+          // Show an honest pending notice; the patron entry appears only
+          // after webhook/manual confirmation.
+          const notice = document.createElement('div');
+          notice.id = 'pending-sponsor-notice';
+          notice.className = 'fixed top-20 left-1/2 -translate-x-1/2 z-50 max-w-md w-[92%] p-4 rounded-xl bg-slate-900/95 border border-amber-500/40 text-amber-200 text-sm shadow-2xl';
+          notice.innerHTML = '<strong class="text-amber-300">Payment received â€” activation pending.</strong><br>Your patron entry is created automatically once Dodo confirms payment by webhook (usually within a minute). If it has not appeared shortly, email <a class="underline" href="mailto:security@ritualdev.in">security@ritualdev.in</a> with your receipt.';
+          document.body.appendChild(notice);
+          window.history.replaceState({}, document.title, window.location.pathname);
+          return;
+        }
         if (status !== 'success' && status !== 'completed') return;
 
         const rawAmount = parseFloat(params.get('amount') || params.get('amt') || '0');
@@ -2826,8 +2859,13 @@
           comment: comment || 'Proud supporter of zero-paywall developer tooling!'
         };
 
-        saveSponsor(verifiedEntry);
-        showCelebrationModal(verifiedEntry);
+        // Phase 5: a bare ?status=success return URL is NOT proof of
+        // payment (anyone can craft one). Never add a wall entry or a
+        // "Verified Backer" celebration from it; patrons are created
+        // only after webhook/manual confirmation. Keep the entry aside
+        // as unconfirmed intent for reconciliation.
+        try { localStorage.setItem('devshelf_unconfirmed_return_v1', JSON.stringify(verifiedEntry)); } catch (e) {}
+        return;
 
         // Fire confirmation email dispatch on return
         try {

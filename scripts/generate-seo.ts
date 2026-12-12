@@ -130,13 +130,23 @@ async function generateSeo() {
   }
   const categorySponsors: Record<string, any> = sponsorsData.categorySponsors || {};
 
+  // Phase 5: category sponsors render only while activeUntil is in the
+  // future; missing, unparseable, or past expiries fail closed.
+  function isCategorySponsorActive(sponsor: any): boolean {
+    const expiry = Date.parse(String(sponsor?.activeUntil ?? ""));
+    return Number.isFinite(expiry) && expiry > Date.now();
+  }
+
   function findCategorySponsor(tool: any): any | undefined {
     if (!tool) return undefined;
     const typeKey = (tool.type || "").toLowerCase();
-    if (categorySponsors[typeKey]) return categorySponsors[typeKey];
+    if (categorySponsors[typeKey] && isCategorySponsorActive(categorySponsors[typeKey])) {
+      return categorySponsors[typeKey];
+    }
 
     const catLower = (tool.category || "").toLowerCase();
     for (const [key, sponsor] of Object.entries(categorySponsors)) {
+      if (!isCategorySponsorActive(sponsor)) continue;
       if (catLower.includes(key) || key.includes(catLower)) {
         return sponsor;
       }
