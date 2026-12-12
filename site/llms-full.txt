@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 657 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3190,6 +3190,14 @@
 - **URL**: https://shipwren.dev
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shipwren-mobile-config-checker.html
 - **Description**: Checks Expo, iOS and Android config files for issues such as missing foreground-service permissions and vague permission prompts. Runs in the browser or offline without uploading files; findings need confirmation in the built app.
+
+### Sprite Atlas PNG & JSON Validator
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: The browser-based PNG and JSON validator can be used without an account or payment.
+- **Auth**: No account or key
+- **URL**: https://spritesheetmaker.io/sprite-atlas-png-json-validator
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sprite-atlas-png-json-validator.html
+- **Description**: Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
