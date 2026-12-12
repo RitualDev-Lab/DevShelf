@@ -693,5 +693,20 @@
     "license": "MIT",
     "featured": false,
     "tags": ["expo", "ios", "android", "mobile", "release", "testing"]
+  },
+  {
+    "name": "Sprite Atlas PNG & JSON Validator",
+    "url": "https://spritesheetmaker.io/sprite-atlas-png-json-validator",
+    "category": "Contract & Schema Testing",
+    "description": "Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser.",
+    "auth": "No account or key",
+    "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
+    "featured": false,
+    "tags": [
+      "game development",
+      "sprite atlases",
+      "json validation",
+      "browser tool"
+    ]
   }
 ]
