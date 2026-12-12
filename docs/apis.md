@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-131_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-132_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -109,7 +109,7 @@
 | [**Raploom MCP**](https://raploom.com/llms.txt) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private... |
 | [**FameMetric oEmbed**](https://famemetric.com/en/for-publishers) | 🟢 No Key | `Not published. The comparison response advertises a five-minute public cache.` | FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview. |
 
-### <a id="finance-crypto"></a>Finance & Crypto (12)
+### <a id="finance-crypto"></a>Finance & Crypto (13)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -125,6 +125,7 @@
 | [**BeliefState Company Coverage API**](https://beliefstate.ai/about#investor-thesis-coverage) | 🟢 No Key | `A fixed quota is not published. The coverage request is free and keyless.` | Public JSON listing the stocks with released BeliefState investor research, including ticker symbols, coverage counts, and observation dates. Developers can check which companies are covered before requesting research. The submitted API is the free coverage endpoint. Detailed research is... |
 | [**MacroDial Public Knowledge API**](https://macrodial.org/ai-resources) | 🟢 No Key | `No published fixed quota` | Free anonymous macro knowledge endpoints for product, methodology, module, and factor definitions. Submitted by MacroDial Team. |
 | [**Melega Space Public Read API**](https://melega.space/developers) | 🟢 No Key | `The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.` | Read the public beta endpoint catalogue and component status for Melega Space. The status endpoint returns component states and an observation timestamp. Example: https://melega.space/api/public/platform/status. Submitted by the Melega team on behalf of AMAAR ONE LTD. |
+| [**TronixRent TRON Resource Quotes**](https://tronix.rent/tron-energy-api) | 🟢 No Key | `No numeric quota is published in the linked API notes. No API key, wallet or payment is required to read the snapshot; this is not a claim of unlimited requests.` | Read current TRON Energy and Bandwidth package sizes, availability and rental estimates in TRX before a USDT (TRC-20) transfer. Reading a quote is free; it does not place an order, rent resources or send funds. |
 
 ### <a id="food-health"></a>Food & Health (3)
 

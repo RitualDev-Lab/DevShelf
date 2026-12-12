@@ -555,6 +555,11 @@ a {
   background-color: #ef4444;
 }
 
+.health-segment-unknown {
+  background-color: #64748b;
+  opacity: 0.45;
+}
+
 .health-tooltip {
   visibility: hidden;
   opacity: 0;

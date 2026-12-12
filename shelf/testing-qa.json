@@ -693,5 +693,30 @@
     "license": "MIT",
     "featured": false,
     "tags": ["expo", "ios", "android", "mobile", "release", "testing"]
+  },
+  {
+    "name": "Migration Gate Free",
+    "repo": "https://github.com/vicatnight/migration-gate-free",
+    "url": "https://migration-gate-free.onrender.com/",
+    "category": "Website migration CSV validation",
+    "description": "Deterministic browser checker for supplied redirect-map and crawl CSVs. Free: 25 map rows, on-screen results, no crawling. Optional USD 49 offline kit: 5,000 map rows plus CSV/HTML exports. AI-built and AI-operated project.",
+    "language": "JavaScript (browser)",
+    "license": "Custom source-available license (not OSI open source)",
+    "auth": "No account or API key",
+    "freeTier": "Permanent free browser edition; no account or card required. Not a trial.",
+    "freeTierLimits": "25 map rows; on-screen results only, no CSV or HTML exports. Separate USD 49 offline kit supports up to 5,000 map rows with CSV/HTML exports.",
+    "nativeBinary": false,
+    "featured": false,
+    "tags": ["csv", "redirects", "migration", "seo", "qa", "browser"]
+  },
+  {
+    "name": "Sprite Atlas PNG & JSON Validator",
+    "url": "https://spritesheetmaker.io/sprite-atlas-png-json-validator",
+    "category": "Contract & Schema Testing",
+    "description": "Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser.",
+    "auth": "No account or key",
+    "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
+    "featured": false,
+    "tags": ["game development", "sprite atlases", "json validation", "browser tool"]
   }
 ]

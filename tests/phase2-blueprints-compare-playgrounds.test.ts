@@ -20,7 +20,9 @@ describe("Phase 2: Named Stack Blueprints, Comparison Matrix & Live API Playgrou
     assert.ok(appJs.includes("renderStackMermaidBlock"));
     assert.ok(appJs.includes("stackName"));
     assert.ok(appJs.includes("GitHub Stars:"));
-    assert.ok(appJs.includes("Last Commit:"));
+    // Phase 5 matrix shows maintenance status (grade + last-commit date when known).
+    assert.ok(appJs.includes("Maintenance:"));
+    assert.ok(appJs.includes("lastCommit"));
     assert.ok(appJs.includes("Self-Hosting:"));
     assert.ok(appJs.includes("Free-Tier Limit:"));
 

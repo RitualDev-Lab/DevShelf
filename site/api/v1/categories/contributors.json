@@ -1,6 +1,6 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-09T06:07:18.834Z",
+  "updatedAt": "2026-12-12T10:46:16.989Z",
   "slug": "contributors",
   "name": "Contributors Wanted / Up for Grabs",
   "count": 31,
@@ -16,6 +16,15 @@
       "type": "contributors",
       "section": "Contributors Wanted",
       "alternativeTo": "Cursor / Sublime Text",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.663Z",
+        "latencyMs": 333,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.663Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -38,6 +47,15 @@
       "language": "Rust",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.776Z",
+        "latencyMs": 420,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.776Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -61,6 +79,15 @@
       "type": "contributors",
       "section": "Contributors Wanted",
       "alternativeTo": "PowerShell / Zsh",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.734Z",
+        "latencyMs": 368,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.734Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -83,6 +110,15 @@
       "language": "TypeScript / Go",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.792Z",
+        "latencyMs": 424,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.792Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -93,7 +129,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "ast-grep",
@@ -105,6 +141,15 @@
       "language": "Rust",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.751Z",
+        "latencyMs": 375,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.751Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -127,6 +172,15 @@
       "language": "Go",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.875Z",
+        "latencyMs": 401,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.875Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -149,6 +203,15 @@
       "language": "Go",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:24.826Z",
+        "latencyMs": 321,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:24.826Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -172,6 +235,16 @@
       "type": "contributors",
       "section": "Contributors Wanted",
       "alternativeTo": "iTerm2 / Warp Pro",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.090Z",
+        "latencyMs": 535,
+        "redirectUrl": "https://github.com/wezterm/wezterm",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.090Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -194,6 +267,16 @@
       "language": "Go",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.232Z",
+        "latencyMs": 569,
+        "redirectUrl": "https://github.com/apache/casbin",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.232Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -220,6 +303,15 @@
       ],
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.108Z",
+        "latencyMs": 374,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.108Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 7.8,
@@ -246,6 +338,15 @@
       ],
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.092Z",
+        "latencyMs": 340,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.092Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 7.8,
@@ -268,6 +369,15 @@
       "language": "TypeScript",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.140Z",
+        "latencyMs": 364,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.140Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -278,7 +388,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Excalidraw",
@@ -290,6 +400,15 @@
       "language": "TypeScript",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.129Z",
+        "latencyMs": 337,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.129Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -312,6 +431,16 @@
       "language": "TypeScript",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.411Z",
+        "latencyMs": 584,
+        "redirectUrl": "https://github.com/calcom/cal.diy",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.411Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -334,6 +463,15 @@
       "language": "TypeScript",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.236Z",
+        "latencyMs": 361,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.236Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -358,6 +496,15 @@
       "section": "Contributors Wanted",
       "alternativeTo": "Salesforce / HubSpot CRM",
       "dockerCompose": "services:\n  twenty:\n    image: twentycrm/twenty:latest\n    container_name: twenty\n    restart: unless-stopped\n    ports:\n      - \"3000:3000\"",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.424Z",
+        "latencyMs": 333,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.424Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -380,6 +527,15 @@
       "language": "JavaScript",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.478Z",
+        "latencyMs": 385,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.478Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -390,7 +546,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Chatwoot",
@@ -402,6 +558,15 @@
       "language": "Ruby / Vue",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.521Z",
+        "latencyMs": 413,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.521Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -424,6 +589,15 @@
       "language": "Flutter / Rust",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.518Z",
+        "latencyMs": 388,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.518Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -434,7 +608,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Affine",
@@ -446,6 +620,15 @@
       "language": "TypeScript / Rust",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.475Z",
+        "latencyMs": 335,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.475Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -456,7 +639,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Dub.co",
@@ -468,6 +651,16 @@
       "language": "TypeScript",
       "type": "contributors",
       "section": "Contributors Wanted",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:25.644Z",
+        "latencyMs": 412,
+        "redirectUrl": "https://github.com/dubinc/dub.link",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:25.644Z",
       "tokenFootprint": 100,
       "compactedTokens": 35,
       "sandboxScore": 9,
@@ -541,7 +734,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "AgentShield (Good First Issues)",
@@ -573,7 +766,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "DBShield (Good First Issues)",
@@ -605,7 +798,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "SkillPrism (Good First Issues)",
@@ -637,7 +830,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "PromptShield (Good First Issues)",
@@ -669,7 +862,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "FinePrintAI (Good First Issues)",
@@ -701,7 +894,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "mcp-builder-kit (Good First Issues)",
@@ -733,7 +926,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Poly (Good First Issues)",
@@ -765,7 +958,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Awesome AI Agent Security (Good First Issues)",
@@ -797,7 +990,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     }
   ]
 }

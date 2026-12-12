@@ -1,9 +1,9 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-09T06:07:18.834Z",
+  "updatedAt": "2026-12-12T10:46:16.989Z",
   "slug": "apis",
   "name": "Free Public APIs",
-  "count": 131,
+  "count": 132,
   "items": [
     {
       "name": "Left Unsaid Public Site Information",
@@ -26,7 +26,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open-Meteo",
@@ -44,6 +44,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.357Z",
+        "latencyMs": 92,
+        "redirectUrl": "https://open-meteo.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.357Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -54,7 +64,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "GroqCloud Free Tier",
@@ -71,6 +81,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.503Z",
+        "latencyMs": 235,
+        "redirectUrl": "https://console.groq.com/home",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.503Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -81,7 +101,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "JSONPlaceholder",
@@ -98,6 +118,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.401Z",
+        "latencyMs": 44,
+        "redirectUrl": "https://jsonplaceholder.typicode.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.401Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -108,7 +138,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Hugging Face Serverless Inference",
@@ -125,6 +155,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.645Z",
+        "latencyMs": 267,
+        "redirectUrl": "https://huggingface.co/docs/inference-providers/index",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.645Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -135,7 +175,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "ipapi.co",
@@ -153,6 +193,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.454Z",
+        "latencyMs": 52,
+        "redirectUrl": "https://ipapi.co/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.454Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -163,7 +213,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "CoinGecko Free API",
@@ -180,6 +230,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:06.632Z",
+        "latencyMs": 227,
+        "redirectUrl": "https://www.coingecko.com/en/api",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.632Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -190,7 +250,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Rest Countries",
@@ -208,6 +268,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.585Z",
+        "latencyMs": 158,
+        "redirectUrl": "https://restcountries.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.585Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -218,7 +288,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "PokeAPI",
@@ -236,6 +306,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.521Z",
+        "latencyMs": 85,
+        "redirectUrl": "https://pokeapi.co/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.521Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -246,7 +326,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open Library",
@@ -263,6 +343,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.726Z",
+        "latencyMs": 271,
+        "redirectUrl": "https://openlibrary.org/verify_human?next=/developers/api",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.726Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -273,7 +363,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "ReqRes",
@@ -290,6 +380,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.158Z",
+        "latencyMs": 675,
+        "redirectUrl": "https://reqres.in/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.158Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -300,7 +400,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "ipify",
@@ -317,6 +417,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.538Z",
+        "latencyMs": 53,
+        "redirectUrl": "https://www.ipify.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.538Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -327,7 +437,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "DummyJSON",
@@ -344,6 +454,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.561Z",
+        "latencyMs": 58,
+        "redirectUrl": "https://dummyjson.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.561Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -354,7 +474,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Nominatim OpenStreetMap",
@@ -372,6 +492,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.614Z",
+        "latencyMs": 93,
+        "redirectUrl": "https://nominatim.openstreetmap.org/ui/search.html",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.614Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -382,7 +512,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "ExchangeRate-API",
@@ -399,6 +529,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.600Z",
+        "latencyMs": 61,
+        "redirectUrl": "https://www.exchangerate-api.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.600Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -409,7 +549,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Cat Facts",
@@ -426,6 +566,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.694Z",
+        "latencyMs": 133,
+        "redirectUrl": "https://catfact.ninja/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.694Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -436,7 +586,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Dog API",
@@ -453,6 +603,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.810Z",
+        "latencyMs": 225,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.810Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -463,7 +622,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Frankfurter",
@@ -480,6 +639,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.263Z",
+        "latencyMs": 663,
+        "redirectUrl": "https://api.frankfurter.dev/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.263Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -490,7 +659,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "NASA Open APIs",
@@ -507,6 +676,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.701Z",
+        "latencyMs": 87,
+        "redirectUrl": "https://api.nasa.gov/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.701Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -517,7 +696,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open Food Facts",
@@ -534,6 +713,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.783Z",
+        "latencyMs": 1151,
+        "redirectUrl": "https://world.openfoodfacts.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.783Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -544,7 +733,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open Brewery DB",
@@ -561,6 +750,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:06.816Z",
+        "latencyMs": 171,
+        "redirectUrl": "https://www.openbrewerydb.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.816Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -571,7 +770,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Rick and Morty API",
@@ -588,6 +787,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.963Z",
+        "latencyMs": 268,
+        "redirectUrl": "https://rickandmortyapi.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.963Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -598,7 +807,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Gutendex",
@@ -615,6 +824,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:06.970Z",
+        "latencyMs": 269,
+        "redirectUrl": "https://gutendex.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.970Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -625,7 +844,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "7Timer!",
@@ -642,6 +861,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.395Z",
+        "latencyMs": 669,
+        "redirectUrl": "http://www.7timer.info/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.395Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -652,7 +881,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "IP-API",
@@ -669,6 +898,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:06.990Z",
+        "latencyMs": 179,
+        "redirectUrl": "https://ip-api.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:06.990Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -679,7 +918,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Dictionary API",
@@ -696,6 +935,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:07.012Z",
+        "latencyMs": 196,
+        "redirectUrl": "https://api.dictionaryapi.dev/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.012Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -706,7 +955,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "RoboHash",
@@ -723,6 +972,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.166Z",
+        "latencyMs": 203,
+        "redirectUrl": "https://robohash.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.166Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -733,7 +992,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "DiceBear",
@@ -750,6 +1009,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.108Z",
+        "latencyMs": 138,
+        "redirectUrl": "https://www.dicebear.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.108Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -760,7 +1029,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Universities List API",
@@ -777,6 +1046,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.391Z",
+        "latencyMs": 401,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.391Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -787,7 +1065,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Zippopotam.us",
@@ -804,6 +1082,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.154Z",
+        "latencyMs": 142,
+        "redirectUrl": "https://www.zippopotam.us/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.154Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -814,7 +1102,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Chuck Norris Jokes API",
@@ -831,6 +1119,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.428Z",
+        "latencyMs": 320,
+        "redirectUrl": "https://api.chucknorris.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.428Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -841,7 +1139,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Bored API",
@@ -858,6 +1156,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:07.410Z",
+        "latencyMs": 256,
+        "redirectUrl": "https://bored-api.appbrewery.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:07.410Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -868,7 +1176,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Agify.io",
@@ -885,6 +1193,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.063Z",
+        "latencyMs": 897,
+        "redirectUrl": "https://agify.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.063Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -895,7 +1213,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Genderize.io",
@@ -912,6 +1230,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.371Z",
+        "latencyMs": 1108,
+        "redirectUrl": "https://genderize.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.371Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -922,7 +1250,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Nationalize.io",
@@ -939,6 +1267,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.707Z",
+        "latencyMs": 1315,
+        "redirectUrl": "https://nationalize.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.707Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -949,7 +1287,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "RandomUser.me",
@@ -966,6 +1304,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.395Z",
+        "latencyMs": 1000,
+        "redirectUrl": "https://randomuser.me/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.395Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -976,7 +1324,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Httpbin.org",
@@ -993,6 +1341,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.450Z",
+        "latencyMs": 1040,
+        "redirectUrl": "https://httpbin.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.450Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1003,7 +1361,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "RequestBin",
@@ -1020,6 +1378,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.018Z",
+        "latencyMs": 1589,
+        "redirectUrl": "https://pipedream.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.018Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1030,7 +1398,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Postman Echo",
@@ -1047,6 +1415,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.699Z",
+        "latencyMs": 916,
+        "redirectUrl": "https://www.postman.com/postman/workspace/published-postman-templates/documentation/631643-f695cab7-6878-eb55-7943-ad88e1ccfd65?ctx=documentation",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.699Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1057,7 +1435,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "JSONBin.io",
@@ -1075,6 +1453,16 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "PARKED_DOMAIN",
+        "checkedAt": "2026-11-22T04:56:08.891Z",
+        "latencyMs": 828,
+        "redirectUrl": "https://jsonbin.io/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.891Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -1085,7 +1473,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Mocky.io",
@@ -1103,6 +1491,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "DNS_OR_NETWORK",
+        "checkedAt": "2026-11-22T04:56:12.669Z",
+        "latencyMs": 296,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.669Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1113,7 +1510,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Beeceptor",
@@ -1130,6 +1527,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.593Z",
+        "latencyMs": 198,
+        "redirectUrl": "https://beeceptor.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.593Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1140,7 +1547,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Binlist",
@@ -1157,6 +1564,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.556Z",
+        "latencyMs": 106,
+        "redirectUrl": "https://binlist.net/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.556Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1167,7 +1584,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Hacker News Firebase API",
@@ -1184,6 +1601,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.887Z",
+        "latencyMs": 331,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.887Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1194,7 +1620,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Dev.to API",
@@ -1211,6 +1637,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.868Z",
+        "latencyMs": 274,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.868Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -1221,7 +1656,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Reddit JSON API",
@@ -1238,6 +1673,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.029Z",
+        "latencyMs": 330,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.029Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1248,7 +1692,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Wikipedia REST API",
@@ -1266,6 +1710,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": 404,
+        "checkedAt": "2026-11-22T04:56:08.846Z",
+        "latencyMs": 139,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.846Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1276,7 +1729,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Wikidata SPARQL API",
@@ -1293,6 +1746,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:08.916Z",
+        "latencyMs": 70,
+        "redirectUrl": "https://query.wikidata.org/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.916Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1303,7 +1766,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Archive.org API",
@@ -1320,6 +1783,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:08.967Z",
+        "latencyMs": 99,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:08.967Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1330,7 +1802,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Geocode.xyz",
@@ -1347,6 +1819,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.317Z",
+        "latencyMs": 430,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.317Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1357,7 +1838,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Sunrise-Sunset.org API",
@@ -1374,6 +1855,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.037Z",
+        "latencyMs": 146,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.037Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1384,7 +1874,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "USGS Earthquake API",
@@ -1402,6 +1892,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "DNS_OR_NETWORK",
+        "checkedAt": "2026-11-22T04:56:12.861Z",
+        "latencyMs": 11,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.861Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1412,7 +1911,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "OpenSky Network API",
@@ -1430,6 +1929,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": 404,
+        "checkedAt": "2026-11-22T04:56:09.459Z",
+        "latencyMs": 492,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.459Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1440,7 +1948,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "TVMaze API",
@@ -1457,6 +1965,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.551Z",
+        "latencyMs": 532,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.551Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1467,7 +1984,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "The Movie Database (TMDB) API",
@@ -1485,6 +2002,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "PARKED_DOMAIN",
+        "checkedAt": "2026-11-22T04:56:09.104Z",
+        "latencyMs": 75,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.104Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -1495,7 +2021,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "AniList GraphQL API",
@@ -1512,6 +2038,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.127Z",
+        "latencyMs": 90,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.127Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1522,7 +2057,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Jikan API",
@@ -1539,6 +2074,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.364Z",
+        "latencyMs": 260,
+        "redirectUrl": "https://jikan.moe/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.364Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1549,7 +2094,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open Trivia DB",
@@ -1566,6 +2111,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.372Z",
+        "latencyMs": 245,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.372Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1576,7 +2130,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "xkcd JSON API",
@@ -1593,6 +2147,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.645Z",
+        "latencyMs": 328,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.645Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1603,7 +2166,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "PoetryDB",
@@ -1620,6 +2183,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.939Z",
+        "latencyMs": 575,
+        "redirectUrl": "https://poetrydb.org/index.html",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.939Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1630,7 +2203,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Quotable API",
@@ -1647,6 +2220,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:09.721Z",
+        "latencyMs": 349,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:09.721Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1657,7 +2239,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Advice Slip API",
@@ -1674,6 +2256,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.002Z",
+        "latencyMs": 543,
+        "redirectUrl": "https://api.adviceslip.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.002Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1684,7 +2276,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Cataas (Cat as a service)",
@@ -1701,6 +2293,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.212Z",
+        "latencyMs": 661,
+        "redirectUrl": "https://cataas.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.212Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1711,7 +2313,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "RandomFox API",
@@ -1728,6 +2330,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.007Z",
+        "latencyMs": 362,
+        "redirectUrl": "https://randomfox.ca/floof/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.007Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1738,7 +2350,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Shibe.Online",
@@ -1756,6 +2368,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "DNS_OR_NETWORK",
+        "checkedAt": "2026-11-22T04:56:13.344Z",
+        "latencyMs": 113,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.344Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1766,7 +2387,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "FishWatch API",
@@ -1783,6 +2404,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.393Z",
+        "latencyMs": 454,
+        "redirectUrl": "https://www.fisheries.noaa.gov/topic/sustainable-seafood",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.393Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1793,7 +2424,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "SpaceX REST API",
@@ -1810,6 +2441,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.325Z",
+        "latencyMs": 322,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.325Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1820,7 +2460,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Launch Library 2",
@@ -1837,6 +2477,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.339Z",
+        "latencyMs": 332,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.339Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1847,7 +2496,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Solar System OpenData API",
@@ -1864,6 +2513,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:11.569Z",
+        "latencyMs": 1357,
+        "redirectUrl": "https://api.le-systeme-solaire.net/en/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:11.569Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1874,7 +2533,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "QR Code Generator API",
@@ -1891,6 +2550,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:11.388Z",
+        "latencyMs": 1063,
+        "redirectUrl": "https://goqr.me/api/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:11.388Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1901,7 +2570,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "URLhaus Malware API",
@@ -1918,6 +2587,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.560Z",
+        "latencyMs": 221,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.560Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1928,7 +2606,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Have I Been Pwned Pwned Passwords",
@@ -1945,6 +2623,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.458Z",
+        "latencyMs": 65,
+        "redirectUrl": "https://haveibeenpwned.com/API/v3",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.458Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1955,7 +2643,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Coinpaprika API",
@@ -1972,6 +2660,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.567Z",
+        "latencyMs": 109,
+        "redirectUrl": "https://docs.coinpaprika.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.567Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -1982,7 +2680,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "CryptoCompare API",
@@ -2000,6 +2698,16 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": 401,
+        "checkedAt": "2026-11-22T04:56:10.596Z",
+        "latencyMs": 36,
+        "redirectUrl": "https://min-api.cryptocompare.com/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.596Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -2010,7 +2718,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open-Meteo Air Quality",
@@ -2027,6 +2735,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.671Z",
+        "latencyMs": 104,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.671Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2037,7 +2754,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open Library Covers API",
@@ -2054,6 +2771,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.725Z",
+        "latencyMs": 129,
+        "redirectUrl": "https://openlibrary.org/verify_human?next=/dev/docs/api/covers",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.725Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2064,7 +2791,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Meme Generator API",
@@ -2081,6 +2808,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.709Z",
+        "latencyMs": 38,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.709Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2091,7 +2827,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "JokeAPI",
@@ -2108,6 +2844,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:11.516Z",
+        "latencyMs": 807,
+        "redirectUrl": "https://jokeapi.dev/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:11.516Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2118,7 +2864,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Deck of Cards API",
@@ -2135,6 +2881,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:10.926Z",
+        "latencyMs": 201,
+        "redirectUrl": "https://deckofcardsapi.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:10.926Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2145,7 +2901,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Open Source Licenses API",
@@ -2162,6 +2918,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:11.053Z",
+        "latencyMs": 127,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:11.053Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2172,7 +2937,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "REST Countries v3",
@@ -2189,6 +2954,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:11.742Z",
+        "latencyMs": 689,
+        "redirectUrl": "https://gitlab.com/restcountries/restcountries",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:11.742Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2199,7 +2974,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Carbon Interface API",
@@ -2216,6 +2991,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:11.748Z",
+        "latencyMs": 359,
+        "redirectUrl": "https://www.carboninterface.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:11.748Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -2226,7 +3011,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Genderize API",
@@ -2244,6 +3029,16 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": 422,
+        "checkedAt": "2026-11-22T04:56:12.167Z",
+        "latencyMs": 650,
+        "redirectUrl": "https://api.genderize.io/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.167Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2254,7 +3049,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Agify API",
@@ -2272,6 +3067,16 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": 422,
+        "checkedAt": "2026-11-22T04:56:12.234Z",
+        "latencyMs": 665,
+        "redirectUrl": "https://api.agify.io/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.234Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2282,7 +3087,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Nationalize API",
@@ -2300,6 +3105,16 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": 422,
+        "checkedAt": "2026-11-22T04:56:12.516Z",
+        "latencyMs": 774,
+        "redirectUrl": "https://api.nationalize.io/",
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.516Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2310,7 +3125,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Public APIs Index",
@@ -2328,6 +3143,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "down",
+        "ok": false,
+        "httpStatus": "DNS_OR_NETWORK",
+        "checkedAt": "2026-11-22T04:56:15.518Z",
+        "latencyMs": 2,
+        "consecutiveFailures": 2
+      },
+      "lastCheckedAt": "2026-11-22T04:56:15.518Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2338,7 +3162,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "ipinfo.io Lite",
@@ -2355,6 +3179,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.330Z",
+        "latencyMs": 181,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.330Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -2365,7 +3198,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Big Data Cloud Free IP",
@@ -2382,6 +3215,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.326Z",
+        "latencyMs": 159,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.326Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2392,7 +3234,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Free Dictionary",
@@ -2409,6 +3251,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:12.317Z",
+        "latencyMs": 83,
+        "redirectUrl": "https://dictionaryapi.dev/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.317Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2419,7 +3271,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Bored API Mirror",
@@ -2436,6 +3288,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.742Z",
+        "latencyMs": 425,
+        "redirectUrl": "https://www.boredapi.com/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.742Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2446,7 +3308,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Corporate Bullshit Generator",
@@ -2463,6 +3325,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.515Z",
+        "latencyMs": 189,
+        "redirectUrl": "https://corporatebs-generator.sameerkumar.website/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.515Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2473,7 +3345,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Evil Insult Generator",
@@ -2490,6 +3362,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:12.439Z",
+        "latencyMs": 109,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.439Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2500,7 +3381,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Geek Jokes API",
@@ -2517,6 +3398,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.615Z",
+        "latencyMs": 176,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.615Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2527,7 +3417,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Kanye Rest",
@@ -2544,6 +3434,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.655Z",
+        "latencyMs": 140,
+        "redirectUrl": "https://kanye.rest/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.655Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2554,7 +3454,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Tronald Dump API",
@@ -2571,6 +3471,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:13.552Z",
+        "latencyMs": 1036,
+        "redirectUrl": "https://www.tronalddump.io/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.552Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2581,7 +3491,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "FoxPics",
@@ -2598,6 +3508,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.693Z",
+        "latencyMs": 78,
+        "redirectUrl": "https://randomfox.ca/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.693Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2608,7 +3528,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Court Rules",
@@ -2621,6 +3541,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.894Z",
+        "latencyMs": 239,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.894Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9,
@@ -2631,7 +3560,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Arcmira: YouTube Transcript Search",
@@ -2644,6 +3573,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:13.459Z",
+        "latencyMs": 790,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.459Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -2654,7 +3592,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Caption-Pack API",
@@ -2671,6 +3609,15 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:12.801Z",
+        "latencyMs": 107,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.801Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2681,7 +3628,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Invokely",
@@ -2694,6 +3641,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:13.467Z",
+        "latencyMs": 725,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.467Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -2704,7 +3660,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "CurlShot",
@@ -2717,6 +3673,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:13.548Z",
+        "latencyMs": 746,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.548Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9,
@@ -2727,7 +3692,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "CareJobs.Now Open Healthcare Jobs and Pay Data",
@@ -2740,6 +3705,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 429,
+        "checkedAt": "2026-11-22T04:56:12.947Z",
+        "latencyMs": 86,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:12.947Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2750,7 +3724,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "QuelLLM",
@@ -2764,6 +3738,16 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:14.051Z",
+        "latencyMs": 1157,
+        "redirectUrl": "https://quelllm.fr/api/index.html",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:14.051Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2774,7 +3758,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "unicum.gg",
@@ -2788,6 +3772,15 @@
       "status": "Needs Maintenance",
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "bot_challenge",
+        "ok": true,
+        "httpStatus": 403,
+        "checkedAt": "2026-11-22T04:56:13.017Z",
+        "latencyMs": 70,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.017Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2798,7 +3791,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "AgentSandboxes",
@@ -2811,6 +3804,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:16.614Z",
+        "latencyMs": 3596,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:16.614Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2821,7 +3823,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Agent Wallet Index",
@@ -2834,6 +3836,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:14.816Z",
+        "latencyMs": 1472,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:14.816Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2844,7 +3855,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "CreditUnions",
@@ -2857,6 +3868,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:14.008Z",
+        "latencyMs": 549,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:14.008Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2867,7 +3887,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Bucketlist.nl Dream of the Day",
@@ -2880,6 +3900,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:14.089Z",
+        "latencyMs": 622,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:14.089Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2890,7 +3919,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Datacircle",
@@ -2907,6 +3936,16 @@
       ],
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:13.877Z",
+        "latencyMs": 329,
+        "redirectUrl": "https://datacircle.dev/",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.877Z",
       "tokenFootprint": 110,
       "compactedTokens": 39,
       "sandboxScore": 9.3,
@@ -2917,7 +3956,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "链小知区块链 (Lianxiaozhi)",
@@ -2930,6 +3969,15 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "healthy",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:13.797Z",
+        "latencyMs": 245,
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:13.797Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2940,7 +3988,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "BeliefState Company Coverage API",
@@ -2953,6 +4001,16 @@
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
+      "linkHealth": {
+        "status": "redirected",
+        "ok": true,
+        "httpStatus": 200,
+        "checkedAt": "2026-11-22T04:56:17.646Z",
+        "latencyMs": 3848,
+        "redirectUrl": "https://beliefstate.ai/about",
+        "consecutiveFailures": 0
+      },
+      "lastCheckedAt": "2026-11-22T04:56:17.646Z",
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
@@ -2963,7 +4021,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Cloudbrowser REST API",
@@ -2986,7 +4044,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Anansi Haven (hosted remote MCP server)",
@@ -3009,7 +4067,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "MacroDial Public Knowledge API",
@@ -3032,7 +4090,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "FairValid Customer API and MCP Integration",
@@ -3086,7 +4144,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Melega Space Public Read API",
@@ -3109,7 +4167,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "IQInsight MCP",
@@ -3132,7 +4190,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Pool Care Calculators MCP",
@@ -3155,7 +4213,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "WordSearchClub MCP",
@@ -3178,7 +4236,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "JotOak MCP",
@@ -3201,7 +4259,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Raploom MCP",
@@ -3224,7 +4282,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Bigger vs Measurements MCP",
@@ -3247,7 +4305,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "FameMetric oEmbed",
@@ -3270,7 +4328,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Nameidea MCP",
@@ -3293,7 +4351,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Keenable",
@@ -3315,7 +4373,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "MAILALO Public Discovery API",
@@ -3349,7 +4407,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "Giky API Model Catalog",
@@ -3380,7 +4438,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "GimmeProxy",
@@ -3410,7 +4468,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "500Toolbox",
@@ -3437,7 +4495,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
     },
     {
       "name": "G Maps Crawl Search API",
@@ -3470,7 +4528,30 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-09"
+      "lastCommit": "2026-12-12"
+    },
+    {
+      "name": "TronixRent TRON Resource Quotes",
+      "category": "Finance & Crypto",
+      "description": "Read current TRON Energy and Bandwidth package sizes, availability and rental estimates in TRX before a USDT (TRC-20) transfer. Reading a quote is free; it does not place an order, rent resources or send funds.",
+      "url": "https://tronix.rent/tron-energy-api",
+      "auth": "No Key",
+      "cors": "No cross-origin access observed for an ordinary GET from https://example.org (no Access-Control-Allow-Origin response header). Use a server-side client.",
+      "rateLimit": "No numeric quota is published in the linked API notes. No API key, wallet or payment is required to read the snapshot; this is not a claim of unlimited requests.",
+      "https": true,
+      "type": "api",
+      "section": "Free & Public APIs",
+      "tokenFootprint": 135,
+      "compactedTokens": 47,
+      "sandboxScore": 9.3,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-12"
     }
   ]
 }
