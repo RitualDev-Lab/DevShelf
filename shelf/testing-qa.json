@@ -702,11 +702,6 @@
     "auth": "No account or key",
     "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
     "featured": false,
-    "tags": [
-      "game development",
-      "sprite atlases",
-      "json validation",
-      "browser tool"
-    ]
+    "tags": ["game development", "sprite atlases", "json validation", "browser tool"]
   }
 ]
