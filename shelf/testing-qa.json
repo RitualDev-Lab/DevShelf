@@ -695,7 +695,6 @@
     "tags": ["expo", "ios", "android", "mobile", "release", "testing"]
   },
   {
-<<<<<<< HEAD
     "name": "Migration Gate Free",
     "repo": "https://github.com/vicatnight/migration-gate-free",
     "url": "https://migration-gate-free.onrender.com/",
@@ -709,7 +708,8 @@
     "nativeBinary": false,
     "featured": false,
     "tags": ["csv", "redirects", "migration", "seo", "qa", "browser"]
-=======
+  },
+  {
     "name": "Sprite Atlas PNG & JSON Validator",
     "url": "https://spritesheetmaker.io/sprite-atlas-png-json-validator",
     "category": "Contract & Schema Testing",
@@ -718,6 +718,5 @@
     "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
     "featured": false,
     "tags": ["game development", "sprite atlases", "json validation", "browser tool"]
->>>>>>> origin/main
   }
 ]
