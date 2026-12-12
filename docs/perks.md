@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Perks](https://img.shields.io/badge/Perks-30_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Perks](https://img.shields.io/badge/Perks-31_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [Cloud Credits & Infrastructure](#cloud-credits-infrastructure) • [Developer Tools & IDEs](#developer-tools-ides) • [Observability, CI & Testing](#observability-ci-testing) • [Open Source Sponsorship](#open-source-sponsorship) • [Student & Education Packs](#student-education-packs)
@@ -33,7 +33,7 @@
 | [**Fira Code**](https://github.com/tonsky/FiraCode) | 🎁 **Free download (SIL Open Font License 1.1)** | Free to use under OFL 1.1 | [Claim Perk](https://github.com/tonsky/FiraCode) |
 | [**Cascadia Code**](https://github.com/microsoft/cascadia-code) | 🎁 **Free download (SIL Open Font License 1.1)** | Free to use under OFL 1.1 | [Claim Perk](https://github.com/microsoft/cascadia-code) |
 
-### <a id="observability-ci-testing"></a>Observability, CI & Testing (4)
+### <a id="observability-ci-testing"></a>Observability, CI & Testing (5)
 
 | Perk & Provider | Value & Benefits | Eligibility | Links |
 | :--- | :--- | :--- | :---: |
@@ -41,6 +41,7 @@
 | [**Datadog for Open Source**](https://www.datadoghq.com/partner/open-source) | 🎁 **Free Datadog Pro Account ($180+/host/yr)** | Non-commercial OSI-approved open source projects | [Claim Perk](https://www.datadoghq.com/partner/open-source) |
 | [**BrowserStack Open Source**](https://www.browserstack.com/open-source) | 🎁 **Free Unlimited Live & Automate Testing ($348+/yr)** | Public open-source repository with active development | [Claim Perk](https://www.browserstack.com/open-source) |
 | [**Docker Open Source Community**](https://www.docker.com/community/open-source/application) | 🎁 **Free Docker Hub Team Tier ($108+/yr value)** | Active OSI-compliant open-source projects | [Claim Perk](https://www.docker.com/community/open-source/application) |
+| [**12happy for Open Source**](https://www.12hpy.com/open-source) | 🎁 **12 months of the Pro plan at no cost, renewed while the project is active ($180/yr value)** | Maintainers of public repositories under an OSI-approved or FSF-free license with a commit in the last 90 days | [Claim Perk](https://www.12hpy.com/open-source) |
 
 ### <a id="open-source-sponsorship"></a>Open Source Sponsorship (10)
 

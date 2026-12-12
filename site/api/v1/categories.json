@@ -1,6 +1,6 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-12T10:46:16.989Z",
+  "updatedAt": "2026-12-12T10:50:01.752Z",
   "totalCategories": 8,
   "categories": [
     {
@@ -36,7 +36,7 @@
     {
       "slug": "perks",
       "name": "Developer Perks & Startup Credits",
-      "count": 30,
+      "count": 31,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/perks.json"
     },
     {
