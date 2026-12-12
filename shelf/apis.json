@@ -1431,5 +1431,15 @@
     "https": true,
     "statusTags": ["Rate-Limited", "No Card Required"],
     "tags": ["maps", "search", "mcp", "openapi"]
+  },
+  {
+    "name": "TronixRent TRON Resource Quotes",
+    "category": "Finance & Crypto",
+    "description": "Read current TRON Energy and Bandwidth package sizes, availability and rental estimates in TRX before a USDT (TRC-20) transfer. Reading a quote is free; it does not place an order, rent resources or send funds.",
+    "url": "https://tronix.rent/tron-energy-api",
+    "auth": "No Key",
+    "cors": "No cross-origin access observed for an ordinary GET from https://example.org (no Access-Control-Allow-Origin response header). Use a server-side client.",
+    "rateLimit": "No numeric quota is published in the linked API notes. No API key, wallet or payment is required to read the snapshot; this is not a claim of unlimited requests.",
+    "https": true
   }
 ]

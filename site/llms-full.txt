@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4246,6 +4246,14 @@ This is a public Streamable...
 - **URL**: https://gmapscrawl.com/google-maps-scraper-api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/g-maps-crawl-search-api.html
 - **Description**: Search public Google Maps business listings by keyword and location via REST (POST https://gmapscrawl.com/api/v1/search) or hosted MCP returning up to 20 structured business records per request (OpenAPI at https://gmapscrawl.com/api/v1/openapi.json, docs at https://gmapscrawl.com/docs).
+
+### TronixRent TRON Resource Quotes
+- **Category**: Finance & Crypto
+- **Pricing Model**: No numeric quota is published in the linked API notes. No API key, wallet or payment is required to read the snapshot; this is not a claim of unlimited requests.
+- **Auth**: No Key
+- **URL**: https://tronix.rent/tron-energy-api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tronixrent-tron-resource-quotes.html
+- **Description**: Read current TRON Energy and Bandwidth package sizes, availability and rental estimates in TRX before a USDT (TRC-20) transfer. Reading a quote is free; it does not place an order, rent resources or send funds.
 
 ### Supabase
 - **Category**: Databases & BaaS
