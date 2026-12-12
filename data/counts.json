@@ -1,17 +1,17 @@
 {
-  "totalCount": 659,
-  "milestone": "650+",
-  "exactCount": 659,
+  "totalCount": 666,
+  "milestone": "660+",
+  "exactCount": 666,
   "shelfCounts": {
-    "ai-tools.json": 125,
-    "apis.json": 132,
+    "ai-tools.json": 127,
+    "apis.json": 133,
     "boilerplates.json": 43,
-    "cli-tools.json": 151,
+    "cli-tools.json": 153,
     "contributors-wanted.json": 31,
     "free-cloud.json": 75,
     "perks.json": 31,
-    "testing-qa.json": 71
+    "testing-qa.json": 73
   },
-  "reposCount": 421,
-  "updatedAt": "2026-12-12T10:50:05.093Z"
+  "reposCount": 427,
+  "updatedAt": "2026-12-12T10:56:56.354Z"
 }

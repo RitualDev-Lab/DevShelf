@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-132_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-133_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -59,7 +59,7 @@
 | [**Open Library Covers API**](https://openlibrary.org/dev/docs/api/covers) | 🟢 No Key | `Unlimited` | Retrieve book cover images and author portraits using ISBN, OCLC, LCCN, or OLID identifiers. |
 | [**Free Dictionary**](https://dictionaryapi.dev) | 🟢 No Key | `Unlimited` | Free developer-friendly English vocabulary API providing word origins, examples, and synonyms. |
 
-### <a id="development-testing"></a>Development & Testing (29)
+### <a id="development-testing"></a>Development & Testing (30)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -92,6 +92,7 @@
 | [**MAILALO Public Discovery API**](https://mailalo.com/api/public/openapi) | 🟢 No Key | `No numeric quota verified for the public discovery GETs.` | Read MAILALO's published OpenAPI contract and signed-out commercial capability model before planning an integration. Covers the two read-only public discovery GET endpoints without an API key. |
 | [**GimmeProxy**](https://gimmeproxy.com) | 🟢 No Key | `50 requests per IP per day without an account or API key (Rate-Limit-Total: 50); higher limits available on keyed plans.` | Public proxy API returning one recently checked proxy with optional country and protocol filters via GET https://gimmeproxy.com/api/getProxy (docs at https://gimmeproxy.com/docs, OpenAPI at https://gimmeproxy.com/openapi.json; no API key required). |
 | [**500Toolbox**](https://www.500toolbox.com/) | 🔑 Free Key | `100 free credits per month plus 200 welcome credits` | 500+ free online tools, no signup: PDF tools, image tools, converters, calculators and developer utilities, including AI background remover, OCR and PDF compressor. API and MCP server with 30 tools and a permanent free tier. |
+| [**MARCO Connect public SDK descriptor**](https://marco.melega.ai/api/public/machine/connect) | 🟢 No Key | `No numeric quota published for this endpoint. One successful anonymous GET verified. Unlimited access is unverified.` | Read-only JSON descriptor for developers integrating the MARCO Connect SDK. It exposes the published configuration fields, installation modes, event and state names, and links to the SDK artifacts. This listing covers the no-key descriptor GET. Wallet connection and Passport resolution are... |
 
 ### <a id="email-verification-and-verified-work-email-search"></a>Email verification and verified work-email search (1)
 

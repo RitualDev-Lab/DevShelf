@@ -1651,5 +1651,26 @@
     "license": "MIT",
     "featured": true,
     "tags": ["monorepo", "polyglot", "cli", "build-system", "mcp", "remote-cache"]
+  },
+  {
+    "name": "Work Address Agent Tracker",
+    "category": "Coding-agent session tracking",
+    "description": "An open-source CLI that records supported Claude Code and Codex session activity. It sends records to the Work Address dashboard so teams can report coding-agent time separately from human project hours.",
+    "repo": "https://github.com/work-address/dashboard",
+    "url": "https://github.com/work-address/dashboard/tree/main/packages/agent-tracker",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["cli", "coding agents", "claude code", "codex", "time tracking"]
+  },
+  {
+    "name": "Event JSON-LD Checker",
+    "category": "Structured data command-line checker",
+    "description": "A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.",
+    "repo": "https://github.com/rrishijain/event-jsonld-checker",
+    "language": "JavaScript / Node.js",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["json-ld", "schema-org", "event", "cli", "nodejs"]
   }
 ]
