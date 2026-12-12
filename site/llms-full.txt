@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 655 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 656 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1158,6 +1158,16 @@
 - **URL**: https://gal064.github.io/muxflow
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/muxflow.html
 - **Description**: Muxflow runs Claude Code, Codex and pi in persistent tmux sessions on local and SSH hosts, with desktop and Android notifications, voice replies, and screenshot paste over SSH.
+
+### Pandora Station
+- **Category**: AI Agents & Local LLMs
+- **Pricing Model**: Free open-source application; compatible models and optional tools are downloaded separately.
+- **License**: 0BSD (original project code; dependencies and model weights retain their own terms)
+- **Language**: Python
+- **Auth**: No account or API key required for local core use
+- **URL**: _no response_
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/pandora-station.html
+- **Description**: Local AI agent desktop workbench for Windows and macOS with persistent graph memory, an editable visual Harness, sandboxed tools, and task execution receipts. Submitted with AI assistance on behalf of repository owner willmakes1.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
