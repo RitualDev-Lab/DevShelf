@@ -1411,5 +1411,17 @@
     "codeSigned": false,
     "tags": ["coding agents", "docker", "git worktrees", "github", "self-hosted"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "AutoCat Scan",
+    "repo": "https://github.com/ij8055563-wq/Autocat-mec",
+    "url": "https://autocatsol.com/ai.html",
+    "category": "AI Agents & MCP Servers",
+    "description": "Local stdio MCP server that returns Solana token facts (price, market cap, liquidity, mint and freeze authority, holder concentration, RugCheck score) and decodes 50 common Solana transaction errors. MIT, no API key or wallet.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["mcp", "solana", "token-security", "cli"],
+    "statusTags": ["No Card Required"]
   }
 ]
