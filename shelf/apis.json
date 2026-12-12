@@ -1466,5 +1466,16 @@
     "verifiedZeroPaywall": true,
     "freeTierLimits": "50 free renders/month with up to 2x rollover, no credit card required",
     "statusTags": ["Rate-Limited", "No Card Required"]
+  },
+  {
+    "name": "Pangolinfo",
+    "category": "E-Commerce Scraping, SERP & Reviews APIs",
+    "description": "Real-time Amazon Scrape API, Sponsored Products ad extraction, Reviews/VOC API, Google AI Overview SERP API, and official MCP server, with open-source BYOK schema validators and benchmarks.",
+    "url": "https://pangolinfo.com",
+    "auth": "Free API key",
+    "cors": "Yes",
+    "rateLimit": "60 Credits/month permanent free tier, no credit card required",
+    "https": true,
+    "tags": ["amazon-api", "web-scraping", "serp-api", "reviews-api", "mcp", "ecommerce"]
   }
 ]

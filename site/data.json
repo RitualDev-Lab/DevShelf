@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T11:03:08.712Z",
-  "totalCount": 667,
+  "updatedAt": "2026-12-12T14:13:04.033Z",
+  "totalCount": 668,
   "reposCount": 428,
   "facets": {
     "repos": 428
@@ -9,7 +9,7 @@
     "aiTools": 127,
     "cliTools": 153,
     "testingQa": 73,
-    "apis": 134,
+    "apis": 135,
     "freeCloud": 75,
     "perks": 31,
     "boilerplates": 43,
@@ -16836,6 +16836,37 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
+      "lastCommit": "2026-12-12"
+    },
+    {
+      "name": "Pangolinfo",
+      "category": "E-Commerce Scraping, SERP & Reviews APIs",
+      "description": "Real-time Amazon Scrape API, Sponsored Products ad extraction, Reviews/VOC API, Google AI Overview SERP API, and official MCP server, with open-source BYOK schema validators and benchmarks.",
+      "url": "https://pangolinfo.com",
+      "auth": "Free API key",
+      "cors": "Yes",
+      "rateLimit": "60 Credits/month permanent free tier, no credit card required",
+      "https": true,
+      "tags": [
+        "amazon-api",
+        "web-scraping",
+        "serp-api",
+        "reviews-api",
+        "mcp",
+        "ecommerce"
+      ],
+      "type": "api",
+      "section": "Free & Public APIs",
+      "tokenFootprint": 165,
+      "compactedTokens": 58,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
       "lastCommit": "2026-12-12"
     },
     {

@@ -2,8 +2,8 @@
   "version": "1.1.5",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-12T11:03:08.712Z",
-  "totalCount": 667,
+  "updatedAt": "2026-12-12T14:13:04.033Z",
+  "totalCount": 668,
   "tools": [
     {
       "name": "PromptShield",
@@ -16825,6 +16825,37 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
+      "lastCommit": "2026-12-12"
+    },
+    {
+      "name": "Pangolinfo",
+      "category": "E-Commerce Scraping, SERP & Reviews APIs",
+      "description": "Real-time Amazon Scrape API, Sponsored Products ad extraction, Reviews/VOC API, Google AI Overview SERP API, and official MCP server, with open-source BYOK schema validators and benchmarks.",
+      "url": "https://pangolinfo.com",
+      "auth": "Free API key",
+      "cors": "Yes",
+      "rateLimit": "60 Credits/month permanent free tier, no credit card required",
+      "https": true,
+      "tags": [
+        "amazon-api",
+        "web-scraping",
+        "serp-api",
+        "reviews-api",
+        "mcp",
+        "ecommerce"
+      ],
+      "type": "api",
+      "section": "Free & Public APIs",
+      "tokenFootprint": 165,
+      "compactedTokens": 58,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
       "lastCommit": "2026-12-12"
     },
     {
