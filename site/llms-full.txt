@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 667 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 668 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4344,6 +4344,14 @@ This is a public Streamable...
 - **URL**: https://onyxcine.com/pdf
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/onyxcine-pdf-api.html
 - **Description**: Generate PDF invoices, AI reports, screenshots, and 1200x630 OG cards from HTML, Markdown, URLs, or JSON templates via REST API or MCP server. Free tier includes 50 renders/month with 2x rollover and no credit card required.
+
+### Lead Scorer MCP
+- **Category**: AI & Machine Learning
+- **Pricing Model**: The free CRM includes MCP access without a trial or credit card. The published MCP guide gives limits by operation rather than a single request quota. Some enrichment tools consume credits.
+- **Auth**: OAuth
+- **URL**: https://lead-scorer.com/docs/mcp
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lead-scorer-mcp.html
+- **Description**: Lead Scorer's hosted MCP API exposes a B2B workspace to compatible AI clients over Streamable HTTP. Developers can connect an agent to read the user's CRM lists, monitor market conversations, prepare content for approval, score prospects, and follow up on sales opportunities. The [companion...
 
 ### Supabase
 - **Category**: Databases & BaaS

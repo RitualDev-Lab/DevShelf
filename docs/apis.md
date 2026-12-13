@@ -4,14 +4,14 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-134_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-135_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
 
 ---
 
-### <a id="ai-machine-learning"></a>AI & Machine Learning (8)
+### <a id="ai-machine-learning"></a>AI & Machine Learning (9)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -23,6 +23,7 @@
 | [**Anansi Haven (hosted remote MCP server)**](https://anansi-haven.anansidata.workers.dev) | 🟢 No Key | `No published limit for the free tools (no key needed); intended for agent/server-side use` | A hosted remote MCP server (JSON-RPC over HTTP POST at https://anansi-haven.anansidata.workers.dev/mcp) for AI agents. Its free read-only tools (time zones, units, math, text, JSON Schema, hashes, web metadata, prop-firm rules lookup) work on the first call with no key, and its find_tools... |
 | [**Keenable**](https://docs.keenable.ai) | 🟢 No Key | `1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month` | Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs. |
 | [**Giky API Model Catalog**](https://gikyapi.com/docs#section-3) | 🟢 No Key | `No numeric rate limit published for the read-only catalog endpoint.` | Read-only JSON catalog of image and video AI models with availability, supported input parameters, and published USD pricing at https://gikyapi.com/api/catalog (no key or account required). |
+| [**Lead Scorer MCP**](https://lead-scorer.com/docs/mcp) | 🔑 Free Key | `The free CRM includes MCP access without a trial or credit card. The published MCP guide gives limits by operation rather than a single request quota. Some enrichment tools consume credits.` | Lead Scorer's hosted MCP API exposes a B2B workspace to compatible AI clients over Streamable HTTP. Developers can connect an agent to read the user's CRM lists, monitor market conversations, prepare content for approval, score prospects, and follow up on sales opportunities. The [companion... |
 
 ### <a id="animals-fun"></a>Animals & Fun (16)
 
