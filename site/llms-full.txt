@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 667 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 671 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2584,6 +2584,16 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/event-json-ld-checker.html
 - **Description**: A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.
 
+### Azure Bill Check
+- **Category**: Cloud cost analysis
+- **Pricing Model**: Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: None
+- **URL**: https://github.com/bgwinanature/azure-bill-check
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/azure-bill-check.html
+- **Description**: Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.
+
 ### MockForge AI
 - **Category**: Browser & E2E Testing
 - **Pricing Model**: See official site for free access and limits
@@ -4344,6 +4354,30 @@ This is a public Streamable...
 - **URL**: https://onyxcine.com/pdf
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/onyxcine-pdf-api.html
 - **Description**: Generate PDF invoices, AI reports, screenshots, and 1200x630 OG cards from HTML, Markdown, URLs, or JSON templates via REST API or MCP server. Free tier includes 50 renders/month with 2x rollover and no credit card required.
+
+### Lead Scorer MCP
+- **Category**: AI & Machine Learning
+- **Pricing Model**: The free CRM includes MCP access without a trial or credit card. The published MCP guide gives limits by operation rather than a single request quota. Some enrichment tools consume credits.
+- **Auth**: OAuth
+- **URL**: https://lead-scorer.com/docs/mcp
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lead-scorer-mcp.html
+- **Description**: Lead Scorer's hosted MCP API exposes a B2B workspace to compatible AI clients over Streamable HTTP. Developers can connect an agent to read the user's CRM lists, monitor market conversations, prepare content for approval, score prospects, and follow up on sales opportunities. The [companion...
+
+### TidalFrame AI Demo API
+- **Category**: Development and testing
+- **Pricing Model**: Three free simulations with fictional data. No numeric quota published.
+- **Auth**: No Key
+- **URL**: https://tidalframe.ai/agents
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tidalframe-ai-demo-api.html
+- **Description**: Compare JSON results for two booking plans that both assign 1,840 passengers, but only one gives two travelers the same seat. Two other read-only simulations cover stock splits and security prioritization.
+
+### Pangolinfo
+- **Category**: E-Commerce Scraping, SERP & Reviews APIs
+- **Pricing Model**: 60 Credits/month permanent free tier, no credit card required
+- **Auth**: Free API Key
+- **URL**: https://pangolinfo.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/pangolinfo.html
+- **Description**: Real-time Amazon Scrape API, Sponsored Products ad extraction, Reviews/VOC API, Google AI Overview SERP API, and official MCP server, with open-source BYOK schema validators and benchmarks.
 
 ### Supabase
 - **Category**: Databases & BaaS

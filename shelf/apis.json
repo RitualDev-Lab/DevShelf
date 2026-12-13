@@ -1466,5 +1466,37 @@
     "verifiedZeroPaywall": true,
     "freeTierLimits": "50 free renders/month with up to 2x rollover, no credit card required",
     "statusTags": ["Rate-Limited", "No Card Required"]
+  },
+  {
+    "name": "Lead Scorer MCP",
+    "category": "AI & Machine Learning",
+    "description": "Lead Scorer's hosted MCP API exposes a B2B workspace to compatible AI clients over Streamable HTTP. Developers can connect an agent to read the user's CRM lists, monitor market conversations, prepare content for approval, score prospects, and follow up on sales opportunities. The [companion...",
+    "url": "https://lead-scorer.com/docs/mcp",
+    "auth": "OAuth",
+    "cors": "Yes",
+    "rateLimit": "The free CRM includes MCP access without a trial or credit card. The published MCP guide gives limits by operation rather than a single request quota. Some enrichment tools consume credits.",
+    "https": true
+  },
+  {
+    "name": "TidalFrame AI Demo API",
+    "category": "Development and testing",
+    "description": "Compare JSON results for two booking plans that both assign 1,840 passengers, but only one gives two travelers the same seat. Two other read-only simulations cover stock splits and security prioritization.",
+    "url": "https://tidalframe.ai/agents",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Three free simulations with fictional data. No numeric quota published.",
+    "https": true,
+    "tags": ["testing", "json", "openapi", "simulation", "code-review"]
+  },
+  {
+    "name": "Pangolinfo",
+    "category": "E-Commerce Scraping, SERP & Reviews APIs",
+    "description": "Real-time Amazon Scrape API, Sponsored Products ad extraction, Reviews/VOC API, Google AI Overview SERP API, and official MCP server, with open-source BYOK schema validators and benchmarks.",
+    "url": "https://pangolinfo.com",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "60 Credits/month permanent free tier, no credit card required",
+    "https": true,
+    "tags": ["amazon-api", "web-scraping", "serp-api", "reviews-api", "mcp", "ecommerce"]
   }
 ]
