@@ -1280,7 +1280,12 @@
     "auth": "No Key",
     "cors": "Yes",
     "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
-    "https": true
+    "https": true,
+    "securityAudit": {
+    "sandboxScore": 9.3,
+    "sandboxTier": "DevShelf heuristic score",
+    "zeroLeakVerified": false
+    }
   },
   {
     "name": "IQInsight MCP",

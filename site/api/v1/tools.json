@@ -2,7 +2,7 @@
   "version": "1.1.5",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-13T11:49:39.328Z",
+  "updatedAt": "2026-12-13T17:21:55.070Z",
   "totalCount": 670,
   "tools": [
     {
@@ -16819,6 +16819,11 @@
       "cors": "Yes",
       "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
       "https": true,
+      "securityAudit": {
+        "sandboxScore": 9.3,
+        "sandboxTier": "DevShelf heuristic score",
+        "zeroLeakVerified": false
+      },
       "type": "api",
       "section": "Free & Public APIs",
       "linkHealth": {
@@ -16834,8 +16839,8 @@
       "tokenFootprint": 135,
       "compactedTokens": 47,
       "sandboxScore": 9.3,
-      "sandboxTier": "Zero-Leak Verified",
-      "zeroLeakVerified": true,
+      "sandboxTier": "DevShelf heuristic score",
+      "zeroLeakVerified": false,
       "maintenanceGrade": "C",
       "busFactorScore": 1.8,
       "commitVelocity": 1,
