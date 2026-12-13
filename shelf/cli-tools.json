@@ -1672,5 +1672,17 @@
     "license": "MIT",
     "featured": false,
     "tags": ["json-ld", "schema-org", "event", "cli", "nodejs"]
+  },
+  {
+    "name": "Azure Bill Check",
+    "category": "Cloud cost analysis",
+    "description": "Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.",
+    "repo": "https://github.com/bgwinanature/azure-bill-check",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "None",
+    "freeTier": "Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.",
+    "featured": false,
+    "tags": ["azure", "finops", "focus", "csv", "python"]
   }
 ]

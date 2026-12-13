@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 667 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 668 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2583,6 +2583,16 @@
 - **URL**: https://github.com/rrishijain/event-jsonld-checker
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/event-json-ld-checker.html
 - **Description**: A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.
+
+### Azure Bill Check
+- **Category**: Cloud cost analysis
+- **Pricing Model**: Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: None
+- **URL**: https://github.com/bgwinanature/azure-bill-check
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/azure-bill-check.html
+- **Description**: Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
