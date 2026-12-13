@@ -279,7 +279,8 @@
     "category": "Cloud Hosting & PaaS",
     "description": "Platform for deploying modern web projects with automated Git workflows, serverless functions, and form handling.",
     "freeTier": "Free Starter Tier: 100GB bandwidth/mo, 300 build minutes/mo",
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": ["No Card Required", "CI Verified"],
+    "status": "Needs Maintenance"
   },
   {
     "name": "Cloudflare Pages",

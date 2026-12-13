@@ -1197,17 +1197,6 @@
     "statusTags": ["No Card Required", "Official Standard"]
   },
   {
-    "name": "Postgres MCP Server",
-    "repo": "https://github.com/modelcontextprotocol/servers",
-    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
-    "category": "AI Coding & MCP",
-    "description": "Official Model Context Protocol server providing read-only PostgreSQL schema inspection and parameterized query execution for AI assistants.",
-    "language": "TypeScript",
-    "license": "MIT",
-    "featured": true,
-    "statusTags": ["No Card Required", "Official Standard"]
-  },
-  {
     "name": "Playwright MCP Server",
     "repo": "https://github.com/executeautomation/mcp-playwright",
     "category": "AI Coding & MCP",
@@ -1227,7 +1216,8 @@
     "language": "Python",
     "license": "MIT",
     "featured": false,
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"],
+    "status": "Needs Maintenance"
   },
   {
     "name": "Fetch MCP Server",
