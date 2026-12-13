@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-06T11:45:57.691Z",
-  "totalScanned": 654,
-  "healthyCount": 614,
-  "flaggedCount": 40,
+  "timestamp": "2026-12-13T17:24:52.192Z",
+  "totalScanned": 670,
+  "healthyCount": 626,
+  "flaggedCount": 44,
   "flags": [
     {
       "name": "Flowise",
@@ -11,6 +11,14 @@
       "issueType": "ARCHIVED_REPO",
       "severity": "warning",
       "details": "Repository 'FlowiseAI/Flowise' has been marked archived by its maintainer."
+    },
+    {
+      "name": "Tabby",
+      "file": "ai-tools.json",
+      "url": "https://github.com/TabbyML/tabby",
+      "issueType": "ARCHIVED_REPO",
+      "severity": "warning",
+      "details": "Repository 'TabbyML/tabby' has been marked archived by its maintainer."
     },
     {
       "name": "TGI (Text Generation Inference)",
@@ -69,17 +77,17 @@
       "details": "Endpoint returned HTTP error code 404."
     },
     {
-      "name": "Postgres MCP Server",
+      "name": "SQLite MCP Server",
       "file": "ai-tools.json",
-      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/postgres",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
       "issueType": "HTTP_DEAD",
       "severity": "critical",
       "details": "Endpoint returned HTTP error code 404."
     },
     {
-      "name": "SQLite MCP Server",
+      "name": "AX Engine SGLang",
       "file": "ai-tools.json",
-      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+      "url": "https://github.com/defai-digital/ax-engine-sglang/blob/main/results/sglang_v1_stock_vs_ax_thor_2026-12-10/report.md",
       "issueType": "HTTP_DEAD",
       "severity": "critical",
       "details": "Endpoint returned HTTP error code 404."
@@ -90,7 +98,7 @@
       "url": "https://robohash.org",
       "issueType": "HTTP_DEAD",
       "severity": "warning",
-      "details": "Endpoint returned HTTP error code 405."
+      "details": "Endpoint returned HTTP error code 502."
     },
     {
       "name": "RequestBin",
@@ -163,6 +171,30 @@
       "issueType": "HTTP_DEAD",
       "severity": "warning",
       "details": "Endpoint returned HTTP error code 405."
+    },
+    {
+      "name": "FameMetric oEmbed",
+      "file": "apis.json",
+      "url": "https://famemetric.com/en/for-publishers",
+      "issueType": "HTTP_DEAD",
+      "severity": "warning",
+      "details": "Endpoint returned HTTP error code 503."
+    },
+    {
+      "name": "G Maps Crawl Search API",
+      "file": "apis.json",
+      "url": "https://gmapscrawl.com/google-maps-scraper-api",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "Endpoint returned HTTP error code 404."
+    },
+    {
+      "name": "Pangolinfo",
+      "file": "apis.json",
+      "url": "https://pangolinfo.com",
+      "issueType": "PAYWALL_TRAP",
+      "severity": "critical",
+      "details": "Paywall or mandatory credit-card requirement detected on pricing/free tier."
     },
     {
       "name": "PocketBase 1-Click Backend",
