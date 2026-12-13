@@ -4617,7 +4617,7 @@
     {
       "name": "Lead Scorer MCP",
       "category": "AI & Machine Learning",
-      "description": "Lead Scorer's hosted MCP API exposes a B2B workspace to compatible AI clients over Streamable HTTP. Developers can connect an agent to read the user's CRM lists, monitor market conversations, prepare content for approval, score prospects, and follow up on sales opportunities. The [companion...",
+      "description": "Connect an AI agent to a B2B workspace over OAuth MCP to monitor market conversations, schedule approved LinkedIn content, score leads, and track sales opportunities.",
       "url": "https://lead-scorer.com/docs/mcp",
       "auth": "OAuth",
       "cors": "Yes",
