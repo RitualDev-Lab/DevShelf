@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T11:49:39.328Z",
-  "totalCount": 670,
-  "reposCount": 428,
+  "updatedAt": "2026-12-13T17:43:25.985Z",
+  "totalCount": 671,
+  "reposCount": 429,
   "facets": {
-    "repos": 428
+    "repos": 429
   },
   "counts": {
     "aiTools": 126,
-    "cliTools": 154,
+    "cliTools": 155,
     "testingQa": 73,
     "apis": 137,
     "freeCloud": 75,
@@ -10194,6 +10194,39 @@
       "lastCheckedAt": "2026-12-13T11:24:00.823Z",
       "tokenFootprint": 175,
       "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-13"
+    },
+    {
+      "name": "Qilivo",
+      "category": "Browser-based developer utilities",
+      "description": "I maintain Qilivo, an open-source collection of browser utilities for comparing JSON responses, formatting data and inspecting file metadata. These tasks run locally so developers can check examples without uploading their files.",
+      "repo": "https://github.com/qilivo/qilivo",
+      "url": "https://qilivo.com",
+      "language": "TypeScript, Astro, Web browser",
+      "license": "MIT",
+      "auth": "No account or API key required",
+      "freeTier": "Free and open source. No subscription or usage quota. Four tools require local setup.",
+      "featured": false,
+      "tags": [
+        "json",
+        "diff",
+        "csv",
+        "metadata",
+        "typescript",
+        "browser"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,

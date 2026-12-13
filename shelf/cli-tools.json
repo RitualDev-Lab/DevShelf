@@ -1684,5 +1684,18 @@
     "freeTier": "Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.",
     "featured": false,
     "tags": ["azure", "finops", "focus", "csv", "python"]
+  },
+  {
+    "name": "Qilivo",
+    "category": "Browser-based developer utilities",
+    "description": "I maintain Qilivo, an open-source collection of browser utilities for comparing JSON responses, formatting data and inspecting file metadata. These tasks run locally so developers can check examples without uploading their files.",
+    "repo": "https://github.com/qilivo/qilivo",
+    "url": "https://qilivo.com",
+    "language": "TypeScript, Astro, Web browser",
+    "license": "MIT",
+    "auth": "No account or API key required",
+    "freeTier": "Free and open source. No subscription or usage quota. Four tools require local setup.",
+    "featured": false,
+    "tags": ["json", "diff", "csv", "metadata", "typescript", "browser"]
   }
 ]
