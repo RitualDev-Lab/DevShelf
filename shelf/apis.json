@@ -1466,5 +1466,16 @@
     "verifiedZeroPaywall": true,
     "freeTierLimits": "50 free renders/month with up to 2x rollover, no credit card required",
     "statusTags": ["Rate-Limited", "No Card Required"]
+  },
+  {
+    "name": "TidalFrame AI Demo API",
+    "category": "Development and testing",
+    "description": "Compare JSON results for two booking plans that both assign 1,840 passengers, but only one gives two travelers the same seat. Two other read-only simulations cover stock splits and security prioritization.",
+    "url": "https://tidalframe.ai/agents",
+    "auth": "No key or login required",
+    "cors": "Yes",
+    "rateLimit": "Three free simulations with fictional data. No numeric quota published.",
+    "https": true,
+    "tags": ["testing", "json", "openapi", "simulation", "code-review"]
   }
 ]

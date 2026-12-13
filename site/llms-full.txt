@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 667 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 668 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4344,6 +4344,14 @@ This is a public Streamable...
 - **URL**: https://onyxcine.com/pdf
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/onyxcine-pdf-api.html
 - **Description**: Generate PDF invoices, AI reports, screenshots, and 1200x630 OG cards from HTML, Markdown, URLs, or JSON templates via REST API or MCP server. Free tier includes 50 renders/month with 2x rollover and no credit card required.
+
+### TidalFrame AI Demo API
+- **Category**: Development and testing
+- **Pricing Model**: Three free simulations with fictional data. No numeric quota published.
+- **Auth**: No key or login required
+- **URL**: https://tidalframe.ai/agents
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tidalframe-ai-demo-api.html
+- **Description**: Compare JSON results for two booking plans that both assign 1,840 passengers, but only one gives two travelers the same seat. Two other read-only simulations cover stock splits and security prioritization.
 
 ### Supabase
 - **Category**: Databases & BaaS
