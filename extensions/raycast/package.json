@@ -1,69 +1,68 @@
-﻿{
-    "$schema":  "https://www.raycast.com/schemas/extension.json",
-    "name":  "devshelf",
-    "title":  "DevShelf",
-    "description":  "Search 650+ free developer tools, public APIs \u0026 open-source utilities from Raycast.",
-    "icon":  "icon.png",
-    "author":  "RitualDev-Lab",
-    "categories":  [
-                       "Developer Tools",
-                       "Productivity"
-                   ],
-    "license":  "MIT",
-    "repository":  "https://github.com/RitualDev-Lab/DevShelf",
-    "bugs":  "https://github.com/RitualDev-Lab/DevShelf/issues",
-    "homepage":  "https://devshelf.ritualdev.in",
-    "keywords":  [
-                     "developer-tools",
-                     "free-apis",
-                     "ai-agents",
-                     "mcp",
-                     "cli",
-                     "open-source",
-                     "productivity",
-                     "raycast-extension",
-                     "api-directory",
-                     "devtools"
-                 ],
-    "commands":  [
-                     {
-                         "name":  "search-tools",
-                         "title":  "Search Developer Tools \u0026 APIs",
-                         "description":  "Instant search across 500+ free developer tools, APIs, AI frameworks, and CLI utilities.",
-                         "mode":  "view"
-                     },
-                     {
-                         "name":  "random-tool",
-                         "title":  "Random Free Developer Gem",
-                         "description":  "Discover a random zero-paywall developer tool from the DevShelf catalog.",
-                         "mode":  "view"
-                     },
-                     {
-                         "name":  "menu-bar-companion",
-                         "title":  "DevShelf Quick Menu Bar",
-                         "description":  "Menu bar companion widget for quick discovery and trending developer tools.",
-                         "mode":  "menu-bar"
-                     }
-                 ],
-    "dependencies":  {
-                         "@raycast/api":  "^2.16.2",
-                         "@raycast/utils":  "^2.3.3",
-                         "node-fetch":  "^3.3.2"
-                     },
-    "devDependencies":  {
-                            "@raycast/eslint-config":  "^2.2.0",
-                            "@types/node":  "20.8.10",
-                            "@types/react":  "^19.0.0",
-                            "typescript":  "^5.2.2"
-                        },
-    "scripts":  {
-                    "build":  "ray build -e dist",
-                    "dev":  "ray develop"
-                },
-    "overrides":  {
-                      "esbuild":  "\u003e=0.28.1",
-                      "minimatch":  "\u003e=11.0.10",
-                      "stream-json":  "\u003e=3.9.0",
-                      "glob":  "\u003e=15.0.0"
-                  }
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "devshelf",
+  "title": "DevShelf",
+  "description": "Search 650+ free developer tools, public APIs & open-source utilities from Raycast.",
+  "icon": "icon.png",
+  "author": "RitualDev-Lab",
+  "categories": [
+    "Developer Tools",
+    "Productivity"
+  ],
+  "license": "MIT",
+  "repository": "https://github.com/RitualDev-Lab/DevShelf",
+  "bugs": "https://github.com/RitualDev-Lab/DevShelf/issues",
+  "homepage": "https://devshelf.ritualdev.in",
+  "keywords": [
+    "developer-tools",
+    "free-apis",
+    "ai-agents",
+    "mcp",
+    "cli",
+    "open-source",
+    "productivity",
+    "raycast-extension",
+    "api-directory",
+    "devtools"
+  ],
+  "commands": [
+    {
+      "name": "search-tools",
+      "title": "Search Developer Tools & APIs",
+      "description": "Instant search across 500+ free developer tools, APIs, AI frameworks, and CLI utilities.",
+      "mode": "view"
+    },
+    {
+      "name": "random-tool",
+      "title": "Random Free Developer Gem",
+      "description": "Discover a random zero-paywall developer tool from the DevShelf catalog.",
+      "mode": "view"
+    },
+    {
+      "name": "menu-bar-companion",
+      "title": "DevShelf Quick Menu Bar",
+      "description": "Menu bar companion widget for quick discovery and trending developer tools.",
+      "mode": "menu-bar"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^2.16.2",
+    "@raycast/utils": "^2.3.3"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^2.2.0",
+    "@types/node": "20.8.10",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.2.2"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop"
+  },
+  "overrides": {
+    "esbuild": ">=0.28.1",
+    "minimatch": ">=11.0.10",
+    "stream-json": ">=3.9.0",
+    "glob": ">=15.0.0"
+  }
 }

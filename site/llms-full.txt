@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 670 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 675 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1168,6 +1168,16 @@
 - **URL**: https://propr.dev
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/propr.html
 - **Description**: ProPR runs Claude Code, Codex, OpenCode, and Mistral Vibe in parallel, with a Docker container and Git worktree per task. It turns labeled GitHub issues into reviewable pull requests.
+
+### NoNudge
+- **Category**: Coding Agent Skills
+- **Pricing Model**: Open source with no usage limit or fee. Host agent plans and limits apply separately.
+- **License**: MIT
+- **Language**: JavaScript (Node.js)
+- **Auth**: No credentials for the demo or local checker. Agent access is separate.
+- **URL**: https://lilcipherx.github.io/nonudge
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/nonudge.html
+- **Description**: A skill for Claude Code and Codex that tracks follow-up corrections and checks requested outcomes. An optional Git helper flags lost uncommitted edits and changes outside the requested scope.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
@@ -2584,6 +2594,36 @@
 - **URL**: https://github.com/bgwinanature/azure-bill-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/azure-bill-check.html
 - **Description**: Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.
+
+### Depyore
+- **Category**: Dependency recovery and reproducibility
+- **Pricing Model**: Free and open source under MIT; runs locally without a paid service.
+- **License**: MIT
+- **Language**: Python 3.11+ with uv; Node.js and npm for Node projects
+- **Auth**: No account or API key required for public dependencies.
+- **URL**: https://github.com/uniqueopensource/depyore
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/depyore.html
+- **Description**: Restore an old Python or Node.js checkout using a known-good date or an existing npm lockfile. Depyore creates a separate recovery environment, can run a check you choose, and writes a JSON report.
+
+### Stack Credits
+- **Category**: Cloud cost planning
+- **Pricing Model**: Free offline scans of up to 24 files per run, 512 KiB per file and 2 MiB total. No usage quota. MIT code. The catalog credits startupcredits.fyi under CC BY 4.0. Providers determine eligibility separately.
+- **License**: MIT
+- **Language**: JavaScript (Node.js 22+)
+- **Auth**: No key or account required
+- **URL**: https://creditable.vc/startup-credits-by-stack
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/stack-credits.html
+- **Description**: Match npm and Python dependencies to startup credit programs locally. The CLI groups repeated providers, links to their official terms and flags billing questions before you count savings.
+
+### Qilivo
+- **Category**: Browser-based developer utilities
+- **Pricing Model**: Free and open source. No subscription or usage quota. Four tools require local setup.
+- **License**: MIT
+- **Language**: TypeScript, Astro, Web browser
+- **Auth**: No account or API key required
+- **URL**: https://qilivo.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/qilivo.html
+- **Description**: Qilivo is an open-source collection of browser utilities for comparing JSON responses, formatting data and inspecting file metadata locally without uploading files.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
@@ -4369,6 +4409,14 @@ This is a public Streamable...
 - **URL**: https://pangolinfo.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/pangolinfo.html
 - **Description**: Real-time Amazon Scrape API, Sponsored Products ad extraction, Reviews/VOC API, Google AI Overview SERP API, and official MCP server, with open-source BYOK schema validators and benchmarks.
+
+### Hydromancer Reservoir
+- **Category**: Finance & Crypto
+- **Pricing Model**: No API rate limit (public S3 Parquet archive)
+- **Auth**: No Key
+- **URL**: https://hydromancer.xyz/hyperliquid-historical-data
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/hydromancer-reservoir.html
+- **Description**: Free public requester-pays S3 Parquet archive of historical Hyperliquid market data (fills, 1-second candles, liquidations, and L2/L4 order books from July 2025 onward) plus real-time APIs and MCP server.
 
 ### Supabase
 - **Category**: Databases & BaaS

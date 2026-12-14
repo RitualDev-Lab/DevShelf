@@ -1280,7 +1280,12 @@
     "auth": "No Key",
     "cors": "Yes",
     "rateLimit": "The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.",
-    "https": true
+    "https": true,
+    "securityAudit": {
+      "sandboxScore": 9.3,
+      "sandboxTier": "DevShelf heuristic score",
+      "zeroLeakVerified": false
+    }
   },
   {
     "name": "IQInsight MCP",
@@ -1498,5 +1503,16 @@
     "rateLimit": "60 Credits/month permanent free tier, no credit card required",
     "https": true,
     "tags": ["amazon-api", "web-scraping", "serp-api", "reviews-api", "mcp", "ecommerce"]
+  },
+  {
+    "name": "Hydromancer Reservoir",
+    "url": "https://hydromancer.xyz/hyperliquid-historical-data",
+    "category": "Finance & Crypto",
+    "description": "Free public requester-pays S3 Parquet archive of historical Hyperliquid market data (fills, 1-second candles, liquidations, and L2/L4 order books from July 2025 onward) plus real-time APIs and MCP server.",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "No API rate limit (public S3 Parquet archive)",
+    "https": true,
+    "repo": "https://github.com/joshavenue/Hydromancer-MCP"
   }
 ]
