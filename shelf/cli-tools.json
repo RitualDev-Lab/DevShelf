@@ -1684,5 +1684,17 @@
     "freeTier": "Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.",
     "featured": false,
     "tags": ["azure", "finops", "focus", "csv", "python"]
+  },
+  {
+    "name": "Depyore",
+    "category": "Dependency recovery and reproducibility",
+    "description": "Restore an old Python or Node.js checkout using a known-good date or an existing npm lockfile. Depyore creates a separate recovery environment, can run a check you choose, and writes a JSON report.",
+    "repo": "https://github.com/uniqueopensource/depyore",
+    "language": "Python 3.11+ with uv; Node.js and npm for Node projects",
+    "license": "MIT",
+    "auth": "No account or API key required for public dependencies.",
+    "freeTier": "Free and open source under MIT; runs locally without a paid service.",
+    "featured": false,
+    "tags": ["dependency-recovery", "python", "nodejs", "npm", "uv", "cli", "reproducibility"]
   }
 ]

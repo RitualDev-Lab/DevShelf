@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 670 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 671 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2584,6 +2584,16 @@
 - **URL**: https://github.com/bgwinanature/azure-bill-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/azure-bill-check.html
 - **Description**: Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.
+
+### Depyore
+- **Category**: Dependency recovery and reproducibility
+- **Pricing Model**: Free and open source under MIT; runs locally without a paid service.
+- **License**: MIT
+- **Language**: Python 3.11+ with uv; Node.js and npm for Node projects
+- **Auth**: No account or API key required for public dependencies.
+- **URL**: https://github.com/uniqueopensource/depyore
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/depyore.html
+- **Description**: Restore an old Python or Node.js checkout using a known-good date or an existing npm lockfile. Depyore creates a separate recovery environment, can run a check you choose, and writes a JSON report.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
