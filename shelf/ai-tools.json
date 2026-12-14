@@ -1401,5 +1401,18 @@
     "codeSigned": false,
     "tags": ["coding agents", "docker", "git worktrees", "github", "self-hosted"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "NoNudge",
+    "category": "Coding Agent Skills",
+    "description": "A skill for Claude Code and Codex that tracks follow-up corrections and checks requested outcomes. An optional Git helper flags lost uncommitted edits and changes outside the requested scope.",
+    "repo": "https://github.com/lilcipherx/nonudge",
+    "url": "https://lilcipherx.github.io/nonudge",
+    "language": "JavaScript (Node.js)",
+    "license": "MIT",
+    "auth": "No credentials for the demo or local checker. Agent access is separate.",
+    "freeTier": "Open source with no usage limit or fee. Host agent plans and limits apply separately.",
+    "featured": false,
+    "tags": ["git", "claude-code", "codex", "agent-skills", "code-review"]
   }
 ]
