@@ -72,7 +72,7 @@ module.exports = async function postMergeCelebration({ github, context }) {
 
   const spotlightCheckoutUrl = `https://checkout.dodopayments.com/buy/pdt_0NpjONLXnMYR9e2SUlYJt?quantity=1&amount=19&currency=USD&metadata_tier=spotlight_19&metadata_toolName=${encodeURIComponent(toolName)}&redirect_url=${encodeURIComponent(`https://devshelf.ritualdev.in/sponsors.html?success=true&tier=spotlight&tool=${slug}`)}`;
   const verifiedPartnerAnnualUrl = `https://checkout.dodopayments.com/buy/pdt_0NrFSmrXT8zU2u5BKGJ7y?quantity=1&amount=99&currency=USD&metadata_tier=partner_annual_99&metadata_toolName=${encodeURIComponent(toolName)}&redirect_url=${encodeURIComponent(`https://devshelf.ritualdev.in/sponsors.html?success=true&tier=partner&tool=${slug}`)}`;
-  const partnerPortalUrl = `https://devshelf.ritualdev.in/sponsors.html?tool=${slug}&name=${encodeURIComponent(toolName)}`;
+  const partnerPortalUrl = `https://devshelf.ritualdev.in/sponsors.html?tool=${slug}&tool_name=${encodeURIComponent(toolName)}&tier=spotlight`;
 
   const tweetText = encodeURIComponent(
     `Excited to share that ${toolName} is now officially featured on @RitualDevLab's DevShelf — the zero-paywall directory for verified free developer tools & APIs! 🚀\n\nCheck it out here: ${toolPageUrl}`,

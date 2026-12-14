@@ -418,9 +418,14 @@ async function generateSeo() {
             <span class="text-base">🏷️</span>
             <h3 class="text-sm font-bold text-white font-mono uppercase tracking-wider">Embed DevShelf Badge in Your GitHub README</h3>
           </div>
-          <a href="../badges.html?tool=${slug}&name=${encodeURIComponent(item.name)}" class="text-xs font-mono font-bold text-purple-400 hover:text-purple-300 transition">
-            🎨 Open Badge Studio &amp; HTML Embeds →
-          </a>
+          <div class="flex items-center gap-3 flex-wrap">
+            <a href="../badges.html?tool=${slug}&name=${encodeURIComponent(item.name)}" class="text-xs font-mono font-bold text-purple-400 hover:text-purple-300 transition">
+              🎨 Open Badge Studio &amp; HTML Embeds →
+            </a>
+            <a href="../sponsors.html?tool=${slug}&tool_name=${encodeURIComponent(item.name)}&tool_url=${encodeURIComponent(item.url || "")}&tier=spotlight" class="text-xs font-mono font-bold text-amber-300 hover:text-amber-200 transition">
+              🚀 Promote Tool ($19+) →
+            </a>
+          </div>
         </div>
         <p class="text-xs text-slate-400 mb-4 leading-relaxed">
           ${badgeScopeCopy} Paste directly into your project's <code class="text-purple-300 font-mono">README.md</code>:

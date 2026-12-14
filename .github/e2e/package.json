@@ -2,6 +2,12 @@
   "name": "devshelf-e2e-ci",
   "private": true,
   "dependencies": {
-    "playwright": "1.65.2"
+    "playwright": "^1.66.0"
+  },
+  "overrides": {
+    "minimatch": ">=11.0.8",
+    "glob": ">=14.0.6",
+    "stream-json": ">=3.6.0",
+    "esbuild": ">=0.28.1"
   }
 }

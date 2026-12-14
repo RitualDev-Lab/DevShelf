@@ -1622,22 +1622,29 @@
       } catch (e) {}
     }
 
-    // URL Query Parameter Auto-Prefill (e.g. ?name=...&email=...&amount=...)
+    // URL Query Parameter Auto-Prefill (e.g. ?name=...&email=...&amount=...&tool_name=...)
     function checkUrlPrefill() {
       try {
         const params = new URLSearchParams(window.location.search);
-        const name = params.get('name') || params.get('sponsor_name');
+        const toolParam = params.get('tool');
+        const toolNameParam = params.get('tool_name') || params.get('toolName') || (toolParam ? (params.get('name') || toolParam) : '');
+        const name = params.get('sponsor_name') || (!toolParam ? params.get('name') : '');
         const email = params.get('email') || params.get('customer_email');
         const github = params.get('github');
         const url = params.get('url');
-        const amount = params.get('amount') || params.get('paymentAmount');
+        const toolUrlParam = params.get('tool_url') || params.get('toolUrl') || (toolParam ? url : '');
+        const tierParam = (params.get('tier') || '').toLowerCase();
+        const tierAmounts = { starter: 9, starter_9: 9, spotlight: 19, spotlight_19: 19, 'newsletter-spotlight': 19, category: 39, category_39: 39, leader: 49, mcppro: 49, leader_49: 49, partner: 99, partner_annual: 99 };
+        const amount = params.get('amount') || params.get('paymentAmount') || (tierAmounts[tierParam] ? String(tierAmounts[tierParam]) : '');
         const currency = params.get('currency') || params.get('paymentCurrency');
 
         if (name && sponsorNameInput) sponsorNameInput.value = name;
+        if (toolNameParam && document.getElementById('tool-name')) document.getElementById('tool-name').value = toolNameParam;
+        if (toolUrlParam && document.getElementById('tool-url')) document.getElementById('tool-url').value = toolUrlParam;
         if (email && sponsorEmailInput) sponsorEmailInput.value = email;
         if (email && billingEmailInput && !billingEmailInput.value) billingEmailInput.value = email;
         if (github && sponsorGithubInput) sponsorGithubInput.value = github;
-        if (url && document.getElementById('sponsor-url')) document.getElementById('sponsor-url').value = url;
+        if (url && !toolParam && document.getElementById('sponsor-url')) document.getElementById('sponsor-url').value = url;
         if (currency) setCurrency(currency.toUpperCase() === 'INR' ? 'INR' : 'USD');
         if (amount) {
           const num = parseFloat(amount);
@@ -2807,7 +2814,11 @@
     function checkPaymentReturn() {
       try {
         const params = new URLSearchParams(window.location.search);
-        const status = params.get('status') || params.get('payment_status') || params.get('payment');
+        const status =
+          params.get('status') ||
+          params.get('payment_status') ||
+          params.get('payment') ||
+          (params.get('success') === 'true' ? 'pending-review' : '');
         if (status === 'pending-review') {
           // Phase 5: a return URL alone proves nothing about payment.
           // Show an honest pending notice; the patron entry appears only
@@ -2837,7 +2848,7 @@
         const billingCountry = (params.get('billing_country') || '').trim();
         const billingTaxId = (params.get('billing_tax_id') || '').trim();
 
-        const rawToolName = (params.get('tool_name') || '').trim();
+        const rawToolName = (params.get('tool_name') || params.get('toolName') || params.get('tool') || '').trim();
         const rawToolUrl = (params.get('tool_url') || '').trim();
         const rawToolCategory = (params.get('tool_category') || '').trim();
         const rawToolAlt = (params.get('tool_alt') || '').trim();
