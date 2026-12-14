@@ -1684,5 +1684,18 @@
     "freeTier": "Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.",
     "featured": false,
     "tags": ["azure", "finops", "focus", "csv", "python"]
+  },
+  {
+    "name": "Stack Credits",
+    "category": "Cloud cost planning",
+    "description": "Match npm and Python dependencies to startup credit programs locally. The CLI groups repeated providers, links to their official terms and flags billing questions before you count savings.",
+    "repo": "https://github.com/fliclabs/creditable-mcp/tree/main/plugins/stack-credits",
+    "url": "https://creditable.vc/startup-credits-by-stack",
+    "language": "JavaScript (Node.js 22+)",
+    "license": "MIT",
+    "auth": "No key or account required",
+    "freeTier": "Free offline scans of up to 24 files per run, 512 KiB per file and 2 MiB total. No usage quota. MIT code. The catalog credits startupcredits.fyi under CC BY 4.0. Providers determine eligibility separately.",
+    "featured": false,
+    "tags": ["npm", "python", "finops", "cli", "startup-credits"]
   }
 ]

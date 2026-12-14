@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 670 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 671 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2584,6 +2584,16 @@
 - **URL**: https://github.com/bgwinanature/azure-bill-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/azure-bill-check.html
 - **Description**: Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.
+
+### Stack Credits
+- **Category**: Cloud cost planning
+- **Pricing Model**: Free offline scans of up to 24 files per run, 512 KiB per file and 2 MiB total. No usage quota. MIT code. The catalog credits startupcredits.fyi under CC BY 4.0. Providers determine eligibility separately.
+- **License**: MIT
+- **Language**: JavaScript (Node.js 22+)
+- **Auth**: No key or account required
+- **URL**: https://creditable.vc/startup-credits-by-stack
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/stack-credits.html
+- **Description**: Match npm and Python dependencies to startup credit programs locally. The CLI groups repeated providers, links to their official terms and flags billing questions before you count savings.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
