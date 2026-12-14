@@ -1,6 +1,6 @@
 {
   "version": "1.1.5",
-  "updatedAt": "2026-12-14T10:11:14.185Z",
+  "updatedAt": "2026-12-14T10:24:55.941Z",
   "totalCategories": 8,
   "categories": [
     {
@@ -24,7 +24,7 @@
     {
       "slug": "cloud",
       "name": "Free Cloud & Databases",
-      "count": 75,
+      "count": 76,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/cloud.json"
     },
     {

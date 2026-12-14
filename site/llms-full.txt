@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 675 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 676 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4979,6 +4979,16 @@ This is a public Streamable...
 - **URL**: https://logbrew.co
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/logbrew.html
 - **Description**: Error monitoring with logs, tracing, and product analytics in one tool. Each error links to its stack trace, logs, slow requests, and release. AI agents can read and resolve issues through the hosted MCP server.
+
+### Gregale Free
+- **Category**: Cloud Hosting & PaaS
+- **Pricing Model**: One app with 256 MB RAM, one concurrent instance, 20 GB-RAM-hours of compute and 10 GiB egress per month. Compute stops at the allowance. Requests have a 30-second limit. Managed PostgreSQL requires a paid plan.
+- **License**: Proprietary hosted service. MIT covers only the linked community repository and its documentation.
+- **Language**: Container images on Firecracker microVMs
+- **Auth**: Gregale account. No credit card required at signup.
+- **URL**: https://gregale.dev/pricing
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/gregale-free.html
+- **Description**: Gregale runs a web app or API from a GitHub repository or container image. The app pauses between requests and resumes on demand.
 
 ### JetBrains Free Open Source License
 - **Category**: Developer Tools & IDEs
