@@ -151,6 +151,7 @@ npx devshelf stats
 ```
 
 ---
+- **[GrexLabs](https://grexlabs.in)** &mdash; OpenAI-compatible LLM API gateway with 21 keyless free models (304 total).
 
 ## 📂 Browse Catalog by Category
 
