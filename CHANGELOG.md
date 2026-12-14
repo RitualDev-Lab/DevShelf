@@ -9,6 +9,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 - Added `CHANGELOG.md` following Keep a Changelog format.
 
+## [1.1.6] - 2026-12-14
+
+### Added
+- CLI `compare` / `stack` / `demo` commands and `--markdown` / `--share` options in `search` emitting shareable `https://devshelf.ritualdev.in/#collection=...` URLs and side-by-side comparison matrices.
+
 ## [1.1.3] - 2026-11-24
 
 ### Added
