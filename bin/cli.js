@@ -172,6 +172,8 @@ ${c.bold}USAGE:${c.reset}
   ${c.green}npx devshelf${c.reset}                                 Launch interactive Terminal User Interface (TUI)
   ${c.green}npx devshelf daily [--quiet]${c.reset}                 Print today's curated open-source discovery
   ${c.green}npx devshelf search <query> [options]${c.reset}        Fuzzy search tools, APIs, and AI agents
+  ${c.green}npx devshelf compare <t1> <t2> [t3]${c.reset}          Compare up to 3 tools & generate shareable #collection URL
+  ${c.green}npx devshelf demo${c.reset}                            Zero-config showcase comparing top curated stack
   ${c.green}npx devshelf explain <name>${c.reset}                  Deep-dive tool explainer, install command & Docker
   ${c.green}npx devshelf install <tool-slug>${c.reset}               1-Click install MCP server into Claude, Cursor & Windsurf
   ${c.green}npx devshelf uninstall <tool-slug>${c.reset}             Remove MCP server from client configurations
@@ -197,6 +199,8 @@ ${c.bold}OPTIONS:${c.reset}
   ${c.cyan}--workspace, -w${c.reset}                            Write Cursor config to local .cursor/mcp.json
   ${c.cyan}--dry-run${c.reset}                                  Preview configuration changes without writing
   ${c.cyan}-q, --quiet${c.reset}                                  Ultra-compact output for .zshrc / .bashrc execution
+  ${c.cyan}--markdown, --md${c.reset}                             Output copy-pasteable Markdown matrix & share URL
+  ${c.cyan}--share${c.reset}                                      Print shareable DevShelf #collection= URL
   ${c.cyan}--json${c.reset}                                       Output raw JSON results for piping
   ${c.cyan}--open${c.reset}                                       Open first result in browser
   ${c.cyan}-h, --help${c.reset}                                   Show this help message
@@ -628,6 +632,8 @@ async function main() {
   }
 
   const isJson = args.includes("--json");
+  const isMarkdown = args.includes("--markdown") || args.includes("--md");
+  const isShare = args.includes("--share");
   const shouldOpen = args.includes("--open");
 
   function getOption(flag, alias) {
@@ -787,6 +793,36 @@ async function main() {
       return;
     }
 
+    const toSlug = (name) =>
+      String(name || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+    const topSlugs = matches
+      .slice(0, 5)
+      .map((m) => toSlug(m.name))
+      .filter(Boolean);
+    const shareUrl = topSlugs.length
+      ? `https://devshelf.ritualdev.in/#collection=${topSlugs.join(",")}`
+      : "";
+
+    if (isMarkdown) {
+      console.log(`### DevShelf Search: \`${query || "*"}\` (${matches.length} found)\n`);
+      console.log("| Tool | Category | License | Free Tier | Link |");
+      console.log("| :--- | :--- | :--- | :--- | :--- |");
+      for (const item of matches.slice(0, 10)) {
+        const cat = item.category || item.section || item.type || "Tool";
+        const lic = item.license || "Free / Open";
+        const ft = item.freeTier || "Open Source";
+        const url = getResourceUrl(item) || "";
+        console.log(`| **${item.name}** | ${cat} | ${lic} | ${ft} | ${url} |`);
+      }
+      if (shareUrl) {
+        console.log(`\nShareable collection: ${shareUrl}`);
+      }
+      return;
+    }
+
     printHeader();
     const filterClauses = [];
     if (tagFilter) filterClauses.push(`tag: "${tagFilter}"`);
@@ -804,11 +840,131 @@ async function main() {
       console.log(`\n  ${c.dim}... and ${matches.length - 20} more results.${c.reset}`);
     }
 
+    if ((isShare || matches.length > 1) && shareUrl) {
+      console.log(
+        `\n  ${c.purple}🔗 Share collection:${c.reset} ${c.underline}${c.blue}${shareUrl}${c.reset}`,
+      );
+    }
+    if (matches.length >= 2) {
+      console.log(
+        `  ${c.gray}Next: npx -y @ritualdev-lab/devshelf compare "${matches[0].name}" "${matches[1].name}" --markdown${c.reset}`,
+      );
+    }
+
     if (shouldOpen && matches.length > 0) {
       const url = getResourceUrl(matches[0]);
       console.log(`\n  🚀 Opening ${matches[0].name} (${url})...`);
       openUrl(url);
     }
+    return;
+  }
+
+  if (command === "compare" || command === "stack" || command === "demo") {
+    const requested =
+      command === "demo" || cleanArgs.slice(1).length === 0
+        ? ["Neon", "Supabase", "Turso"]
+        : cleanArgs.slice(1, 4);
+
+    const picked = [];
+    const seenNames = new Set();
+    for (const q of requested) {
+      const lower = q.toLowerCase();
+      const exact = resources.find((r) => String(r.name || "").toLowerCase() === lower);
+      const match = exact || searchItems(resources, q)[0];
+      if (match && !seenNames.has(match.name)) {
+        seenNames.add(match.name);
+        picked.push(match);
+      }
+    }
+
+    if (picked.length === 0) {
+      console.error(`${c.red}Error:${c.reset} No matching tools found for comparison.`);
+      process.exit(1);
+    }
+
+    const toSlug = (name) =>
+      String(name || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+    const slugs = picked.map((p) => toSlug(p.name)).filter(Boolean);
+    const collectionUrl = `https://devshelf.ritualdev.in/#collection=${slugs.join(",")}`;
+    const compareUrl = `https://devshelf.ritualdev.in/#compare=${slugs.join(",")}`;
+
+    const rows = picked.map((item) => ({
+      name: item.name,
+      slug: toSlug(item.name),
+      category: item.category || item.section || item.type || "Tool",
+      license: item.license || "Open / Free Tier",
+      stack:
+        item.language ||
+        (Array.isArray(item.techStack) ? item.techStack.join(", ") : "Multi-platform"),
+      mcpSupported: Boolean(
+        item.mcp ||
+          item.mcpCommand ||
+          (Array.isArray(item.statusTags) && item.statusTags.some((t) => /mcp/i.test(t))),
+      ),
+      freeTier: item.freeTier || "100% Free Open Source",
+      maintenance:
+        item.linkHealth?.status ||
+        (item.lastCheckedAt || item.last_checked
+          ? `checked (${item.lastCheckedAt || item.last_checked})`
+          : "CI Audited"),
+      url: getResourceUrl(item) || "",
+    }));
+
+    if (isJson) {
+      console.log(
+        JSON.stringify(
+          {
+            collectionUrl,
+            compareUrl,
+            tools: rows,
+            nextCommand: `npx -y @ritualdev-lab/devshelf explain "${rows[0].name}"`,
+          },
+          null,
+          2,
+        ),
+      );
+      return;
+    }
+
+    if (isMarkdown) {
+      console.log(`### DevShelf Tool Comparison (${rows.map((r) => r.name).join(" vs ")})\n`);
+      console.log(`| Metric | ${rows.map((r) => `**${r.name}**`).join(" | ")} |`);
+      console.log(`| :--- | ${rows.map(() => ":---").join(" | ")} |`);
+      console.log(`| Category | ${rows.map((r) => r.category).join(" | ")} |`);
+      console.log(`| License | ${rows.map((r) => r.license).join(" | ")} |`);
+      console.log(`| Stack | ${rows.map((r) => r.stack).join(" | ")} |`);
+      console.log(
+        `| MCP Support | ${rows.map((r) => (r.mcpSupported ? "Yes" : "No")).join(" | ")} |`,
+      );
+      console.log(`| Free Tier | ${rows.map((r) => r.freeTier).join(" | ")} |`);
+      console.log(`| Link Health | ${rows.map((r) => r.maintenance).join(" | ")} |`);
+      console.log(`\n- **Shareable Collection:** ${collectionUrl}`);
+      console.log(`- **Live Side-by-Side Matrix:** ${compareUrl}`);
+      console.log(`- **Next Step:** \`npx -y @ritualdev-lab/devshelf explain "${rows[0].name}"\``);
+      return;
+    }
+
+    printHeader();
+    console.log(
+      `  ⚖️  ${c.bold}Side-by-Side Comparison${c.reset}: ${rows.map((r) => `${c.cyan}${r.name}${c.reset}`).join(" vs ")}\n`,
+    );
+    for (const r of rows) {
+      console.log(`  • ${c.bold}${r.name}${c.reset} ${c.gray}[${r.category}]${c.reset}`);
+      console.log(
+        `    License: ${r.license} | Stack: ${r.stack} | MCP: ${r.mcpSupported ? "Yes" : "No"} | Health: ${r.maintenance}`,
+      );
+      console.log(`    Free Tier: ${c.green}${r.freeTier}${c.reset}`);
+      console.log(`    URL: ${c.underline}${c.blue}${r.url}${c.reset}`);
+    }
+    console.log(
+      `\n  🔗 ${c.purple}Share Collection:${c.reset} ${c.underline}${c.blue}${collectionUrl}${c.reset}`,
+    );
+    console.log(
+      `  👉 ${c.gray}Next: npx -y @ritualdev-lab/devshelf compare "${rows.map((r) => r.name).join('" "')}" --markdown${c.reset}\n`,
+    );
     return;
   }
 
