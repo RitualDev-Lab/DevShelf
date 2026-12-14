@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T14:59:23.483Z",
-  "totalScanned": 399,
+  "generatedAt": "2026-12-14T20:40:35.758Z",
+  "totalScanned": 414,
   "suspiciousCount": 2,
   "findings": [
     {
@@ -28,7 +28,7 @@
           }
         ]
       },
-      "checkedAt": "2026-12-07T14:59:06.822Z"
+      "checkedAt": "2026-12-14T20:40:19.238Z"
     },
     {
       "name": "Maestro",
@@ -38,7 +38,9 @@
       "analysis": {
         "isSuspicious": true,
         "confidence": "medium",
-        "reasons": ["Time-limited trial detected without evidence of a permanent free plan"],
+        "reasons": [
+          "Time-limited trial detected without evidence of a permanent free plan"
+        ],
         "matches": [
           {
             "rule": "trial_only_bait",
@@ -47,7 +49,7 @@
           }
         ]
       },
-      "checkedAt": "2026-12-07T14:59:19.714Z"
+      "checkedAt": "2026-12-14T20:40:31.198Z"
     }
   ]
 }
