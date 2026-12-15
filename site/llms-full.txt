@@ -4316,7 +4316,7 @@ This is a public Streamable...
 
 ### Keenable
 - **Category**: AI & Machine Learning
-- **Pricing Model**: 1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month
+- **Pricing Model**: A free API key gives 100,000 requests/month, then $4 per 1,000; keyless calls are limited per IP (no fixed number published)
 - **Auth**: No Key
 - **URL**: https://docs.keenable.ai
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/keenable.html
