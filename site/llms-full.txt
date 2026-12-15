@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 676 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 677 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4417,6 +4417,14 @@ This is a public Streamable...
 - **URL**: https://hydromancer.xyz/hyperliquid-historical-data
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/hydromancer-reservoir.html
 - **Description**: Free public requester-pays S3 Parquet archive of historical Hyperliquid market data (fills, 1-second candles, liquidations, and L2/L4 order books from July 2025 onward) plus real-time APIs and MCP server.
+
+### Health Vietnam
+- **Category**: Food & Health
+- **Pricing Model**: Unlimited (public read-only endpoints)
+- **Auth**: No Key
+- **URL**: https://healthvietnam.com/en/ai-agent
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/health-vietnam.html
+- **Description**: Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server exposing 5 read-only clinical tools, 37 stateless medical calculators, and an 8-language health reference index.
 
 ### Supabase
 - **Category**: Databases & BaaS

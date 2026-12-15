@@ -1514,5 +1514,17 @@
     "rateLimit": "No API rate limit (public S3 Parquet archive)",
     "https": true,
     "repo": "https://github.com/joshavenue/Hydromancer-MCP"
+  },
+  {
+    "name": "Health Vietnam",
+    "url": "https://healthvietnam.com/en/ai-agent",
+    "category": "Food & Health",
+    "description": "Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server exposing 5 read-only clinical tools, 37 stateless medical calculators, and an 8-language health reference index.",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Unlimited (public read-only endpoints)",
+    "https": true,
+    "repo": "https://github.com/healthvietnam/healthvietnam.com",
+    "tags": ["health", "medical", "nutrition", "mcp", "openapi", "calculators"]
   }
 ]
