@@ -908,11 +908,19 @@ ${renderStudioHeader({ basePrefix: "../", activeTab: "directory", pageBadge: "Ve
             }
             ${
               alternativeTo
-                ? `<a href="../alternatives/${slugify(
-                    alternativeTo.replace(/\s*\(\$.*?\)/g, "").trim(),
-                  )}.html" class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-950/80 border border-amber-500/40 text-amber-300 hover:bg-amber-900 hover:border-amber-400 transition" title="Explore free alternatives to ${escapeHtml(
-                    alternativeTo,
-                  )}">⚡ Alternative to ${escapeHtml(alternativeTo)} →</a>`
+                ? alternativeTo
+                    .split(/[\/,]/)
+                    .map((t: string) => t.replace(/\s*\(\$.*?\)/g, "").trim())
+                    .filter((t: string) => t.length >= 2)
+                    .map(
+                      (cleanTarget: string) =>
+                        `<a href="../alternatives/${slugify(
+                          cleanTarget,
+                        )}.html" class="inline-block px-3 py-1 rounded-full text-xs font-mono font-bold bg-amber-950/80 border border-amber-500/40 text-amber-300 hover:bg-amber-900 hover:border-amber-400 transition" title="Explore free alternatives to ${escapeHtml(
+                          cleanTarget,
+                        )}">⚡ Alternative to ${escapeHtml(cleanTarget)} →</a>`,
+                    )
+                    .join(" ")
                 : ""
             }
           </div>
