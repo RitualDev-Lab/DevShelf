@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-138_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-139_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Development and testing](#development-and-testing) • [E-Commerce Scraping, SERP & Reviews APIs](#e-commerce-scraping-serp-reviews-apis) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -60,7 +60,7 @@
 | [**Open Library Covers API**](https://openlibrary.org/dev/docs/api/covers) | 🟢 No Key | `Unlimited` | Retrieve book cover images and author portraits using ISBN, OCLC, LCCN, or OLID identifiers. |
 | [**Free Dictionary**](https://dictionaryapi.dev) | 🟢 No Key | `Unlimited` | Free developer-friendly English vocabulary API providing word origins, examples, and synonyms. |
 
-### <a id="development-testing"></a>Development & Testing (31)
+### <a id="development-testing"></a>Development & Testing (32)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -95,6 +95,7 @@
 | [**500Toolbox**](https://www.500toolbox.com/) | 🔑 Free Key | `100 free credits per month plus 200 welcome credits` | 500+ free online tools, no signup: PDF tools, image tools, converters, calculators and developer utilities, including AI background remover, OCR and PDF compressor. API and MCP server with 30 tools and a permanent free tier. |
 | [**MARCO Connect public SDK descriptor**](https://marco.melega.ai/api/public/machine/connect) | 🟢 No Key | `No numeric quota published for this endpoint. One successful anonymous GET verified. Unlimited access is unverified.` | Read-only JSON descriptor for developers integrating the MARCO Connect SDK. It exposes the published configuration fields, installation modes, event and state names, and links to the SDK artifacts. This listing covers the no-key descriptor GET. Wallet connection and Passport resolution are... |
 | [**Onyxcine PDF API**](https://onyxcine.com/pdf) | 🔑 Free Key | `50 renders/mo (no card required)` | Generate PDF invoices, AI reports, screenshots, and 1200x630 OG cards from HTML, Markdown, URLs, or JSON templates via REST API or MCP server. Free tier includes 50 renders/month with 2x rollover and no credit card required. |
+| [**Steam Korea Launch Price Check**](https://agents.reseorch-ai.com/steam-korea-price) | 🟢 No Key | `No fixed public request quota is documented. The calculator and API are free without a trial or account.` | Test a launch discount against nearby Korean won list prices for a game. The JSON response includes the tested amounts and the highest one that lands strictly below a target, or null if none qualify. The benchmark comes from the caller. |
 
 ### <a id="development-and-testing"></a>Development and testing (1)
 

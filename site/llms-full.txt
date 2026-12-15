@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 676 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 677 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4417,6 +4417,14 @@ This is a public Streamable...
 - **URL**: https://hydromancer.xyz/hyperliquid-historical-data
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/hydromancer-reservoir.html
 - **Description**: Free public requester-pays S3 Parquet archive of historical Hyperliquid market data (fills, 1-second candles, liquidations, and L2/L4 order books from July 2025 onward) plus real-time APIs and MCP server.
+
+### Steam Korea Launch Price Check
+- **Category**: Development & Testing
+- **Pricing Model**: No fixed public request quota is documented. The calculator and API are free without a trial or account.
+- **Auth**: No Key
+- **URL**: https://agents.reseorch-ai.com/steam-korea-price
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/steam-korea-launch-price-check.html
+- **Description**: Test a launch discount against nearby Korean won list prices for a game. The JSON response includes the tested amounts and the highest one that lands strictly below a target, or null if none qualify. The benchmark comes from the caller.
 
 ### Supabase
 - **Category**: Databases & BaaS

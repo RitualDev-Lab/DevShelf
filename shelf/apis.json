@@ -1514,5 +1514,15 @@
     "rateLimit": "No API rate limit (public S3 Parquet archive)",
     "https": true,
     "repo": "https://github.com/joshavenue/Hydromancer-MCP"
+  },
+  {
+    "name": "Steam Korea Launch Price Check",
+    "category": "Development & Testing",
+    "description": "Test a launch discount against nearby Korean won list prices for a game. The JSON response includes the tested amounts and the highest one that lands strictly below a target, or null if none qualify. The benchmark comes from the caller.",
+    "url": "https://agents.reseorch-ai.com/steam-korea-price",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "No fixed public request quota is documented. The calculator and API are free without a trial or account.",
+    "https": true
   }
 ]
