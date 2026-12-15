@@ -2,7 +2,7 @@
   "version": "1.1.6",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-15T21:06:48.863Z",
+  "updatedAt": "2026-12-15T21:11:35.905Z",
   "totalCount": 676,
   "tools": [
     {
@@ -17243,7 +17243,7 @@
       "category": "AI & Machine Learning",
       "description": "Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs.",
       "auth": "No Key",
-      "rateLimit": "1,000 req/hour and 10 req/s per IP without a key; a free API key gives 100,000 requests/month",
+      "rateLimit": "A free API key gives 100,000 requests/month, then $4 per 1,000; keyless calls are limited per IP (no fixed number published)",
       "https": true,
       "type": "api",
       "section": "Free & Public APIs",
