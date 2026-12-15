@@ -29,7 +29,8 @@ jobs:
       - name: Check links in data + markdown
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.3.0
         with:
-          args: --cache --max-cache-age 1d --max-retries 2 --timeout 20 --verbose --no-progress 'data/**/*.json' 'README.md' 'site/**/*.html'
+          lycheeVersion: v0.18.1
+          args: --cache --max-cache-age 1d --max-retries 2 --timeout 20 --verbose --no-progress --exclude '^https://github\.com/RitualDev-Lab/DevShelf/issues/new' 'data/**/*.json' 'README.md' 'site/**/*.html'
           fail: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
