@@ -1722,5 +1722,18 @@
     "freeTier": "Free and open source. No subscription or usage quota. Four tools require local setup.",
     "featured": false,
     "tags": ["json", "diff", "csv", "metadata", "typescript", "browser"]
+  },
+  {
+    "name": "Grok University CN – Bilingual MP4 tools",
+    "category": "Video localization",
+    "description": "Builds dual-audio MP4 files from a screencast, timed cues and separate voice recordings. Checks the original video and audio packets and timestamps so viewers can compare both narrations against the same footage.",
+    "repo": "https://github.com/jordanxjason08-ironman/grok-university-cn",
+    "url": "https://github.com/jordanxjason08-ironman/grok-university-cn/tree/main/tools/video",
+    "language": "Python 3.12, FFmpeg",
+    "license": "Apache-2.0",
+    "auth": "No key required",
+    "freeTier": "Unlimited local processing with your own media and voice recordings.",
+    "featured": false,
+    "tags": ["ffmpeg", "python", "captions", "dubbing"]
   }
 ]

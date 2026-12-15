@@ -1,24 +1,24 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-15T21:11:35.905Z",
+  "updatedAt": "2026-12-15T21:19:56.299Z",
   "totalCategories": 8,
   "categories": [
     {
       "slug": "ai",
       "name": "AI Agents & Local LLMs",
-      "count": 127,
+      "count": 128,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/ai.json"
     },
     {
       "slug": "cli",
       "name": "CLI & Developer Productivity",
-      "count": 157,
+      "count": 158,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/cli.json"
     },
     {
       "slug": "apis",
       "name": "Free Public APIs",
-      "count": 138,
+      "count": 140,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/apis.json"
     },
     {
