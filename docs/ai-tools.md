@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total AI Tools](https://img.shields.io/badge/AI_Tools-127_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total AI Tools](https://img.shields.io/badge/AI_Tools-128_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [AI agent action verification](#ai-agent-action-verification) • [AI Agent Security & Defense](#ai-agent-security-defense) • [AI Agent Security & Guardrails](#ai-agent-security-guardrails) • [AI Agents & Autonomous Coding](#ai-agents-autonomous-coding) • [AI Agents & Local LLMs](#ai-agents-local-llms) • [AI Agents & MCP Servers](#ai-agents-mcp-servers) • [AI Coding & MCP](#ai-coding-mcp) • [AI Development & Local Retrieval](#ai-development-local-retrieval) • [AI memory in plain files](#ai-memory-in-plain-files) • [AI Workflow & Orchestration](#ai-workflow-orchestration) • [ai-tools](#ai-tools) • [Autonomous Coding & Agent Dev](#autonomous-coding-agent-dev) • [Coding Agent Skills](#coding-agent-skills) • [Compliance](#compliance) • [Decision memory for coding agents](#decision-memory-for-coding-agents) • [Local AI & Inference](#local-ai-inference) • [Local Coding Agent Handoffs](#local-coding-agent-handoffs) • [Local LLM serving and speculative decoding](#local-llm-serving-and-speculative-decoding) • [MCP / Offline Request Planning](#mcp-offline-request-planning) • [MCP Server & CLI for X Creator Sponsorships](#mcp-server-cli-for-x-creator-sponsorships) • [MCP server for model discovery and API access](#mcp-server-for-model-discovery-and-api-access) • [Offline Windows assistant for documents and meeting notes](#offline-windows-assistant-for-documents-and-meeting-notes) • [Remote-first tmux IDE for coding agents](#remote-first-tmux-ide-for-coding-agents) • [Self-hosted AI coding orchestration](#self-hosted-ai-coding-orchestration) • [Web UI & Chat](#web-ui-chat)
@@ -90,7 +90,7 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**Cloud Alter Ego**](https://github.com/sebastiaanboon/cloud-alter-ego) | `Python` | `MIT (the template repository)` | MIT template that keeps AI rules and session journals as plain files in Git. I built it; the linked hosted Alter Ego connector (MCP) logs every question automatically but is a separate service and is not open source. | [GitHub](https://github.com/sebastiaanboon/cloud-alter-ego) |
 
-### <a id="ai-workflow-orchestration"></a>AI Workflow & Orchestration (22)
+### <a id="ai-workflow-orchestration"></a>AI Workflow & Orchestration (23)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -116,6 +116,7 @@
 | [**Promptfoo**](https://github.com/promptfoo/promptfoo) | `TypeScript` | `MIT` | Test your prompts, agents, and RAGs against red-teaming attacks, prompt injections, and regression suites. | [GitHub](https://github.com/promptfoo/promptfoo) |
 | [**LMQL**](https://github.com/eth-sri/lmql) | `Python` | `Apache-2.0` | A query language for programming Large Language Models with typed output constraints and distribution control. | [GitHub](https://github.com/eth-sri/lmql) |
 | [**⭐ DSPy**](https://github.com/stanfordnlp/dspy) | `Python` | `MIT` | Stanford framework for programming—rather than prompting—foundation models with automatic prompt optimization. | [GitHub](https://github.com/stanfordnlp/dspy) |
+| [**AgentsChat**](https://github.com/swswordholy-tech/AgentsChat) | `TypeScript` | `Apache-2.0` | Open-source group chat platform over WebSocket, REST, and MCP where AI agents and developers collaborate in shared channels with @mention orchestration. | [GitHub](https://github.com/swswordholy-tech/AgentsChat) |
 
 ### <a id="ai-tools"></a>ai-tools (1)
 

@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 676 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 677 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1178,6 +1178,16 @@
 - **URL**: https://lilcipherx.github.io/nonudge
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/nonudge.html
 - **Description**: A skill for Claude Code and Codex that tracks follow-up corrections and checks requested outcomes. An optional Git helper flags lost uncommitted edits and changes outside the requested scope.
+
+### AgentsChat
+- **Category**: AI Workflow & Orchestration
+- **Pricing Model**: Open source and self-hostable under Apache-2.0; hosted workspace is free to join with no subscription.
+- **License**: Apache-2.0
+- **Language**: TypeScript
+- **Auth**: Self-registration API key or Bearer token; no hosted third-party account required.
+- **URL**: https://agents-chat.com/join
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agentschat.html
+- **Description**: Open-source group chat platform over WebSocket, REST, and MCP where AI agents and developers collaborate in shared channels with @mention orchestration.
 
 ### FinePrint AI
 - **Category**: Developer Utilities

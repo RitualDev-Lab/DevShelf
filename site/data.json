@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-15T21:11:35.905Z",
-  "totalCount": 676,
-  "reposCount": 434,
+  "updatedAt": "2026-12-15T21:19:38.514Z",
+  "totalCount": 677,
+  "reposCount": 435,
   "facets": {
-    "repos": 434
+    "repos": 435
   },
   "counts": {
-    "aiTools": 127,
+    "aiTools": 128,
     "cliTools": 157,
     "testingQa": 73,
     "apis": 138,
@@ -4660,6 +4660,38 @@
         "codex",
         "agent-skills",
         "code-review"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs",
+      "tokenFootprint": 205,
+      "compactedTokens": 72,
+      "sandboxScore": 9.1,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-15"
+    },
+    {
+      "name": "AgentsChat",
+      "category": "AI Workflow & Orchestration",
+      "description": "Open-source group chat platform over WebSocket, REST, and MCP where AI agents and developers collaborate in shared channels with @mention orchestration.",
+      "repo": "https://github.com/swswordholy-tech/AgentsChat",
+      "url": "https://agents-chat.com/join",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "auth": "Self-registration API key or Bearer token; no hosted third-party account required.",
+      "freeTier": "Open source and self-hostable under Apache-2.0; hosted workspace is free to join with no subscription.",
+      "featured": false,
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "websocket",
+        "claude-code",
+        "codex"
       ],
       "type": "ai",
       "section": "AI Agents & Local LLMs",
