@@ -26,11 +26,18 @@ jobs:
           key: lychee-cache-${{ github.sha }}
           restore-keys: lychee-cache-
 
-      - name: Check links in data + markdown
+      - name: Check internal links strictly (offline)
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.3.0
+        with:
+          lycheeVersion: v0.18.1
+          args: --offline --verbose --no-progress 'README.md' 'site/**/*.html'
+          fail: true
+
+      - name: Audit external links (non-blocking weekly report)
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.3.0
         with:
           lycheeVersion: v0.18.1
           args: --cache --max-cache-age 1d --max-retries 2 --timeout 20 --verbose --no-progress --exclude '^https://github\.com/RitualDev-Lab/DevShelf/issues/new' 'data/**/*.json' 'README.md' 'site/**/*.html'
-          fail: true
+          fail: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

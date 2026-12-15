@@ -1514,5 +1514,27 @@
     "rateLimit": "No API rate limit (public S3 Parquet archive)",
     "https": true,
     "repo": "https://github.com/joshavenue/Hydromancer-MCP"
+  },
+  {
+    "name": "Steam Korea Launch Price Check",
+    "category": "Development & Testing",
+    "description": "Test a launch discount against nearby Korean won list prices for a game. The JSON response includes the tested amounts and the highest one that lands strictly below a target, or null if none qualify. The benchmark comes from the caller.",
+    "url": "https://agents.reseorch-ai.com/steam-korea-price",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "No fixed public request quota is documented. The calculator and API are free without a trial or account.",
+    "https": true
+  },
+  {
+    "name": "Health Vietnam",
+    "url": "https://healthvietnam.com/en/ai-agent",
+    "category": "Food & Health",
+    "description": "Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server exposing 5 read-only clinical tools, 37 stateless medical calculators, and an 8-language health reference index.",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Unlimited (public read-only endpoints)",
+    "https": true,
+    "repo": "https://github.com/healthvietnam/healthvietnam.com",
+    "tags": ["health", "medical", "nutrition", "mcp", "openapi", "calculators"]
   }
 ]
