@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-15T21:19:56.299Z",
+  "updatedAt": "2026-12-16T10:43:59.860Z",
   "totalCategories": 8,
   "categories": [
     {
@@ -30,7 +30,7 @@
     {
       "slug": "testing",
       "name": "Testing & QA Automation",
-      "count": 73,
+      "count": 74,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/testing.json"
     },
     {

@@ -742,5 +742,15 @@
     "license": "Apache-2.0",
     "featured": false,
     "tags": ["backend", "reliability", "regression-testing", "python"]
+  },
+  {
+    "name": "ShardEval",
+    "repo": "https://github.com/aniketatgithub/shardeval",
+    "category": "Backend Reliability & Regression Testing",
+    "description": "Shards your eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate.",
+    "language": "Python",
+    "license": "MIT",
+    "featured": false,
+    "goodFirstIssues": "https://github.com/aniketatgithub/shardeval/issues"
   }
 ]
