@@ -1735,5 +1735,18 @@
     "freeTier": "Unlimited local processing with your own media and voice recordings.",
     "featured": false,
     "tags": ["ffmpeg", "python", "captions", "dubbing"]
+  },
+  {
+    "name": "GitSteam",
+    "category": "GitHub project discovery",
+    "description": "Browse GitHub like Steam, watch demos and collect ideas for your next build. English and Chinese guides help newcomers find the original repositories and downloads.",
+    "repo": "https://github.com/jordanxjason08-ironman/gitsteam",
+    "url": "https://gitsteam.51winwin.com/en",
+    "language": "Python",
+    "license": "No license declared (public repository)",
+    "auth": "No account or API key required to browse",
+    "freeTier": "Permanent free tier for browsing the GitSteam catalog. No credit card required.",
+    "featured": false,
+    "tags": ["github", "project-discovery", "demos", "python", "sqlite"]
   }
 ]

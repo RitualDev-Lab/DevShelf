@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 681 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 682 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2644,6 +2644,16 @@
 - **URL**: https://github.com/jordanxjason08-ironman/grok-university-cn/tree/main/tools/video
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/grok-university-cn-bilingual-mp4-tools.html
 - **Description**: Builds dual-audio MP4 files from a screencast, timed cues and separate voice recordings. Checks the original video and audio packets and timestamps so viewers can compare both narrations against the same footage.
+
+### GitSteam
+- **Category**: GitHub project discovery
+- **Pricing Model**: Permanent free tier for browsing the GitSteam catalog. No credit card required.
+- **License**: No license declared (public repository)
+- **Language**: Python
+- **Auth**: No account or API key required to browse
+- **URL**: https://gitsteam.51winwin.com/en
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/gitsteam.html
+- **Description**: Browse GitHub like Steam, watch demos and collect ideas for your next build. English and Chinese guides help newcomers find the original repositories and downloads.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
