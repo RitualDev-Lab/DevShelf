@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-16T10:43:59.860Z",
+  "updatedAt": "2026-12-16T18:10:14.957Z",
   "totalCategories": 8,
   "categories": [
     {
@@ -12,7 +12,7 @@
     {
       "slug": "cli",
       "name": "CLI & Developer Productivity",
-      "count": 158,
+      "count": 159,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/cli.json"
     },
     {

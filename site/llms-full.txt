@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 681 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 682 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2644,6 +2644,16 @@
 - **URL**: https://github.com/jordanxjason08-ironman/grok-university-cn/tree/main/tools/video
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/grok-university-cn-bilingual-mp4-tools.html
 - **Description**: Builds dual-audio MP4 files from a screencast, timed cues and separate voice recordings. Checks the original video and audio packets and timestamps so viewers can compare both narrations against the same footage.
+
+### Codex OSS Starter
+- **Category**: Markdown link review
+- **Pricing Model**: Fully open source, no quotas or paid services required.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: None
+- **URL**: _no response_
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/codex-oss-starter.html
+- **Description**: This offline Python CLI compares folders, commits or staged edits to flag working Markdown links that now land on the wrong instructions. Try `python3 demo.py` to see two Setup sections swap places (submitted by the maintainer with AI assistance).
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
