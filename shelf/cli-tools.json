@@ -1735,5 +1735,43 @@
     "freeTier": "Unlimited local processing with your own media and voice recordings.",
     "featured": false,
     "tags": ["ffmpeg", "python", "captions", "dubbing"]
+  },
+  {
+    "name": "MaxGrowth AI Crawler & robots.txt Audit CLI",
+    "category": "AI Search & robots.txt Auditing CLI",
+    "description": "Zero-dependency Python 3 CLI and free companion web checker to audit robots.txt access for 10+ AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Bytespider) plus llms.txt and sitemap.xml readiness. Maintained by MaxGrowth.ai (Beijing PocketAIGC Tech).",
+    "repo": "https://github.com/pocketaigc/ai-crawler-robots-audit",
+    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% open-source MIT CLI and permanent free no-signup web checker",
+    "featured": false,
+    "tags": ["seo", "geo", "robots-txt", "llms-txt", "ai-crawlers", "python", "cli"]
+  },
+  {
+    "name": "NeoMundi Evidence Verify",
+    "category": "Offline AI evidence verification",
+    "description": "Python CLI that verifies archived AI evidence, detached attestations, and OpenTimestamps proof bindings offline. No API key is required.",
+    "repo": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "url": "https://pypi.org/project/neomundi-evidence-verify",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "auth": "No key required for the CLI",
+    "freeTier": "Open-source local package, without a service quota.",
+    "featured": false,
+    "tags": ["cli", "auditing", "evidence", "verification", "python"]
+  },
+  {
+    "name": "Codex OSS Starter",
+    "category": "Markdown link review",
+    "description": "This offline Python CLI compares folders, commits or staged edits to flag working Markdown links that now land on the wrong instructions. Try `python3 demo.py` to see two Setup sections swap places (submitted by the maintainer with AI assistance).",
+    "repo": "https://github.com/dioexodus99/codex-oss-starter",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "None",
+    "freeTier": "Fully open source, no quotas or paid services required.",
+    "featured": false,
+    "tags": ["markdown", "documentation", "git", "link-checker", "python", "cli"]
   }
 ]
