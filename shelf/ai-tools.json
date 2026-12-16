@@ -1427,5 +1427,13 @@
     "freeTier": "Open source and self-hostable under Apache-2.0; hosted workspace is free to join with no subscription.",
     "featured": false,
     "tags": ["mcp", "multi-agent", "websocket", "claude-code", "codex"]
+  },
+  {
+    "name": "PalaPili",
+    "url": "https://palapili.com/",
+    "category": "AI & Machine Learning",
+    "description": "AI studio in the browser for images and video: generate, retouch, inpaint, remove backgrounds, and compare iterations on an infinite canvas.",
+    "freeTier": "Free tier available; a paid plan is optional.",
+    "statusTags": ["Free Tier", "Browser-Based"]
   }
 ]
