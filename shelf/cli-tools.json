@@ -1735,5 +1735,18 @@
     "freeTier": "Unlimited local processing with your own media and voice recordings.",
     "featured": false,
     "tags": ["ffmpeg", "python", "captions", "dubbing"]
+  },
+  {
+    "name": "NeoMundi Evidence Verify",
+    "category": "Offline AI evidence verification",
+    "description": "Python CLI that verifies archived AI evidence, detached attestations, and OpenTimestamps proof bindings offline. No API key is required.",
+    "repo": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+    "url": "https://pypi.org/project/neomundi-evidence-verify",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "auth": "No key required for the CLI",
+    "freeTier": "Open-source local package, without a service quota.",
+    "featured": false,
+    "tags": ["cli", "auditing", "evidence", "verification", "python"]
   }
 ]
