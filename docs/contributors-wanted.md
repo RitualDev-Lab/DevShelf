@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Open Projects](https://img.shields.io/badge/Projects-31_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Open Projects](https://img.shields.io/badge/Projects-32_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity)
+[AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity) • [Self-Hosted Personal Cloud](#self-hosted-personal-cloud)
 
 ---
 
@@ -121,4 +121,10 @@
 | [**Infisical**](https://github.com/Infisical/infisical) | `TypeScript / Go` | CLI integrations, Kubernetes operator features, SDK clients, and documentation | [Browse Issues](https://github.com/Infisical/infisical/labels/good%20first%20issue) | [GitHub](https://github.com/Infisical/infisical) |
 | [**Cerbos**](https://github.com/cerbos/cerbos) | `Go` | SDK adapters, policy testing tools, docs, and starter tasks | [Browse Issues](https://github.com/cerbos/cerbos/labels/good%20first%20issue) | [GitHub](https://github.com/cerbos/cerbos) |
 | [**Casbin**](https://github.com/casbin/casbin) | `Go` | Middleware adapters, documentation, database adapters, and starter bugs | [Browse Issues](https://github.com/casbin/casbin/labels/good%20first%20issue) | [GitHub](https://github.com/casbin/casbin) |
+
+### <a id="self-hosted-personal-cloud"></a>Self-Hosted Personal Cloud (1)
+
+| Project | Language | Seeking Contributions For | Good First Issues | Repo |
+| :--- | :---: | :--- | :---: | :---: |
+| [**BharatBox Web**](https://github.com/itspsr/bharatbox) | `TypeScript / Node.js` | Browser tests, Hindi documentation improvements for the web workspace, and device testing for the Android beta APK | [Browse Issues](https://github.com/itspsr/bharatbox/issues) | [GitHub](https://github.com/itspsr/bharatbox) |
 

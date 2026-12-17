@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-74_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-75_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
+[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
@@ -134,6 +134,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Treseko Community**](https://github.com/treseko/treseko-platform) | `Python (FastAPI), TypeScript` | `AGPL-3.0-or-later` | Self-hosted test management for teams to organize test cases, suites, manual and API executions, evidence, and reports. Treseko Community is open source under AGPL-3.0-or-later. | [GitHub](https://github.com/treseko/treseko-platform) |
+
+### <a id="technical-seo-ai-bot-release-testing"></a>Technical SEO & AI-Bot Release Testing (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**IndexGuard SEO & AI-Bot Release Gate**](https://github.com/mikolajgolowski/indexguard-action) | `JavaScript / Node.js` | `MIT` | Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot). | [GitHub](https://github.com/mikolajgolowski/indexguard-action) |
 
 ### <a id="test-data-generation"></a>Test Data Generation (3)
 

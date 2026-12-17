@@ -669,7 +669,9 @@
     "license": "Proprietary, permanent free scan (no card required)",
     "auth": "No Key",
     "freeTier": "Permanent free read-only scan; no account or card required. Not a trial.",
-    "statusTags": ["No Card Required"],
+    "statusTags": [
+      "No Card Required"
+    ],
     "featured": false
   },
   {
@@ -681,7 +683,14 @@
     "language": "Python (FastAPI), TypeScript",
     "license": "AGPL-3.0-or-later",
     "featured": false,
-    "tags": ["testing", "qa", "test management", "self-hosted", "open source", "api testing"]
+    "tags": [
+      "testing",
+      "qa",
+      "test management",
+      "self-hosted",
+      "open source",
+      "api testing"
+    ]
   },
   {
     "name": "ShipWren mobile config checker",
@@ -692,7 +701,14 @@
     "language": "JavaScript (browser)",
     "license": "MIT",
     "featured": false,
-    "tags": ["expo", "ios", "android", "mobile", "release", "testing"]
+    "tags": [
+      "expo",
+      "ios",
+      "android",
+      "mobile",
+      "release",
+      "testing"
+    ]
   },
   {
     "name": "Migration Gate Free",
@@ -707,7 +723,14 @@
     "freeTierLimits": "25 map rows; on-screen results only, no CSV or HTML exports. Separate USD 49 offline kit supports up to 5,000 map rows with CSV/HTML exports.",
     "nativeBinary": false,
     "featured": false,
-    "tags": ["csv", "redirects", "migration", "seo", "qa", "browser"]
+    "tags": [
+      "csv",
+      "redirects",
+      "migration",
+      "seo",
+      "qa",
+      "browser"
+    ]
   },
   {
     "name": "Sprite Atlas PNG & JSON Validator",
@@ -717,7 +740,12 @@
     "auth": "No account or key",
     "freeTier": "The browser-based PNG and JSON validator can be used without an account or payment.",
     "featured": false,
-    "tags": ["game development", "sprite atlases", "json validation", "browser tool"]
+    "tags": [
+      "game development",
+      "sprite atlases",
+      "json validation",
+      "browser tool"
+    ]
   },
   {
     "name": "Telemetry Tracker",
@@ -730,7 +758,13 @@
     "auth": "An app-specific key is required to send events. Hosted use requires an account; self-hosting does not require a hosted account.",
     "freeTier": "MIT-licensed self-hosting on your own infrastructure. The separate hosted service has a non-expiring free tier with usage limits.",
     "featured": false,
-    "tags": ["error tracking", "observability", "typescript", "self-hosted", "postgresql"]
+    "tags": [
+      "error tracking",
+      "observability",
+      "typescript",
+      "self-hosted",
+      "postgresql"
+    ]
   },
   {
     "name": "Backend Failure Atlas",
@@ -741,7 +775,12 @@
     "language": "Python",
     "license": "Apache-2.0",
     "featured": false,
-    "tags": ["backend", "reliability", "regression-testing", "python"]
+    "tags": [
+      "backend",
+      "reliability",
+      "regression-testing",
+      "python"
+    ]
   },
   {
     "name": "ShardEval",
@@ -752,5 +791,24 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/aniketatgithub/shardeval/issues"
+  },
+  {
+    "name": "IndexGuard SEO & AI-Bot Release Gate",
+    "category": "Technical SEO & AI-Bot Release Testing",
+    "description": "Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot).",
+    "repo": "https://github.com/mikolajgolowski/indexguard-action",
+    "url": "https://indexguard.packpasseu.com",
+    "language": "JavaScript / Node.js",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% open-source MIT CLI & GitHub Action + permanent free web checker",
+    "featured": false,
+    "tags": [
+      "seo",
+      "robots-txt",
+      "ci-cd",
+      "github-action",
+      "ai-bots"
+    ]
   }
 ]

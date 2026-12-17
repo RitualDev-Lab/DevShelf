@@ -318,5 +318,17 @@
     "license": "CC0-1.0",
     "featured": true,
     "tags": ["awesome-list", "ai-security", "mcp-security", "llm-security", "good-first-issue"]
+  },
+  {
+    "name": "BharatBox Web",
+    "repo": "https://github.com/itspsr/bharatbox",
+    "url": "https://itspsr.github.io/bharatbox",
+    "category": "Self-Hosted Personal Cloud",
+    "description": "Self-hosted personal cloud workspace combining files, photo albums, notes, reminders, and spreadsheets on your own server.",
+    "seeking": "Browser tests, Hindi documentation improvements for the web workspace, and device testing for the Android beta APK",
+    "goodFirstIssues": "https://github.com/itspsr/bharatbox/issues",
+    "language": "TypeScript / Node.js",
+    "license": "AGPL-3.0",
+    "tags": ["self-hosted", "storage", "typescript", "docker", "hindi"]
   }
 ]

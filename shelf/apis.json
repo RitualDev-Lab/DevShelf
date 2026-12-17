@@ -18,7 +18,11 @@
     "cors": "Yes",
     "rateLimit": "10,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "No Card Required", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "GroqCloud Free Tier",
@@ -29,7 +33,10 @@
     "cors": "Yes",
     "rateLimit": "30 req/min",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "JSONPlaceholder",
@@ -40,7 +47,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Hugging Face Serverless Inference",
@@ -51,7 +61,10 @@
     "cors": "Yes",
     "rateLimit": "Free monthly tier",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "ipapi.co",
@@ -62,7 +75,11 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "No Card Required", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "CoinGecko Free API",
@@ -73,7 +90,10 @@
     "cors": "Yes",
     "rateLimit": "30 req/min",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Rest Countries",
@@ -84,7 +104,11 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/mo",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified", "Rate-Limited"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified",
+      "Rate-Limited"
+    ]
   },
   {
     "name": "PokeAPI",
@@ -95,7 +119,11 @@
     "cors": "Yes",
     "rateLimit": "100 req/min",
     "https": true,
-    "statusTags": ["Rate-Limited", "No Card Required", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Open Library",
@@ -106,7 +134,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "ReqRes",
@@ -117,7 +148,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "ipify",
@@ -128,7 +162,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "DummyJSON",
@@ -139,7 +176,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Nominatim OpenStreetMap",
@@ -150,7 +190,11 @@
     "cors": "Yes",
     "rateLimit": "1 req/sec",
     "https": true,
-    "statusTags": ["Rate-Limited", "No Card Required", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "ExchangeRate-API",
@@ -161,7 +205,10 @@
     "cors": "Yes",
     "rateLimit": "1,500 req/month",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Cat Facts",
@@ -172,7 +219,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Dog API",
@@ -183,7 +233,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Frankfurter",
@@ -194,7 +247,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "NASA Open APIs",
@@ -205,7 +261,10 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/hr",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Open Food Facts",
@@ -216,7 +275,10 @@
     "cors": "Yes",
     "rateLimit": "100 req/min",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Open Brewery DB",
@@ -227,7 +289,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Rick and Morty API",
@@ -238,7 +303,10 @@
     "cors": "Yes",
     "rateLimit": "10,000 req/day",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Gutendex",
@@ -249,7 +317,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "7Timer!",
@@ -260,7 +331,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": false,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "IP-API",
@@ -271,7 +345,10 @@
     "cors": "Yes",
     "rateLimit": "45 req/min",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Dictionary API",
@@ -282,7 +359,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "RoboHash",
@@ -293,7 +373,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "DiceBear",
@@ -304,7 +387,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Universities List API",
@@ -315,7 +401,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Zippopotam.us",
@@ -326,7 +415,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Chuck Norris Jokes API",
@@ -337,7 +429,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Bored API",
@@ -348,7 +443,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Agify.io",
@@ -359,7 +457,10 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Genderize.io",
@@ -370,7 +471,10 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Nationalize.io",
@@ -381,7 +485,10 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "RandomUser.me",
@@ -392,7 +499,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Httpbin.org",
@@ -403,7 +513,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "RequestBin",
@@ -414,7 +527,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Postman Echo",
@@ -425,7 +541,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "JSONBin.io",
@@ -436,7 +555,10 @@
     "cors": "Yes",
     "rateLimit": "10,000 req/mo",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"],
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -448,7 +570,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"],
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -460,7 +585,10 @@
     "cors": "Yes",
     "rateLimit": "50 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Binlist",
@@ -471,7 +599,10 @@
     "cors": "Yes",
     "rateLimit": "10 req/min",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Hacker News Firebase API",
@@ -482,7 +613,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Dev.to API",
@@ -493,7 +627,10 @@
     "cors": "Yes",
     "rateLimit": "30 req/30sec",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Reddit JSON API",
@@ -504,7 +641,10 @@
     "cors": "Yes",
     "rateLimit": "60 req/min",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Wikipedia REST API",
@@ -515,7 +655,10 @@
     "cors": "Yes",
     "rateLimit": "200 req/sec",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"],
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -527,7 +670,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Archive.org API",
@@ -538,7 +684,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Geocode.xyz",
@@ -549,7 +698,10 @@
     "cors": "Yes",
     "rateLimit": "1 req/sec",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Sunrise-Sunset.org API",
@@ -560,7 +712,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "USGS Earthquake API",
@@ -571,7 +726,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"],
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -583,7 +741,10 @@
     "cors": "Yes",
     "rateLimit": "100 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"],
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -595,7 +756,10 @@
     "cors": "Yes",
     "rateLimit": "20 req/10sec",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "The Movie Database (TMDB) API",
@@ -606,7 +770,10 @@
     "cors": "Yes",
     "rateLimit": "50 req/sec",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"],
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -618,7 +785,10 @@
     "cors": "Yes",
     "rateLimit": "90 req/min",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Jikan API",
@@ -629,7 +799,10 @@
     "cors": "Yes",
     "rateLimit": "60 req/min",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Open Trivia DB",
@@ -640,7 +813,10 @@
     "cors": "Yes",
     "rateLimit": "1 req/5sec",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "xkcd JSON API",
@@ -651,7 +827,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "PoetryDB",
@@ -662,7 +841,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Quotable API",
@@ -673,7 +855,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Advice Slip API",
@@ -684,7 +869,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Cataas (Cat as a service)",
@@ -695,7 +883,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "RandomFox API",
@@ -706,7 +897,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Shibe.Online",
@@ -717,7 +911,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"],
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -729,7 +926,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "SpaceX REST API",
@@ -740,7 +940,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Launch Library 2",
@@ -751,7 +954,10 @@
     "cors": "Yes",
     "rateLimit": "15 req/hr",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Solar System OpenData API",
@@ -762,7 +968,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "QR Code Generator API",
@@ -773,7 +982,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "URLhaus Malware API",
@@ -784,7 +996,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Have I Been Pwned Pwned Passwords",
@@ -795,7 +1010,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Coinpaprika API",
@@ -806,7 +1024,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "CryptoCompare API",
@@ -817,7 +1038,10 @@
     "cors": "Yes",
     "rateLimit": "100,000 req/mo",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"],
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -829,7 +1053,10 @@
     "cors": "Yes",
     "rateLimit": "10,000 req/day",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Open Library Covers API",
@@ -840,7 +1067,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Meme Generator API",
@@ -851,7 +1081,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "JokeAPI",
@@ -862,7 +1095,10 @@
     "cors": "Yes",
     "rateLimit": "120 req/min",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Deck of Cards API",
@@ -873,7 +1109,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Open Source Licenses API",
@@ -884,7 +1123,10 @@
     "cors": "Yes",
     "rateLimit": "60 req/hr",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "REST Countries v3",
@@ -895,7 +1137,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Carbon Interface API",
@@ -906,7 +1151,10 @@
     "cors": "Yes",
     "rateLimit": "200 req/mo",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Genderize API",
@@ -917,7 +1165,10 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"],
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -929,7 +1180,10 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"],
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -941,7 +1195,10 @@
     "cors": "Yes",
     "rateLimit": "1,000 req/day",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"],
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -953,7 +1210,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"],
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ],
     "status": "Needs Maintenance"
   },
   {
@@ -965,7 +1225,10 @@
     "cors": "Yes",
     "rateLimit": "50,000 req/mo",
     "https": true,
-    "statusTags": ["Rate-Limited", "CI Verified"]
+    "statusTags": [
+      "Rate-Limited",
+      "CI Verified"
+    ]
   },
   {
     "name": "Big Data Cloud Free IP",
@@ -976,7 +1239,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Free Dictionary",
@@ -987,7 +1253,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Bored API Mirror",
@@ -998,7 +1267,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Corporate Bullshit Generator",
@@ -1009,7 +1281,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Evil Insult Generator",
@@ -1020,7 +1295,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Geek Jokes API",
@@ -1031,7 +1309,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Kanye Rest",
@@ -1042,7 +1323,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Tronald Dump API",
@@ -1053,7 +1337,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "FoxPics",
@@ -1064,7 +1351,10 @@
     "cors": "Yes",
     "rateLimit": "Unlimited",
     "https": true,
-    "statusTags": ["No Card Required", "CI Verified"]
+    "statusTags": [
+      "No Card Required",
+      "CI Verified"
+    ]
   },
   {
     "name": "Court Rules",
@@ -1095,7 +1385,10 @@
     "cors": "No",
     "rateLimit": "5 req/hour (Playground)",
     "https": true,
-    "statusTags": ["No Card Required", "Rate-Limited"]
+    "statusTags": [
+      "No Card Required",
+      "Rate-Limited"
+    ]
   },
   {
     "name": "Invokely",
@@ -1198,7 +1491,10 @@
     "cors": "Yes",
     "rateLimit": "60 calls/min",
     "https": true,
-    "statusTags": ["CI Verified", "Rate-Limited"]
+    "statusTags": [
+      "CI Verified",
+      "Rate-Limited"
+    ]
   },
   {
     "name": "链小知区块链 (Lianxiaozhi)",
@@ -1260,7 +1556,13 @@
     "cors": "Unknown",
     "rateLimit": "Account credits and service limits apply; 300 shared free credits monthly",
     "https": true,
-    "tags": ["email-verification", "csv", "mcp", "api", "freemium"]
+    "tags": [
+      "email-verification",
+      "csv",
+      "mcp",
+      "api",
+      "freemium"
+    ]
   },
   {
     "name": "HeightPair MCP",
@@ -1385,7 +1687,12 @@
     "cors": "No",
     "rateLimit": "No numeric quota verified for the public discovery GETs.",
     "https": true,
-    "tags": ["openapi", "discovery", "email", "specification"],
+    "tags": [
+      "openapi",
+      "discovery",
+      "email",
+      "specification"
+    ],
     "securityAudit": {
       "sandboxScore": 9.3,
       "sandboxTier": "DevShelf heuristic score",
@@ -1401,7 +1708,14 @@
     "cors": "No",
     "rateLimit": "No numeric rate limit published for the read-only catalog endpoint.",
     "https": true,
-    "tags": ["ai", "models", "pricing", "catalog", "image", "video"]
+    "tags": [
+      "ai",
+      "models",
+      "pricing",
+      "catalog",
+      "image",
+      "video"
+    ]
   },
   {
     "name": "GimmeProxy",
@@ -1412,7 +1726,13 @@
     "cors": "Yes",
     "rateLimit": "50 requests per IP per day without an account or API key (Rate-Limit-Total: 50); higher limits available on keyed plans.",
     "https": true,
-    "tags": ["proxy", "networking", "openapi", "cors", "no-key"]
+    "tags": [
+      "proxy",
+      "networking",
+      "openapi",
+      "cors",
+      "no-key"
+    ]
   },
   {
     "name": "500Toolbox",
@@ -1423,7 +1743,10 @@
     "cors": "Unknown",
     "rateLimit": "100 free credits per month plus 200 welcome credits",
     "https": true,
-    "statusTags": ["Rate-Limited", "No Card Required"]
+    "statusTags": [
+      "Rate-Limited",
+      "No Card Required"
+    ]
   },
   {
     "name": "G Maps Crawl Search API",
@@ -1434,8 +1757,16 @@
     "cors": "No",
     "rateLimit": "20 requests per month, shared across REST and MCP. Each request returns up to 20 business records.",
     "https": true,
-    "statusTags": ["Rate-Limited", "No Card Required"],
-    "tags": ["maps", "search", "mcp", "openapi"]
+    "statusTags": [
+      "Rate-Limited",
+      "No Card Required"
+    ],
+    "tags": [
+      "maps",
+      "search",
+      "mcp",
+      "openapi"
+    ]
   },
   {
     "name": "TronixRent TRON Resource Quotes",
@@ -1465,12 +1796,22 @@
     "auth": "Free API Key",
     "cors": "Yes",
     "repo": "https://github.com/THANGHYPER/onyxcine-pdf-mcp",
-    "tags": ["pdf", "html-to-pdf", "screenshot", "og-image", "markdown", "mcp"],
+    "tags": [
+      "pdf",
+      "html-to-pdf",
+      "screenshot",
+      "og-image",
+      "markdown",
+      "mcp"
+    ],
     "rateLimit": "50 renders/mo (no card required)",
     "https": true,
     "verifiedZeroPaywall": true,
     "freeTierLimits": "50 free renders/month with up to 2x rollover, no credit card required",
-    "statusTags": ["Rate-Limited", "No Card Required"]
+    "statusTags": [
+      "Rate-Limited",
+      "No Card Required"
+    ]
   },
   {
     "name": "Lead Scorer MCP",
@@ -1491,7 +1832,13 @@
     "cors": "Yes",
     "rateLimit": "Three free simulations with fictional data. No numeric quota published.",
     "https": true,
-    "tags": ["testing", "json", "openapi", "simulation", "code-review"]
+    "tags": [
+      "testing",
+      "json",
+      "openapi",
+      "simulation",
+      "code-review"
+    ]
   },
   {
     "name": "Pangolinfo",
@@ -1502,7 +1849,14 @@
     "cors": "Yes",
     "rateLimit": "60 Credits/month permanent free tier, no credit card required",
     "https": true,
-    "tags": ["amazon-api", "web-scraping", "serp-api", "reviews-api", "mcp", "ecommerce"]
+    "tags": [
+      "amazon-api",
+      "web-scraping",
+      "serp-api",
+      "reviews-api",
+      "mcp",
+      "ecommerce"
+    ]
   },
   {
     "name": "Hydromancer Reservoir",
@@ -1535,6 +1889,43 @@
     "rateLimit": "Unlimited (public read-only endpoints)",
     "https": true,
     "repo": "https://github.com/healthvietnam/healthvietnam.com",
-    "tags": ["health", "medical", "nutrition", "mcp", "openapi", "calculators"]
+    "tags": [
+      "health",
+      "medical",
+      "nutrition",
+      "mcp",
+      "openapi",
+      "calculators"
+    ]
+  },
+  {
+    "name": "EU E-Invoice Pre-Flight Validator API",
+    "category": "Development & Testing",
+    "description": "Deterministic pre-flight validator, XML-to-JSON parser, and JSON-to-UBL/CII generator API for EN 16931, XRechnung 3.0, Peppol BIS 3.0, Factur-X, and Polish KSeF FA(3). OpenAPI 3.1 at /openapi.json; zero payload storage. Pre-flight dev tool only (techrelis Sp. z o.o.).",
+    "url": "https://einvoice.packpasseu.com",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "50 req/day (permanent free tier, no credit card required)",
+    "https": true
+  },
+  {
+    "name": "Radar Agent Tools (RadarBG)",
+    "category": "Finance & Crypto",
+    "description": "1,105 deterministic, read-only tools/APIs for AI agents: EU VAT & XRechnung parsing, NIS2/CRA compliance, IBAN/SEPA checks, company contact enrichment, and 60+ open data sources. 3 calls/day keyless or 100 calls/month with a free key.",
+    "url": "https://radarbg.com/mcp",
+    "auth": "Free API Key",
+    "cors": "Unknown",
+    "rateLimit": "100 calls per free key (POST https://radarbg.com/api/trial-key, no account needed)",
+    "https": true
+  },
+  {
+    "name": "Equibles",
+    "category": "Finance & Crypto",
+    "description": "REST API for stock market data: SEC filings, financial statements, earnings call transcripts, 13F and insider holdings, short interest and daily prices. Live quotes, option chains and bulk requests need a paid plan. Submitted by the Equibles team.",
+    "url": "https://equibles.com/docs/api",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "100 requests/day",
+    "https": true
   }
 ]

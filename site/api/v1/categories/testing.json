@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-16T20:51:29.289Z",
+  "updatedAt": "2026-12-17T15:22:56.824Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
-  "count": 74,
+  "count": 75,
   "items": [
     {
       "name": "MockForge AI",
@@ -37,7 +37,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Agent QA",
@@ -560,7 +560,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Axe-core",
@@ -784,7 +784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Trivy",
@@ -883,7 +883,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Newman",
@@ -1144,7 +1144,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Appium",
@@ -1240,7 +1240,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "WebdriverIO",
@@ -1563,7 +1563,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Brakeman",
@@ -1757,7 +1757,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Pixelmatch",
@@ -1983,7 +1983,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Testcontainers",
@@ -2141,7 +2141,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -2179,7 +2179,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Treseko Community",
@@ -2305,7 +2305,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Sprite Atlas PNG & JSON Validator",
@@ -2342,7 +2342,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Telemetry Tracker",
@@ -2384,7 +2384,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Backend Failure Atlas",
@@ -2423,7 +2423,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "ShardEval",
@@ -2446,7 +2446,39 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
+    },
+    {
+      "name": "IndexGuard SEO & AI-Bot Release Gate",
+      "category": "Technical SEO & AI-Bot Release Testing",
+      "description": "Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot).",
+      "repo": "https://github.com/mikolajgolowski/indexguard-action",
+      "url": "https://indexguard.packpasseu.com",
+      "language": "JavaScript / Node.js",
+      "license": "MIT",
+      "auth": "No key required",
+      "freeTier": "100% open-source MIT CLI & GitHub Action + permanent free web checker",
+      "featured": false,
+      "tags": [
+        "seo",
+        "robots-txt",
+        "ci-cd",
+        "github-action",
+        "ai-bots"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-17"
     }
   ]
 }

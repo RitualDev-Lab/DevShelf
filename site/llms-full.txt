@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 684 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 690 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1188,6 +1188,16 @@
 - **URL**: https://agents-chat.com/join
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agentschat.html
 - **Description**: Open-source group chat platform over WebSocket, REST, and MCP where AI agents and developers collaborate in shared channels with @mention orchestration.
+
+### Orbi
+- **Category**: AI coding agent: File an Issue. Get a release.
+- **Pricing Model**: Self-hosted engine is free forever (AGPL-3.0, no quotas). Optional hosted Orbi Cloud: 14-day free trial, no credit card needed.
+- **License**: AGPL-3.0
+- **Language**: Python
+- **Auth**: None for the self-hosted engine beyond your own GitHub token and model API key (or a local model); hosted Orbi Cloud uses GitHub sign-in.
+- **URL**: https://orbi.build
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/orbi.html
+- **Description**: Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. The engine is open source (AGPL-3.0) and self-hosts for free with your own model (any OpenAI-compatible API or a local model).
 
 ### FinePrint AI
 - **Category**: Developer Utilities
@@ -3365,6 +3375,16 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shardeval.html
 - **Description**: Shards your eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate.
 
+### IndexGuard SEO & AI-Bot Release Gate
+- **Category**: Technical SEO & AI-Bot Release Testing
+- **Pricing Model**: 100% open-source MIT CLI & GitHub Action + permanent free web checker
+- **License**: MIT
+- **Language**: JavaScript / Node.js
+- **Auth**: No key required
+- **URL**: https://indexguard.packpasseu.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/indexguard-seo-ai-bot-release-gate.html
+- **Description**: Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot).
+
 ### Left Unsaid Public Site Information
 - **Category**: Other
 - **Pricing Model**: No fixed quota specified in the public OpenAPI document
@@ -4492,6 +4512,30 @@ This is a public Streamable...
 - **URL**: https://healthvietnam.com/en/ai-agent
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/health-vietnam.html
 - **Description**: Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server exposing 5 read-only clinical tools, 37 stateless medical calculators, and an 8-language health reference index.
+
+### EU E-Invoice Pre-Flight Validator API
+- **Category**: Development & Testing
+- **Pricing Model**: 50 req/day (permanent free tier, no credit card required)
+- **Auth**: Free API Key
+- **URL**: https://einvoice.packpasseu.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/eu-e-invoice-pre-flight-validator-api.html
+- **Description**: Deterministic pre-flight validator, XML-to-JSON parser, and JSON-to-UBL/CII generator API for EN 16931, XRechnung 3.0, Peppol BIS 3.0, Factur-X, and Polish KSeF FA(3). OpenAPI 3.1 at /openapi.json; zero payload storage. Pre-flight dev tool only (techrelis Sp. z o.o.).
+
+### Radar Agent Tools (RadarBG)
+- **Category**: Finance & Crypto
+- **Pricing Model**: 100 calls per free key (POST https://radarbg.com/api/trial-key, no account needed)
+- **Auth**: Free API Key
+- **URL**: https://radarbg.com/mcp
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/radar-agent-tools-radarbg.html
+- **Description**: 1,105 deterministic, read-only tools/APIs for AI agents: EU VAT & XRechnung parsing, NIS2/CRA compliance, IBAN/SEPA checks, company contact enrichment, and 60+ open data sources. 3 calls/day keyless or 100 calls/month with a free key.
+
+### Equibles
+- **Category**: Finance & Crypto
+- **Pricing Model**: 100 requests/day
+- **Auth**: Free API Key
+- **URL**: https://equibles.com/docs/api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/equibles.html
+- **Description**: REST API for stock market data: SEC filings, financial statements, earnings call transcripts, 13F and insider holdings, short interest and daily prices. Live quotes, option chains and bulk requests need a paid plan. Submitted by the Equibles team.
 
 ### Supabase
 - **Category**: Databases & BaaS
@@ -5944,3 +5988,12 @@ This is a public Streamable...
 - **URL**: https://github.com/RitualDev-Lab/awesome-ai-agent-security/labels/good%20first%20issue
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/awesome-ai-agent-security-good-first-issues.html
 - **Description**: Curated community list of AI agent security tools, runtime sandboxes, LLM guardrails, and OWASP LLM Top 10 defenses.
+
+### BharatBox Web
+- **Category**: Self-Hosted Personal Cloud
+- **Pricing Model**: See official site for free access and limits
+- **License**: AGPL-3.0
+- **Language**: TypeScript / Node.js
+- **URL**: https://itspsr.github.io/bharatbox
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bharatbox-web.html
+- **Description**: Self-hosted personal cloud workspace combining files, photo albums, notes, reminders, and spreadsheets on your own server.
