@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 684 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 685 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -5063,6 +5063,16 @@ This is a public Streamable...
 - **URL**: https://gregale.dev/pricing
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/gregale-free.html
 - **Description**: Gregale runs a web app or API from a GitHub repository or container image. The app pauses between requests and resumes on demand.
+
+### BharatBox Web
+- **Category**: Self-hosted personal cloud · contributors welcome
+- **Pricing Model**: Free to self-host. Storage depends on your server and user quota.
+- **License**: AGPL-3.0
+- **Language**: TypeScript / Node.js
+- **Auth**: No login for the browser demo. Self-hosted accounts for personal files.
+- **URL**: https://itspsr.github.io/bharatbox
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bharatbox-web.html
+- **Description**: BharatBox Web combines files, photo albums, notes, reminders and spreadsheets on a personal server. We welcome browser tests and Hindi documentation improvements for the web workspace, and device testing for the separate Android beta APK.
 
 ### JetBrains Free Open Source License
 - **Category**: Developer Tools & IDEs

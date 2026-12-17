@@ -621,5 +621,18 @@
     "featured": false,
     "tags": ["app hosting", "paas", "containers", "scale-to-zero"],
     "statusTags": ["No Card Required"]
+  },
+  {
+    "name": "BharatBox Web",
+    "category": "Self-hosted personal cloud · contributors welcome",
+    "description": "BharatBox Web combines files, photo albums, notes, reminders and spreadsheets on a personal server. We welcome browser tests and Hindi documentation improvements for the web workspace, and device testing for the separate Android beta APK.",
+    "repo": "https://github.com/itspsr/bharatbox",
+    "url": "https://itspsr.github.io/bharatbox",
+    "language": "TypeScript / Node.js",
+    "license": "AGPL-3.0",
+    "auth": "No login for the browser demo. Self-hosted accounts for personal files.",
+    "freeTier": "Free to self-host. Storage depends on your server and user quota.",
+    "featured": false,
+    "tags": ["self-hosted", "storage", "typescript", "docker", "hindi"]
   }
 ]

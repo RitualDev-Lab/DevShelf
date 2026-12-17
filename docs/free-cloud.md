@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Free Cloud](https://img.shields.io/badge/Free_Cloud-76_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Free Cloud](https://img.shields.io/badge/Free_Cloud-77_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[Authentication & Security](#authentication-security) • [Cloud Hosting & PaaS](#cloud-hosting-paas) • [Databases & BaaS](#databases-baas) • [Messaging & Queues](#messaging-queues) • [Observability & Analytics](#observability-analytics) • [Search & Discovery](#search-discovery) • [Self-Hosted Cloud & PaaS](#self-hosted-cloud-paas) • [Storage & Buckets](#storage-buckets) • [Transactional Email](#transactional-email)
+[Authentication & Security](#authentication-security) • [Cloud Hosting & PaaS](#cloud-hosting-paas) • [Databases & BaaS](#databases-baas) • [Messaging & Queues](#messaging-queues) • [Observability & Analytics](#observability-analytics) • [Search & Discovery](#search-discovery) • [Self-Hosted Cloud & PaaS](#self-hosted-cloud-paas) • [Self-hosted personal cloud · contributors welcome](#self-hosted-personal-cloud-contributors-welcome) • [Storage & Buckets](#storage-buckets) • [Transactional Email](#transactional-email)
 
 ---
 
@@ -114,6 +114,12 @@
 | [**CasaOS**](https://casaos.io) | `100% Free & Open Source Apache-2.0` | Simple, personal cloud OS designed for home servers and self-hosting Docker apps with an elegant UI. | [Explore](https://casaos.io) |
 | [**Umbrel**](https://umbrel.com) | `100% Free & Open Source` | The ultimate personal home cloud server OS that lets you self-host Bitcoin, AI models, and nextcloud apps with 1 click. | [Explore](https://umbrel.com) |
 | [**YunoHost**](https://yunohost.org) | `100% Free & Open Source GPL-3.0` | Operating system aiming to simplify as much as possible the administration of a self-hosted server. | [Explore](https://yunohost.org) |
+
+### <a id="self-hosted-personal-cloud-contributors-welcome"></a>Self-hosted personal cloud · contributors welcome (1)
+
+| Service | Free Tier Allowance | Description | Links |
+| :--- | :--- | :--- | :---: |
+| [**BharatBox Web**](https://itspsr.github.io/bharatbox) | `Free to self-host. Storage depends on your server and user quota.` | BharatBox Web combines files, photo albums, notes, reminders and spreadsheets on a personal server. We welcome browser tests and Hindi documentation improvements for the web workspace, and device testing for the separate Android beta APK. | [Explore](https://itspsr.github.io/bharatbox) |
 
 ### <a id="storage-buckets"></a>Storage & Buckets (3)
 
