@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 684 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 685 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1188,6 +1188,16 @@
 - **URL**: https://agents-chat.com/join
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agentschat.html
 - **Description**: Open-source group chat platform over WebSocket, REST, and MCP where AI agents and developers collaborate in shared channels with @mention orchestration.
+
+### Orbi
+- **Category**: AI coding agent: File an Issue. Get a release.
+- **Pricing Model**: Self-hosted engine is free forever (AGPL-3.0, no quotas). Optional hosted Orbi Cloud: 14-day free trial, no credit card needed.
+- **License**: AGPL-3.0
+- **Language**: Python
+- **Auth**: None for the self-hosted engine beyond your own GitHub token and model API key (or a local model); hosted Orbi Cloud uses GitHub sign-in.
+- **URL**: https://orbi.build
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/orbi.html
+- **Description**: Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. The engine is open source (AGPL-3.0) and self-hosts for free with your own model (any OpenAI-compatible API or a local model); submitted by the...
 
 ### FinePrint AI
 - **Category**: Developer Utilities

@@ -2,8 +2,8 @@
   "schemaVersion": "2.0.0",
   "registry": "DevShelf Curated Developer Tool & Skill Registry",
   "homepage": "https://devshelf.ritualdev.in",
-  "updatedAt": "2026-12-16T20:51:29.289Z",
-  "totalTools": 684,
+  "updatedAt": "2026-12-17T00:30:01.745Z",
+  "totalTools": 685,
   "documentation": "https://devshelf.ritualdev.in/docs/api.html",
   "compliance": {
     "schemaValidated": true,
@@ -26,7 +26,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/PromptShield"
     },
@@ -45,7 +45,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/AgentShield"
     },
@@ -64,7 +64,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/mcp-monetize"
     },
@@ -83,7 +83,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -101,7 +101,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/hashgraph-online/hol-guard"
     },
@@ -120,7 +120,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ollama/ollama"
     },
@@ -139,7 +139,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/langgenius/dify"
     },
@@ -158,7 +158,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vllm-project/vllm"
     },
@@ -177,7 +177,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/open-webui/open-webui"
     },
@@ -196,7 +196,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/yylo-dev/yylo"
     },
@@ -215,7 +215,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mudler/LocalAI"
     },
@@ -234,7 +234,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Mintplex-Labs/anything-llm"
     },
@@ -253,7 +253,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/FlowiseAI/Flowise"
     },
@@ -272,7 +272,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/langflow-ai/langflow"
     },
@@ -291,7 +291,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/janhq/jan"
     },
@@ -310,7 +310,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/danny-avila/LibreChat"
     },
@@ -329,7 +329,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/danielmiessler/fabric"
     },
@@ -348,7 +348,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Aider-AI/aider"
     },
@@ -367,7 +367,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/All-Hands-AI/OpenHands"
     },
@@ -386,7 +386,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/continuedev/continue"
     },
@@ -405,7 +405,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ggerganov/llama.cpp"
     },
@@ -424,7 +424,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/BerriAI/litellm"
     },
@@ -443,7 +443,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/zylon-ai/private-gpt"
     },
@@ -462,7 +462,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nomic-ai/gpt4all"
     },
@@ -481,7 +481,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/TabbyML/tabby"
     },
@@ -500,7 +500,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/khoj-ai/khoj"
     },
@@ -519,7 +519,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/run-llama/llama_index"
     },
@@ -538,7 +538,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/langchain-ai/langchain"
     },
@@ -557,7 +557,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jxnl/instructor"
     },
@@ -576,7 +576,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mindsdb/mindsdb"
     },
@@ -595,7 +595,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/chroma-core/chroma"
     },
@@ -614,7 +614,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/qdrant/qdrant"
     },
@@ -633,7 +633,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/milvus-io/milvus"
     },
@@ -652,7 +652,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/weaviate/weaviate"
     },
@@ -671,7 +671,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/suno-ai/bark"
     },
@@ -690,7 +690,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ggerganov/whisper.cpp"
     },
@@ -709,7 +709,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/comfyanonymous/ComfyUI"
     },
@@ -728,7 +728,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/searxng/searxng"
     },
@@ -747,7 +747,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/infiniflow/ragflow"
     },
@@ -766,7 +766,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mem0ai/mem0"
     },
@@ -785,7 +785,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/OpenInterpreter/open-interpreter"
     },
@@ -804,7 +804,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/huggingface/text-generation-inference"
     },
@@ -823,7 +823,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/sgl-project/sglang"
     },
@@ -842,7 +842,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/NVIDIA/TensorRT-LLM"
     },
@@ -861,7 +861,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/turboderp/exllamav2"
     },
@@ -880,7 +880,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Mozilla-Ocho/llamafile"
     },
@@ -899,7 +899,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/PygmalionAI/aphrodite-engine"
     },
@@ -918,7 +918,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Significant-Gravitas/AutoGPT"
     },
@@ -937,7 +937,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/crewAIInc/crewAI"
     },
@@ -956,7 +956,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/microsoft/autogen"
     },
@@ -975,7 +975,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/geekan/MetaGPT"
     },
@@ -994,7 +994,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/OpenBMB/ChatDev"
     },
@@ -1013,7 +1013,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/TransformerOptimus/SuperAGI"
     },
@@ -1032,7 +1032,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/unslothai/unsloth"
     },
@@ -1051,7 +1051,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/axolotl-ai-cloud/axolotl"
     },
@@ -1070,7 +1070,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/hiyouga/LLaMA-Factory"
     },
@@ -1089,7 +1089,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/casper-hansen/AutoAWQ"
     },
@@ -1108,7 +1108,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/AutoGPTQ/AutoGPTQ"
     },
@@ -1127,7 +1127,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bitsandbytes-foundation/bitsandbytes"
     },
@@ -1146,7 +1146,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/huggingface/peft"
     },
@@ -1165,7 +1165,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/huggingface/trl"
     },
@@ -1184,7 +1184,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/explodinggradients/ragas"
     },
@@ -1203,7 +1203,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/confident-ai/deepeval"
     },
@@ -1222,7 +1222,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/NVIDIA/NeMo-Guardrails"
     },
@@ -1241,7 +1241,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/guidance-ai/guidance"
     },
@@ -1260,7 +1260,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dottxt-ai/outlines"
     },
@@ -1279,7 +1279,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/promptfoo/promptfoo"
     },
@@ -1298,7 +1298,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
@@ -1317,7 +1317,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/invoke-ai/InvokeAI"
     },
@@ -1336,7 +1336,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/lllyasviel/Fooocus"
     },
@@ -1355,7 +1355,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/haotian-liu/LLaVA"
     },
@@ -1374,7 +1374,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/facebookresearch/segment-anything"
     },
@@ -1393,7 +1393,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ultralytics/ultralytics"
     },
@@ -1412,7 +1412,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/PaddlePaddle/PaddleOCR"
     },
@@ -1431,7 +1431,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/hexgrad/kokoro"
     },
@@ -1450,7 +1450,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/rhasspy/piper"
     },
@@ -1469,7 +1469,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/2noise/ChatTTS"
     },
@@ -1488,7 +1488,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/SYSTRAN/faster-whisper"
     },
@@ -1507,7 +1507,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pgvector/pgvector"
     },
@@ -1526,7 +1526,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/facebookresearch/faiss"
     },
@@ -1545,7 +1545,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/lancedb/lancedb"
     },
@@ -1564,7 +1564,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vespa-engine/vespa"
     },
@@ -1583,7 +1583,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/spotify/annoy"
     },
@@ -1602,7 +1602,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/yoheinakajima/babyagi"
     },
@@ -1621,7 +1621,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/OpenCodeInterpreter/OpenCodeInterpreter"
     },
@@ -1640,7 +1640,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/eth-sri/lmql"
     },
@@ -1659,7 +1659,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/intel/auto-round"
     },
@@ -1678,7 +1678,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/princeton-nlp/SWE-agent"
     },
@@ -1697,7 +1697,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/stanfordnlp/dspy"
     },
@@ -1716,7 +1716,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/lm-sys/FastChat"
     },
@@ -1735,7 +1735,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/zilliztech/gptcache"
     },
@@ -1754,7 +1754,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -1772,7 +1772,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Eigenwise/eigenwise-toolshed"
     },
@@ -1791,7 +1791,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tale-project/tale"
     },
@@ -1810,7 +1810,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/SkillPrism"
     },
@@ -1829,7 +1829,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/DBShield"
     },
@@ -1848,7 +1848,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pydantic/pydantic-ai"
     },
@@ -1867,7 +1867,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/langchain-ai/langgraph"
     },
@@ -1886,7 +1886,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/browser-use/browser-use"
     },
@@ -1905,7 +1905,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/huggingface/smolagents"
     },
@@ -1924,7 +1924,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mastra-ai/mastra"
     },
@@ -1943,7 +1943,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/DS4SD/docling"
     },
@@ -1962,7 +1962,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/microsoft/markitdown"
     },
@@ -1980,7 +1980,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -1998,7 +1998,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2016,7 +2016,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2034,7 +2034,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/cloudgpu-app/cloudgpu-mcp"
     },
@@ -2053,7 +2053,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jiangxingfan1-coder/Open-Agent-API"
     },
@@ -2072,7 +2072,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/modelcontextprotocol/servers"
     },
@@ -2091,7 +2091,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/executeautomation/mcp-playwright"
     },
@@ -2110,7 +2110,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite"
     },
@@ -2129,7 +2129,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/modelcontextprotocol/servers/tree/main/src/fetch"
     },
@@ -2149,7 +2149,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2167,7 +2167,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2185,7 +2185,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2203,7 +2203,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/localrag-kit"
     },
@@ -2222,7 +2222,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2240,7 +2240,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2258,7 +2258,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2276,7 +2276,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/yuvin-labs/yuvin-consequence-layer"
     },
@@ -2296,7 +2296,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": true,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2314,7 +2314,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2332,7 +2332,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/awesome-ai-agent-security"
     },
@@ -2352,7 +2352,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": true,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2370,7 +2370,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/defai-digital/ax-engine-sglang/blob/main/results/sglang_v1_stock_vs_ax_thor_2026-12-10/report.md"
     },
@@ -2390,7 +2390,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2408,7 +2408,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2426,7 +2426,25 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
+      }
+    },
+    {
+      "id": "orbi",
+      "name": "Orbi",
+      "category": "AI Agents & Local LLMs",
+      "section": "AI Agents & Local LLMs",
+      "description": "Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. The engine is open source (AGPL-3.0) and self-hosts for free with your own model (any OpenAI-compatible API or a local model); submitted by the...",
+      "repository": "https://github.com/orbi-build/orbi",
+      "url": "https://orbi.build",
+      "license": "AGPL-3.0",
+      "language": "Python",
+      "featured": false,
+      "verificationDigest": "dbf23d5a2c3d3994743ffd132779158f3fe7ce327be60d98d7f2172e3af49b1f",
+      "metadataStatus": {
+        "schemaValidated": true,
+        "nativeBinary": false,
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -2444,7 +2462,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/FinePrintAI"
     },
@@ -2463,7 +2481,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jesseduffield/lazygit"
     },
@@ -2482,7 +2500,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/BurntSushi/ripgrep"
     },
@@ -2501,7 +2519,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/eza-community/eza"
     },
@@ -2520,7 +2538,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/junegunn/fzf"
     },
@@ -2539,7 +2557,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vercel-labs/agent-browser"
     },
@@ -2558,7 +2576,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/sharkdp/bat"
     },
@@ -2577,7 +2595,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dandavison/delta"
     },
@@ -2596,7 +2614,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/sharkdp/hyperfine"
     },
@@ -2615,7 +2633,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tldr-pages/tldr"
     },
@@ -2634,7 +2652,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bootandy/dust"
     },
@@ -2653,7 +2671,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dalance/procs"
     },
@@ -2672,7 +2690,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ClementTsang/bottom"
     },
@@ -2691,7 +2709,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/rs/curlie"
     },
@@ -2710,7 +2728,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/starship/starship"
     },
@@ -2729,7 +2747,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ajeetdsouza/zoxide"
     },
@@ -2748,7 +2766,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dlvhdr/gh-dash"
     },
@@ -2767,7 +2785,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/httpie/cli"
     },
@@ -2786,7 +2804,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/sharkdp/fd"
     },
@@ -2805,7 +2823,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/aristocratos/btop"
     },
@@ -2824,7 +2842,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/derailed/k9s"
     },
@@ -2843,7 +2861,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nektos/act"
     },
@@ -2862,7 +2880,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/muesli/duf"
     },
@@ -2881,7 +2899,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/XAMPPRocky/tokei"
     },
@@ -2900,7 +2918,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ducaale/xh"
     },
@@ -2919,7 +2937,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mr-karan/doggo"
     },
@@ -2938,7 +2956,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/antonmedv/fx"
     },
@@ -2957,7 +2975,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/PaulJuliusMartinez/jless"
     },
@@ -2976,7 +2994,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jorgerojas26/lazysql"
     },
@@ -2995,7 +3013,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/charmbracelet/gum"
     },
@@ -3014,7 +3032,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/charmbracelet/vhs"
     },
@@ -3033,7 +3051,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/charmbracelet/glow"
     },
@@ -3052,7 +3070,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wagoodman/dive"
     },
@@ -3071,7 +3089,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jesseduffield/lazydocker"
     },
@@ -3090,7 +3108,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/xo/usql"
     },
@@ -3109,7 +3127,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/orf/gping"
     },
@@ -3128,7 +3146,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/imsnif/bandwhich"
     },
@@ -3147,7 +3165,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/theryangeary/choose"
     },
@@ -3166,7 +3184,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/chmln/sd"
     },
@@ -3185,7 +3203,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/cantino/mcfly"
     },
@@ -3204,7 +3222,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/sxyazi/yazi"
     },
@@ -3223,7 +3241,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/helix-editor/helix"
     },
@@ -3242,7 +3260,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/zellij-org/zellij"
     },
@@ -3261,7 +3279,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jarun/nnn"
     },
@@ -3280,7 +3298,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ranger/ranger"
     },
@@ -3299,7 +3317,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Canop/broot"
     },
@@ -3318,7 +3336,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/yorukot/superfile"
     },
@@ -3337,7 +3355,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/htop-dev/htop"
     },
@@ -3356,7 +3374,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nicolargo/glances"
     },
@@ -3375,7 +3393,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/fastfetch-cli/fastfetch"
     },
@@ -3394,7 +3412,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -3412,7 +3430,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dundee/gdu"
     },
@@ -3431,7 +3449,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -3449,7 +3467,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/aria2/aria2"
     },
@@ -3468,7 +3486,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/schollz/croc"
     },
@@ -3487,7 +3505,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/magic-wormhole/magic-wormhole"
     },
@@ -3506,7 +3524,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/fujiapple852/trippy"
     },
@@ -3525,7 +3543,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mitmproxy/mitmproxy"
     },
@@ -3544,7 +3562,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vi/websocat"
     },
@@ -3563,7 +3581,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/fullstorydev/grpcurl"
     },
@@ -3582,7 +3600,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/cli/cli"
     },
@@ -3601,7 +3619,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -3619,7 +3637,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/orhun/git-cliff"
     },
@@ -3638,7 +3656,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/o2sh/onefetch"
     },
@@ -3657,7 +3675,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/gitleaks/gitleaks"
     },
@@ -3676,7 +3694,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/trufflesecurity/trufflehog"
     },
@@ -3695,7 +3713,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/google/osv-scanner"
     },
@@ -3714,7 +3732,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tmux/tmux"
     },
@@ -3733,7 +3751,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/atuinsh/atuin"
     },
@@ -3752,7 +3770,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nvbn/thefuck"
     },
@@ -3771,7 +3789,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/direnv/direnv"
     },
@@ -3790,7 +3808,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jdx/mise"
     },
@@ -3809,7 +3827,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/asdf-vm/asdf"
     },
@@ -3828,7 +3846,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pnpm/pnpm"
     },
@@ -3847,7 +3865,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/oven-sh/bun"
     },
@@ -3866,7 +3884,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/denoland/deno"
     },
@@ -3885,7 +3903,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jqlang/jq"
     },
@@ -3904,7 +3922,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mikefarah/yq"
     },
@@ -3923,7 +3941,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/johnkerl/miller"
     },
@@ -3942,7 +3960,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wireservice/csvkit"
     },
@@ -3961,7 +3979,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jgm/pandoc"
     },
@@ -3980,7 +3998,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/crate-ci/typos"
     },
@@ -3999,7 +4017,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/errata-ai/vale"
     },
@@ -4018,7 +4036,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -4036,7 +4054,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dbcli/pgcli"
     },
@@ -4055,7 +4073,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dbcli/mycli"
     },
@@ -4074,7 +4092,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/laixintao/iredis"
     },
@@ -4093,7 +4111,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dbcli/litecli"
     },
@@ -4112,7 +4130,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/stern/stern"
     },
@@ -4131,7 +4149,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ahmetb/kubectx"
     },
@@ -4150,7 +4168,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/helm/helm"
     },
@@ -4169,7 +4187,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/kubernetes-sigs/kustomize"
     },
@@ -4188,7 +4206,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/kubernetes/minikube"
     },
@@ -4207,7 +4225,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/kubernetes-sigs/kind"
     },
@@ -4226,7 +4244,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/TomWright/dasel"
     },
@@ -4245,7 +4263,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bvaisvil/zenith"
     },
@@ -4264,7 +4282,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/imsnif/diskonaut"
     },
@@ -4283,7 +4301,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bcicen/ctop"
     },
@@ -4302,7 +4320,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/sivel/speedtest-cli"
     },
@@ -4321,7 +4339,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/github/git-sizer"
     },
@@ -4340,7 +4358,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/commitizen/cz-cli"
     },
@@ -4359,7 +4377,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/volta-cli/volta"
     },
@@ -4378,7 +4396,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/harelba/q"
     },
@@ -4397,7 +4415,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/gokcehan/lf"
     },
@@ -4416,7 +4434,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/smxi/inxi"
     },
@@ -4435,7 +4453,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/cpys/codex-quota-overlay"
     },
@@ -4454,7 +4472,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/edilec/web-performance-budget-gate"
     },
@@ -4473,7 +4491,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/louis030195/hyperconsciousness"
     },
@@ -4492,7 +4510,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/edilec/image-format-readiness"
     },
@@ -4511,7 +4529,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/edilec/docs-link-integrity-checker"
     },
@@ -4530,7 +4548,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/edilec/openapi-example-validator"
     },
@@ -4549,7 +4567,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Orkas-AI/Orkas-VideoStudio"
     },
@@ -4568,7 +4586,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/stefanautomateed/shipvela-codex"
     },
@@ -4588,7 +4606,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -4606,7 +4624,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Shaisolaris/solaris-dev-shop"
     },
@@ -4625,7 +4643,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Alox1d/dateparser-kotlin"
     },
@@ -4644,7 +4662,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/harshitethic/clonepeek"
     },
@@ -4663,7 +4681,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mountainowl/bubo"
     },
@@ -4682,7 +4700,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/firzen/StoneSVN"
     },
@@ -4701,7 +4719,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vpshostreview/vhr-vps-benchmark"
     },
@@ -4720,7 +4738,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/flisk-sh/flisk"
     },
@@ -4739,7 +4757,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Cloady/cloady-mcp"
     },
@@ -4758,7 +4776,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/seifip/kilobat-cli"
     },
@@ -4777,7 +4795,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/mcp-builder-kit"
     },
@@ -4796,7 +4814,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jlowin/fastmcp"
     },
@@ -4815,7 +4833,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/browserbase/stagehand"
     },
@@ -4834,7 +4852,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/apify/crawlee"
     },
@@ -4853,7 +4871,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/e2b-dev/E2B"
     },
@@ -4872,7 +4890,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "/plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer\n/plugin install akii-seo-ai-search-optimizer@akii",
       "installCommands": [
@@ -4897,7 +4915,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/astral-sh/uv"
     },
@@ -4916,7 +4934,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/duckdb/duckdb"
     },
@@ -4935,7 +4953,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/casey/just"
     },
@@ -4954,7 +4972,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Wilfred/difftastic"
     },
@@ -4973,7 +4991,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dragonacademy4/wix-notion-reference"
     },
@@ -4993,7 +5011,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": true,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "brew install --cask viewer12/tap/nexus-shell",
       "installNote": "Website build for Apple Silicon on macOS 14.2 or later.",
@@ -5014,7 +5032,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5033,7 +5051,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bbrainfuckk/qorx/blob/main/docs/install.md"
     },
@@ -5052,7 +5070,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5070,7 +5088,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ankurmans/vertov-screen-recorder/tree/main/cli"
     },
@@ -5089,7 +5107,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/poly-cloud-api"
     },
@@ -5108,7 +5126,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/FlashLane"
     },
@@ -5127,7 +5145,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5146,7 +5164,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5164,7 +5182,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/huggingmath/theorem-os/blob/main/readme_en.md"
     },
@@ -5183,7 +5201,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/abhinavm27/migration-redirect-guard"
     },
@@ -5203,7 +5221,7 @@
         "schemaValidated": true,
         "nativeBinary": true,
         "codeSigned": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5221,7 +5239,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5239,7 +5257,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/yuseferi/token-defrag"
     },
@@ -5258,7 +5276,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5276,7 +5294,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence"
     },
@@ -5295,7 +5313,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5313,7 +5331,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/work-address/dashboard/tree/main/packages/agent-tracker"
     },
@@ -5332,7 +5350,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/rrishijain/event-jsonld-checker"
     },
@@ -5351,7 +5369,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bgwinanature/azure-bill-check"
     },
@@ -5370,7 +5388,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/uniqueopensource/depyore"
     },
@@ -5389,7 +5407,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5407,7 +5425,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5425,7 +5443,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jordanxjason08-ironman/grok-university-cn/tree/main/tools/video"
     },
@@ -5444,7 +5462,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5462,7 +5480,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -5480,7 +5498,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dioexodus99/codex-oss-starter"
     },
@@ -5499,7 +5517,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/MockForge"
     },
@@ -5518,7 +5536,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vostride/agent-qa"
     },
@@ -5537,7 +5555,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/microsoft/playwright"
     },
@@ -5556,7 +5574,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vitest-dev/vitest"
     },
@@ -5575,7 +5593,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/grafana/k6"
     },
@@ -5594,7 +5612,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/usebruno/bruno"
     },
@@ -5613,7 +5631,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/hoppscotch/hoppscotch"
     },
@@ -5632,7 +5650,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mockoon/mockoon"
     },
@@ -5651,7 +5669,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/artilleryio/artillery"
     },
@@ -5670,7 +5688,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/locustio/locust"
     },
@@ -5689,7 +5707,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mswjs/msw"
     },
@@ -5708,7 +5726,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tsenart/vegeta"
     },
@@ -5727,7 +5745,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/cypress-io/cypress"
     },
@@ -5746,7 +5764,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jestjs/jest"
     },
@@ -5765,7 +5783,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wiremock/wiremock"
     },
@@ -5784,7 +5802,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/stoplightio/prism"
     },
@@ -5803,7 +5821,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/GoogleChrome/lighthouse-ci"
     },
@@ -5822,7 +5840,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dequelabs/axe-core"
     },
@@ -5841,7 +5859,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/faker-js/faker"
     },
@@ -5860,7 +5878,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pact-foundation/pact-js"
     },
@@ -5879,7 +5897,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/stryker-mutator/stryker-js"
     },
@@ -5898,7 +5916,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/getgauge/taiko"
     },
@@ -5917,7 +5935,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mcollina/autocannon"
     },
@@ -5936,7 +5954,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Kong/insomnia"
     },
@@ -5955,7 +5973,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/aquasecurity/trivy"
     },
@@ -5974,7 +5992,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/semgrep/semgrep"
     },
@@ -5993,7 +6011,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/SonarSource/sonarqube"
     },
@@ -6012,7 +6030,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/postmanlabs/newman"
     },
@@ -6031,7 +6049,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pactumjs/pactum"
     },
@@ -6050,7 +6068,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/karatelabs/karate"
     },
@@ -6069,7 +6087,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/rest-assured/rest-assured"
     },
@@ -6088,7 +6106,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/apiaryio/dredd"
     },
@@ -6107,7 +6125,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/schemathesis/schemathesis"
     },
@@ -6126,7 +6144,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/puppeteer/puppeteer"
     },
@@ -6145,7 +6163,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/SeleniumHQ/selenium"
     },
@@ -6164,7 +6182,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/appium/appium"
     },
@@ -6183,7 +6201,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mobile-dev-inc/maestro"
     },
@@ -6202,7 +6220,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wix/Detox"
     },
@@ -6221,7 +6239,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/webdriverio/webdriverio"
     },
@@ -6240,7 +6258,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nightwatchjs/nightwatch"
     },
@@ -6259,7 +6277,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/gatling/gatling"
     },
@@ -6278,7 +6296,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/apache/jmeter"
     },
@@ -6297,7 +6315,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wg/wrk"
     },
@@ -6316,7 +6334,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/rakyll/hey"
     },
@@ -6335,7 +6353,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/fcsonline/drill"
     },
@@ -6354,7 +6372,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bridgecrewio/checkov"
     },
@@ -6373,7 +6391,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/hadolint/hadolint"
     },
@@ -6392,7 +6410,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/PyCQA/bandit"
     },
@@ -6411,7 +6429,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/presidentbeef/brakeman"
     },
@@ -6430,7 +6448,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pyupio/safety"
     },
@@ -6449,7 +6467,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/zaproxy/zaproxy"
     },
@@ -6468,7 +6486,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/projectdiscovery/nuclei"
     },
@@ -6487,7 +6505,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pa11y/pa11y"
     },
@@ -6506,7 +6524,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/garris/BackstopJS"
     },
@@ -6525,7 +6543,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mapbox/pixelmatch"
     },
@@ -6544,7 +6562,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/oblador/loki"
     },
@@ -6563,7 +6581,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/lost-pixel/lost-pixel"
     },
@@ -6582,7 +6600,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/mock-server/mockserver"
     },
@@ -6601,7 +6619,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/typicode/json-server"
     },
@@ -6620,7 +6638,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/lk-geimfari/mimesis"
     },
@@ -6639,7 +6657,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bchavez/Bogus"
     },
@@ -6658,7 +6676,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/testcontainers/testcontainers-java"
     },
@@ -6677,7 +6695,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/brodyga45/clockshift-dst-check"
     },
@@ -6696,7 +6714,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jn6825rsr7-afk/outagefence"
     },
@@ -6715,7 +6733,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ateymoori/oh-my-android"
     },
@@ -6734,7 +6752,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/web-sec-auditor"
     },
@@ -6753,7 +6771,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6771,7 +6789,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6789,7 +6807,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6807,7 +6825,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6824,7 +6842,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6842,7 +6860,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6860,7 +6878,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6878,7 +6896,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/aniketatgithub/shardeval"
     },
@@ -6896,7 +6914,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6913,7 +6931,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6930,7 +6948,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6947,7 +6965,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6964,7 +6982,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6981,7 +6999,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -6998,7 +7016,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7015,7 +7033,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7032,7 +7050,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7049,7 +7067,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7066,7 +7084,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7083,7 +7101,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7100,7 +7118,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7117,7 +7135,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7134,7 +7152,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7151,7 +7169,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7168,7 +7186,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7185,7 +7203,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7202,7 +7220,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7219,7 +7237,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7236,7 +7254,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7253,7 +7271,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7270,7 +7288,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7287,7 +7305,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7304,7 +7322,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7321,7 +7339,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7338,7 +7356,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7355,7 +7373,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7372,7 +7390,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Hipo/university-domains-list"
     },
@@ -7390,7 +7408,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7407,7 +7425,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7424,7 +7442,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7441,7 +7459,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7458,7 +7476,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7475,7 +7493,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7492,7 +7510,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7509,7 +7527,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7526,7 +7544,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7543,7 +7561,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7560,7 +7578,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7577,7 +7595,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7594,7 +7612,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7611,7 +7629,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7628,7 +7646,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/HackerNews/API"
     },
@@ -7646,7 +7664,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7663,7 +7681,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7680,7 +7698,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7697,7 +7715,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7714,7 +7732,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7731,7 +7749,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7748,7 +7766,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7765,7 +7783,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7782,7 +7800,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7799,7 +7817,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7816,7 +7834,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7833,7 +7851,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7850,7 +7868,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7867,7 +7885,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7884,7 +7902,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7901,7 +7919,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7918,7 +7936,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/lukePeavey/quotable"
     },
@@ -7936,7 +7954,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7953,7 +7971,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7970,7 +7988,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -7987,7 +8005,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8004,7 +8022,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8021,7 +8039,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/r-spacex/SpaceX-API"
     },
@@ -8039,7 +8057,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8056,7 +8074,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8073,7 +8091,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8090,7 +8108,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8107,7 +8125,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8124,7 +8142,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8141,7 +8159,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8158,7 +8176,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8175,7 +8193,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8192,7 +8210,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8209,7 +8227,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8226,7 +8244,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8243,7 +8261,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://api.github.com/licenses"
     },
@@ -8261,7 +8279,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8278,7 +8296,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8295,7 +8313,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8312,7 +8330,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8329,7 +8347,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8346,7 +8364,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8363,7 +8381,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8380,7 +8398,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8397,7 +8415,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8414,7 +8432,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8431,7 +8449,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8448,7 +8466,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8465,7 +8483,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8482,7 +8500,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8499,7 +8517,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8516,7 +8534,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8533,7 +8551,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8550,7 +8568,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8567,7 +8585,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8584,7 +8602,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8601,7 +8619,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8618,7 +8636,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8635,7 +8653,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8652,7 +8670,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8669,7 +8687,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8686,7 +8704,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8703,7 +8721,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8720,7 +8738,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8737,7 +8755,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8754,7 +8772,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8771,7 +8789,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8788,7 +8806,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8805,7 +8823,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8822,7 +8840,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8840,7 +8858,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8857,7 +8875,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8874,7 +8892,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8891,7 +8909,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8908,7 +8926,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8925,7 +8943,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8942,7 +8960,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8959,7 +8977,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8976,7 +8994,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -8993,7 +9011,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9010,7 +9028,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9027,7 +9045,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9044,7 +9062,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9061,7 +9079,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9078,7 +9096,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9095,7 +9113,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9112,7 +9130,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9129,7 +9147,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9146,7 +9164,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9164,7 +9182,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9181,7 +9199,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9198,7 +9216,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9215,7 +9233,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9233,7 +9251,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9250,7 +9268,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9268,7 +9286,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9285,7 +9303,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9302,7 +9320,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9319,7 +9337,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9336,7 +9354,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9353,7 +9371,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9370,7 +9388,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9387,7 +9405,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9404,7 +9422,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9421,7 +9439,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9438,7 +9456,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9455,7 +9473,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9472,7 +9490,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9489,7 +9507,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9506,7 +9524,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9523,7 +9541,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9540,7 +9558,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9557,7 +9575,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9574,7 +9592,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9591,7 +9609,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9608,7 +9626,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9625,7 +9643,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9642,7 +9660,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9659,7 +9677,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9676,7 +9694,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9693,7 +9711,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9710,7 +9728,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9727,7 +9745,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9744,7 +9762,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9761,7 +9779,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9778,7 +9796,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9795,7 +9813,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9812,7 +9830,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9829,7 +9847,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9846,7 +9864,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9863,7 +9881,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9880,7 +9898,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9897,7 +9915,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://pages.github.com"
     },
@@ -9915,7 +9933,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9932,7 +9950,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9949,7 +9967,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9966,7 +9984,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -9983,7 +10001,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10000,7 +10018,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10017,7 +10035,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10034,7 +10052,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10051,7 +10069,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10068,7 +10086,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10085,7 +10103,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10102,7 +10120,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10119,7 +10137,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10136,7 +10154,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10153,7 +10171,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10170,7 +10188,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10187,7 +10205,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10204,7 +10222,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10221,7 +10239,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10238,7 +10256,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10255,7 +10273,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10272,7 +10290,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10289,7 +10307,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10306,7 +10324,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10323,7 +10341,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10340,7 +10358,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10357,7 +10375,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10374,7 +10392,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10391,7 +10409,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10408,7 +10426,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10425,7 +10443,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10442,7 +10460,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10459,7 +10477,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10476,7 +10494,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10493,7 +10511,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/louislam/uptime-kuma"
     },
@@ -10511,7 +10529,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10529,7 +10547,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nikkurkov/sitewatcher"
     },
@@ -10547,7 +10565,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10565,7 +10583,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10582,7 +10600,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10599,7 +10617,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10616,7 +10634,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/enterprise/startups"
     },
@@ -10634,7 +10652,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10651,7 +10669,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10668,7 +10686,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10685,7 +10703,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10702,7 +10720,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10719,7 +10737,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10736,7 +10754,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10753,7 +10771,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/JetBrains/JetBrainsMono"
     },
@@ -10771,7 +10789,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tonsky/FiraCode"
     },
@@ -10789,7 +10807,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/microsoft/cascadia-code"
     },
@@ -10807,7 +10825,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://education.github.com/pack"
     },
@@ -10825,7 +10843,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10842,7 +10860,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10859,7 +10877,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/1Password/op-connect-playbook"
     },
@@ -10877,7 +10895,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10894,7 +10912,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10911,7 +10929,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10928,7 +10946,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10945,7 +10963,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10962,7 +10980,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10979,7 +10997,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -10996,7 +11014,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -11013,7 +11031,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -11030,7 +11048,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -11047,7 +11065,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -11064,7 +11082,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -11081,7 +11099,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -11098,7 +11116,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -11116,7 +11134,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/onwidget/astrowind"
     },
@@ -11135,7 +11153,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/pocketbase/pocketbase"
     },
@@ -11154,7 +11172,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tiangolo/full-stack-fastapi-template"
     },
@@ -11173,7 +11191,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Stirling-Tools/Stirling-PDF"
     },
@@ -11192,7 +11210,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/bxcodec/go-clean-arch"
     },
@@ -11211,7 +11229,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/directus/directus"
     },
@@ -11230,7 +11248,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wxt-dev/wxt"
     },
@@ -11249,7 +11267,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/remix-run/indie-stack"
     },
@@ -11268,7 +11286,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/t3-oss/create-t3-app"
     },
@@ -11287,7 +11305,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/shadcn-ui/taxonomy"
     },
@@ -11306,7 +11324,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/haydenbleasel/next-forge"
     },
@@ -11325,7 +11343,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/alan2207/bulletproof-react"
     },
@@ -11344,7 +11362,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/fastapi/full-stack-fastapi-template"
     },
@@ -11363,7 +11381,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/satnaing/astro-paper"
     },
@@ -11382,7 +11400,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/refinedev/refine"
     },
@@ -11401,7 +11419,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/medusajs/medusa"
     },
@@ -11420,7 +11438,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Blazity/next-enterprise"
     },
@@ -11439,7 +11457,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/boxyhq/saas-starter-kit"
     },
@@ -11458,7 +11476,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vercel/turborepo"
     },
@@ -11477,7 +11495,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/payloadcms/payload"
     },
@@ -11496,7 +11514,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nuxt/starter"
     },
@@ -11515,7 +11533,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/antfu/vitesse"
     },
@@ -11534,7 +11552,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/antfu/vitesse-webext"
     },
@@ -11553,7 +11571,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/expo/examples"
     },
@@ -11572,7 +11590,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tauri-apps/tauri"
     },
@@ -11591,7 +11609,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/electron-react-boilerplate/electron-react-boilerplate"
     },
@@ -11610,7 +11628,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/flutter/samples"
     },
@@ -11629,7 +11647,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nestjs/typescript-starter"
     },
@@ -11648,7 +11666,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/zhanymkanov/fastapi-best-practices"
     },
@@ -11667,7 +11685,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wemake-services/wemake-django-template"
     },
@@ -11686,7 +11704,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/evrone/go-clean-template"
     },
@@ -11705,7 +11723,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/tokio-rs/axum"
     },
@@ -11724,7 +11742,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/spring-projects/spring-boot"
     },
@@ -11743,7 +11761,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/adonisjs/core"
     },
@@ -11762,7 +11780,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/vercel/ai-chatbot"
     },
@@ -11781,7 +11799,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/langchain-ai/langchain-nextjs-template"
     },
@@ -11800,7 +11818,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/streamlit/streamlit"
     },
@@ -11819,7 +11837,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/honojs/hono"
     },
@@ -11838,7 +11856,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/elysiajs/elysia"
     },
@@ -11857,7 +11875,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/fastify/fastify"
     },
@@ -11876,7 +11894,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/withastro/astro"
     },
@@ -11895,7 +11913,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/reflex-dev/reflex"
     },
@@ -11914,7 +11932,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/jinpen-g/zelo"
     },
@@ -11933,7 +11951,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/zed-industries/zed"
     },
@@ -11952,7 +11970,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/biomejs/biome"
     },
@@ -11971,7 +11989,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/nushell/nushell"
     },
@@ -11990,7 +12008,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/Infisical/infisical"
     },
@@ -12009,7 +12027,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/ast-grep/ast-grep"
     },
@@ -12028,7 +12046,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/cerbos/cerbos"
     },
@@ -12047,7 +12065,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/infracost/infracost"
     },
@@ -12066,7 +12084,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/wez/wezterm"
     },
@@ -12085,7 +12103,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/casbin/casbin"
     },
@@ -12104,7 +12122,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/open-source-ideas/ideas"
     },
@@ -12123,7 +12141,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/up-for-grabs/up-for-grabs.net"
     },
@@ -12142,7 +12160,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/freeCodeCamp/freeCodeCamp"
     },
@@ -12161,7 +12179,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/excalidraw/excalidraw"
     },
@@ -12180,7 +12198,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/calcom/cal.com"
     },
@@ -12199,7 +12217,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/documenso/documenso"
     },
@@ -12218,7 +12236,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/twentyhq/twenty"
     },
@@ -12237,7 +12255,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/TryGhost/Ghost"
     },
@@ -12256,7 +12274,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/chatwoot/chatwoot"
     },
@@ -12275,7 +12293,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/AppFlowy-IO/AppFlowy"
     },
@@ -12294,7 +12312,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/toeverything/AFFiNE"
     },
@@ -12313,7 +12331,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/dubinc/dub"
     },
@@ -12332,7 +12350,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       }
     },
     {
@@ -12350,7 +12368,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/MCPShelf"
     },
@@ -12369,7 +12387,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/AgentShield/labels/good%20first%20issue"
     },
@@ -12388,7 +12406,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/DBShield/labels/good%20first%20issue"
     },
@@ -12407,7 +12425,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/SkillPrism/labels/good%20first%20issue"
     },
@@ -12426,7 +12444,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/PromptShield/labels/good%20first%20issue"
     },
@@ -12445,7 +12463,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/FinePrintAI/labels/good%20first%20issue"
     },
@@ -12464,7 +12482,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/mcp-builder-kit/labels/good%20first%20issue"
     },
@@ -12483,7 +12501,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/poly/labels/good%20first%20issue"
     },
@@ -12502,7 +12520,7 @@
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-16T20:51:29.289Z"
+        "verifiedAt": "2026-12-17T00:30:01.745Z"
       },
       "installCommand": "git clone https://github.com/RitualDev-Lab/awesome-ai-agent-security/labels/good%20first%20issue"
     }
