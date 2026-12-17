@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 684 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 685 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3364,6 +3364,16 @@
 - **URL**: https://github.com/aniketatgithub/shardeval
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shardeval.html
 - **Description**: Shards your eval tasks into multi-turn conversations and measures the FULL vs CONCAT vs SHARDED accuracy drop, with a CI gate.
+
+### IndexGuard SEO & AI-Bot Release Gate
+- **Category**: Technical SEO & AI-Bot Release Testing
+- **Pricing Model**: 100% open-source MIT CLI & GitHub Action + permanent free web checker
+- **License**: MIT
+- **Language**: JavaScript / Node.js
+- **Auth**: No key required
+- **URL**: https://indexguard.packpasseu.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/indexguard-seo-ai-bot-release-gate.html
+- **Description**: Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot).
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
