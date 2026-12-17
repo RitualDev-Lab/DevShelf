@@ -57,6 +57,18 @@ function normalizeUrl(rawUrl: string): { normalized: string; domain: string } {
   }
 }
 
+const SHARED_HOST_DOMAINS = new Set([
+  "github.com",
+  "gitlab.com",
+  "bitbucket.org",
+  "pypi.org",
+  "npmjs.com",
+  "crates.io",
+  "huggingface.co",
+  "hub.docker.com",
+  "jsr.io",
+]);
+
 function isValidUrl(rawUrl: string): boolean {
   try {
     const parsed = new URL(rawUrl);
@@ -104,7 +116,7 @@ async function loadExistingRegistry(shelfDir: string): Promise<{
         const targetUrl = item.url || item.repo;
         if (targetUrl) {
           const { domain } = normalizeUrl(targetUrl);
-          if (domain && !["github.com", "gitlab.com", "bitbucket.org"].includes(domain)) {
+          if (domain && !SHARED_HOST_DOMAINS.has(domain)) {
             domainIndex.set(domain, { file, item });
           }
           const canon = normalizeCanonicalUrl(targetUrl);
@@ -387,12 +399,8 @@ async function runPrValidation() {
           }
         }
 
-        // Check domain collision (excluding github/gitlab and developer perks which grant credits for existing platforms)
-        if (
-          domain &&
-          !["github.com", "gitlab.com", "bitbucket.org"].includes(domain) &&
-          file !== "perks.json"
-        ) {
+        // Check domain collision (excluding shared forges/registries and developer perks which grant credits for existing platforms)
+        if (domain && !SHARED_HOST_DOMAINS.has(domain) && file !== "perks.json") {
           const existingByDomain = domainIndex.get(domain);
           if (
             existingByDomain &&
