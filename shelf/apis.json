@@ -1536,5 +1536,35 @@
     "https": true,
     "repo": "https://github.com/healthvietnam/healthvietnam.com",
     "tags": ["health", "medical", "nutrition", "mcp", "openapi", "calculators"]
+  },
+  {
+    "name": "EU E-Invoice Pre-Flight Validator API",
+    "category": "Development & Testing",
+    "description": "Deterministic pre-flight validator, XML-to-JSON parser, and JSON-to-UBL/CII generator API for EN 16931, XRechnung 3.0, Peppol BIS 3.0, Factur-X, and Polish KSeF FA(3). OpenAPI 3.1 at /openapi.json; zero payload storage. Pre-flight dev tool only (techrelis Sp. z o.o.).",
+    "url": "https://einvoice.packpasseu.com",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "50 req/day (permanent free tier, no credit card required)",
+    "https": true
+  },
+  {
+    "name": "Radar Agent Tools (RadarBG)",
+    "category": "Finance & Crypto",
+    "description": "1,105 deterministic, read-only tools/APIs for AI agents: EU VAT & XRechnung parsing, NIS2/CRA compliance, IBAN/SEPA checks, company contact enrichment, and 60+ open data sources. 3 calls/day keyless or 100 calls/month with a free key.",
+    "url": "https://radarbg.com/mcp",
+    "auth": "Free API Key",
+    "cors": "Unknown",
+    "rateLimit": "100 calls per free key (POST https://radarbg.com/api/trial-key, no account needed)",
+    "https": true
+  },
+  {
+    "name": "Equibles",
+    "category": "Finance & Crypto",
+    "description": "REST API for stock market data: SEC filings, financial statements, earnings call transcripts, 13F and insider holdings, short interest and daily prices. Live quotes, option chains and bulk requests need a paid plan. Submitted by the Equibles team.",
+    "url": "https://equibles.com/docs/api",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "100 requests/day",
+    "https": true
   }
 ]

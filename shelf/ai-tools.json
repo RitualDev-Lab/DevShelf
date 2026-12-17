@@ -1427,5 +1427,26 @@
     "freeTier": "Open source and self-hostable under Apache-2.0; hosted workspace is free to join with no subscription.",
     "featured": false,
     "tags": ["mcp", "multi-agent", "websocket", "claude-code", "codex"]
+  },
+  {
+    "name": "Orbi",
+    "category": "AI coding agent: File an Issue. Get a release.",
+    "description": "Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. The engine is open source (AGPL-3.0) and self-hosts for free with your own model (any OpenAI-compatible API or a local model).",
+    "repo": "https://github.com/orbi-build/orbi",
+    "url": "https://orbi.build",
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "auth": "None for the self-hosted engine beyond your own GitHub token and model API key (or a local model); hosted Orbi Cloud uses GitHub sign-in.",
+    "freeTier": "Self-hosted engine is free forever (AGPL-3.0, no quotas). Optional hosted Orbi Cloud: 14-day free trial, no credit card needed.",
+    "featured": false,
+    "tags": [
+      "ai-agents",
+      "coding-agent",
+      "github-issues",
+      "code-review",
+      "release-automation",
+      "self-hosted",
+      "open-source"
+    ]
   }
 ]

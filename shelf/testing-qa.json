@@ -752,5 +752,18 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/aniketatgithub/shardeval/issues"
+  },
+  {
+    "name": "IndexGuard SEO & AI-Bot Release Gate",
+    "category": "Technical SEO & AI-Bot Release Testing",
+    "description": "Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot).",
+    "repo": "https://github.com/mikolajgolowski/indexguard-action",
+    "url": "https://indexguard.packpasseu.com",
+    "language": "JavaScript / Node.js",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% open-source MIT CLI & GitHub Action + permanent free web checker",
+    "featured": false,
+    "tags": ["seo", "robots-txt", "ci-cd", "github-action", "ai-bots"]
   }
 ]
