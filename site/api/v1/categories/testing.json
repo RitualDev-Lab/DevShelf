@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-16T20:51:29.289Z",
+  "updatedAt": "2026-12-17T02:34:02.978Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
   "count": 74,
@@ -37,7 +37,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Agent QA",
@@ -560,7 +560,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Axe-core",
@@ -784,7 +784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Trivy",
@@ -883,7 +883,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Newman",
@@ -1144,7 +1144,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Appium",
@@ -1240,7 +1240,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "WebdriverIO",
@@ -1563,7 +1563,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Brakeman",
@@ -1757,7 +1757,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Pixelmatch",
@@ -1983,7 +1983,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Testcontainers",
@@ -2141,7 +2141,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -2179,7 +2179,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Treseko Community",
@@ -2305,7 +2305,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Sprite Atlas PNG & JSON Validator",
@@ -2342,7 +2342,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Telemetry Tracker",
@@ -2384,7 +2384,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "Backend Failure Atlas",
@@ -2423,7 +2423,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     },
     {
       "name": "ShardEval",
@@ -2446,7 +2446,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-16"
+      "lastCommit": "2026-12-17"
     }
   ]
 }

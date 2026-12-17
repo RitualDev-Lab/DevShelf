@@ -1536,5 +1536,15 @@
     "https": true,
     "repo": "https://github.com/healthvietnam/healthvietnam.com",
     "tags": ["health", "medical", "nutrition", "mcp", "openapi", "calculators"]
+  },
+  {
+    "name": "Radar Agent Tools (RadarBG)",
+    "category": "Finance & Crypto",
+    "description": "1,105 deterministic, read-only tools/APIs for AI agents: EU VAT validation, e-invoice/XRechnung parsing, NIS2/CRA compliance checks, IBAN/SEPA validation, company and website contact enrichment, Polymarket vs Kalshi arbitrage, Base DEX anti-honeypot pools, 60+ official open data sources. Free...",
+    "url": "https://radarbg.com/mcp",
+    "auth": "Free API Key",
+    "cors": "Unknown",
+    "rateLimit": "100 calls per free key (POST https://radarbg.com/api/trial-key, no account needed)",
+    "https": true
   }
 ]

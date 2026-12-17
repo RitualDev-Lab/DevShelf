@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-140_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-141_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Development and testing](#development-and-testing) • [E-Commerce Scraping, SERP & Reviews APIs](#e-commerce-scraping-serp-reviews-apis) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -125,7 +125,7 @@
 | [**Raploom MCP**](https://raploom.com/llms.txt) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private... |
 | [**FameMetric oEmbed**](https://famemetric.com/en/for-publishers) | 🟢 No Key | `Not published. The comparison response advertises a five-minute public cache.` | FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview. |
 
-### <a id="finance-crypto"></a>Finance & Crypto (14)
+### <a id="finance-crypto"></a>Finance & Crypto (15)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -143,6 +143,7 @@
 | [**Melega Space Public Read API**](https://melega.space/developers) | 🟢 No Key | `The public documentation asks for reasonable non-commercial polling. No numeric quota confirmed.` | Read the public beta endpoint catalogue and component status for Melega Space. The status endpoint returns component states and an observation timestamp. Example: https://melega.space/api/public/platform/status. Submitted by the Melega team on behalf of AMAAR ONE LTD. |
 | [**TronixRent TRON Resource Quotes**](https://tronix.rent/tron-energy-api) | 🟢 No Key | `No numeric quota is published in the linked API notes. No API key, wallet or payment is required to read the snapshot; this is not a claim of unlimited requests.` | Read current TRON Energy and Bandwidth package sizes, availability and rental estimates in TRX before a USDT (TRC-20) transfer. Reading a quote is free; it does not place an order, rent resources or send funds. |
 | [**Hydromancer Reservoir**](https://hydromancer.xyz/hyperliquid-historical-data) | 🟢 No Key | `No API rate limit (public S3 Parquet archive)` | Free public requester-pays S3 Parquet archive of historical Hyperliquid market data (fills, 1-second candles, liquidations, and L2/L4 order books from July 2025 onward) plus real-time APIs and MCP server. |
+| [**Radar Agent Tools (RadarBG)**](https://radarbg.com/mcp) | 🔑 Free Key | `100 calls per free key (POST https://radarbg.com/api/trial-key, no account needed)` | 1,105 deterministic, read-only tools/APIs for AI agents: EU VAT validation, e-invoice/XRechnung parsing, NIS2/CRA compliance checks, IBAN/SEPA validation, company and website contact enrichment, Polymarket vs Kalshi arbitrage, Base DEX anti-honeypot pools, 60+ official open data sources. Free... |
 
 ### <a id="food-health"></a>Food & Health (4)
 
