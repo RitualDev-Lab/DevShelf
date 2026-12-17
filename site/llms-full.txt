@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 684 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 685 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4492,6 +4492,14 @@ This is a public Streamable...
 - **URL**: https://healthvietnam.com/en/ai-agent
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/health-vietnam.html
 - **Description**: Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server exposing 5 read-only clinical tools, 37 stateless medical calculators, and an 8-language health reference index.
+
+### Equibles
+- **Category**: Finance & Crypto
+- **Pricing Model**: 100 requests/day
+- **Auth**: Free API Key
+- **URL**: https://equibles.com/docs/api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/equibles.html
+- **Description**: REST API for stock market data: SEC filings, financial statements, earnings call transcripts, 13F and insider holdings, short interest and daily prices. Live quotes, option chains and bulk requests need a paid plan. Submitted by the Equibles team.
 
 ### Supabase
 - **Category**: Databases & BaaS

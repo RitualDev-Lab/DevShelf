@@ -1536,5 +1536,15 @@
     "https": true,
     "repo": "https://github.com/healthvietnam/healthvietnam.com",
     "tags": ["health", "medical", "nutrition", "mcp", "openapi", "calculators"]
+  },
+  {
+    "name": "Equibles",
+    "category": "Finance & Crypto",
+    "description": "REST API for stock market data: SEC filings, financial statements, earnings call transcripts, 13F and insider holdings, short interest and daily prices. Live quotes, option chains and bulk requests need a paid plan. Submitted by the Equibles team.",
+    "url": "https://equibles.com/docs/api",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "100 requests/day",
+    "https": true
   }
 ]
