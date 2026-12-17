@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 684 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 685 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4492,6 +4492,14 @@ This is a public Streamable...
 - **URL**: https://healthvietnam.com/en/ai-agent
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/health-vietnam.html
 - **Description**: Zero-auth OpenAPI 3.1 REST API and Streamable HTTP Remote MCP server exposing 5 read-only clinical tools, 37 stateless medical calculators, and an 8-language health reference index.
+
+### EU E-Invoice Pre-Flight Validator API
+- **Category**: Development & Testing
+- **Pricing Model**: 50 req/day (permanent free tier, no credit card required)
+- **Auth**: Free API Key
+- **URL**: https://einvoice.packpasseu.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/eu-e-invoice-pre-flight-validator-api.html
+- **Description**: Deterministic pre-flight validator, XML-to-JSON parser, and JSON-to-UBL/CII generator API for EN 16931, XRechnung 3.0, Peppol BIS 3.0, Factur-X, and Polish KSeF FA(3). OpenAPI 3.1 at /openapi.json; zero payload storage. Pre-flight dev tool only (techrelis Sp. z o.o.).
 
 ### Supabase
 - **Category**: Databases & BaaS

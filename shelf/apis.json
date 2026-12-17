@@ -1536,5 +1536,15 @@
     "https": true,
     "repo": "https://github.com/healthvietnam/healthvietnam.com",
     "tags": ["health", "medical", "nutrition", "mcp", "openapi", "calculators"]
+  },
+  {
+    "name": "EU E-Invoice Pre-Flight Validator API",
+    "category": "Development & Testing",
+    "description": "Deterministic pre-flight validator, XML-to-JSON parser, and JSON-to-UBL/CII generator API for EN 16931, XRechnung 3.0, Peppol BIS 3.0, Factur-X, and Polish KSeF FA(3). OpenAPI 3.1 at /openapi.json; zero payload storage. Pre-flight dev tool only (techrelis Sp. z o.o.).",
+    "url": "https://einvoice.packpasseu.com",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "50 req/day (permanent free tier, no credit card required)",
+    "https": true
   }
 ]
