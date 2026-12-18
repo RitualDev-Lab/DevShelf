@@ -1786,5 +1786,18 @@
     "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
     "featured": false,
     "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
+  },
+  {
+    "name": "OptionClock — lease-schedule-engine",
+    "category": "Commercial Lease Schedule & Finance Engine",
+    "description": "Zero-dependency MIT TypeScript engine and npm package (lease-schedule-engine) that computes commercial lease option windows, stepped and CPI-U escalations with caps/floors, operational straight-line schedules, rollover risk, and RFC 5545 .ics calendar exports.",
+    "repo": "https://github.com/mikolajgolowski/lease-schedule-engine",
+    "url": "https://optionclock.techrelis.com",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% open-source MIT TypeScript library & npm package (lease-schedule-engine) + permanent free zero-signup web calculator",
+    "featured": false,
+    "tags": ["typescript", "finance", "lease", "ics", "npm", "zero-dependencies"]
   }
 ]
