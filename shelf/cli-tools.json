@@ -1786,5 +1786,18 @@
     "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
     "featured": false,
     "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
+  },
+  {
+    "name": "IAP Break-Even",
+    "category": "Web-based developer utility for subscription app economics",
+    "description": "A browser-based TypeScript model for app developers to forecast cash payback, subscription churn and AI token costs. The English calculator exports a 24-month CSV, and the full dashboard supports offline use.",
+    "repo": "https://github.com/dot1226/iap-break-even",
+    "url": "https://dot1226.github.io/iap-break-even/payback",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "No login or API key required",
+    "freeTier": "Open source with unlimited local simulations and exports.",
+    "featured": false,
+    "tags": ["subscription", "app-development", "unit-economics", "cash-flow", "iap"]
   }
 ]
