@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 690 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 691 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2684,6 +2684,16 @@
 - **URL**: https://github.com/dioexodus99/codex-oss-starter
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/codex-oss-starter.html
 - **Description**: This offline Python CLI compares folders, commits or staged edits to flag working Markdown links that now land on the wrong instructions. Try `python3 demo.py` to see two Setup sections swap places (submitted by the maintainer with AI assistance).
+
+### CRAGate — EU CRA & BSI TR-03183-2 Release Gate
+- **Category**: EU CRA & SBOM Compliance CI/CD
+- **Pricing Model**: 100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker
+- **License**: MIT
+- **Language**: JavaScript / Node.js
+- **Auth**: No key required
+- **URL**: https://cragate.techrelis.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/cragate-eu-cra-bsi-tr-03183-2-release-gate.html
+- **Description**: Open-source MIT GitHub Action and npm CLI (npx cragate-cli) that validates CycloneDX/SPDX SBOMs against BSI TR-03183-2 v2.1.0, checks OSV.dev and CISA KEV advisories, and outputs SARIF 2.1.0 for EU CRA Art. 14 readiness.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
