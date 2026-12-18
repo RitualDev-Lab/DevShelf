@@ -1786,5 +1786,18 @@
     "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
     "featured": false,
     "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
+  },
+  {
+    "name": "Pitstop",
+    "category": "Developer Utilities",
+    "description": "Run a long Claude Code task across context windows using a local checkpoint, or give each item in a checklist a fresh session. The CLI uses tmux and keeps results on disk.",
+    "repo": "https://github.com/jackpas23/pitstop",
+    "url": "https://jackpas23.github.io/pitstop",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No Pitstop account. Running model tasks requires Claude Code authentication.",
+    "freeTier": "Open source with no Pitstop limits on use. Local setup and queue previews work offline. Claude usage is billed separately under the user's own plan.",
+    "featured": false,
+    "tags": ["claude-code", "tmux", "context-management", "task-queue", "python"]
   }
 ]
