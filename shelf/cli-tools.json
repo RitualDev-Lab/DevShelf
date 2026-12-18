@@ -1773,5 +1773,18 @@
     "freeTier": "Fully open source, no quotas or paid services required.",
     "featured": false,
     "tags": ["markdown", "documentation", "git", "link-checker", "python", "cli"]
+  },
+  {
+    "name": "CRAGate — EU CRA & BSI TR-03183-2 Release Gate",
+    "category": "EU CRA & SBOM Compliance CI/CD",
+    "description": "Open-source MIT GitHub Action and npm CLI (npx cragate-cli) that validates CycloneDX/SPDX SBOMs against BSI TR-03183-2 v2.1.0, checks OSV.dev and CISA KEV advisories, and outputs SARIF 2.1.0 for EU CRA Art. 14 readiness.",
+    "repo": "https://github.com/mikolajgolowski/cragate-action",
+    "url": "https://cragate.techrelis.com",
+    "language": "JavaScript / Node.js",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
+    "featured": false,
+    "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
   }
 ]
