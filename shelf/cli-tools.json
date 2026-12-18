@@ -1786,5 +1786,18 @@
     "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
     "featured": false,
     "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
+  },
+  {
+    "name": "fivem-fxmanifest-lint",
+    "category": "Linting, FiveM resource manifests",
+    "description": "A dependency-free Python CLI that validates FiveM fxmanifest.lua resource manifests as text and never executes Lua, so it runs in CI without a game binary or a running server.",
+    "repo": "https://github.com/rpscripts/fivem-fxmanifest-lint",
+    "url": "https://rpscripts.net/tools/fxmanifest-generator",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% open source under MIT. No account, no quota, no paid tier.",
+    "featured": false,
+    "tags": ["linting", "fivem", "lua", "fxmanifest", "ci", "python", "game-modding"]
   }
 ]

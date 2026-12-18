@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-18T03:30:29.444Z",
+  "updatedAt": "2026-12-18T16:37:40.210Z",
   "slug": "cli",
   "name": "CLI & Developer Productivity",
-  "count": 162,
+  "count": 163,
   "items": [
     {
       "name": "FinePrint AI",
@@ -5811,6 +5811,40 @@
         "ci-cd",
         "github-action",
         "cli"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-18"
+    },
+    {
+      "name": "fivem-fxmanifest-lint",
+      "category": "Linting, FiveM resource manifests",
+      "description": "A dependency-free Python CLI that validates FiveM fxmanifest.lua resource manifests as text and never executes Lua, so it runs in CI without a game binary or a running server.",
+      "repo": "https://github.com/rpscripts/fivem-fxmanifest-lint",
+      "url": "https://rpscripts.net/tools/fxmanifest-generator",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No key required",
+      "freeTier": "100% open source under MIT. No account, no quota, no paid tier.",
+      "featured": false,
+      "tags": [
+        "linting",
+        "fivem",
+        "lua",
+        "fxmanifest",
+        "ci",
+        "python",
+        "game-modding"
       ],
       "type": "cli",
       "section": "CLI & Productivity Tools",

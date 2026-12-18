@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 691 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 692 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2694,6 +2694,16 @@
 - **URL**: https://cragate.techrelis.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/cragate-eu-cra-bsi-tr-03183-2-release-gate.html
 - **Description**: Open-source MIT GitHub Action and npm CLI (npx cragate-cli) that validates CycloneDX/SPDX SBOMs against BSI TR-03183-2 v2.1.0, checks OSV.dev and CISA KEV advisories, and outputs SARIF 2.1.0 for EU CRA Art. 14 readiness.
+
+### fivem-fxmanifest-lint
+- **Category**: Linting, FiveM resource manifests
+- **Pricing Model**: 100% open source under MIT. No account, no quota, no paid tier.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No key required
+- **URL**: https://rpscripts.net/tools/fxmanifest-generator
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fivem-fxmanifest-lint.html
+- **Description**: A dependency-free Python CLI that validates FiveM fxmanifest.lua resource manifests as text and never executes Lua, so it runs in CI without a game binary or a running server.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
