@@ -1566,5 +1566,15 @@
     "cors": "Yes",
     "rateLimit": "100 requests/day",
     "https": true
+  },
+  {
+    "name": "Bitpont Market Data",
+    "category": "Finance & Crypto",
+    "description": "Read GMX long and short open interest and compare Pendle implied and underlying yields by market address and maturity on Arbitrum.",
+    "url": "https://bitpont.com/developers/free-access",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "30 units/min per IP, shared limits of 300/min and 10,000/day per process. Some calls use multiple units.",
+    "https": true
   }
 ]
