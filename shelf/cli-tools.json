@@ -1786,5 +1786,57 @@
     "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
     "featured": false,
     "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
+  },
+  {
+    "name": "IAP Break-Even",
+    "category": "Web-based developer utility for subscription app economics",
+    "description": "A browser-based TypeScript model for app developers to forecast cash payback, subscription churn and AI token costs. The English calculator exports a 24-month CSV, and the full dashboard supports offline use.",
+    "repo": "https://github.com/dot1226/iap-break-even",
+    "url": "https://dot1226.github.io/iap-break-even/payback",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "No login or API key required",
+    "freeTier": "Open source with unlimited local simulations and exports.",
+    "featured": false,
+    "tags": ["subscription", "app-development", "unit-economics", "cash-flow", "iap"]
+  },
+  {
+    "name": "OptionClock — lease-schedule-engine",
+    "category": "Commercial Lease Schedule & Finance Engine",
+    "description": "Zero-dependency MIT TypeScript engine and npm package (lease-schedule-engine) that computes commercial lease option windows, stepped and CPI-U escalations with caps/floors, operational straight-line schedules, rollover risk, and RFC 5545 .ics calendar exports.",
+    "repo": "https://github.com/mikolajgolowski/lease-schedule-engine",
+    "url": "https://optionclock.techrelis.com",
+    "language": "TypeScript / Node.js",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% open-source MIT TypeScript library & npm package (lease-schedule-engine) + permanent free zero-signup web calculator",
+    "featured": false,
+    "tags": ["typescript", "finance", "lease", "ics", "npm", "zero-dependencies"]
+  },
+  {
+    "name": "fivem-fxmanifest-lint",
+    "category": "Linting, FiveM resource manifests",
+    "description": "A dependency-free Python CLI that validates FiveM fxmanifest.lua resource manifests as text and never executes Lua, so it runs in CI without a game binary or a running server.",
+    "repo": "https://github.com/rpscripts/fivem-fxmanifest-lint",
+    "url": "https://rpscripts.net/tools/fxmanifest-generator",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% open source under MIT. No account, no quota, no paid tier.",
+    "featured": false,
+    "tags": ["linting", "fivem", "lua", "fxmanifest", "ci", "python", "game-modding"]
+  },
+  {
+    "name": "Pitstop",
+    "category": "Developer Utilities",
+    "description": "Run a long Claude Code task across context windows using a local checkpoint, or give each item in a checklist a fresh session. The CLI uses tmux and keeps results on disk.",
+    "repo": "https://github.com/jackpas23/pitstop",
+    "url": "https://jackpas23.github.io/pitstop",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No Pitstop account. Running model tasks requires Claude Code authentication.",
+    "freeTier": "Open source with no Pitstop limits on use. Local setup and queue previews work offline. Claude usage is billed separately under the user's own plan.",
+    "featured": false,
+    "tags": ["claude-code", "tmux", "context-management", "task-queue", "python"]
   }
 ]
