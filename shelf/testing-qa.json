@@ -765,5 +765,18 @@
     "freeTier": "100% open-source MIT CLI & GitHub Action + permanent free web checker",
     "featured": false,
     "tags": ["seo", "robots-txt", "ci-cd", "github-action", "ai-bots"]
+  },
+  {
+    "name": "Evowl 🦉 — A little owl that tests your AI agent in the wild",
+    "category": "Automated testing",
+    "description": "Evowl (Evaluation + Owl) is an open-source browser extension that makes end-to-end AI agent evaluation as simple as describing a conversation.",
+    "repo": "https://github.com/xy-gao/evowl",
+    "url": "https://xy-gao.github.io/evowl",
+    "language": "Javascript",
+    "license": "MIT",
+    "auth": "NO",
+    "freeTier": "NO",
+    "featured": false,
+    "tags": ["_no response_"]
   }
 ]
