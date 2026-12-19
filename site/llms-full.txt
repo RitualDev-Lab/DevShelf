@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 696 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 697 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2734,6 +2734,16 @@
 - **URL**: https://jackpas23.github.io/pitstop
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/pitstop.html
 - **Description**: Run a long Claude Code task across context windows using a local checkpoint, or give each item in a checklist a fresh session. The CLI uses tmux and keeps results on disk.
+
+### KINETIK DOCX Check
+- **Category**: DOCX export validation
+- **Pricing Model**: Free MIT-licensed local CLI with unlimited runs. Each input can be up to 2,900,000 bytes. The separate hosted repair service is optional and outside this submission.
+- **License**: MIT
+- **Language**: Python 3.10+
+- **Auth**: No key or account required
+- **URL**: https://github.com/sai-parivar/kinetik-docx-check/blob/main/workflows.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/kinetik-docx-check.html
+- **Description**: An offline CLI that checks generated Word files for collapsed line breaks in code or JSON, table property ordering and footnote separator markers. It returns JSON and optional strict exit codes for automation.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

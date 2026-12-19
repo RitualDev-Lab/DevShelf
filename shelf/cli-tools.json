@@ -1838,5 +1838,18 @@
     "freeTier": "Open source with no Pitstop limits on use. Local setup and queue previews work offline. Claude usage is billed separately under the user's own plan.",
     "featured": false,
     "tags": ["claude-code", "tmux", "context-management", "task-queue", "python"]
+  },
+  {
+    "name": "KINETIK DOCX Check",
+    "category": "DOCX export validation",
+    "description": "An offline CLI that checks generated Word files for collapsed line breaks in code or JSON, table property ordering and footnote separator markers. It returns JSON and optional strict exit codes for automation.",
+    "repo": "https://github.com/sai-parivar/kinetik-docx-check",
+    "url": "https://github.com/sai-parivar/kinetik-docx-check/blob/main/workflows.md",
+    "language": "Python 3.10+",
+    "license": "MIT",
+    "auth": "No key or account required",
+    "freeTier": "Free MIT-licensed local CLI with unlimited runs. Each input can be up to 2,900,000 bytes. The separate hosted repair service is optional and outside this submission.",
+    "featured": false,
+    "tags": ["docx", "word", "cli", "python", "nodejs", "line-breaks", "document-generation"]
   }
 ]
