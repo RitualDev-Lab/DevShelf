@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-19T00:30:22.516Z",
+  "updatedAt": "2026-12-19T03:49:28.921Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
-  "count": 75,
+  "count": 76,
   "items": [
     {
       "name": "MockForge AI",
@@ -2470,6 +2470,34 @@
       "section": "Testing & QA Reliability",
       "tokenFootprint": 190,
       "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-19"
+    },
+    {
+      "name": "Evowl 🦉 — A little owl that tests your AI agent in the wild",
+      "category": "Automated testing",
+      "description": "Evowl (Evaluation + Owl) is an open-source browser extension that makes end-to-end AI agent evaluation as simple as describing a conversation.",
+      "repo": "https://github.com/xy-gao/evowl",
+      "url": "https://xy-gao.github.io/evowl",
+      "language": "Javascript",
+      "license": "MIT",
+      "auth": "NO",
+      "freeTier": "NO",
+      "featured": false,
+      "tags": [
+        "_no response_"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 170,
+      "compactedTokens": 59,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,

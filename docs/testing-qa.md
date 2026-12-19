@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-75_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-76_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
+[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
@@ -31,6 +31,12 @@
 | [**Insomnia**](https://github.com/Kong/insomnia) | `TypeScript / Electron` | `Apache-2.0` | Leading open-source API development and debugging platform for GraphQL, REST, WebSockets, and gRPC. | [GitHub](https://github.com/Kong/insomnia) |
 | [**Newman**](https://github.com/postmanlabs/newman) | `JavaScript` | `Apache-2.0` | Postman's collection runner CLI allowing you to run and test Postman collections directly in CI/CD pipelines. | [GitHub](https://github.com/postmanlabs/newman) |
 | [**RestAssured**](https://github.com/rest-assured/rest-assured) | `Java` | `Apache-2.0` | Java DSL for easy testing of REST services, bringing the simplicity of dynamic languages into Java. | [GitHub](https://github.com/rest-assured/rest-assured) |
+
+### <a id="automated-testing"></a>Automated testing (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Evowl 🦉 — A little owl that tests your AI agent in the wild**](https://github.com/xy-gao/evowl) | `Javascript` | `MIT` | Evowl (Evaluation + Owl) is an open-source browser extension that makes end-to-end AI agent evaluation as simple as describing a conversation. | [GitHub](https://github.com/xy-gao/evowl) |
 
 ### <a id="backend-reliability-regression-testing"></a>Backend Reliability & Regression Testing (2)
 

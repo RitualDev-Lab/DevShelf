@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 696 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 697 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3434,6 +3434,16 @@
 - **URL**: https://indexguard.packpasseu.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/indexguard-seo-ai-bot-release-gate.html
 - **Description**: Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot).
+
+### Evowl 🦉 — A little owl that tests your AI agent in the wild
+- **Category**: Automated testing
+- **Pricing Model**: NO
+- **License**: MIT
+- **Language**: Javascript
+- **Auth**: NO
+- **URL**: https://xy-gao.github.io/evowl
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/evowl-a-little-owl-that-tests-your-ai-agent-in-the-wild.html
+- **Description**: Evowl (Evaluation + Owl) is an open-source browser extension that makes end-to-end AI agent evaluation as simple as describing a conversation.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
