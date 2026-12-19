@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 701 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2754,6 +2754,16 @@
 - **URL**: https://github.com/sai-parivar/kinetik-docx-check/blob/main/workflows.md
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/kinetik-docx-check.html
 - **Description**: An offline CLI that checks generated Word files for collapsed line breaks in code or JSON, table property ordering and footnote separator markers. It returns JSON and optional strict exit codes for automation.
+
+### Tarbloom
+- **Category**: npm release checks
+- **Pricing Model**: Free and open source with no usage quota. Each compressed input is limited to 32 MiB.
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No account or API key required
+- **URL**: https://jintkim12.github.io/tarbloom
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tarbloom.html
+- **Description**: Compare two npm tarballs locally to catch missing entry files and dropped exports before publishing. The Node.js CLI can fail CI on size growth and write a Markdown report for review.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
