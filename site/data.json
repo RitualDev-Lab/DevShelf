@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-19T00:30:22.516Z",
-  "totalCount": 696,
-  "reposCount": 449,
+  "updatedAt": "2026-12-19T06:22:30.804Z",
+  "totalCount": 697,
+  "reposCount": 450,
   "facets": {
-    "repos": 449
+    "repos": 450
   },
   "counts": {
     "aiTools": 129,
     "cliTools": 166,
-    "testingQa": 75,
+    "testingQa": 76,
     "apis": 144,
     "freeCloud": 76,
     "perks": 31,
@@ -13153,6 +13153,37 @@
         "ci-cd",
         "github-action",
         "ai-bots"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-19"
+    },
+    {
+      "name": "LLM Route Mock",
+      "category": "API Mocking & Sandboxes",
+      "description": "Run a local Python server to check which route and model ID an LLM client sends. It distinguishes a missing /v1 prefix from an unknown model and can replay streaming responses without calling a provider.",
+      "repo": "https://github.com/cooldk/llm-route-mock",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No API key required",
+      "freeTier": "MIT-licensed Python tool. No account, paid service, model download or usage quota.",
+      "featured": false,
+      "tags": [
+        "api testing",
+        "mock server",
+        "llm",
+        "python",
+        "streaming"
       ],
       "type": "testing",
       "section": "Testing & QA Reliability",
