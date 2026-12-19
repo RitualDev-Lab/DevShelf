@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 696 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 697 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -5784,6 +5784,16 @@ This is a public Streamable...
 - **URL**: https://github.com/jinpen-g/zelo
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/zelo.html
 - **Description**: Self-hostable multi-tenant SaaS foundation with a NestJS API, React admin, RBAC, subscriptions and independent business Cores. AI Native and MCP are optional. Submitted on behalf of the maintainer with AI assistance.
+
+### Qino CMS Starter
+- **Category**: Self-hosted TypeScript CMS starter
+- **Pricing Model**: MIT-licensed and self-hosted without usage quotas. Hosting and optional external AI services are separate.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: No vendor account or API key required for local use. Sign in with the local administrator account to edit.
+- **URL**: https://github.com/qinojs/qino/tree/main/module/starter.cms
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/qino-cms-starter.html
+- **Description**: Start a website on Bun, Node.js or Deno with SQLite, inline editing and version history. Developers can expose application actions to MCP clients using the same permission checks as the web interface.
 
 ### Zed
 - **Category**: Developer Utilities & CLI

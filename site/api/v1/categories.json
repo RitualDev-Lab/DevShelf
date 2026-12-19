@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-19T00:30:22.516Z",
+  "updatedAt": "2026-12-19T16:06:17.307Z",
   "totalCategories": 8,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "slug": "boilerplates",
       "name": "1-Click Deploy Boilerplates",
-      "count": 43,
+      "count": 44,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/boilerplates.json"
     },
     {
