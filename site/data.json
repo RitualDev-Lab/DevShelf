@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-19T00:30:22.516Z",
-  "totalCount": 696,
-  "reposCount": 449,
+  "updatedAt": "2026-12-19T16:06:17.307Z",
+  "totalCount": 697,
+  "reposCount": 450,
   "facets": {
-    "repos": 449
+    "repos": 450
   },
   "counts": {
     "aiTools": 129,
@@ -12,7 +12,7 @@
     "apis": 144,
     "freeCloud": 76,
     "perks": 31,
-    "boilerplates": 43,
+    "boilerplates": 44,
     "contributors": 32
   },
   "resources": [
@@ -23503,6 +23503,41 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-05"
+    },
+    {
+      "name": "Qino CMS Starter",
+      "category": "Self-hosted TypeScript CMS starter",
+      "description": "Start a website on Bun, Node.js or Deno with SQLite, inline editing and version history. Developers can expose application actions to MCP clients using the same permission checks as the web interface.",
+      "repo": "https://github.com/qinojs/qino",
+      "url": "https://github.com/qinojs/qino/tree/main/module/starter.cms",
+      "language": "TypeScript",
+      "license": "MIT",
+      "auth": "No vendor account or API key required for local use. Sign in with the local administrator account to edit.",
+      "freeTier": "MIT-licensed and self-hosted without usage quotas. Hosting and optional external AI services are separate.",
+      "featured": false,
+      "tags": [
+        "cms",
+        "typescript",
+        "bun",
+        "nodejs",
+        "deno",
+        "sqlite",
+        "self-hosted",
+        "mcp"
+      ],
+      "type": "boilerplate",
+      "section": "One-Click Deployment Boilerplates",
+      "tokenFootprint": 205,
+      "compactedTokens": 72,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-19"
     },
     {
       "name": "Zed",

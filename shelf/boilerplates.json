@@ -512,5 +512,18 @@
     "license": "MIT",
     "featured": false,
     "tags": ["saas", "multi-tenancy", "nestjs", "react", "self-hosted"]
+  },
+  {
+    "name": "Qino CMS Starter",
+    "category": "Self-hosted TypeScript CMS starter",
+    "description": "Start a website on Bun, Node.js or Deno with SQLite, inline editing and version history. Developers can expose application actions to MCP clients using the same permission checks as the web interface.",
+    "repo": "https://github.com/qinojs/qino",
+    "url": "https://github.com/qinojs/qino/tree/main/module/starter.cms",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "No vendor account or API key required for local use. Sign in with the local administrator account to edit.",
+    "freeTier": "MIT-licensed and self-hosted without usage quotas. Hosting and optional external AI services are separate.",
+    "featured": false,
+    "tags": ["cms", "typescript", "bun", "nodejs", "deno", "sqlite", "self-hosted", "mcp"]
   }
 ]
