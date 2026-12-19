@@ -8,10 +8,7 @@
     "license": "Proprietary / Community",
     "featured": true,
     "goodFirstIssues": "https://github.com/RitualDev-Lab/FinePrintAI/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ],
+    "statusTags": ["100% Offline-Friendly", "No Card Required"],
     "firstParty": true,
     "editorialNote": "RitualDev Studio First-Party / Affiliated Project"
   },
@@ -24,10 +21,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/jesseduffield/lazygit/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "ripgrep",
@@ -38,10 +32,7 @@
     "license": "MIT / UNLICENSE",
     "featured": false,
     "goodFirstIssues": "https://github.com/BurntSushi/ripgrep/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "eza",
@@ -52,10 +43,7 @@
     "license": "EUPL-1.2",
     "featured": false,
     "goodFirstIssues": "https://github.com/eza-community/eza/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "fzf",
@@ -66,10 +54,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/junegunn/fzf/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "agent-browser",
@@ -80,10 +65,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/vercel-labs/agent-browser/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "bat",
@@ -94,10 +76,7 @@
     "license": "MIT / Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/sharkdp/bat/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "delta",
@@ -108,10 +87,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/dandavison/delta/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "hyperfine",
@@ -122,10 +98,7 @@
     "license": "MIT / Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/sharkdp/hyperfine/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "tldr",
@@ -136,10 +109,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/tldr-pages/tldr/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "dust",
@@ -150,10 +120,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/bootandy/dust/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "procs",
@@ -164,10 +131,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/dalance/procs/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "bottom",
@@ -178,10 +142,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/ClementTsang/bottom/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "curlie",
@@ -192,10 +153,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/rs/curlie/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "Starship",
@@ -206,10 +164,7 @@
     "license": "ISC",
     "featured": false,
     "goodFirstIssues": "https://github.com/starship/starship/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "zoxide",
@@ -220,10 +175,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/ajeetdsouza/zoxide/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "gh-dash",
@@ -234,10 +186,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/dlvhdr/gh-dash/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "HTTPie",
@@ -248,10 +197,7 @@
     "license": "BSD-3-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/httpie/cli/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "fd",
@@ -262,10 +208,7 @@
     "license": "Apache-2.0 / MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/sharkdp/fd/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "btop",
@@ -276,10 +219,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/aristocratos/btop/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "k9s",
@@ -290,10 +230,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/derailed/k9s/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "act",
@@ -304,10 +241,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/nektos/act/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "duf",
@@ -318,10 +252,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/muesli/duf/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "tokei",
@@ -332,10 +263,7 @@
     "license": "MIT / Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/XAMPPRocky/tokei/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "xh",
@@ -346,10 +274,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/ducaale/xh/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "doggo",
@@ -360,10 +285,7 @@
     "license": "GPL-3.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/mr-karan/doggo/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "fx",
@@ -374,10 +296,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/antonmedv/fx/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "jless",
@@ -388,10 +307,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/PaulJuliusMartinez/jless/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "lazysql",
@@ -402,10 +318,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/jorgerojas26/lazysql/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "gum",
@@ -416,10 +329,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/charmbracelet/gum/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "vhs",
@@ -430,10 +340,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/charmbracelet/vhs/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "glow",
@@ -444,10 +351,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/charmbracelet/glow/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "dive",
@@ -458,10 +362,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/wagoodman/dive/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "lazydocker",
@@ -472,10 +373,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/jesseduffield/lazydocker/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "usql",
@@ -486,10 +384,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/xo/usql/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "gping",
@@ -500,10 +395,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/orf/gping/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "bandwhich",
@@ -514,10 +406,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/imsnif/bandwhich/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "choose",
@@ -528,10 +417,7 @@
     "license": "GPL-3.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/theryangeary/choose/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "sd",
@@ -542,10 +428,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/chmln/sd/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "mcfly",
@@ -556,10 +439,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/cantino/mcfly/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "yazi",
@@ -570,10 +450,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/sxyazi/yazi/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "helix",
@@ -584,10 +461,7 @@
     "license": "MPL-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/helix-editor/helix/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "zellij",
@@ -598,10 +472,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/zellij-org/zellij/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "nnn",
@@ -612,10 +483,7 @@
     "license": "BSD-2-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/jarun/nnn/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "ranger",
@@ -626,10 +494,7 @@
     "license": "GPL-3.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/ranger/ranger/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "broot",
@@ -640,10 +505,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/Canop/broot/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "superfile",
@@ -654,10 +516,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/yorukot/superfile/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "htop",
@@ -668,10 +527,7 @@
     "license": "GPL-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/htop-dev/htop/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "glances",
@@ -682,10 +538,7 @@
     "license": "LGPL-3.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/nicolargo/glances/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "fastfetch",
@@ -696,10 +549,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/fastfetch-cli/fastfetch/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "ncdu",
@@ -710,10 +560,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://code.blicky.net/yorhel/ncdu",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ],
+    "statusTags": ["100% Offline-Friendly", "No Card Required"],
     "status": "Needs Maintenance"
   },
   {
@@ -725,10 +572,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/dundee/gdu/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "curl",
@@ -740,10 +584,7 @@
     "license": "curl",
     "featured": false,
     "goodFirstIssues": "https://github.com/curl/curl/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "aria2",
@@ -754,10 +595,7 @@
     "license": "GPL-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/aria2/aria2/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "croc",
@@ -768,10 +606,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/schollz/croc/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "magic-wormhole",
@@ -782,10 +617,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/magic-wormhole/magic-wormhole/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "trippy",
@@ -796,10 +628,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/fujiapple852/trippy/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "mitmproxy",
@@ -810,10 +639,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/mitmproxy/mitmproxy/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "websocat",
@@ -824,10 +650,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/vi/websocat/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "grpcurl",
@@ -838,10 +661,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/fullstorydev/grpcurl/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "gh",
@@ -852,10 +672,7 @@
     "license": "MIT",
     "featured": true,
     "goodFirstIssues": "https://github.com/cli/cli/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "glab",
@@ -866,10 +683,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://gitlab.com/gitlab-org/cli/-/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "git-cliff",
@@ -880,10 +694,7 @@
     "license": "Apache-2.0 / MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/orhun/git-cliff/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "onefetch",
@@ -894,10 +705,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/o2sh/onefetch/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "gitleaks",
@@ -908,10 +716,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/gitleaks/gitleaks/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "trufflehog",
@@ -922,10 +727,7 @@
     "license": "AGPL-3.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/trufflesecurity/trufflehog/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "osv-scanner",
@@ -936,10 +738,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/google/osv-scanner/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "tmux",
@@ -950,10 +749,7 @@
     "license": "ISC",
     "featured": false,
     "goodFirstIssues": "https://github.com/tmux/tmux/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "atuin",
@@ -964,10 +760,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/atuinsh/atuin/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "thefuck",
@@ -978,10 +771,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/nvbn/thefuck/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "direnv",
@@ -992,10 +782,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/direnv/direnv/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "mise",
@@ -1006,10 +793,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/jdx/mise/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "asdf-vm",
@@ -1020,10 +804,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/asdf-vm/asdf/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "pnpm",
@@ -1034,10 +815,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/pnpm/pnpm/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "bun",
@@ -1048,10 +826,7 @@
     "license": "MIT",
     "featured": true,
     "goodFirstIssues": "https://github.com/oven-sh/bun/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "deno",
@@ -1062,10 +837,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/denoland/deno/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "jq",
@@ -1076,10 +848,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/jqlang/jq/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "yq",
@@ -1090,10 +859,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/mikefarah/yq/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "miller",
@@ -1104,10 +870,7 @@
     "license": "BSD-2-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/johnkerl/miller/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "csvkit",
@@ -1118,10 +881,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/wireservice/csvkit/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "pandoc",
@@ -1132,10 +892,7 @@
     "license": "GPL-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/jgm/pandoc/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "typos-cli",
@@ -1146,10 +903,7 @@
     "license": "Apache-2.0 / MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/crate-ci/typos/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "vale",
@@ -1160,10 +914,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/errata-ai/vale/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "RowSafe",
@@ -1184,10 +935,7 @@
     "license": "BSD-3-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/dbcli/pgcli/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "mycli",
@@ -1198,10 +946,7 @@
     "license": "BSD-3-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/dbcli/mycli/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "iredis",
@@ -1212,10 +957,7 @@
     "license": "BSD-3-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/laixintao/iredis/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "litecli",
@@ -1226,10 +968,7 @@
     "license": "BSD-3-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/dbcli/litecli/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "stern",
@@ -1240,10 +979,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/stern/stern/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "kubectx",
@@ -1254,10 +990,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/ahmetb/kubectx/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "helm",
@@ -1268,10 +1001,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/helm/helm/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "kustomize",
@@ -1282,10 +1012,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/kubernetes-sigs/kustomize/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "minikube",
@@ -1296,10 +1023,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/kubernetes/minikube/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "kind",
@@ -1310,10 +1034,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/kubernetes-sigs/kind/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "dasel",
@@ -1324,10 +1045,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/TomWright/dasel/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "zenith",
@@ -1338,10 +1056,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/bvaisvil/zenith/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "diskonaut",
@@ -1352,10 +1067,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/imsnif/diskonaut/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "ctop",
@@ -1366,10 +1078,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/bcicen/ctop/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "speedtest-cli",
@@ -1380,10 +1089,7 @@
     "license": "Apache-2.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/sivel/speedtest-cli/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "git-sizer",
@@ -1394,10 +1100,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/github/git-sizer/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "cz-cli",
@@ -1408,10 +1111,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/commitizen/cz-cli/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "volta",
@@ -1422,10 +1122,7 @@
     "license": "BSD-2-Clause",
     "featured": false,
     "goodFirstIssues": "https://github.com/volta-cli/volta/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "q",
@@ -1436,10 +1133,7 @@
     "license": "GPL-3.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/harelba/q/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "lf",
@@ -1450,10 +1144,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/gokcehan/lf/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "inxi",
@@ -1464,10 +1155,7 @@
     "license": "GPL-3.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/smxi/inxi/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "Codex Quota Overlay",
@@ -1618,10 +1306,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "featured": false,
-    "statusTags": [
-      "No Card Required",
-      "100% Free"
-    ],
+    "statusTags": ["No Card Required", "100% Free"],
     "goodFirstIssues": "https://github.com/flisk-sh/flisk/issues"
   },
   {
@@ -1714,10 +1399,7 @@
     "license": "Apache-2.0 / MIT",
     "featured": true,
     "goodFirstIssues": "https://github.com/astral-sh/uv/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "DuckDB",
@@ -1728,10 +1410,7 @@
     "license": "MIT",
     "featured": true,
     "goodFirstIssues": "https://github.com/duckdb/duckdb/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "just",
@@ -1742,10 +1421,7 @@
     "license": "CC0-1.0",
     "featured": false,
     "goodFirstIssues": "https://github.com/casey/just/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "difftastic",
@@ -1756,10 +1432,7 @@
     "license": "MIT",
     "featured": false,
     "goodFirstIssues": "https://github.com/Wilfred/difftastic/issues",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "Wix to Notion Reference Connector",
@@ -1769,13 +1442,7 @@
     "language": "Python 3.11+; Linux/macOS (POSIX locking)",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "wix",
-      "notion",
-      "python",
-      "workflow",
-      "reference"
-    ]
+    "tags": ["wix", "notion", "python", "workflow", "reference"]
   },
   {
     "name": "Nexus Shell",
@@ -1824,14 +1491,8 @@
     "featured": false,
     "nativeBinary": true,
     "codeSigned": false,
-    "tags": [
-      "rust",
-      "cli",
-      "code search"
-    ],
-    "statusTags": [
-      "[UNVERIFIED BINARY - UNSIGNED]"
-    ]
+    "tags": ["rust", "cli", "code search"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   },
   {
     "name": "WebDecoy Node SDK",
@@ -1842,13 +1503,7 @@
     "language": "TypeScript / Node.js",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "nodejs",
-      "typescript",
-      "middleware",
-      "bot-detection",
-      "express"
-    ]
+    "tags": ["nodejs", "typescript", "middleware", "bot-detection", "express"]
   },
   {
     "name": "Vertov CLI",
@@ -1859,12 +1514,7 @@
     "language": "JavaScript (Node.js 18+)",
     "license": "AGPL-3.0",
     "featured": false,
-    "tags": [
-      "cli",
-      "screen-recording",
-      "video",
-      "developer-utilities"
-    ]
+    "tags": ["cli", "screen-recording", "video", "developer-utilities"]
   },
   {
     "name": "Poly Cloud Remote Cache",
@@ -1875,13 +1525,7 @@
     "language": "TypeScript / Node.js",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "monorepo",
-      "remote-cache",
-      "build-system",
-      "cli",
-      "caching"
-    ]
+    "tags": ["monorepo", "remote-cache", "build-system", "cli", "caching"]
   },
   {
     "name": "FlashLane",
@@ -1892,13 +1536,7 @@
     "language": "TypeScript / Rust",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "usb-flasher",
-      "bootable-usb",
-      "system-utility",
-      "iso-writer",
-      "cross-platform"
-    ]
+    "tags": ["usb-flasher", "bootable-usb", "system-utility", "iso-writer", "cross-platform"]
   },
   {
     "name": "FCaptcha",
@@ -1909,12 +1547,7 @@
     "language": "Go, JavaScript / Node.js",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "captcha",
-      "self-hosted",
-      "docker",
-      "developer-tools"
-    ]
+    "tags": ["captcha", "self-hosted", "docker", "developer-tools"]
   },
   {
     "name": "Agenterm",
@@ -1927,17 +1560,8 @@
     "featured": false,
     "nativeBinary": true,
     "codeSigned": false,
-    "tags": [
-      "mcp",
-      "remote-terminal",
-      "self-hosted",
-      "troubleshooting",
-      "rust",
-      "go"
-    ],
-    "statusTags": [
-      "[UNVERIFIED BINARY - UNSIGNED]"
-    ]
+    "tags": ["mcp", "remote-terminal", "self-hosted", "troubleshooting", "rust", "go"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   },
   {
     "name": "TheoremOS",
@@ -1948,12 +1572,7 @@
     "language": "TypeScript / Bun",
     "license": "AGPL-3.0-only",
     "featured": false,
-    "tags": [
-      "lean4",
-      "formal-verification",
-      "reproducibility",
-      "theorem-proving"
-    ]
+    "tags": ["lean4", "formal-verification", "reproducibility", "theorem-proving"]
   },
   {
     "name": "Migration Redirect Guard",
@@ -1963,13 +1582,7 @@
     "language": "JavaScript / Node.js 22+",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "redirects",
-      "website-migration",
-      "cli",
-      "testing",
-      "github-actions"
-    ]
+    "tags": ["redirects", "website-migration", "cli", "testing", "github-actions"]
   },
   {
     "name": "EverythingConnect",
@@ -1982,16 +1595,8 @@
     "featured": false,
     "nativeBinary": true,
     "codeSigned": false,
-    "tags": [
-      "mcp",
-      "cli",
-      "acp",
-      "openapi",
-      "local-tools"
-    ],
-    "statusTags": [
-      "[UNVERIFIED BINARY - UNSIGNED]"
-    ]
+    "tags": ["mcp", "cli", "acp", "openapi", "local-tools"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   },
   {
     "name": "Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)",
@@ -2002,14 +1607,7 @@
     "language": "TypeScript / Node.js",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "hyperliquid",
-      "typescript",
-      "nodejs",
-      "sdk",
-      "websocket",
-      "api-client"
-    ]
+    "tags": ["hyperliquid", "typescript", "nodejs", "sdk", "websocket", "api-client"]
   },
   {
     "name": "TokenDefrag",
@@ -2019,13 +1617,7 @@
     "language": "Go",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "cli",
-      "claude-code",
-      "opencode",
-      "token-usage",
-      "cost-estimation"
-    ]
+    "tags": ["cli", "claude-code", "opencode", "token-usage", "cost-estimation"]
   },
   {
     "name": "Siebly Bybit JavaScript SDK (bybit-api)",
@@ -2036,14 +1628,7 @@
     "language": "TypeScript / Node.js",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "bybit",
-      "typescript",
-      "nodejs",
-      "sdk",
-      "websocket",
-      "api-client"
-    ]
+    "tags": ["bybit", "typescript", "nodejs", "sdk", "websocket", "api-client"]
   },
   {
     "name": "MCP Env Presence",
@@ -2054,13 +1639,7 @@
     "language": "Python 3.9+",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "python",
-      "cli",
-      "environment-variables",
-      "debugging",
-      "offline"
-    ]
+    "tags": ["python", "cli", "environment-variables", "debugging", "offline"]
   },
   {
     "name": "Poly",
@@ -2071,14 +1650,7 @@
     "language": "TypeScript / Node.js",
     "license": "MIT",
     "featured": true,
-    "tags": [
-      "monorepo",
-      "polyglot",
-      "cli",
-      "build-system",
-      "mcp",
-      "remote-cache"
-    ]
+    "tags": ["monorepo", "polyglot", "cli", "build-system", "mcp", "remote-cache"]
   },
   {
     "name": "Work Address Agent Tracker",
@@ -2089,13 +1661,7 @@
     "language": "TypeScript / Node.js",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "cli",
-      "coding agents",
-      "claude code",
-      "codex",
-      "time tracking"
-    ]
+    "tags": ["cli", "coding agents", "claude code", "codex", "time tracking"]
   },
   {
     "name": "Event JSON-LD Checker",
@@ -2105,13 +1671,7 @@
     "language": "JavaScript / Node.js",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "json-ld",
-      "schema-org",
-      "event",
-      "cli",
-      "nodejs"
-    ]
+    "tags": ["json-ld", "schema-org", "event", "cli", "nodejs"]
   },
   {
     "name": "Azure Bill Check",
@@ -2123,13 +1683,7 @@
     "auth": "None",
     "freeTier": "Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.",
     "featured": false,
-    "tags": [
-      "azure",
-      "finops",
-      "focus",
-      "csv",
-      "python"
-    ]
+    "tags": ["azure", "finops", "focus", "csv", "python"]
   },
   {
     "name": "Depyore",
@@ -2141,15 +1695,7 @@
     "auth": "No account or API key required for public dependencies.",
     "freeTier": "Free and open source under MIT; runs locally without a paid service.",
     "featured": false,
-    "tags": [
-      "dependency-recovery",
-      "python",
-      "nodejs",
-      "npm",
-      "uv",
-      "cli",
-      "reproducibility"
-    ]
+    "tags": ["dependency-recovery", "python", "nodejs", "npm", "uv", "cli", "reproducibility"]
   },
   {
     "name": "Stack Credits",
@@ -2162,13 +1708,7 @@
     "auth": "No key or account required",
     "freeTier": "Free offline scans of up to 24 files per run, 512 KiB per file and 2 MiB total. No usage quota. MIT code. The catalog credits startupcredits.fyi under CC BY 4.0. Providers determine eligibility separately.",
     "featured": false,
-    "tags": [
-      "npm",
-      "python",
-      "finops",
-      "cli",
-      "startup-credits"
-    ]
+    "tags": ["npm", "python", "finops", "cli", "startup-credits"]
   },
   {
     "name": "Qilivo",
@@ -2181,14 +1721,7 @@
     "auth": "No account or API key required",
     "freeTier": "Free and open source. No subscription or usage quota. Four tools require local setup.",
     "featured": false,
-    "tags": [
-      "json",
-      "diff",
-      "csv",
-      "metadata",
-      "typescript",
-      "browser"
-    ]
+    "tags": ["json", "diff", "csv", "metadata", "typescript", "browser"]
   },
   {
     "name": "Grok University CN – Bilingual MP4 tools",
@@ -2201,12 +1734,7 @@
     "auth": "No key required",
     "freeTier": "Unlimited local processing with your own media and voice recordings.",
     "featured": false,
-    "tags": [
-      "ffmpeg",
-      "python",
-      "captions",
-      "dubbing"
-    ]
+    "tags": ["ffmpeg", "python", "captions", "dubbing"]
   },
   {
     "name": "MaxGrowth AI Crawler & robots.txt Audit CLI",
@@ -2219,15 +1747,7 @@
     "auth": "No key required",
     "freeTier": "100% open-source MIT CLI and permanent free no-signup web checker",
     "featured": false,
-    "tags": [
-      "seo",
-      "geo",
-      "robots-txt",
-      "llms-txt",
-      "ai-crawlers",
-      "python",
-      "cli"
-    ]
+    "tags": ["seo", "geo", "robots-txt", "llms-txt", "ai-crawlers", "python", "cli"]
   },
   {
     "name": "NeoMundi Evidence Verify",
@@ -2240,13 +1760,7 @@
     "auth": "No key required for the CLI",
     "freeTier": "Open-source local package, without a service quota.",
     "featured": false,
-    "tags": [
-      "cli",
-      "auditing",
-      "evidence",
-      "verification",
-      "python"
-    ]
+    "tags": ["cli", "auditing", "evidence", "verification", "python"]
   },
   {
     "name": "Codex OSS Starter",
@@ -2258,14 +1772,7 @@
     "auth": "None",
     "freeTier": "Fully open source, no quotas or paid services required.",
     "featured": false,
-    "tags": [
-      "markdown",
-      "documentation",
-      "git",
-      "link-checker",
-      "python",
-      "cli"
-    ]
+    "tags": ["markdown", "documentation", "git", "link-checker", "python", "cli"]
   },
   {
     "name": "CRAGate — EU CRA & BSI TR-03183-2 Release Gate",
@@ -2278,14 +1785,7 @@
     "auth": "No key required",
     "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
     "featured": false,
-    "tags": [
-      "sbom",
-      "cra",
-      "security",
-      "ci-cd",
-      "github-action",
-      "cli"
-    ]
+    "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
   },
   {
     "name": "IAP Break-Even",
@@ -2298,13 +1798,7 @@
     "auth": "No login or API key required",
     "freeTier": "Open source with unlimited local simulations and exports.",
     "featured": false,
-    "tags": [
-      "subscription",
-      "app-development",
-      "unit-economics",
-      "cash-flow",
-      "iap"
-    ]
+    "tags": ["subscription", "app-development", "unit-economics", "cash-flow", "iap"]
   },
   {
     "name": "OptionClock — lease-schedule-engine",
@@ -2317,14 +1811,7 @@
     "auth": "No key required",
     "freeTier": "100% open-source MIT TypeScript library & npm package (lease-schedule-engine) + permanent free zero-signup web calculator",
     "featured": false,
-    "tags": [
-      "typescript",
-      "finance",
-      "lease",
-      "ics",
-      "npm",
-      "zero-dependencies"
-    ]
+    "tags": ["typescript", "finance", "lease", "ics", "npm", "zero-dependencies"]
   },
   {
     "name": "fivem-fxmanifest-lint",
@@ -2337,15 +1824,7 @@
     "auth": "No key required",
     "freeTier": "100% open source under MIT. No account, no quota, no paid tier.",
     "featured": false,
-    "tags": [
-      "linting",
-      "fivem",
-      "lua",
-      "fxmanifest",
-      "ci",
-      "python",
-      "game-modding"
-    ]
+    "tags": ["linting", "fivem", "lua", "fxmanifest", "ci", "python", "game-modding"]
   },
   {
     "name": "Pitstop",
@@ -2358,12 +1837,6 @@
     "auth": "No Pitstop account. Running model tasks requires Claude Code authentication.",
     "freeTier": "Open source with no Pitstop limits on use. Local setup and queue previews work offline. Claude usage is billed separately under the user's own plan.",
     "featured": false,
-    "tags": [
-      "claude-code",
-      "tmux",
-      "context-management",
-      "task-queue",
-      "python"
-    ]
+    "tags": ["claude-code", "tmux", "context-management", "task-queue", "python"]
   }
 ]
