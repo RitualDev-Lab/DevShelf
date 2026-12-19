@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-162_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-166_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI Search & robots.txt Auditing CLI](#ai-search-robotstxt-auditing-cli) • [Automation & Browser Testing](#automation-browser-testing) • [Benchmarking & Performance](#benchmarking-performance) • [Browser-based developer utilities](#browser-based-developer-utilities) • [Build & Task Automation](#build-task-automation) • [Build Tools & Monorepo Caching](#build-tools-monorepo-caching) • [CLI & Developer Productivity](#cli-developer-productivity) • [Cloud cost analysis](#cloud-cost-analysis) • [Cloud cost planning](#cloud-cost-planning) • [Coding-agent context and token measurement](#coding-agent-context-and-token-measurement) • [Coding-agent session tracking](#coding-agent-session-tracking) • [Database & SQL](#database-sql) • [Dependency recovery and reproducibility](#dependency-recovery-and-reproducibility) • [Dev Utilities & Libraries](#dev-utilities-libraries) • [Developer Toolkits & MCP](#developer-toolkits-mcp) • [Developer Tools](#developer-tools) • [Developer Utilities](#developer-utilities) • [DevOps & Containers](#devops-containers) • [DevOps & Infrastructure](#devops-infrastructure) • [Disk & Storage](#disk-storage) • [EU CRA & SBOM Compliance CI/CD](#eu-cra-sbom-compliance-cicd) • [Free Domain, RDAP, USPTO Trademark & Typosquatting CLI](#free-domain-rdap-uspto-trademark-typosquatting-cli) • [Git & Version Control](#git-version-control) • [GitHub Workflow & TUI](#github-workflow-tui) • [HTTP & Network](#http-network) • [Lean 4 verification and research replay](#lean-4-verification-and-research-replay) • [Local agent tool gateway](#local-agent-tool-gateway) • [Local source-code retrieval](#local-source-code-retrieval) • [Markdown link review](#markdown-link-review) • [Offline AI evidence verification](#offline-ai-evidence-verification) • [OS & Hardware Utilities](#os-hardware-utilities) • [OS Utilities & System Flashing](#os-utilities-system-flashing) • [Package Management & Runtimes](#package-management-runtimes) • [Remote Terminal MCP](#remote-terminal-mcp) • [Sandboxing & Cloud Execution](#sandboxing-cloud-execution) • [Screen recordings from the terminal](#screen-recordings-from-the-terminal) • [Self-hosted CAPTCHA verification for web developers](#self-hosted-captcha-verification-for-web-developers) • [Structured data command-line checker](#structured-data-command-line-checker) • [System & Process Monitoring](#system-process-monitoring) • [Terminal & Search](#terminal-search) • [Terminal & Shell](#terminal-shell) • [Terminal Navigation](#terminal-navigation) • [TypeScript library for testing local bot-detection rules](#typescript-library-for-testing-local-bot-detection-rules) • [TypeScript SDK for the Bybit V5 REST and WebSocket APIs](#typescript-sdk-for-the-bybit-v5-rest-and-websocket-apis) • [TypeScript SDK for the Hyperliquid REST and WebSocket APIs](#typescript-sdk-for-the-hyperliquid-rest-and-websocket-apis) • [Video localization](#video-localization) • [Web Scraping & Crawling](#web-scraping-crawling) • [Website migration redirect validation](#website-migration-redirect-validation) • [Wix and Notion workflow reference](#wix-and-notion-workflow-reference)
+[AI Search & robots.txt Auditing CLI](#ai-search-robotstxt-auditing-cli) • [Automation & Browser Testing](#automation-browser-testing) • [Benchmarking & Performance](#benchmarking-performance) • [Browser-based developer utilities](#browser-based-developer-utilities) • [Build & Task Automation](#build-task-automation) • [Build Tools & Monorepo Caching](#build-tools-monorepo-caching) • [CLI & Developer Productivity](#cli-developer-productivity) • [Cloud cost analysis](#cloud-cost-analysis) • [Cloud cost planning](#cloud-cost-planning) • [Coding-agent context and token measurement](#coding-agent-context-and-token-measurement) • [Coding-agent session tracking](#coding-agent-session-tracking) • [Commercial Lease Schedule & Finance Engine](#commercial-lease-schedule-finance-engine) • [Database & SQL](#database-sql) • [Dependency recovery and reproducibility](#dependency-recovery-and-reproducibility) • [Dev Utilities & Libraries](#dev-utilities-libraries) • [Developer Toolkits & MCP](#developer-toolkits-mcp) • [Developer Tools](#developer-tools) • [Developer Utilities](#developer-utilities) • [DevOps & Containers](#devops-containers) • [DevOps & Infrastructure](#devops-infrastructure) • [Disk & Storage](#disk-storage) • [EU CRA & SBOM Compliance CI/CD](#eu-cra-sbom-compliance-cicd) • [Free Domain, RDAP, USPTO Trademark & Typosquatting CLI](#free-domain-rdap-uspto-trademark-typosquatting-cli) • [Git & Version Control](#git-version-control) • [GitHub Workflow & TUI](#github-workflow-tui) • [HTTP & Network](#http-network) • [Lean 4 verification and research replay](#lean-4-verification-and-research-replay) • [Linting, FiveM resource manifests](#linting-fivem-resource-manifests) • [Local agent tool gateway](#local-agent-tool-gateway) • [Local source-code retrieval](#local-source-code-retrieval) • [Markdown link review](#markdown-link-review) • [Offline AI evidence verification](#offline-ai-evidence-verification) • [OS & Hardware Utilities](#os-hardware-utilities) • [OS Utilities & System Flashing](#os-utilities-system-flashing) • [Package Management & Runtimes](#package-management-runtimes) • [Remote Terminal MCP](#remote-terminal-mcp) • [Sandboxing & Cloud Execution](#sandboxing-cloud-execution) • [Screen recordings from the terminal](#screen-recordings-from-the-terminal) • [Self-hosted CAPTCHA verification for web developers](#self-hosted-captcha-verification-for-web-developers) • [Structured data command-line checker](#structured-data-command-line-checker) • [System & Process Monitoring](#system-process-monitoring) • [Terminal & Search](#terminal-search) • [Terminal & Shell](#terminal-shell) • [Terminal Navigation](#terminal-navigation) • [TypeScript library for testing local bot-detection rules](#typescript-library-for-testing-local-bot-detection-rules) • [TypeScript SDK for the Bybit V5 REST and WebSocket APIs](#typescript-sdk-for-the-bybit-v5-rest-and-websocket-apis) • [TypeScript SDK for the Hyperliquid REST and WebSocket APIs](#typescript-sdk-for-the-hyperliquid-rest-and-websocket-apis) • [Video localization](#video-localization) • [Web Scraping & Crawling](#web-scraping-crawling) • [Web-based developer utility for subscription app economics](#web-based-developer-utility-for-subscription-app-economics) • [Website migration redirect validation](#website-migration-redirect-validation) • [Wix and Notion workflow reference](#wix-and-notion-workflow-reference)
 
 ---
 
@@ -91,6 +91,12 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**Work Address Agent Tracker**](https://github.com/work-address/dashboard) | `TypeScript / Node.js` | `MIT` | An open-source CLI that records supported Claude Code and Codex session activity. It sends records to the Work Address dashboard so teams can report coding-agent time separately from human project hours. | [GitHub](https://github.com/work-address/dashboard) |
 
+### <a id="commercial-lease-schedule-finance-engine"></a>Commercial Lease Schedule & Finance Engine (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**OptionClock — lease-schedule-engine**](https://github.com/mikolajgolowski/lease-schedule-engine) | `TypeScript / Node.js` | `MIT` | Zero-dependency MIT TypeScript engine and npm package (lease-schedule-engine) that computes commercial lease option windows, stepped and CPI-U escalations with caps/floors, operational straight-line schedules, rollover risk, and RFC 5545 .ics calendar exports. | [GitHub](https://github.com/mikolajgolowski/lease-schedule-engine) |
+
 ### <a id="database-sql"></a>Database & SQL (8)
 
 | Tool | Language | License | Description | Links |
@@ -142,12 +148,13 @@
 | [**vale**](https://github.com/errata-ai/vale) | `Go` | `MIT` | Syntax-aware linter for prose and documentation supporting Google, Microsoft, and custom style guides. | [GitHub](https://github.com/errata-ai/vale) |
 | [**volta**](https://github.com/volta-cli/volta) | `Rust` | `BSD-2-Clause` | The hassle-free JavaScript tool manager that automatically switches Node.js and package manager versions per project. | [GitHub](https://github.com/volta-cli/volta) |
 
-### <a id="developer-utilities"></a>Developer Utilities (2)
+### <a id="developer-utilities"></a>Developer Utilities (3)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**⭐ FinePrint AI**](https://github.com/RitualDev-Lab/FinePrintAI) <br/><sub>*(RitualDev Affiliated)*</sub> | `TypeScript / Python` | `Proprietary / Community` | In-memory legal contract, lease, and NDA scanner grading risk A-F with automated attorney-grade redline amendments. | [GitHub](https://github.com/RitualDev-Lab/FinePrintAI) |
 | [**MCP Env Presence**](https://github.com/cooldk/kunavo-examples) | `Python 3.9+` | `MIT` | Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library. | [GitHub](https://github.com/cooldk/kunavo-examples) |
+| [**Pitstop**](https://github.com/jackpas23/pitstop) | `Python` | `MIT` | Run a long Claude Code task across context windows using a local checkpoint, or give each item in a checklist a fresh session. The CLI uses tmux and keeps results on disk. | [GitHub](https://github.com/jackpas23/pitstop) |
 
 ### <a id="devops-containers"></a>DevOps & Containers (12)
 
@@ -238,6 +245,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**TheoremOS**](https://github.com/huggingmath/theorem-os) | `TypeScript / Bun` | `AGPL-3.0-only` | TheoremOS is a Linux CLI and workbench for reviewing mathematical proof attempts and checking each original statement with Lean 4. Its preset replay runs a failed candidate and a repair on the same pinned Lean toolchain without a model key. | [GitHub](https://github.com/huggingmath/theorem-os) |
+
+### <a id="linting-fivem-resource-manifests"></a>Linting, FiveM resource manifests (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**fivem-fxmanifest-lint**](https://github.com/rpscripts/fivem-fxmanifest-lint) | `Python` | `MIT` | A dependency-free Python CLI that validates FiveM fxmanifest.lua resource manifests as text and never executes Lua, so it runs in CI without a game binary or a running server. | [GitHub](https://github.com/rpscripts/fivem-fxmanifest-lint) |
 
 ### <a id="local-agent-tool-gateway"></a>Local agent tool gateway (1)
 
@@ -405,6 +418,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Crawlee**](https://github.com/apify/crawlee) | `TypeScript / JavaScript` | `Apache-2.0` | Scalable web scraping and browser automation library for Node.js and Python. Handles automatic proxy rotation, request queuing, headless Playwright/Puppeteer rendering, and session fingerprint evasion. | [GitHub](https://github.com/apify/crawlee) |
+
+### <a id="web-based-developer-utility-for-subscription-app-economics"></a>Web-based developer utility for subscription app economics (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**IAP Break-Even**](https://github.com/dot1226/iap-break-even) | `TypeScript` | `MIT` | A browser-based TypeScript model for app developers to forecast cash payback, subscription churn and AI token costs. The English calculator exports a 24-month CSV, and the full dashboard supports offline use. | [GitHub](https://github.com/dot1226/iap-break-even) |
 
 ### <a id="website-migration-redirect-validation"></a>Website migration redirect validation (1)
 

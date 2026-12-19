@@ -11,7 +11,7 @@
 - **Title Option 2 (Problem-First):**  
   `Show HN: We got tired of 14-day trial traps, so we built a zero-paywall dev directory`
 - **Title Option 3 (Engineering / Utility):**  
-  `Show HN: DevShelf – 690+ verified free developer tools & APIs with CI health checks`
+  `Show HN: DevShelf – 696+ verified free developer tools & APIs with CI health checks`
 - **URL:** `https://devshelf.ritualdev.in`
 - **Source Code:** `https://github.com/RitualDev-Lab/DevShelf`
 
@@ -29,7 +29,7 @@ Like many of you, I got completely tired of modern SaaS "Free Tier" bait-and-swi
 2. It's actually a 14-day trial that self-destructs into a $50/mo bill.
 3. The project was abandoned 2 years ago and the endpoint 404s.
 
-So we built DevShelf: an open-source, community-curated directory of **690+ verified developer tools, free public APIs, AI agents, and boilerplates** that have **zero credit-card paywalls and permanent free plans**.
+So we built DevShelf: an open-source, community-curated directory of **696+ verified developer tools, free public APIs, AI agents, and boilerplates** that have **zero credit-card paywalls and permanent free plans**.
 
 ### 🛠️ What's Under the Hood:
 - **Continuous CI Health Checks:** Every night, GitHub Actions pings URLs to verify HTTP 200 uptime and scans landing pages with a trial-bait analyzer that flags hidden credit card gates and expiring trials.
@@ -43,10 +43,10 @@ So we built DevShelf: an open-source, community-curated directory of **690+ veri
 - **Maintainer Badge Engine:** Developers who submit their open-source tools get dynamic SVG verification badges for their READMEs (https://devshelf.ritualdev.in/badges.html).
 
 ### 📊 Real Catalog Scale Today:
-- **444** Open-Source GitHub Repositories
-- **143** Free Public APIs (Weather, AI, Finance, IP, Geocoding)
+- **449** Open-Source GitHub Repositories
+- **144** Free Public APIs (Weather, AI, Finance, IP, Geocoding)
 - **129** AI Tools, Local LLM Runtimes & Inference Engines
-- **161** CLI Utilities & Developer Productivity Tools
+- **166** CLI Utilities & Developer Productivity Tools
 - **76** Free Cloud, Hosting & Database Platforms
 - **75** Mocking, Load Testing & QA Frameworks
 - **43** 1-Click Production Boilerplates
