@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Boilerplates](https://img.shields.io/badge/Boilerplates-43_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Boilerplates](https://img.shields.io/badge/Boilerplates-44_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & Full-Stack Starters](#ai-full-stack-starters) • [BaaS & Databases](#baas-databases) • [Backend & Microservices](#backend-microservices) • [Full-Stack Web Starter](#full-stack-web-starter) • [Mobile & Cross-Platform](#mobile-cross-platform) • [Multi-tenant SaaS foundation](#multi-tenant-saas-foundation) • [SaaS & Dashboard Starters](#saas-dashboard-starters) • [Static Site & Documentation](#static-site-documentation)
+[AI & Full-Stack Starters](#ai-full-stack-starters) • [BaaS & Databases](#baas-databases) • [Backend & Microservices](#backend-microservices) • [Full-Stack Web Starter](#full-stack-web-starter) • [Mobile & Cross-Platform](#mobile-cross-platform) • [Multi-tenant SaaS foundation](#multi-tenant-saas-foundation) • [SaaS & Dashboard Starters](#saas-dashboard-starters) • [Self-hosted TypeScript CMS starter](#self-hosted-typescript-cms-starter) • [Static Site & Documentation](#static-site-documentation)
 
 ---
 
@@ -86,6 +86,12 @@
 | [**Refine**](https://github.com/refinedev/refine) | **React / Next.js / Vite** | [🚀 **Deploy**](https://refine.dev) | `100% Free Open Source` | Open-source React-based framework for rapid development of data-intensive web applications, admin panels, and dashboards. |
 | [**Medusa**](https://github.com/medusajs/medusa) | **Node.js / Next.js** | [🚀 **Deploy**](https://medusajs.com) | `100% Free Open Source` | Modular, open-source commerce engine and Shopify alternative built with Node.js and customizable modules. |
 | [**SaaS Boilerplate by BoxyHQ**](https://github.com/boxyhq/saas-starter-kit) | **Next.js / Docker** | [🚀 **Deploy**](https://github.com/boxyhq/saas-starter-kit) | `100% Free Open Source` | Open-source enterprise SaaS template with Next.js, Tailwind CSS, SAML SSO, Directory Sync, and multi-tenancy. |
+
+### <a id="self-hosted-typescript-cms-starter"></a>Self-hosted TypeScript CMS starter (1)
+
+| Template & Repository | Platform | 1-Click Deploy | Free Tier Cost | Description |
+| :--- | :---: | :---: | :---: | :--- |
+| [**Qino CMS Starter**](https://github.com/qinojs/qino/tree/main/module/starter.cms) | **** | [🚀 **Deploy**](undefined) | `MIT-licensed and self-hosted without usage quotas. Hosting and optional external AI services are separate.` | Start a website on Bun, Node.js or Deno with SQLite, inline editing and version history. Developers can expose application actions to MCP clients using the same permission checks as the web interface. |
 
 ### <a id="static-site-documentation"></a>Static Site & Documentation (2)
 

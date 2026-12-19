@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 696 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 701 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2735,6 +2735,26 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/pitstop.html
 - **Description**: Run a long Claude Code task across context windows using a local checkpoint, or give each item in a checklist a fresh session. The CLI uses tmux and keeps results on disk.
 
+### UsageLoop
+- **Category**: Developer Utilities
+- **Pricing Model**: Free and open source. Each start uses a little of your existing Codex allowance. The Windows installer is unsigned.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: Signed-in ChatGPT desktop app or Codex CLI and a verified five-hour reset for scheduling
+- **URL**: https://github.com/benthompsondev/usageloop
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/usageloop.html
+- **Description**: Schedule your first five-hour Codex window before work on Windows or Linux and keep the next ones rolling after eligible resets. UsageLoop skips the request if a window is already running.
+
+### KINETIK DOCX Check
+- **Category**: DOCX export validation
+- **Pricing Model**: Free MIT-licensed local CLI with unlimited runs. Each input can be up to 2,900,000 bytes. The separate hosted repair service is optional and outside this submission.
+- **License**: MIT
+- **Language**: Python 3.10+
+- **Auth**: No key or account required
+- **URL**: https://github.com/sai-parivar/kinetik-docx-check/blob/main/workflows.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/kinetik-docx-check.html
+- **Description**: An offline CLI that checks generated Word files for collapsed line breaks in code or JSON, table property ordering and footnote separator markers. It returns JSON and optional strict exit codes for automation.
+
 ### MockForge AI
 - **Category**: Browser & E2E Testing
 - **Pricing Model**: See official site for free access and limits
@@ -3434,6 +3454,26 @@
 - **URL**: https://indexguard.packpasseu.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/indexguard-seo-ai-bot-release-gate.html
 - **Description**: Open-source MIT GitHub Action and Node.js CLI release gate that fails CI on accidental noindex headers, staging canonical leaks, robots.txt Disallow regressions, and unintended AI-crawler blocks (GPTBot, ClaudeBot, OAI-SearchBot, PerplexityBot).
+
+### Evowl — AI Agent Browser Tester
+- **Category**: Automated testing
+- **Pricing Model**: 100% open-source MIT browser extension
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No API key required (bring your own browser)
+- **URL**: https://xy-gao.github.io/evowl
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/evowl-ai-agent-browser-tester.html
+- **Description**: Evowl (Evaluation + Owl) is an open-source browser extension that makes end-to-end AI agent evaluation as simple as describing a conversation.
+
+### LLM Route Mock
+- **Category**: API Mocking & Sandboxes
+- **Pricing Model**: MIT-licensed Python tool. No account, paid service, model download or usage quota.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No API key required
+- **URL**: https://github.com/cooldk/llm-route-mock
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/llm-route-mock.html
+- **Description**: Run a local Python server to check which route and model ID an LLM client sends. It distinguishes a missing /v1 prefix from an unknown model and can replay streaming responses without calling a provider.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
@@ -5784,6 +5824,15 @@ This is a public Streamable...
 - **URL**: https://github.com/jinpen-g/zelo
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/zelo.html
 - **Description**: Self-hostable multi-tenant SaaS foundation with a NestJS API, React admin, RBAC, subscriptions and independent business Cores. AI Native and MCP are optional. Submitted on behalf of the maintainer with AI assistance.
+
+### Qino CMS Starter
+- **Category**: Self-hosted TypeScript CMS starter
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript
+- **URL**: https://github.com/qinojs/qino/tree/main/module/starter.cms
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/qino-cms-starter.html
+- **Description**: Start a website on Bun, Node.js or Deno with SQLite, inline editing and version history. Developers can expose application actions to MCP clients using the same permission checks as the web interface.
 
 ### Zed
 - **Category**: Developer Utilities & CLI
