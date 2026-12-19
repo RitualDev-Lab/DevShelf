@@ -1838,5 +1838,21 @@
     "freeTier": "Open source with no Pitstop limits on use. Local setup and queue previews work offline. Claude usage is billed separately under the user's own plan.",
     "featured": false,
     "tags": ["claude-code", "tmux", "context-management", "task-queue", "python"]
+  },
+  {
+    "name": "UsageLoop",
+    "category": "Developer Utilities",
+    "description": "Schedule your first five-hour Codex window before work on Windows or Linux and keep the next ones rolling after eligible resets. UsageLoop skips the request if a window is already running.",
+    "repo": "https://github.com/benthompsondev/usageloop",
+    "installDocsUrl": "https://benthompsondev.github.io/usageloop/#download",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "Signed-in ChatGPT desktop app or Codex CLI and a verified five-hour reset for scheduling",
+    "freeTier": "Free and open source. Each start uses a little of your existing Codex allowance. The Windows installer is unsigned.",
+    "nativeBinary": true,
+    "codeSigned": false,
+    "securityWarning": "The Windows installer is unsigned. SHA-256 checksums are available on GitHub Releases.",
+    "featured": false,
+    "tags": ["codex", "chatgpt", "usage-tracking", "scheduling", "windows", "linux"]
   }
 ]
