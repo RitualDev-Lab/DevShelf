@@ -4,14 +4,14 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-75_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-76_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
-### <a id="api-mocking-sandboxes"></a>API Mocking & Sandboxes (6)
+### <a id="api-mocking-sandboxes"></a>API Mocking & Sandboxes (7)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -21,6 +21,7 @@
 | [**Prism**](https://github.com/stoplightio/prism) | `TypeScript` | `Apache-2.0` | Open-source HTTP mock server that generates realistic mock servers directly from OpenAPI and JSON Schema specs. | [GitHub](https://github.com/stoplightio/prism) |
 | [**MockServer**](https://github.com/mock-server/mockserver) | `Java` | `Apache-2.0` | Enables easy mocking of any system you integrate with via HTTP or HTTPS with expectations and verifications. | [GitHub](https://github.com/mock-server/mockserver) |
 | [**⭐ JSON-Server**](https://github.com/typicode/json-server) | `TypeScript` | `MIT` | Get a full fake REST API with zero coding in less than 30 seconds from a single JSON file. | [GitHub](https://github.com/typicode/json-server) |
+| [**LLM Route Mock**](https://github.com/cooldk/llm-route-mock) | `Python` | `MIT` | Run a local Python server to check which route and model ID an LLM client sends. It distinguishes a missing /v1 prefix from an unknown model and can replay streaming responses without calling a provider. | [GitHub](https://github.com/cooldk/llm-route-mock) |
 
 ### <a id="api-testing-debugging"></a>API Testing & Debugging (5)
 

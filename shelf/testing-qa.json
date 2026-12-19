@@ -765,5 +765,17 @@
     "freeTier": "100% open-source MIT CLI & GitHub Action + permanent free web checker",
     "featured": false,
     "tags": ["seo", "robots-txt", "ci-cd", "github-action", "ai-bots"]
+  },
+  {
+    "name": "LLM Route Mock",
+    "category": "API Mocking & Sandboxes",
+    "description": "Run a local Python server to check which route and model ID an LLM client sends. It distinguishes a missing /v1 prefix from an unknown model and can replay streaming responses without calling a provider.",
+    "repo": "https://github.com/cooldk/llm-route-mock",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No API key required",
+    "freeTier": "MIT-licensed Python tool. No account, paid service, model download or usage quota.",
+    "featured": false,
+    "tags": ["api testing", "mock server", "llm", "python", "streaming"]
   }
 ]
