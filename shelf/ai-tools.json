@@ -1208,18 +1208,6 @@
     "statusTags": ["No Card Required", "Browser Automation"]
   },
   {
-    "name": "SQLite MCP Server",
-    "repo": "https://github.com/modelcontextprotocol/servers",
-    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
-    "category": "AI Coding & MCP",
-    "description": "Official local SQLite database introspection, query, and table schema inspection Model Context Protocol server.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false,
-    "statusTags": ["100% Offline-Friendly", "No Card Required"],
-    "status": "Needs Maintenance"
-  },
-  {
     "name": "Fetch MCP Server",
     "repo": "https://github.com/modelcontextprotocol/servers",
     "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/fetch",
