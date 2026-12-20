@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 700 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 701 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2745,6 +2745,16 @@
 - **URL**: https://github.com/sai-parivar/kinetik-docx-check/blob/main/workflows.md
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/kinetik-docx-check.html
 - **Description**: An offline CLI that checks generated Word files for collapsed line breaks in code or JSON, table property ordering and footnote separator markers. It returns JSON and optional strict exit codes for automation.
+
+### rfrp
+- **Category**: Networking
+- **Pricing Model**: MIT-licensed with no software usage quota. Users supply their own gateway and bandwidth.
+- **License**: MIT
+- **Language**: Rust
+- **Auth**: No hosted account required. The self-hosted gateway generates a connection key in native mode.
+- **URL**: https://github.com/huchengsheng/rfrp/blob/main/docs/frp.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/rfrp.html
+- **Description**: Forward local TCP and UDP services through a self-hosted gateway. In frp compatibility mode, use the Rust client with an existing frps server or the Rust gateway with existing frpc clients.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
