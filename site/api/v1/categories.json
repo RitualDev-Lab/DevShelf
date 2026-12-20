@@ -1,12 +1,12 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-19T18:39:25.567Z",
+  "updatedAt": "2026-12-20T03:24:58.434Z",
   "totalCategories": 8,
   "categories": [
     {
       "slug": "ai",
       "name": "AI Agents & Local LLMs",
-      "count": 129,
+      "count": 128,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/ai.json"
     },
     {
