@@ -69,7 +69,8 @@
     "category": "Observability, CI & Testing",
     "description": "Free BrowserStack testing license for open-source maintainers across 3,000+ real desktop and mobile browsers.",
     "perkValue": "Free Unlimited Live & Automate Testing ($348+/yr)",
-    "eligibility": "Public open-source repository with active development"
+    "eligibility": "Public open-source repository with active development",
+    "status": "Needs Maintenance"
   },
   {
     "name": "Docker Open Source Community",
