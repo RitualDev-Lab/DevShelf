@@ -621,5 +621,18 @@
     "featured": false,
     "tags": ["app hosting", "paas", "containers", "scale-to-zero"],
     "statusTags": ["No Card Required"]
+  },
+  {
+    "name": "BosBase",
+    "category": "Databases & BaaS",
+    "description": "BosBase is a self-hosted PostgreSQL backend for apps and AI agents. It provides authentication, real-time record subscriptions, S3-compatible storage and an MCP endpoint in a Docker deployment.",
+    "repo": "https://github.com/bosbase/bosbase",
+    "url": "https://bosbase.com",
+    "language": "Go",
+    "license": "MIT",
+    "auth": "Self-hosted accounts with bearer tokens for protected records. Public access depends on collection rules.",
+    "freeTier": "Free and open source. Runs on your own infrastructure, with storage and compute limited by your host.",
+    "featured": false,
+    "tags": ["postgresql", "baas", "self-hosted", "realtime", "s3", "mcp"]
   }
 ]
