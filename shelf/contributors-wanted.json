@@ -330,5 +330,28 @@
     "language": "TypeScript / Node.js",
     "license": "AGPL-3.0",
     "tags": ["self-hosted", "storage", "typescript", "docker", "hindi"]
+  },
+  {
+    "name": "TrueDraft CAD",
+    "category": "Browser 2D/3D Floor Plan CAD & Blueprint Studio",
+    "description": "Open-source (AGPL-3.0) browser-based 2D/3D architectural floor plan CAD & blueprint studio with snap grids, live material takeoffs, DXF R12 import/export, 3D STL/OBJ/GLB export, and self-hostable SvelteKit source.",
+    "repo": "https://github.com/truedraftcad/truedraft-cad",
+    "url": "https://truedraftcad.com",
+    "language": "TypeScript, Svelte",
+    "license": "AGPL-3.0",
+    "auth": "No key or account required for drafting",
+    "freeTier": "Free unlimited browser drafting & full AGPL-3.0 open-source repo on GitHub (optional hosted Pro export pack for $9/$29).",
+    "featured": false,
+    "tags": [
+      "cad",
+      "architecture",
+      "floor-plan",
+      "3d",
+      "svelte",
+      "threejs",
+      "dxf",
+      "stl",
+      "blueprint"
+    ]
   }
 ]

@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 703 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -6115,3 +6115,13 @@ This is a public Streamable...
 - **URL**: https://itspsr.github.io/bharatbox
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bharatbox-web.html
 - **Description**: Self-hosted personal cloud workspace combining files, photo albums, notes, reminders, and spreadsheets on your own server.
+
+### TrueDraft CAD
+- **Category**: Browser 2D/3D Floor Plan CAD & Blueprint Studio
+- **Pricing Model**: Free unlimited browser drafting & full AGPL-3.0 open-source repo on GitHub (optional hosted Pro export pack for $9/$29).
+- **License**: AGPL-3.0
+- **Language**: TypeScript, Svelte
+- **Auth**: No key or account required for drafting
+- **URL**: https://truedraftcad.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/truedraft-cad.html
+- **Description**: Open-source (AGPL-3.0) browser-based 2D/3D architectural floor plan CAD & blueprint studio with snap grids, live material takeoffs, DXF R12 import/export, 3D STL/OBJ/GLB export, and self-hostable SvelteKit source.

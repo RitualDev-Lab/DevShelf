@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Open Projects](https://img.shields.io/badge/Projects-32_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Open Projects](https://img.shields.io/badge/Projects-33_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity) • [Self-Hosted Personal Cloud](#self-hosted-personal-cloud)
+[AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Browser 2D/3D Floor Plan CAD & Blueprint Studio](#browser-2d3d-floor-plan-cad-blueprint-studio) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity) • [Self-Hosted Personal Cloud](#self-hosted-personal-cloud)
 
 ---
 
@@ -29,6 +29,12 @@
 | Project | Language | Seeking Contributions For | Good First Issues | Repo |
 | :--- | :---: | :--- | :---: | :---: |
 | [**PromptShield (Good First Issues)**](https://github.com/RitualDev-Lab/PromptShield) | `JavaScript` | New credential detection rules, provider DOM selector tests, and TypeScript/Python examples | [Browse Issues](https://github.com/RitualDev-Lab/PromptShield/labels/good%20first%20issue) | [GitHub](https://github.com/RitualDev-Lab/PromptShield) |
+
+### <a id="browser-2d3d-floor-plan-cad-blueprint-studio"></a>Browser 2D/3D Floor Plan CAD & Blueprint Studio (1)
+
+| Project | Language | Seeking Contributions For | Good First Issues | Repo |
+| :--- | :---: | :--- | :---: | :---: |
+| [**TrueDraft CAD**](https://github.com/truedraftcad/truedraft-cad) | `TypeScript, Svelte` |  | [Browse Issues](undefined) | [GitHub](https://github.com/truedraftcad/truedraft-cad) |
 
 ### <a id="community-education"></a>Community & Education (1)
 
