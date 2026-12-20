@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 703 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2765,6 +2765,16 @@
 - **URL**: https://github.com/huchengsheng/rfrp/blob/main/docs/frp.md
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/rfrp.html
 - **Description**: Forward local TCP and UDP services through a self-hosted gateway. In frp compatibility mode, use the Rust client with an existing frps server or the Rust gateway with existing frpc clients.
+
+### Chunk Fold
+- **Category**: Log deduplication
+- **Pricing Model**: Free and open source. Local input limit: 4 MiB; up to 4,096 events per JSONL batch.
+- **License**: Apache-2.0
+- **Language**: JavaScript / Node.js 22.18+
+- **Auth**: None
+- **URL**: https://balanov.github.io/chunk-fold
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/chunk-fold.html
+- **Description**: Groups repeated JSONL results from CI jobs and agent tools locally. Retrieve any original by ID or fold repeated text blocks and restore the file byte for byte.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

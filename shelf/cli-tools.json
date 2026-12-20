@@ -1896,5 +1896,18 @@
     "codeSigned": false,
     "tags": ["rust", "cli", "networking", "reverse-proxy", "tunneling", "frp"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "Chunk Fold",
+    "category": "Log deduplication",
+    "description": "Groups repeated JSONL results from CI jobs and agent tools locally. Retrieve any original by ID or fold repeated text blocks and restore the file byte for byte.",
+    "repo": "https://github.com/balanov/chunk-fold",
+    "url": "https://balanov.github.io/chunk-fold",
+    "language": "JavaScript / Node.js 22.18+",
+    "license": "Apache-2.0",
+    "auth": "None",
+    "freeTier": "Free and open source. Local input limit: 4 MiB; up to 4,096 events per JSONL batch.",
+    "featured": false,
+    "tags": ["cli", "ci", "jsonl", "logs", "deduplication", "developer-tools"]
   }
 ]
