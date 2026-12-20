@@ -1867,5 +1867,34 @@
     "freeTier": "Free MIT-licensed local CLI with unlimited runs. Each input can be up to 2,900,000 bytes. The separate hosted repair service is optional and outside this submission.",
     "featured": false,
     "tags": ["docx", "word", "cli", "python", "nodejs", "line-breaks", "document-generation"]
+  },
+  {
+    "name": "Tarbloom",
+    "category": "npm release checks",
+    "description": "Compare two npm tarballs locally to catch missing entry files and dropped exports before publishing. The Node.js CLI can fail CI on size growth and write a Markdown report for review.",
+    "repo": "https://github.com/jintkim12/tarbloom",
+    "url": "https://jintkim12.github.io/tarbloom",
+    "language": "JavaScript",
+    "license": "MIT",
+    "auth": "No account or API key required",
+    "freeTier": "Free and open source with no usage quota. Each compressed input is limited to 32 MiB.",
+    "featured": false,
+    "tags": ["npm", "cli", "javascript", "tarball", "release", "ci"]
+  },
+  {
+    "name": "rfrp",
+    "category": "Networking",
+    "description": "Forward local TCP and UDP services through a self-hosted gateway. In frp compatibility mode, use the Rust client with an existing frps server or the Rust gateway with existing frpc clients.",
+    "repo": "https://github.com/huchengsheng/rfrp",
+    "url": "https://github.com/huchengsheng/rfrp/blob/main/docs/frp.md",
+    "language": "Rust",
+    "license": "MIT",
+    "auth": "No hosted account required. The self-hosted gateway generates a connection key in native mode.",
+    "freeTier": "MIT-licensed with no software usage quota. Users supply their own gateway and bandwidth.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["rust", "cli", "networking", "reverse-proxy", "tunneling", "frp"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
