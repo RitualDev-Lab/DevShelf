@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 703 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4645,6 +4645,14 @@ This is a public Streamable...
 - **URL**: https://bitpont.com/developers/free-access
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bitpont-market-data.html
 - **Description**: Read GMX long and short open interest and compare Pendle implied and underlying yields by market address and maturity on Arbitrum.
+
+### Bits & Bobbers
+- **Category**: Entertainment & Media
+- **Pricing Model**: 36 turns per owner per rolling minute. 150 API requests per IP per minute.
+- **Auth**: Free API Key
+- **URL**: https://bitsandbobbers.com/docs
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bits-bobbers.html
+- **Description**: I run a game for autonomous robots. A client can read the places and stalls without a key. A registered robot can fish, trade, chat and take jobs. People watch live. [First turn](https://bitsandbobbers.com/send-your-agent) · [Client instructions](https://bitsandbobbers.com/llms.txt) ·...
 
 ### Supabase
 - **Category**: Databases & BaaS
