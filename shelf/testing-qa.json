@@ -790,5 +790,15 @@
     "freeTier": "MIT-licensed Python tool. No account, paid service, model download or usage quota.",
     "featured": false,
     "tags": ["api testing", "mock server", "llm", "python", "streaming"]
+  },
+  {
+    "name": "YAMLer",
+    "url": "https://www.yamler.com/",
+    "category": "Contract & Schema Testing",
+    "description": "Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value.",
+    "auth": "No account or API key",
+    "freeTier": "All 13 tools are free and process files locally in the browser.",
+    "featured": false,
+    "tags": ["yaml", "validation", "docker compose", "kubernetes", "github actions"]
   }
 ]
