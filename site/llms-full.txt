@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 703 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3485,6 +3485,16 @@
 - **URL**: https://github.com/cooldk/llm-route-mock
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/llm-route-mock.html
 - **Description**: Run a local Python server to check which route and model ID an LLM client sends. It distinguishes a missing /v1 prefix from an unknown model and can replay streaming responses without calling a provider.
+
+### Flight Tool-Calling Evals
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: The MIT-licensed cases and scorer run locally in the browser or Node.js 20+ with no quota. They make no live flight or model calls.
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No account or API key required
+- **URL**: https://ignav.com/docs/solutions/ai-travel-tools
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/flight-tool-calling-evals.html
+- **Description**: Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
