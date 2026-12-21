@@ -281,7 +281,7 @@
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
-| [**rfrp**](https://github.com/huchengsheng/rfrp) | `Rust` | `MIT` | Forward local TCP and UDP services through a self-hosted gateway. In frp compatibility mode, use the Rust client with an existing frps server or the Rust gateway with existing frpc clients. | [GitHub](https://github.com/huchengsheng/rfrp) |
+| [**rfrp**](https://github.com/huchengsheng/rfrp) | `Rust` | `MIT` | A high-performance Rust implementation of core frp features for NAT traversal. Compatibility mode works with existing frp clients or servers, while native mode supports TLS 1.3, automatic compression and per-user access controls. A dashboard shows live traffic. | [GitHub](https://github.com/huchengsheng/rfrp) |
 
 ### <a id="npm-release-checks"></a>npm release checks (1)
 
