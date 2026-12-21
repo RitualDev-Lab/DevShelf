@@ -88,10 +88,7 @@
     "seeking": "Project proposals, feature ideation, starter contributors, documentation",
     "goodFirstIssues": "https://github.com/open-source-ideas/ideas/issues",
     "language": "Community / Markdown",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "Up-For-Grabs",
@@ -101,10 +98,7 @@
     "seeking": "Site enhancements, new project definitions, triage, Jekyll improvements",
     "goodFirstIssues": "https://github.com/up-for-grabs/up-for-grabs.net/issues",
     "language": "Ruby / JavaScript",
-    "statusTags": [
-      "100% Offline-Friendly",
-      "No Card Required"
-    ]
+    "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
     "name": "freeCodeCamp",
@@ -207,13 +201,7 @@
     "language": "Python",
     "license": "MIT",
     "featured": false,
-    "tags": [
-      "wearables",
-      "self-hosted",
-      "health-data",
-      "open-source",
-      "python"
-    ]
+    "tags": ["wearables", "self-hosted", "health-data", "open-source", "python"]
   },
   {
     "name": "MCPShelf (Good First Issues)",
@@ -225,13 +213,7 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "featured": true,
-    "tags": [
-      "mcp",
-      "mcp-servers",
-      "security",
-      "registry",
-      "good-first-issue"
-    ]
+    "tags": ["mcp", "mcp-servers", "security", "registry", "good-first-issue"]
   },
   {
     "name": "AgentShield (Good First Issues)",
@@ -244,13 +226,7 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "featured": true,
-    "tags": [
-      "ai-security",
-      "mcp",
-      "dlp",
-      "sandboxing",
-      "good-first-issue"
-    ]
+    "tags": ["ai-security", "mcp", "dlp", "sandboxing", "good-first-issue"]
   },
   {
     "name": "DBShield (Good First Issues)",
@@ -263,13 +239,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "featured": true,
-    "tags": [
-      "database-security",
-      "sql-proxy",
-      "mcp",
-      "typescript",
-      "good-first-issue"
-    ]
+    "tags": ["database-security", "sql-proxy", "mcp", "typescript", "good-first-issue"]
   },
   {
     "name": "SkillPrism (Good First Issues)",
@@ -282,13 +252,7 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "featured": true,
-    "tags": [
-      "mcp",
-      "token-optimization",
-      "ai-agents",
-      "typescript",
-      "good-first-issue"
-    ]
+    "tags": ["mcp", "token-optimization", "ai-agents", "typescript", "good-first-issue"]
   },
   {
     "name": "PromptShield (Good First Issues)",
@@ -301,13 +265,7 @@
     "language": "JavaScript",
     "license": "Proprietary / Community",
     "featured": false,
-    "tags": [
-      "dlp",
-      "prompt-injection",
-      "chrome-extension",
-      "cli",
-      "good-first-issue"
-    ]
+    "tags": ["dlp", "prompt-injection", "chrome-extension", "cli", "good-first-issue"]
   },
   {
     "name": "FinePrintAI (Good First Issues)",
@@ -320,13 +278,7 @@
     "language": "JavaScript",
     "license": "Proprietary / Community",
     "featured": false,
-    "tags": [
-      "legal-tech",
-      "privacy-first",
-      "cli",
-      "typescript",
-      "good-first-issue"
-    ]
+    "tags": ["legal-tech", "privacy-first", "cli", "typescript", "good-first-issue"]
   },
   {
     "name": "mcp-builder-kit (Good First Issues)",
@@ -339,13 +291,7 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "featured": true,
-    "tags": [
-      "mcp",
-      "openapi",
-      "typescript",
-      "sdk",
-      "good-first-issue"
-    ]
+    "tags": ["mcp", "openapi", "typescript", "sdk", "good-first-issue"]
   },
   {
     "name": "Poly (Good First Issues)",
@@ -358,13 +304,7 @@
     "language": "TypeScript",
     "license": "MIT",
     "featured": true,
-    "tags": [
-      "polyglot",
-      "monorepo",
-      "cli",
-      "typescript",
-      "good-first-issue"
-    ]
+    "tags": ["polyglot", "monorepo", "cli", "typescript", "good-first-issue"]
   },
   {
     "name": "Awesome AI Agent Security (Good First Issues)",
@@ -377,13 +317,7 @@
     "language": "TypeScript",
     "license": "CC0-1.0",
     "featured": true,
-    "tags": [
-      "awesome-list",
-      "ai-security",
-      "mcp-security",
-      "llm-security",
-      "good-first-issue"
-    ]
+    "tags": ["awesome-list", "ai-security", "mcp-security", "llm-security", "good-first-issue"]
   },
   {
     "name": "BharatBox Web",
@@ -395,13 +329,7 @@
     "goodFirstIssues": "https://github.com/itspsr/bharatbox/issues",
     "language": "TypeScript / Node.js",
     "license": "AGPL-3.0",
-    "tags": [
-      "self-hosted",
-      "storage",
-      "typescript",
-      "docker",
-      "hindi"
-    ]
+    "tags": ["self-hosted", "storage", "typescript", "docker", "hindi"]
   },
   {
     "name": "TrueDraft CAD",
