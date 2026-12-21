@@ -1942,5 +1942,18 @@
     "nativeBinary": false,
     "featured": false,
     "tags": ["privacy", "data-brokers", "data-rights", "cli", "mcp", "python", "local-first"]
+  },
+  {
+    "name": "Claude Limit Saver",
+    "repo": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+    "category": "CLI & Developer Productivity",
+    "description": "Local Rust CLI that compresses LLM prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network or API key.",
+    "language": "Rust",
+    "license": "MIT",
+    "featured": false,
+    "goodFirstIssues": "https://github.com/aaqilmohamedkt/claude-limit-saver/issues",
+    "statusTags": ["100% Offline-Friendly", "No Card Required"],
+    "installCommand": "cargo install claude-limit-saver",
+    "tags": ["cli", "claude", "llm", "prompt-compression", "token-optimization", "rust"]
   }
 ]
