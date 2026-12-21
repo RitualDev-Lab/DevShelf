@@ -2,8 +2,8 @@
   "version": "1.1.6",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-21T06:54:43.596Z",
-  "totalCount": 711,
+  "updatedAt": "2026-12-21T18:57:07.465Z",
+  "totalCount": 712,
   "tools": [
     {
       "name": "PromptShield",
@@ -13689,6 +13689,39 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
+      "lastCommit": "2026-12-21"
+    },
+    {
+      "name": "Note Return",
+      "category": "Contract & Schema Testing",
+      "description": "See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns.",
+      "repo": "https://github.com/usermax83/note-return",
+      "url": "https://github.com/usermax83/note-return/blob/main/readme.md",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "auth": "No account or API key required",
+      "freeTier": "The bundled checks run locally with Python 3.10 or later and no usage limit. Built, tested and submitted with OpenAI Codex for usermax83.",
+      "featured": false,
+      "tags": [
+        "xml",
+        "xhtml",
+        "footnotes",
+        "digital publishing",
+        "regression testing",
+        "python"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
       "lastCommit": "2026-12-21"
     },
     {

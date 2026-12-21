@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 711 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 712 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3533,6 +3533,16 @@
 - **URL**: https://www.yamler.com/
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/yamler.html
 - **Description**: Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value.
+
+### Note Return
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: The bundled checks run locally with Python 3.10 or later and no usage limit. Built, tested and submitted with OpenAI Codex for usermax83.
+- **License**: Apache-2.0
+- **Language**: Python
+- **Auth**: No account or API key required
+- **URL**: https://github.com/usermax83/note-return/blob/main/readme.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/note-return.html
+- **Description**: See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
