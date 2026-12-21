@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-20T04:36:02.311Z",
+  "updatedAt": "2026-12-21T06:54:43.596Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
-  "count": 77,
+  "count": 79,
   "items": [
     {
       "name": "MockForge AI",
@@ -37,7 +37,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Agent QA",
@@ -560,7 +560,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Axe-core",
@@ -784,7 +784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Trivy",
@@ -883,7 +883,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Newman",
@@ -1144,7 +1144,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Appium",
@@ -1240,7 +1240,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "WebdriverIO",
@@ -1563,7 +1563,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Brakeman",
@@ -1757,7 +1757,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Pixelmatch",
@@ -1983,7 +1983,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Testcontainers",
@@ -2141,7 +2141,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -2179,7 +2179,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Treseko Community",
@@ -2305,7 +2305,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Sprite Atlas PNG & JSON Validator",
@@ -2342,7 +2342,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Telemetry Tracker",
@@ -2384,7 +2384,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Backend Failure Atlas",
@@ -2423,7 +2423,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "ShardEval",
@@ -2455,7 +2455,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "IndexGuard SEO & AI-Bot Release Gate",
@@ -2497,7 +2497,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "Evowl — AI Agent Browser Tester",
@@ -2538,7 +2538,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
     },
     {
       "name": "LLM Route Mock",
@@ -2578,7 +2578,68 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-20"
+      "lastCommit": "2026-12-21"
+    },
+    {
+      "name": "Flight Tool-Calling Evals",
+      "category": "Contract & Schema Testing",
+      "description": "Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.",
+      "repo": "https://github.com/gusgordon/flight-itinerary-tool-calling-evals",
+      "url": "https://ignav.com/docs/solutions/ai-travel-tools",
+      "language": "JavaScript",
+      "license": "MIT",
+      "auth": "No account or API key required",
+      "freeTier": "The MIT-licensed cases and scorer run locally in the browser or Node.js 20+ with no quota. They make no live flight or model calls.",
+      "featured": false,
+      "tags": [
+        "tool calling",
+        "testing",
+        "mcp",
+        "json schema",
+        "travel"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-21"
+    },
+    {
+      "name": "YAMLer",
+      "url": "https://www.yamler.com/",
+      "category": "Contract & Schema Testing",
+      "description": "Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value.",
+      "auth": "No account or API key",
+      "freeTier": "All 13 tools are free and process files locally in the browser.",
+      "featured": false,
+      "tags": [
+        "yaml",
+        "validation",
+        "docker compose",
+        "kubernetes",
+        "github actions"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "C",
+      "busFactorScore": 1.8,
+      "commitVelocity": 1,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 1,
+      "lastCommit": "2026-12-21"
     }
   ]
 }

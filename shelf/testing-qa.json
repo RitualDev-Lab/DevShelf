@@ -790,5 +790,28 @@
     "freeTier": "MIT-licensed Python tool. No account, paid service, model download or usage quota.",
     "featured": false,
     "tags": ["api testing", "mock server", "llm", "python", "streaming"]
+  },
+  {
+    "name": "Flight Tool-Calling Evals",
+    "category": "Contract & Schema Testing",
+    "description": "Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.",
+    "repo": "https://github.com/gusgordon/flight-itinerary-tool-calling-evals",
+    "url": "https://ignav.com/docs/solutions/ai-travel-tools",
+    "language": "JavaScript",
+    "license": "MIT",
+    "auth": "No account or API key required",
+    "freeTier": "The MIT-licensed cases and scorer run locally in the browser or Node.js 20+ with no quota. They make no live flight or model calls.",
+    "featured": false,
+    "tags": ["tool calling", "testing", "mcp", "json schema", "travel"]
+  },
+  {
+    "name": "YAMLer",
+    "url": "https://www.yamler.com/",
+    "category": "Contract & Schema Testing",
+    "description": "Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value.",
+    "auth": "No account or API key",
+    "freeTier": "All 13 tools are free and process files locally in the browser.",
+    "featured": false,
+    "tags": ["yaml", "validation", "docker compose", "kubernetes", "github actions"]
   }
 ]

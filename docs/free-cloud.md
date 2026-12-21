@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Free Cloud](https://img.shields.io/badge/Free_Cloud-76_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Free Cloud](https://img.shields.io/badge/Free_Cloud-77_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [Authentication & Security](#authentication-security) • [Cloud Hosting & PaaS](#cloud-hosting-paas) • [Databases & BaaS](#databases-baas) • [Messaging & Queues](#messaging-queues) • [Observability & Analytics](#observability-analytics) • [Search & Discovery](#search-discovery) • [Self-Hosted Cloud & PaaS](#self-hosted-cloud-paas) • [Storage & Buckets](#storage-buckets) • [Transactional Email](#transactional-email)
@@ -50,7 +50,7 @@
 | [**Sandscale**](https://sandscale.dev) | `Free plan: 100 awake vCPU-hours/month, 3 boxes at once, 5 GB storage, one workspace` | Firecracker microVM sandboxes, workspaces and build hosts for AI coding agents, with a remote MCP server, per-tool allow/ask/deny policy and an audit log. | [Explore](https://sandscale.dev) |
 | [**Gregale Free**](https://gregale.dev/pricing) | `One app with 256 MB RAM, one concurrent instance, 20 GB-RAM-hours of compute and 10 GiB egress per month. Compute stops at the allowance. Requests have a 30-second limit. Managed PostgreSQL requires a paid plan.` | Gregale runs a web app or API from a GitHub repository or container image. The app pauses between requests and resumes on demand. | [Explore](https://gregale.dev/pricing) |
 
-### <a id="databases-baas"></a>Databases & BaaS (15)
+### <a id="databases-baas"></a>Databases & BaaS (16)
 
 | Service | Free Tier Allowance | Description | Links |
 | :--- | :--- | :--- | :---: |
@@ -69,6 +69,7 @@
 | [**CockroachDB Serverless**](https://www.cockroachlabs.com/pricing) | `Free tier with 10GB storage and 50M Request Units per month` | Distributed, multi-region SQL database that scales automatically and ensures serializable ACID consistency. | [Explore](https://www.cockroachlabs.com/pricing) |
 | [**TiDB Serverless**](https://www.pingcap.com/tidb-serverless) | `Free tier with 5GB row storage, 5GB columnar storage, and 50M RU/mo` | Distributed, MySQL-compatible Hybrid Transactional/Analytical Processing (HTAP) database with serverless auto-scaling. | [Explore](https://www.pingcap.com/tidb-serverless) |
 | [**Dragonfly**](https://www.dragonflydb.io) | `100% Free & Open Source BSL` | A modern, highly performant replacement for Redis and Memcached with 25x throughput and multi-threaded core. | [Explore](https://www.dragonflydb.io) |
+| [**BosBase**](https://bosbase.com) | `Free and open source. Runs on your own infrastructure, with storage and compute limited by your host.` | BosBase is a self-hosted PostgreSQL backend for apps and AI agents. It provides authentication, real-time record subscriptions, S3-compatible storage and an MCP endpoint in a Docker deployment. | [Explore](https://bosbase.com) |
 
 ### <a id="messaging-queues"></a>Messaging & Queues (3)
 

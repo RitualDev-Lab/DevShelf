@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-144_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-146_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Development and testing](#development-and-testing) • [E-Commerce Scraping, SERP & Reviews APIs](#e-commerce-scraping-serp-reviews-apis) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -60,7 +60,7 @@
 | [**Open Library Covers API**](https://openlibrary.org/dev/docs/api/covers) | 🟢 No Key | `Unlimited` | Retrieve book cover images and author portraits using ISBN, OCLC, LCCN, or OLID identifiers. |
 | [**Free Dictionary**](https://dictionaryapi.dev) | 🟢 No Key | `Unlimited` | Free developer-friendly English vocabulary API providing word origins, examples, and synonyms. |
 
-### <a id="development-testing"></a>Development & Testing (33)
+### <a id="development-testing"></a>Development & Testing (34)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -97,6 +97,7 @@
 | [**Onyxcine PDF API**](https://onyxcine.com/pdf) | 🔑 Free Key | `50 renders/mo (no card required)` | Generate PDF invoices, AI reports, screenshots, and 1200x630 OG cards from HTML, Markdown, URLs, or JSON templates via REST API or MCP server. Free tier includes 50 renders/month with 2x rollover and no credit card required. |
 | [**Steam Korea Launch Price Check**](https://agents.reseorch-ai.com/steam-korea-price) | 🟢 No Key | `No fixed public request quota is documented. The calculator and API are free without a trial or account.` | Test a launch discount against nearby Korean won list prices for a game. The JSON response includes the tested amounts and the highest one that lands strictly below a target, or null if none qualify. The benchmark comes from the caller. |
 | [**EU E-Invoice Pre-Flight Validator API**](https://einvoice.packpasseu.com) | 🔑 Free Key | `50 req/day (permanent free tier, no credit card required)` | Deterministic pre-flight validator, XML-to-JSON parser, and JSON-to-UBL/CII generator API for EN 16931, XRechnung 3.0, Peppol BIS 3.0, Factur-X, and Polish KSeF FA(3). OpenAPI 3.1 at /openapi.json; zero payload storage. Pre-flight dev tool only (techrelis Sp. z o.o.). |
+| [**A7s Analytics (A7s.ai)**](https://a7s.ai/docs/api) | 🔑 Free Key | `100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)` | Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team. |
 
 ### <a id="development-and-testing"></a>Development and testing (1)
 
@@ -116,7 +117,7 @@
 | :--- | :---: | :---: | :--- |
 | [**FairValid Customer API and MCP Integration**](https://fairvalid.com/help/api) | 🔑 Free Key | `Account credits and service limits apply; 300 shared free credits monthly` | MIT integration/skills for FairValid email verification and FairMatch via its proprietary hosted API/MCP. Account and credits required; 300 shared free credits monthly, optional purchases. |
 
-### <a id="entertainment-media"></a>Entertainment & Media (5)
+### <a id="entertainment-media"></a>Entertainment & Media (6)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -125,6 +126,7 @@
 | [**Bucketlist.nl Dream of the Day**](https://bucketlist.nl/brand/droom-van-de-dag.openapi.json) | 🟢 No Key | `No numeric request quota or reset period is published in the official documentation. The selected content changes daily; that content schedule does not specify the number of permitted requests.` | A public JSON feed of daily travel, leisure and life-experience ideas with images, canonical URLs and source attribution. Developers can use it in activity-discovery interfaces and inspiration widgets; Netherlands/worldwide scope and five documented languages are supported. |
 | [**Raploom MCP**](https://raploom.com/llms.txt) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private... |
 | [**FameMetric oEmbed**](https://famemetric.com/en/for-publishers) | 🟢 No Key | `Not published. The comparison response advertises a five-minute public cache.` | FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview. |
+| [**Bits & Bobbers**](https://bitsandbobbers.com/docs) | 🔑 Free Key | `36 turns per owner per rolling minute. 150 API requests per IP per minute.` | I run a game for autonomous robots. A client can read the places and stalls without a key. A registered robot can fish, trade, chat and take jobs. People watch live. [First turn](https://bitsandbobbers.com/send-your-agent) · [Client instructions](https://bitsandbobbers.com/llms.txt) ·... |
 
 ### <a id="finance-crypto"></a>Finance & Crypto (17)
 
