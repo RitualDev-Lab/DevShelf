@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-21T06:54:43.596Z",
+  "updatedAt": "2026-12-21T20:17:10.904Z",
   "slug": "cli",
   "name": "CLI & Developer Productivity",
-  "count": 173,
+  "count": 174,
   "items": [
     {
       "name": "FinePrint AI",
@@ -6331,6 +6331,41 @@
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-21"
+    },
+    {
+      "name": "Proxy Workbench",
+      "category": "HTTP connection diagnostics",
+      "description": "Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.",
+      "repo": "https://github.com/davidvoitenko/proxy-workbench",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No vendor account or API key needed for local use.",
+      "freeTier": "MIT-licensed local and self-hosted application, not a hosted free tier. No service quota imposed by the publisher.",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "tags": [
+        "cli",
+        "network-diagnostics",
+        "http",
+        "python"
+      ],
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6,
       "commitVelocity": 5,

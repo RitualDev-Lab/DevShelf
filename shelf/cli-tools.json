@@ -1942,5 +1942,20 @@
     "nativeBinary": false,
     "featured": false,
     "tags": ["privacy", "data-brokers", "data-rights", "cli", "mcp", "python", "local-first"]
+  },
+  {
+    "name": "Proxy Workbench",
+    "category": "HTTP connection diagnostics",
+    "description": "Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.",
+    "repo": "https://github.com/davidvoitenko/proxy-workbench",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No vendor account or API key needed for local use.",
+    "freeTier": "MIT-licensed local and self-hosted application, not a hosted free tier. No service quota imposed by the publisher.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["cli", "network-diagnostics", "http", "python"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]

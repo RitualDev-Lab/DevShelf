@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 711 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 712 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2795,6 +2795,16 @@
 - **URL**: https://databrokers.dev/
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fck-data-brokers.html
 - **Description**: Local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests to data brokers. It supports manual submission or optional mail integrations and does not treat message acceptance as proof of deletion.
+
+### Proxy Workbench
+- **Category**: HTTP connection diagnostics
+- **Pricing Model**: MIT-licensed local and self-hosted application, not a hosted free tier. No service quota imposed by the publisher.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No vendor account or API key needed for local use.
+- **URL**: https://github.com/davidvoitenko/proxy-workbench
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/proxy-workbench.html
+- **Description**: Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
