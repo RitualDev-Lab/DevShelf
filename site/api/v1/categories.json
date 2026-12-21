@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-20T04:36:02.311Z",
+  "updatedAt": "2026-12-21T06:54:43.596Z",
   "totalCategories": 8,
   "categories": [
     {
@@ -12,25 +12,25 @@
     {
       "slug": "cli",
       "name": "CLI & Developer Productivity",
-      "count": 170,
+      "count": 173,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/cli.json"
     },
     {
       "slug": "apis",
       "name": "Free Public APIs",
-      "count": 144,
+      "count": 146,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/apis.json"
     },
     {
       "slug": "cloud",
       "name": "Free Cloud & Databases",
-      "count": 76,
+      "count": 77,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/cloud.json"
     },
     {
       "slug": "testing",
       "name": "Testing & QA Automation",
-      "count": 77,
+      "count": 79,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/testing.json"
     },
     {
@@ -48,7 +48,7 @@
     {
       "slug": "contributors",
       "name": "Contributors Wanted / Up for Grabs",
-      "count": 32,
+      "count": 33,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/contributors.json"
     }
   ]

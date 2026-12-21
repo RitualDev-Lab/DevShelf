@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-77_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-79_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
@@ -69,7 +69,7 @@
 | [**Loki**](https://github.com/oblador/loki) | `JavaScript` | `MIT` | Visual regression testing for Storybook stories across Chrome and Android with Git diffs. | [GitHub](https://github.com/oblador/loki) |
 | [**Lost-Pixel**](https://github.com/lost-pixel/lost-pixel) | `TypeScript` | `MIT` | Open source visual regression testing engine for Storybook, Next.js, Ladle, and standalone websites. | [GitHub](https://github.com/lost-pixel/lost-pixel) |
 
-### <a id="contract-schema-testing"></a>Contract & Schema Testing (6)
+### <a id="contract-schema-testing"></a>Contract & Schema Testing (8)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -79,6 +79,8 @@
 | [**Dredd**](https://github.com/apiaryio/dredd) | `JavaScript` | `MIT` | Language-agnostic command-line tool for validating API description documents against backend implementation. | [GitHub](https://github.com/apiaryio/dredd) |
 | [**Schemathesis**](https://github.com/schemathesis/schemathesis) | `Python` | `MIT` | Modern API testing tool that finds crashes and bugs using property-based testing and OpenAPI specifications. | [GitHub](https://github.com/schemathesis/schemathesis) |
 | [**Sprite Atlas PNG & JSON Validator**](undefined) | `` | `` | Validates sprite atlas PNG files and JSON manifests for out-of-bounds frames and inconsistent trim metadata. Displays frame overlays and exports a JSON diagnostics report, with all file processing in the browser. | [GitHub](undefined) |
+| [**Flight Tool-Calling Evals**](https://github.com/gusgordon/flight-itinerary-tool-calling-evals) | `JavaScript` | `MIT` | Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip. | [GitHub](https://github.com/gusgordon/flight-itinerary-tool-calling-evals) |
+| [**YAMLer**](undefined) | `` | `` | Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value. | [GitHub](undefined) |
 
 ### <a id="error-tracking-and-application-observability"></a>Error tracking and application observability (1)
 

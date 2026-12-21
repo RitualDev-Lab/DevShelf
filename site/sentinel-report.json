@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-12-13T17:24:52.192Z",
-  "totalScanned": 670,
-  "healthyCount": 626,
+  "timestamp": "2026-12-20T09:17:21.579Z",
+  "totalScanned": 702,
+  "healthyCount": 658,
   "flaggedCount": 44,
   "flags": [
     {
@@ -77,12 +77,20 @@
       "details": "Endpoint returned HTTP error code 404."
     },
     {
-      "name": "SQLite MCP Server",
+      "name": "SocialMediaScraper MCP (Python)",
       "file": "ai-tools.json",
-      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite",
+      "url": "https://github.com/aistudio12/socialmediascraper-mcp",
       "issueType": "HTTP_DEAD",
       "severity": "critical",
-      "details": "Endpoint returned HTTP error code 404."
+      "details": "GitHub repository returned HTTP 404 (Not Found or made private)."
+    },
+    {
+      "name": "Muxflow",
+      "file": "ai-tools.json",
+      "url": "https://gal064.github.io/muxflow",
+      "issueType": "HTTP_DEAD",
+      "severity": "warning",
+      "details": "Endpoint returned HTTP error code 503."
     },
     {
       "name": "AX Engine SGLang",
@@ -91,14 +99,6 @@
       "issueType": "HTTP_DEAD",
       "severity": "critical",
       "details": "Endpoint returned HTTP error code 404."
-    },
-    {
-      "name": "RoboHash",
-      "file": "apis.json",
-      "url": "https://robohash.org",
-      "issueType": "HTTP_DEAD",
-      "severity": "warning",
-      "details": "Endpoint returned HTTP error code 502."
     },
     {
       "name": "RequestBin",
@@ -173,25 +173,17 @@
       "details": "Endpoint returned HTTP error code 405."
     },
     {
-      "name": "FameMetric oEmbed",
-      "file": "apis.json",
-      "url": "https://famemetric.com/en/for-publishers",
-      "issueType": "HTTP_DEAD",
-      "severity": "warning",
-      "details": "Endpoint returned HTTP error code 503."
-    },
-    {
-      "name": "G Maps Crawl Search API",
-      "file": "apis.json",
-      "url": "https://gmapscrawl.com/google-maps-scraper-api",
-      "issueType": "HTTP_DEAD",
-      "severity": "critical",
-      "details": "Endpoint returned HTTP error code 404."
-    },
-    {
       "name": "Pangolinfo",
       "file": "apis.json",
       "url": "https://pangolinfo.com",
+      "issueType": "PAYWALL_TRAP",
+      "severity": "critical",
+      "details": "Paywall or mandatory credit-card requirement detected on pricing/free tier."
+    },
+    {
+      "name": "EU E-Invoice Pre-Flight Validator API",
+      "file": "apis.json",
+      "url": "https://einvoice.packpasseu.com",
       "issueType": "PAYWALL_TRAP",
       "severity": "critical",
       "details": "Paywall or mandatory credit-card requirement detected on pricing/free tier."
@@ -288,6 +280,14 @@
       "name": "EverythingConnect",
       "file": "cli-tools.json",
       "url": "https://github.com/jiangxingfan1-coder/everythingconnect",
+      "issueType": "HTTP_DEAD",
+      "severity": "critical",
+      "details": "GitHub repository returned HTTP 404 (Not Found or made private)."
+    },
+    {
+      "name": "MaxGrowth AI Crawler & robots.txt Audit CLI",
+      "file": "cli-tools.json",
+      "url": "https://github.com/pocketaigc/ai-crawler-robots-audit",
       "issueType": "HTTP_DEAD",
       "severity": "critical",
       "details": "GitHub repository returned HTTP 404 (Not Found or made private)."

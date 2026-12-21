@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 711 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2766,6 +2766,36 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/rfrp.html
 - **Description**: A high-performance Rust implementation of core frp features for NAT traversal. Compatibility mode works with existing frp clients or servers, while native mode supports TLS 1.3, automatic compression and per-user access controls. A dashboard shows live traffic.
 
+### Chunk Fold
+- **Category**: Log deduplication
+- **Pricing Model**: Free and open source. Local input limit: 4 MiB; up to 4,096 events per JSONL batch.
+- **License**: Apache-2.0
+- **Language**: JavaScript / Node.js 22.18+
+- **Auth**: None
+- **URL**: https://balanov.github.io/chunk-fold
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/chunk-fold.html
+- **Description**: Groups repeated JSONL results from CI jobs and agent tools locally. Retrieve any original by ID or fold repeated text blocks and restore the file byte for byte.
+
+### Termexo
+- **Category**: Terminal Workspaces
+- **Pricing Model**: MIT open source with no Termexo usage limits. Users supply their own agent CLIs, model access and hosting. External providers may charge.
+- **License**: MIT
+- **Language**: TypeScript / Rust
+- **Auth**: No Termexo account or API key for local use. Remote access uses host credentials.
+- **URL**: https://termexo.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/termexo.html
+- **Description**: Run Claude Code, Codex and ordinary shells side by side in project workspaces on Windows, macOS and Linux. A floating window shows which terminal needs input, and an optional self-hosted server lets you reconnect from a browser.
+
+### F*ck Data Brokers
+- **Category**: Privacy & Data Rights
+- **Pricing Model**: Free and open source with no usage quota. Users supply their own mail provider only if they enable sending or reply sync.
+- **License**: MIT
+- **Language**: Python 3.8+
+- **Auth**: No account or API key required for local and manual workflows. Optional mail integrations use the user's own provider credentials.
+- **URL**: https://databrokers.dev/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fck-data-brokers.html
+- **Description**: Local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests to data brokers. It supports manual submission or optional mail integrations and does not treat message acceptance as proof of deletion.
+
 ### MockForge AI
 - **Category**: Browser & E2E Testing
 - **Pricing Model**: See official site for free access and limits
@@ -3485,6 +3515,24 @@
 - **URL**: https://github.com/cooldk/llm-route-mock
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/llm-route-mock.html
 - **Description**: Run a local Python server to check which route and model ID an LLM client sends. It distinguishes a missing /v1 prefix from an unknown model and can replay streaming responses without calling a provider.
+
+### Flight Tool-Calling Evals
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: The MIT-licensed cases and scorer run locally in the browser or Node.js 20+ with no quota. They make no live flight or model calls.
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No account or API key required
+- **URL**: https://ignav.com/docs/solutions/ai-travel-tools
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/flight-tool-calling-evals.html
+- **Description**: Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.
+
+### YAMLer
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: All 13 tools are free and process files locally in the browser.
+- **Auth**: No account or API key
+- **URL**: https://www.yamler.com/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/yamler.html
+- **Description**: Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
@@ -4646,6 +4694,22 @@ This is a public Streamable...
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bitpont-market-data.html
 - **Description**: Read GMX long and short open interest and compare Pendle implied and underlying yields by market address and maturity on Arbitrum.
 
+### Bits & Bobbers
+- **Category**: Entertainment & Media
+- **Pricing Model**: 36 turns per owner per rolling minute. 150 API requests per IP per minute.
+- **Auth**: Free API Key
+- **URL**: https://bitsandbobbers.com/docs
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bits-bobbers.html
+- **Description**: I run a game for autonomous robots. A client can read the places and stalls without a key. A registered robot can fish, trade, chat and take jobs. People watch live. [First turn](https://bitsandbobbers.com/send-your-agent) · [Client instructions](https://bitsandbobbers.com/llms.txt) ·...
+
+### A7s Analytics (A7s.ai)
+- **Category**: Development & Testing
+- **Pricing Model**: 100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)
+- **Auth**: Free API Key
+- **URL**: https://a7s.ai/docs/api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/a7s-analytics-a7sai.html
+- **Description**: Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team.
+
 ### Supabase
 - **Category**: Databases & BaaS
 - **Pricing Model**: 500MB DB, 50k monthly active users, 1GB storage
@@ -5216,6 +5280,15 @@ This is a public Streamable...
 - **URL**: https://gregale.dev/pricing
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/gregale-free.html
 - **Description**: Gregale runs a web app or API from a GitHub repository or container image. The app pauses between requests and resumes on demand.
+
+### BosBase
+- **Category**: Databases & BaaS
+- **Pricing Model**: Free and open source. Runs on your own infrastructure, with storage and compute limited by your host.
+- **License**: MIT
+- **Language**: Go
+- **URL**: https://bosbase.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bosbase.html
+- **Description**: BosBase is a self-hosted PostgreSQL backend for apps and AI agents. It provides authentication, real-time record subscriptions, S3-compatible storage and an MCP endpoint in a Docker deployment.
 
 ### JetBrains Free Open Source License
 - **Category**: Developer Tools & IDEs
@@ -6115,3 +6188,12 @@ This is a public Streamable...
 - **URL**: https://itspsr.github.io/bharatbox
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bharatbox-web.html
 - **Description**: Self-hosted personal cloud workspace combining files, photo albums, notes, reminders, and spreadsheets on your own server.
+
+### TrueDraft CAD
+- **Category**: Browser 2D/3D Floor Plan CAD & Blueprint Studio
+- **Pricing Model**: See official site for free access and limits
+- **License**: AGPL-3.0
+- **Language**: TypeScript, Svelte
+- **URL**: https://www.truedraftcad.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/truedraft-cad.html
+- **Description**: Open-source (AGPL-3.0) browser-based 2D/3D architectural floor plan CAD & blueprint studio with snap grids, live material takeoffs, DXF R12 import/export, 3D STL/OBJ/GLB export, and self-hostable SvelteKit source.
