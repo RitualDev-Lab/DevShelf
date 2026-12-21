@@ -353,5 +353,18 @@
       "stl",
       "blueprint"
     ]
+  },
+  {
+    "name": "Free Model Aggregator",
+    "category": "Developer Utilities & CLI",
+    "description": "Convert chat requests between OpenAI, Gemini and Anthropic formats offline in the browser or CLI. Contributors can help with request conversion, catalog validation and streaming edge cases using Node 24 and synthetic inputs.",
+    "repo": "https://github.com/aryanpatelx/free-model-aggregator",
+    "url": "https://aryanpatelx.github.io/free-model-aggregator",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "None for conversion or tests. Optional OpenRouter chat requires a provider key.",
+    "freeTier": "Unlimited offline conversion. Third-party inference limits depend on the chosen provider.",
+    "featured": false,
+    "tags": ["typescript", "nodejs", "cli", "good-first-issue", "ollama"]
   }
 ]

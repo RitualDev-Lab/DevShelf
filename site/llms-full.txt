@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 711 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 712 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -6197,3 +6197,13 @@ This is a public Streamable...
 - **URL**: https://www.truedraftcad.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/truedraft-cad.html
 - **Description**: Open-source (AGPL-3.0) browser-based 2D/3D architectural floor plan CAD & blueprint studio with snap grids, live material takeoffs, DXF R12 import/export, 3D STL/OBJ/GLB export, and self-hostable SvelteKit source.
+
+### Free Model Aggregator
+- **Category**: Developer Utilities & CLI
+- **Pricing Model**: Unlimited offline conversion. Third-party inference limits depend on the chosen provider.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: None for conversion or tests. Optional OpenRouter chat requires a provider key.
+- **URL**: https://aryanpatelx.github.io/free-model-aggregator
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/free-model-aggregator.html
+- **Description**: Convert chat requests between OpenAI, Gemini and Anthropic formats offline in the browser or CLI. Contributors can help with request conversion, catalog validation and streaming edge cases using Node 24 and synthetic inputs.
