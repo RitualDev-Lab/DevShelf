@@ -1548,6 +1548,16 @@
     "https": true
   },
   {
+    "name": "A7s Analytics (A7s.ai)",
+    "url": "https://a7s.ai/docs/api",
+    "category": "Development & Testing",
+    "description": "Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team.",
+    "auth": "Free API Key",
+    "cors": "No",
+    "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
+    "https": true
+  },
+  {
     "name": "Radar Agent Tools (RadarBG)",
     "category": "Finance & Crypto",
     "description": "1,105 deterministic, read-only tools/APIs for AI agents: EU VAT & XRechnung parsing, NIS2/CRA compliance, IBAN/SEPA checks, company contact enrichment, and 60+ open data sources. 3 calls/day keyless or 100 calls/month with a free key.",
