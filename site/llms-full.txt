@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 703 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2765,6 +2765,16 @@
 - **URL**: https://github.com/huchengsheng/rfrp/blob/main/docs/frp.md
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/rfrp.html
 - **Description**: Forward local TCP and UDP services through a self-hosted gateway. In frp compatibility mode, use the Rust client with an existing frps server or the Rust gateway with existing frpc clients.
+
+### Termexo
+- **Category**: Terminal Workspaces
+- **Pricing Model**: MIT open source with no Termexo usage limits. Users supply their own agent CLIs, model access and hosting. External providers may charge.
+- **License**: MIT
+- **Language**: TypeScript / Rust
+- **Auth**: No Termexo account or API key for local use. Remote access uses host credentials.
+- **URL**: https://termexo.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/termexo.html
+- **Description**: Run Claude Code, Codex and ordinary shells side by side in project workspaces on Windows, macOS and Linux. A floating window shows which terminal needs input, and an optional self-hosted server lets you reconnect from a browser.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

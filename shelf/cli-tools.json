@@ -1896,5 +1896,21 @@
     "codeSigned": false,
     "tags": ["rust", "cli", "networking", "reverse-proxy", "tunneling", "frp"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "Termexo",
+    "category": "Terminal Workspaces",
+    "description": "Run Claude Code, Codex and ordinary shells side by side in project workspaces on Windows, macOS and Linux. A floating window shows which terminal needs input, and an optional self-hosted server lets you reconnect from a browser.",
+    "repo": "https://github.com/gemron/termexo",
+    "url": "https://termexo.com",
+    "language": "TypeScript / Rust",
+    "license": "MIT",
+    "auth": "No Termexo account or API key for local use. Remote access uses host credentials.",
+    "freeTier": "MIT open source with no Termexo usage limits. Users supply their own agent CLIs, model access and hosting. External providers may charge.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["terminal", "coding-agents", "claude-code", "codex", "self-hosted"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
