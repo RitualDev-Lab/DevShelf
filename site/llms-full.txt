@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 702 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 703 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2765,6 +2765,16 @@
 - **URL**: https://github.com/huchengsheng/rfrp/blob/main/docs/frp.md
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/rfrp.html
 - **Description**: Forward local TCP and UDP services through a self-hosted gateway. In frp compatibility mode, use the Rust client with an existing frps server or the Rust gateway with existing frpc clients.
+
+### F*ck Data Brokers
+- **Category**: Privacy & Data Rights
+- **Pricing Model**: Free and open source with no usage quota. Users supply their own mail provider only if they enable sending or reply sync.
+- **License**: MIT
+- **Language**: Python 3.8+
+- **Auth**: No account or API key required for local and manual workflows. Optional mail integrations use the user's own provider credentials.
+- **URL**: https://databrokers.dev/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fck-data-brokers.html
+- **Description**: Local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests to data brokers. It supports manual submission or optional mail integrations and does not treat message acceptance as proof of deletion.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

@@ -1896,5 +1896,22 @@
     "codeSigned": false,
     "tags": ["rust", "cli", "networking", "reverse-proxy", "tunneling", "frp"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "F*ck Data Brokers",
+    "category": "Privacy & Data Rights",
+    "description": "Local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests to data brokers. It supports manual submission or optional mail integrations and does not treat message acceptance as proof of deletion.",
+    "repo": "https://github.com/gary23w/f-ck_data_brokers",
+    "url": "https://databrokers.dev/",
+    "language": "Python 3.8+",
+    "license": "MIT",
+    "auth": "No account or API key required for local and manual workflows. Optional mail integrations use the user's own provider credentials.",
+    "freeTier": "Free and open source with no usage quota. Users supply their own mail provider only if they enable sending or reply sync.",
+    "pypi": "fuck-data-brokers",
+    "installCommand": "pip install fuck-data-brokers",
+    "goodFirstIssues": "https://github.com/gary23w/f-ck_data_brokers/issues",
+    "nativeBinary": false,
+    "featured": false,
+    "tags": ["privacy", "data-brokers", "data-rights", "cli", "mcp", "python", "local-first"]
   }
 ]
