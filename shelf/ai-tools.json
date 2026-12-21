@@ -1436,5 +1436,17 @@
       "self-hosted",
       "open-source"
     ]
+  },
+  {
+    "name": "Agent Roundtable",
+    "category": "AI agent collaboration / engineering review",
+    "description": "An open-source Codex toolkit for selecting specialist roles, performing structured engineering reviews, and visualizing decisions with a local workspace and optional MCP companion.",
+    "repo": "https://github.com/amirrezaardebili/agent-roundtable",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No API key required for local toolkit and visualization; optional external model providers use the user's own API keys.",
+    "freeTier": "MIT-licensed local toolkit, no fee or quota imposed by the project. Optional model providers may bill separately.",
+    "featured": false,
+    "tags": ["codex", "ai-agents", "code-review", "mcp", "open-source"]
   }
 ]

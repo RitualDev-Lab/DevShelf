@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 711 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 712 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1189,6 +1189,16 @@
 - **URL**: https://orbi.build
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/orbi.html
 - **Description**: Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. The engine is open source (AGPL-3.0) and self-hosts for free with your own model (any OpenAI-compatible API or a local model).
+
+### Agent Roundtable
+- **Category**: AI agent collaboration / engineering review
+- **Pricing Model**: MIT-licensed local toolkit, no fee or quota imposed by the project. Optional model providers may bill separately.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No API key required for local toolkit and visualization; optional external model providers use the user's own API keys.
+- **URL**: https://github.com/amirrezaardebili/agent-roundtable
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agent-roundtable.html
+- **Description**: An open-source Codex toolkit for selecting specialist roles, performing structured engineering reviews, and visualizing decisions with a local workspace and optional MCP companion.
 
 ### FinePrint AI
 - **Category**: Developer Utilities

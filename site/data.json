@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-21T06:54:43.596Z",
-  "totalCount": 711,
-  "reposCount": 461,
+  "updatedAt": "2026-12-21T07:57:56.945Z",
+  "totalCount": 712,
+  "reposCount": 462,
   "facets": {
-    "repos": 461
+    "repos": 462
   },
   "counts": {
-    "aiTools": 128,
+    "aiTools": 129,
     "cliTools": 173,
     "testingQa": 79,
     "apis": 146,
@@ -4723,6 +4723,37 @@
       "lastCheckedAt": "2026-12-20T03:24:11.269Z",
       "tokenFootprint": 215,
       "compactedTokens": 75,
+      "sandboxScore": 9.1,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-21"
+    },
+    {
+      "name": "Agent Roundtable",
+      "category": "AI agent collaboration / engineering review",
+      "description": "An open-source Codex toolkit for selecting specialist roles, performing structured engineering reviews, and visualizing decisions with a local workspace and optional MCP companion.",
+      "repo": "https://github.com/amirrezaardebili/agent-roundtable",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No API key required for local toolkit and visualization; optional external model providers use the user's own API keys.",
+      "freeTier": "MIT-licensed local toolkit, no fee or quota imposed by the project. Optional model providers may bill separately.",
+      "featured": false,
+      "tags": [
+        "codex",
+        "ai-agents",
+        "code-review",
+        "mcp",
+        "open-source"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs",
+      "tokenFootprint": 205,
+      "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,
