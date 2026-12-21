@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 711 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 712 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1189,6 +1189,16 @@
 - **URL**: https://orbi.build
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/orbi.html
 - **Description**: Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. The engine is open source (AGPL-3.0) and self-hosts for free with your own model (any OpenAI-compatible API or a local model).
+
+### AIGov Core
+- **Category**: AI agent governance
+- **Pricing Model**: Open-source self-hosted runtime with no provider quota or billing card. Local compute is required.
+- **License**: AGPL-3.0
+- **Language**: Rust
+- **Auth**: No provider API key for the local reference setup. Configure authentication for your own deployment as documented.
+- **URL**: _no response_
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/aigov-core.html
+- **Description**: AIGov Core – Open-source runtime for evaluating authorization rules and recording audit evidence for agent actions. Submitted by the maintainer with AI assistance.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
