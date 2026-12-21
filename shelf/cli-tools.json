@@ -1942,5 +1942,21 @@
     "nativeBinary": false,
     "featured": false,
     "tags": ["privacy", "data-brokers", "data-rights", "cli", "mcp", "python", "local-first"]
+  },
+  {
+    "name": "VPN Builder",
+    "category": "Cloudflare deployment utilities",
+    "description": "Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.",
+    "repo": "https://github.com/nikitea/vpn-builder",
+    "url": "https://nikitea.github.io/vpn-builder/en",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "Cloudflare via Wrangler OAuth and a Gcore account. The Gcore API token is optional for manual CDN setup.",
+    "freeTier": "The desktop app is MIT licensed, with no paid feature gate. Cloudflare and Gcore set their own account limits and prices.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["cloudflare", "deployment", "desktop", "electron", "gcore", "typescript"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
