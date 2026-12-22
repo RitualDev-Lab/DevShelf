@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 718 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 719 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2844,6 +2844,16 @@
 - **URL**: https://github.com/davidvoitenko/proxy-workbench
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/proxy-workbench.html
 - **Description**: Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.
+
+### XXF JSON Diff
+- **Category**: Developer Utilities
+- **Pricing Model**: Free without a trial period, card or subscription. The browser comparison accepts up to 2 MiB per document.
+- **License**: Proprietary (public source, no open-source license declared)
+- **Language**: TypeScript
+- **Auth**: No sign-in or API key required.
+- **URL**: https://xxf.app/tools/json-diff
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/xxf-json-diff.html
+- **Description**: Compare two JSON responses locally in a browser. Object key order is ignored, and an optional comparison mode ignores array order while preserving duplicate values.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
