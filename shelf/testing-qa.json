@@ -826,5 +826,15 @@
     "freeTier": "The bundled checks run locally with Python 3.10 or later and no usage limit. Built, tested and submitted with OpenAI Codex for usermax83.",
     "featured": false,
     "tags": ["xml", "xhtml", "footnotes", "digital publishing", "regression testing", "python"]
+  },
+  {
+    "name": "XMLer",
+    "url": "https://xmler.com/",
+    "category": "Contract & Schema Testing",
+    "description": "XMLer reports the line and column of XML errors such as mismatched tags and undeclared namespace prefixes. Its viewer links XPath 1.0 matches to source lines, and the editor can rename matching elements in bulk.",
+    "auth": "No account or API key",
+    "freeTier": "All seven tools are free and process XML locally in the browser.",
+    "featured": false,
+    "tags": ["xml", "xpath", "validation", "xml editor", "data quality"]
   }
 ]
