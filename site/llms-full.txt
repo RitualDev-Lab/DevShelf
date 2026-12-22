@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 718 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 719 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3592,6 +3592,16 @@
 - **URL**: https://github.com/usermax83/note-return
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/note-return.html
 - **Description**: See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns.
+
+### junit-collision-check
+- **Category**: Test report diagnostics
+- **Pricing Model**: 100% open source; local use, no service quota, trial or payment.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No account or API key required.
+- **URL**: https://github.com/sunxiuguo/junit-collision-check
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/junit-collision-check.html
+- **Description**: Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other

@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-22T04:09:54.589Z",
-  "totalCount": 718,
-  "reposCount": 468,
+  "updatedAt": "2026-12-22T08:35:25.773Z",
+  "totalCount": 719,
+  "reposCount": 469,
   "facets": {
-    "repos": 468
+    "repos": 469
   },
   "counts": {
     "aiTools": 130,
     "cliTools": 176,
-    "testingQa": 80,
+    "testingQa": 81,
     "apis": 146,
     "freeCloud": 77,
     "perks": 31,
@@ -13893,6 +13893,38 @@
         "digital publishing",
         "regression testing",
         "python"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-22"
+    },
+    {
+      "name": "junit-collision-check",
+      "category": "Test report diagnostics",
+      "description": "Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.",
+      "repo": "https://github.com/sunxiuguo/junit-collision-check",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "100% open source; local use, no service quota, trial or payment.",
+      "featured": false,
+      "tags": [
+        "junit",
+        "testing",
+        "qa",
+        "ci",
+        "python",
+        "diagnostics"
       ],
       "type": "testing",
       "section": "Testing & QA Reliability",

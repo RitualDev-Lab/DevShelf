@@ -826,5 +826,17 @@
     "freeTier": "The bundled checks run locally with Python 3.10 or later and no usage limit. Built, tested and submitted with OpenAI Codex for usermax83.",
     "featured": false,
     "tags": ["xml", "xhtml", "footnotes", "digital publishing", "regression testing", "python"]
+  },
+  {
+    "name": "junit-collision-check",
+    "category": "Test report diagnostics",
+    "description": "Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.",
+    "repo": "https://github.com/sunxiuguo/junit-collision-check",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "100% open source; local use, no service quota, trial or payment.",
+    "featured": false,
+    "tags": ["junit", "testing", "qa", "ci", "python", "diagnostics"]
   }
 ]
