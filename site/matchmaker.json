@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T00:46:26.812Z",
-  "totalProjects": 31,
-  "totalOpenIssues": 75,
-  "activeProjects": 30,
+  "updatedAt": "2026-12-21T14:26:47.582Z",
+  "totalProjects": 33,
+  "totalOpenIssues": 81,
+  "activeProjects": 32,
   "staleProjects": 1,
   "projects": [
     {
@@ -24,10 +24,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 96860,
-      "forks": 12131,
-      "pushedAt": "2026-12-14T19:06:31Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 97354,
+      "forks": 12223,
+      "pushedAt": "2026-12-21T02:51:48Z",
+      "lastActivityRelative": "11h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -52,10 +52,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 26367,
-      "forks": 1473,
-      "pushedAt": "2026-12-14T22:53:53Z",
-      "lastActivityRelative": "1h ago",
+      "stars": 26443,
+      "forks": 1488,
+      "pushedAt": "2026-12-21T06:34:34Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -68,36 +68,21 @@
       "language": "Rust",
       "seeking": "Shell builtins, plugin architecture, cross-platform completions, and bug fixes",
       "description": "A modern shell powered by a structured data pipeline that treats output as typed tables rather than text.",
-      "openGoodFirstIssuesCount": 2,
+      "openGoodFirstIssuesCount": 1,
       "issues": [
         {
-          "title": "`uniq-by` should take arguments of type `cell-path` or `closure`",
-          "url": "https://github.com/nushell/nushell/issues/14278",
-          "createdAt": "2024-11-07T07:25:58Z",
-          "comments": 3,
+          "title": "Explore open issues & help wanted in Nushell",
+          "url": "https://github.com/nushell/nushell/labels/good%20first%20issue",
           "labels": [
-            "category:enhancement",
             "good first issue",
-            "status:needs-triage"
+            "help wanted"
           ],
-          "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "Change error message to recommend using the spread operator when passing a list to rm",
-          "url": "https://github.com/nushell/nushell/issues/13755",
-          "createdAt": "2024-09-02T11:47:34Z",
-          "comments": 3,
-          "labels": [
-            "category:enhancement",
-            "good first issue",
-            "status:needs-triage"
-          ],
-          "difficulty": "Beginner Friendly"
+          "difficulty": "Starter Task"
         }
       ],
-      "stars": 41261,
-      "forks": 2402,
-      "pushedAt": "2026-12-15T00:45:23Z",
+      "stars": 41352,
+      "forks": 2413,
+      "pushedAt": "2026-12-21T14:26:34Z",
       "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0,
@@ -164,10 +149,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 34110,
-      "forks": 2811,
-      "pushedAt": "2026-12-15T00:29:24Z",
-      "lastActivityRelative": "16m ago",
+      "stars": 34363,
+      "forks": 2777,
+      "pushedAt": "2026-12-21T14:16:47Z",
+      "lastActivityRelative": "9m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -192,10 +177,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 17089,
-      "forks": 547,
-      "pushedAt": "2026-12-14T21:28:31Z",
-      "lastActivityRelative": "3h ago",
+      "stars": 17159,
+      "forks": 554,
+      "pushedAt": "2026-12-21T01:26:29Z",
+      "lastActivityRelative": "13h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -220,12 +205,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 4690,
-      "forks": 228,
-      "pushedAt": "2026-12-11T11:37:31Z",
-      "lastActivityRelative": "3d ago",
+      "stars": 4696,
+      "forks": 230,
+      "pushedAt": "2026-12-21T08:48:04Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
-      "daysInactive": 3,
+      "daysInactive": 0,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -248,12 +233,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 12651,
+      "stars": 12652,
       "forks": 703,
-      "pushedAt": "2026-12-03T10:20:46Z",
-      "lastActivityRelative": "11d ago",
+      "pushedAt": "2026-12-21T14:18:50Z",
+      "lastActivityRelative": "7m ago",
       "staleWarning": false,
-      "daysInactive": 11,
+      "daysInactive": 0,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -280,12 +265,12 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 29878,
-      "forks": 1996,
-      "pushedAt": "2026-12-13T14:15:05Z",
-      "lastActivityRelative": "yesterday",
+      "stars": 29975,
+      "forks": 2021,
+      "pushedAt": "2026-12-21T01:03:40Z",
+      "lastActivityRelative": "13h ago",
       "staleWarning": false,
-      "daysInactive": 1,
+      "daysInactive": 0,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -308,12 +293,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 20552,
+      "stars": 20560,
       "forks": 1777,
-      "pushedAt": "2026-12-13T16:11:46Z",
-      "lastActivityRelative": "yesterday",
+      "pushedAt": "2026-12-15T07:48:41Z",
+      "lastActivityRelative": "6d ago",
       "staleWarning": false,
-      "daysInactive": 1,
+      "daysInactive": 6,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -336,13 +321,13 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6827,
+      "stars": 6829,
       "forks": 230,
       "pushedAt": "2025-09-24T14:59:31Z",
       "lastActivityRelative": "1y ago",
       "staleWarning": true,
-      "daysInactive": 446,
-      "staleReason": "Repository inactive for 446 days (>6 months)",
+      "daysInactive": 452,
+      "staleReason": "Repository inactive for 452 days (>6 months)",
       "maintenanceGrade": "D",
       "busFactorScore": 4.6
     },
@@ -366,9 +351,9 @@
         }
       ],
       "stars": 6052,
-      "forks": 2662,
-      "pushedAt": "2026-12-14T13:26:45Z",
-      "lastActivityRelative": "11h ago",
+      "forks": 2707,
+      "pushedAt": "2026-12-21T13:25:09Z",
+      "lastActivityRelative": "1h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -393,10 +378,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 460273,
-      "forks": 47294,
-      "pushedAt": "2026-12-14T21:28:28Z",
-      "lastActivityRelative": "3h ago",
+      "stars": 460445,
+      "forks": 46915,
+      "pushedAt": "2026-12-21T05:55:05Z",
+      "lastActivityRelative": "8h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -467,9 +452,9 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 137424,
-      "forks": 16608,
-      "pushedAt": "2026-12-14T21:15:56Z",
+      "stars": 137772,
+      "forks": 16703,
+      "pushedAt": "2026-12-21T10:54:24Z",
       "lastActivityRelative": "3h ago",
       "staleWarning": false,
       "daysInactive": 0,
@@ -495,12 +480,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 50842,
-      "forks": 15920,
+      "stars": 50992,
+      "forks": 15974,
       "pushedAt": "2026-11-13T19:35:07Z",
       "lastActivityRelative": "1mo ago",
       "staleWarning": false,
-      "daysInactive": 31,
+      "daysInactive": 37,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -523,10 +508,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 16102,
-      "forks": 3615,
-      "pushedAt": "2026-12-14T21:53:39Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 16164,
+      "forks": 3641,
+      "pushedAt": "2026-12-21T10:39:17Z",
+      "lastActivityRelative": "3h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -551,10 +536,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 62254,
-      "forks": 10427,
-      "pushedAt": "2026-12-15T00:26:05Z",
-      "lastActivityRelative": "20m ago",
+      "stars": 62505,
+      "forks": 10524,
+      "pushedAt": "2026-12-21T14:26:30Z",
+      "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -596,10 +581,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 56041,
-      "forks": 12086,
-      "pushedAt": "2026-12-15T00:38:49Z",
-      "lastActivityRelative": "7m ago",
+      "stars": 56070,
+      "forks": 12103,
+      "pushedAt": "2026-12-21T04:05:57Z",
+      "lastActivityRelative": "10h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -681,12 +666,12 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 41462,
-      "forks": 10122,
-      "pushedAt": "2026-12-14T19:39:35Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 41738,
+      "forks": 10202,
+      "pushedAt": "2026-12-18T16:03:26Z",
+      "lastActivityRelative": "2d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 2,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -709,12 +694,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 80444,
-      "forks": 6487,
+      "stars": 80736,
+      "forks": 6523,
       "pushedAt": "2026-12-11T08:25:22Z",
-      "lastActivityRelative": "3d ago",
+      "lastActivityRelative": "10d ago",
       "staleWarning": false,
-      "daysInactive": 3,
+      "daysInactive": 10,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -737,10 +722,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 82911,
-      "forks": 6120,
-      "pushedAt": "2026-12-14T23:56:56Z",
-      "lastActivityRelative": "49m ago",
+      "stars": 83160,
+      "forks": 6127,
+      "pushedAt": "2026-12-21T11:42:12Z",
+      "lastActivityRelative": "2h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -765,12 +750,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 25307,
-      "forks": 3436,
-      "pushedAt": "2026-12-12T05:08:27Z",
-      "lastActivityRelative": "2d ago",
+      "stars": 25338,
+      "forks": 3448,
+      "pushedAt": "2026-12-17T06:26:53Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 2,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -842,10 +827,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 2904,
-      "forks": 563,
-      "pushedAt": "2026-12-14T16:28:28Z",
-      "lastActivityRelative": "8h ago",
+      "stars": 2922,
+      "forks": 568,
+      "pushedAt": "2026-12-21T14:07:32Z",
+      "lastActivityRelative": "19m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -858,7 +843,7 @@
       "language": "TypeScript",
       "seeking": "5-line community server drop-ins, Goose/Continue client config adapters, trust audit fixtures, and starter docs",
       "description": "Open-source Model Context Protocol (MCP) server registry, 5-factor security trust rubric, and local stdio discovery server.",
-      "openGoodFirstIssuesCount": 9,
+      "openGoodFirstIssuesCount": 8,
       "issues": [
         {
           "title": "[Directory] Submit your MCP Server (No-Code Issue or 5-Line JSON PR)",
@@ -877,24 +862,12 @@
           "title": "Render category intro and FAQ blurbs when category filters are active on mcp.ritualdev.in",
           "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/55",
           "createdAt": "2026-12-04T10:18:09Z",
-          "comments": 0,
+          "comments": 1,
           "labels": [
             "documentation",
             "good first issue",
             "help wanted",
             "frontend"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "Add Python SDK category & min_trust filter helpers with unittest coverage",
-          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/54",
-          "createdAt": "2026-12-04T10:18:07Z",
-          "comments": 0,
-          "labels": [
-            "enhancement",
-            "good first issue",
-            "help wanted"
           ],
           "difficulty": "Beginner Friendly"
         },
@@ -922,12 +895,25 @@
             "devops"
           ],
           "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add ARIA landmark and heading-hierarchy accessibility tests for server detail pages",
+          "url": "https://github.com/RitualDev-Lab/MCPShelf/issues/50",
+          "createdAt": "2026-12-04T10:17:58Z",
+          "comments": 0,
+          "labels": [
+            "accessibility",
+            "good first issue",
+            "help wanted",
+            "ui/ux"
+          ],
+          "difficulty": "Beginner Friendly"
         }
       ],
       "stars": 2,
-      "forks": 6,
-      "pushedAt": "2026-12-14T16:57:33Z",
-      "lastActivityRelative": "7h ago",
+      "forks": 12,
+      "pushedAt": "2026-12-21T08:30:55Z",
+      "lastActivityRelative": "5h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -967,8 +953,8 @@
       ],
       "stars": 6,
       "forks": 6,
-      "pushedAt": "2026-12-14T13:56:45Z",
-      "lastActivityRelative": "10h ago",
+      "pushedAt": "2026-12-21T06:40:51Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1019,8 +1005,8 @@
       ],
       "stars": 1,
       "forks": 1,
-      "pushedAt": "2026-12-14T13:58:11Z",
-      "lastActivityRelative": "10h ago",
+      "pushedAt": "2026-12-21T06:40:26Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1093,8 +1079,8 @@
       ],
       "stars": 3,
       "forks": 3,
-      "pushedAt": "2026-12-14T13:50:49Z",
-      "lastActivityRelative": "10h ago",
+      "pushedAt": "2026-12-21T06:40:20Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1157,9 +1143,9 @@
       "stars": 2,
       "forks": 1,
       "pushedAt": "2026-12-14T10:19:35Z",
-      "lastActivityRelative": "14h ago",
+      "lastActivityRelative": "7d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 7,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1230,8 +1216,8 @@
       ],
       "stars": 0,
       "forks": 0,
-      "pushedAt": "2026-12-14T10:20:38Z",
-      "lastActivityRelative": "14h ago",
+      "pushedAt": "2026-12-21T06:49:17Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1293,8 +1279,8 @@
       ],
       "stars": 3,
       "forks": 5,
-      "pushedAt": "2026-12-14T13:49:36Z",
-      "lastActivityRelative": "10h ago",
+      "pushedAt": "2026-12-21T06:40:11Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1332,10 +1318,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 5,
+      "stars": 6,
       "forks": 4,
-      "pushedAt": "2026-12-14T13:55:51Z",
-      "lastActivityRelative": "10h ago",
+      "pushedAt": "2026-12-21T06:50:20Z",
+      "lastActivityRelative": "7h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1408,10 +1394,118 @@
       ],
       "stars": 0,
       "forks": 7,
-      "pushedAt": "2026-12-14T17:55:58Z",
-      "lastActivityRelative": "6h ago",
+      "pushedAt": "2026-12-15T20:58:52Z",
+      "lastActivityRelative": "5d ago",
+      "staleWarning": false,
+      "daysInactive": 5,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "BharatBox Web",
+      "repo": "https://github.com/itspsr/bharatbox",
+      "category": "Self-Hosted Personal Cloud",
+      "language": "TypeScript / Node.js",
+      "seeking": "Browser tests, Hindi documentation improvements for the web workspace, and device testing for the Android beta APK",
+      "description": "Self-hosted personal cloud workspace combining files, photo albums, notes, reminders, and spreadsheets on your own server.",
+      "openGoodFirstIssuesCount": 34,
+      "issues": [
+        {
+          "title": "v3.1 · Check alternate URLs on project subpaths",
+          "url": "https://github.com/itspsr/bharatbox/issues/100",
+          "createdAt": "2026-12-20T16:34:04Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "v3.1 · Add an accessible label check to the Sheets video",
+          "url": "https://github.com/itspsr/bharatbox/issues/99",
+          "createdAt": "2026-12-20T16:34:00Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "v3.1 · Check OCR fixtures for repeatable ordering",
+          "url": "https://github.com/itspsr/bharatbox/issues/98",
+          "createdAt": "2026-12-20T16:33:56Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "v3.1 · Test direct navigation to the Hindi download section",
+          "url": "https://github.com/itspsr/bharatbox/issues/97",
+          "createdAt": "2026-12-20T16:33:51Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "v3.1 · Review the Hinglish restore glossary",
+          "url": "https://github.com/itspsr/bharatbox/issues/96",
+          "createdAt": "2026-12-20T16:33:46Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 0,
+      "forks": 2,
+      "pushedAt": "2026-12-21T11:48:37Z",
+      "lastActivityRelative": "2h ago",
       "staleWarning": false,
       "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "TrueDraft CAD",
+      "repo": "https://github.com/truedraftcad/truedraft-cad",
+      "category": "Browser 2D/3D Floor Plan CAD & Blueprint Studio",
+      "language": "TypeScript, Svelte",
+      "seeking": "Contributors for 2D/3D CAD drafting features, DXF/STL/OBJ/GLB export fidelity, and self-hosting docs.",
+      "description": "Open-source (AGPL-3.0) browser-based 2D/3D architectural floor plan CAD & blueprint studio with snap grids, live material takeoffs, DXF R12 import/export, 3D STL/OBJ/GLB export, and self-hostable SvelteKit source.",
+      "openGoodFirstIssuesCount": 2,
+      "issues": [
+        {
+          "title": "Add L-shaped staircase with landing architectural fixture symbol",
+          "url": "https://github.com/truedraftcad/truedraft-cad/issues/2",
+          "createdAt": "2026-12-10T11:20:33Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add optional metric + imperial dual-unit dimension labels to Blueprint PDF export",
+          "url": "https://github.com/truedraftcad/truedraft-cad/issues/1",
+          "createdAt": "2026-12-10T11:19:59Z",
+          "comments": 0,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 13,
+      "forks": 10,
+      "pushedAt": "2026-12-20T14:26:31Z",
+      "lastActivityRelative": "yesterday",
+      "staleWarning": false,
+      "daysInactive": 1,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     }

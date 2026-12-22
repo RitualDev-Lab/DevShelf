@@ -1,18 +1,18 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-21T06:54:43.596Z",
+  "updatedAt": "2026-12-22T04:09:54.589Z",
   "totalCategories": 8,
   "categories": [
     {
       "slug": "ai",
       "name": "AI Agents & Local LLMs",
-      "count": 128,
+      "count": 130,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/ai.json"
     },
     {
       "slug": "cli",
       "name": "CLI & Developer Productivity",
-      "count": 173,
+      "count": 176,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/cli.json"
     },
     {
@@ -30,7 +30,7 @@
     {
       "slug": "testing",
       "name": "Testing & QA Automation",
-      "count": 79,
+      "count": 80,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/testing.json"
     },
     {
@@ -48,7 +48,7 @@
     {
       "slug": "contributors",
       "name": "Contributors Wanted / Up for Grabs",
-      "count": 33,
+      "count": 34,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/contributors.json"
     }
   ]

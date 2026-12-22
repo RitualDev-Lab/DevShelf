@@ -1,16 +1,16 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-21T06:54:43.596Z",
-  "totalCount": 711,
-  "reposCount": 461,
+  "updatedAt": "2026-12-22T04:09:54.589Z",
+  "totalCount": 718,
+  "reposCount": 468,
   "categoryCounts": {
-    "aiTools": 128,
-    "cliTools": 173,
-    "testingQa": 79,
+    "aiTools": 130,
+    "cliTools": 176,
+    "testingQa": 80,
     "apis": 146,
     "freeCloud": 77,
     "perks": 31,
     "boilerplates": 44,
-    "contributors": 33
+    "contributors": 34
   }
 }

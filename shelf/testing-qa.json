@@ -813,5 +813,18 @@
     "freeTier": "All 13 tools are free and process files locally in the browser.",
     "featured": false,
     "tags": ["yaml", "validation", "docker compose", "kubernetes", "github actions"]
+  },
+  {
+    "name": "Note Return",
+    "category": "Contract & Schema Testing",
+    "description": "See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns.",
+    "repo": "https://github.com/usermax83/note-return",
+    "url": "https://github.com/usermax83/note-return",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "auth": "No account or API key required",
+    "freeTier": "The bundled checks run locally with Python 3.10 or later and no usage limit. Built, tested and submitted with OpenAI Codex for usermax83.",
+    "featured": false,
+    "tags": ["xml", "xhtml", "footnotes", "digital publishing", "regression testing", "python"]
   }
 ]

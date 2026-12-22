@@ -1942,5 +1942,49 @@
     "nativeBinary": false,
     "featured": false,
     "tags": ["privacy", "data-brokers", "data-rights", "cli", "mcp", "python", "local-first"]
+  },
+  {
+    "name": "VPN Builder",
+    "category": "Cloudflare deployment utilities",
+    "description": "Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.",
+    "repo": "https://github.com/nikitea/vpn-builder",
+    "url": "https://nikitea.github.io/vpn-builder/en",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "Cloudflare via Wrangler OAuth and a Gcore account. The Gcore API token is optional for manual CDN setup.",
+    "freeTier": "The desktop app is MIT licensed, with no paid feature gate. Cloudflare and Gcore set their own account limits and prices.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["cloudflare", "deployment", "desktop", "electron", "gcore", "typescript"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "Claude Limit Saver",
+    "repo": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+    "category": "CLI & Developer Productivity",
+    "description": "Local Rust CLI that compresses LLM prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network or API key.",
+    "language": "Rust",
+    "license": "MIT",
+    "featured": false,
+    "goodFirstIssues": "https://github.com/aaqilmohamedkt/claude-limit-saver/issues",
+    "statusTags": ["100% Offline-Friendly", "No Card Required"],
+    "installCommand": "cargo install claude-limit-saver",
+    "tags": ["cli", "claude", "llm", "prompt-compression", "token-optimization", "rust"]
+  },
+  {
+    "name": "Proxy Workbench",
+    "category": "HTTP connection diagnostics",
+    "description": "Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.",
+    "repo": "https://github.com/davidvoitenko/proxy-workbench",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No vendor account or API key needed for local use.",
+    "freeTier": "MIT-licensed local and self-hosted application, not a hosted free tier. No service quota imposed by the publisher.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["cli", "network-diagnostics", "http", "python"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
