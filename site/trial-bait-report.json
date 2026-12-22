@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T14:59:23.483Z",
-  "totalScanned": 399,
+  "generatedAt": "2026-12-21T11:42:25.427Z",
+  "totalScanned": 430,
   "suspiciousCount": 2,
   "findings": [
     {
@@ -28,7 +28,7 @@
           }
         ]
       },
-      "checkedAt": "2026-12-07T14:59:06.822Z"
+      "checkedAt": "2026-12-21T11:41:37.009Z"
     },
     {
       "name": "Maestro",
@@ -47,7 +47,7 @@
           }
         ]
       },
-      "checkedAt": "2026-12-07T14:59:19.714Z"
+      "checkedAt": "2026-12-21T11:42:04.722Z"
     }
   ]
 }

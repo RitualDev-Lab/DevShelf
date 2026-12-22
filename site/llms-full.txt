@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 711 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 718 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1189,6 +1189,26 @@
 - **URL**: https://orbi.build
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/orbi.html
 - **Description**: Orbi turns GitHub Issues into reviewed, merged code and tagged releases: an AI agent writes the code, a separate review verifies it, and Orbi ships. The engine is open source (AGPL-3.0) and self-hosts for free with your own model (any OpenAI-compatible API or a local model).
+
+### Agent Roundtable
+- **Category**: AI agent collaboration / engineering review
+- **Pricing Model**: MIT-licensed local toolkit, no fee or quota imposed by the project. Optional model providers may bill separately.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No API key required for local toolkit and visualization; optional external model providers use the user's own API keys.
+- **URL**: https://github.com/amirrezaardebili/agent-roundtable
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agent-roundtable.html
+- **Description**: An open-source Codex toolkit for selecting specialist roles, performing structured engineering reviews, and visualizing decisions with a local workspace and optional MCP companion.
+
+### AIGov Core
+- **Category**: AI agent governance
+- **Pricing Model**: Open-source self-hosted runtime with no provider quota or billing card. Local compute is required.
+- **License**: AGPL-3.0
+- **Language**: Rust
+- **Auth**: No provider API key for the local reference setup. Configure authentication for your own deployment as documented.
+- **URL**: https://github.com/aigovdev/aigov-core
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/aigov-core.html
+- **Description**: AIGov Core – Open-source runtime for evaluating authorization rules and recording audit evidence for agent actions. Submitted by the maintainer with AI assistance.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
@@ -2796,6 +2816,35 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fck-data-brokers.html
 - **Description**: Local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests to data brokers. It supports manual submission or optional mail integrations and does not treat message acceptance as proof of deletion.
 
+### VPN Builder
+- **Category**: Cloudflare deployment utilities
+- **Pricing Model**: The desktop app is MIT licensed, with no paid feature gate. Cloudflare and Gcore set their own account limits and prices.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: Cloudflare via Wrangler OAuth and a Gcore account. The Gcore API token is optional for manual CDN setup.
+- **URL**: https://nikitea.github.io/vpn-builder/en
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/vpn-builder.html
+- **Description**: Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.
+
+### Claude Limit Saver
+- **Category**: CLI & Developer Productivity
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Rust
+- **URL**: https://github.com/aaqilmohamedkt/claude-limit-saver
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/claude-limit-saver.html
+- **Description**: Local Rust CLI that compresses LLM prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network or API key.
+
+### Proxy Workbench
+- **Category**: HTTP connection diagnostics
+- **Pricing Model**: MIT-licensed local and self-hosted application, not a hosted free tier. No service quota imposed by the publisher.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No vendor account or API key needed for local use.
+- **URL**: https://github.com/davidvoitenko/proxy-workbench
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/proxy-workbench.html
+- **Description**: Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.
+
 ### MockForge AI
 - **Category**: Browser & E2E Testing
 - **Pricing Model**: See official site for free access and limits
@@ -3533,6 +3582,16 @@
 - **URL**: https://www.yamler.com/
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/yamler.html
 - **Description**: Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value.
+
+### Note Return
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: The bundled checks run locally with Python 3.10 or later and no usage limit. Built, tested and submitted with OpenAI Codex for usermax83.
+- **License**: Apache-2.0
+- **Language**: Python
+- **Auth**: No account or API key required
+- **URL**: https://github.com/usermax83/note-return
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/note-return.html
+- **Description**: See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
@@ -6197,3 +6256,12 @@ This is a public Streamable...
 - **URL**: https://www.truedraftcad.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/truedraft-cad.html
 - **Description**: Open-source (AGPL-3.0) browser-based 2D/3D architectural floor plan CAD & blueprint studio with snap grids, live material takeoffs, DXF R12 import/export, 3D STL/OBJ/GLB export, and self-hostable SvelteKit source.
+
+### Free Model Aggregator
+- **Category**: Developer Utilities & CLI
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: TypeScript
+- **URL**: https://aryanpatelx.github.io/free-model-aggregator
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/free-model-aggregator.html
+- **Description**: Convert chat requests between OpenAI, Gemini and Anthropic formats offline in the browser or CLI. Contributors can help with request conversion, catalog validation and streaming edge cases using Node 24 and synthetic inputs.

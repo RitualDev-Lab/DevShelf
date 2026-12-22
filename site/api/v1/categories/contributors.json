@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-21T06:54:43.596Z",
+  "updatedAt": "2026-12-22T04:09:54.589Z",
   "slug": "contributors",
   "name": "Contributors Wanted / Up for Grabs",
-  "count": 33,
+  "count": 34,
   "items": [
     {
       "name": "Zed",
@@ -129,7 +129,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "ast-grep",
@@ -388,7 +388,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Excalidraw",
@@ -546,7 +546,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Chatwoot",
@@ -608,7 +608,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Affine",
@@ -639,7 +639,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Dub.co",
@@ -753,7 +753,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "AgentShield (Good First Issues)",
@@ -794,7 +794,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "DBShield (Good First Issues)",
@@ -835,7 +835,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "SkillPrism (Good First Issues)",
@@ -876,7 +876,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "PromptShield (Good First Issues)",
@@ -917,7 +917,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "FinePrintAI (Good First Issues)",
@@ -958,7 +958,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "mcp-builder-kit (Good First Issues)",
@@ -999,7 +999,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Poly (Good First Issues)",
@@ -1040,7 +1040,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Awesome AI Agent Security (Good First Issues)",
@@ -1081,7 +1081,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "BharatBox Web",
@@ -1122,7 +1122,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "TrueDraft CAD",
@@ -1158,7 +1158,39 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
+    },
+    {
+      "name": "Free Model Aggregator",
+      "category": "Developer Utilities & CLI",
+      "description": "Convert chat requests between OpenAI, Gemini and Anthropic formats offline in the browser or CLI. Contributors can help with request conversion, catalog validation and streaming edge cases using Node 24 and synthetic inputs.",
+      "repo": "https://github.com/aryanpatelx/free-model-aggregator",
+      "url": "https://aryanpatelx.github.io/free-model-aggregator",
+      "language": "TypeScript",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "typescript",
+        "nodejs",
+        "cli",
+        "good-first-issue",
+        "ollama"
+      ],
+      "seeking": "Contributors for request conversion, catalog validation, and streaming edge cases using Node 24 and synthetic inputs.",
+      "goodFirstIssues": "https://github.com/aryanpatelx/free-model-aggregator/issues",
+      "type": "contributors",
+      "section": "Contributors Wanted",
+      "tokenFootprint": 145,
+      "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-22"
     }
   ]
 }

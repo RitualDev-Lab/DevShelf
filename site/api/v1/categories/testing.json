@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-21T06:54:43.596Z",
+  "updatedAt": "2026-12-22T04:09:54.589Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
-  "count": 79,
+  "count": 80,
   "items": [
     {
       "name": "MockForge AI",
@@ -37,7 +37,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Agent QA",
@@ -560,7 +560,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Axe-core",
@@ -784,7 +784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Trivy",
@@ -883,7 +883,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Newman",
@@ -1144,7 +1144,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Appium",
@@ -1240,7 +1240,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "WebdriverIO",
@@ -1563,7 +1563,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Brakeman",
@@ -1757,7 +1757,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Pixelmatch",
@@ -1983,7 +1983,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Testcontainers",
@@ -2141,7 +2141,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -2179,7 +2179,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Treseko Community",
@@ -2305,7 +2305,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Sprite Atlas PNG & JSON Validator",
@@ -2342,7 +2342,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Telemetry Tracker",
@@ -2384,7 +2384,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Backend Failure Atlas",
@@ -2423,7 +2423,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "ShardEval",
@@ -2455,7 +2455,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "IndexGuard SEO & AI-Bot Release Gate",
@@ -2497,7 +2497,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Evowl — AI Agent Browser Tester",
@@ -2538,7 +2538,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "LLM Route Mock",
@@ -2578,7 +2578,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "Flight Tool-Calling Evals",
@@ -2610,7 +2610,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
     },
     {
       "name": "YAMLer",
@@ -2639,7 +2639,40 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-21"
+      "lastCommit": "2026-12-22"
+    },
+    {
+      "name": "Note Return",
+      "category": "Contract & Schema Testing",
+      "description": "See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns.",
+      "repo": "https://github.com/usermax83/note-return",
+      "url": "https://github.com/usermax83/note-return",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "auth": "No account or API key required",
+      "freeTier": "The bundled checks run locally with Python 3.10 or later and no usage limit. Built, tested and submitted with OpenAI Codex for usermax83.",
+      "featured": false,
+      "tags": [
+        "xml",
+        "xhtml",
+        "footnotes",
+        "digital publishing",
+        "regression testing",
+        "python"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-22"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Open Projects](https://img.shields.io/badge/Projects-33_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Open Projects](https://img.shields.io/badge/Projects-34_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Browser 2D/3D Floor Plan CAD & Blueprint Studio](#browser-2d3d-floor-plan-cad-blueprint-studio) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity) • [Self-Hosted Personal Cloud](#self-hosted-personal-cloud)
@@ -48,7 +48,7 @@
 | :--- | :---: | :--- | :---: | :---: |
 | [**DBShield (Good First Issues)**](https://github.com/RitualDev-Lab/DBShield) | `TypeScript` | PostgreSQL/MySQL query pattern fixtures, ORM dialect tests, and ChatOps templates | [Browse Issues](https://github.com/RitualDev-Lab/DBShield/labels/good%20first%20issue) | [GitHub](https://github.com/RitualDev-Lab/DBShield) |
 
-### <a id="developer-utilities-cli"></a>Developer Utilities & CLI (6)
+### <a id="developer-utilities-cli"></a>Developer Utilities & CLI (7)
 
 | Project | Language | Seeking Contributions For | Good First Issues | Repo |
 | :--- | :---: | :--- | :---: | :---: |
@@ -58,6 +58,7 @@
 | [**ast-grep**](https://github.com/ast-grep/ast-grep) | `Rust` | Language parsers, rule templates, editor plugins, and starter issues | [Browse Issues](https://github.com/ast-grep/ast-grep/labels/good%20first%20issue) | [GitHub](https://github.com/ast-grep/ast-grep) |
 | [**WezTerm**](https://github.com/wez/wezterm) | `Rust / Lua` | Configuration presets, font rendering, platform fixes, and starter issues | [Browse Issues](https://github.com/wez/wezterm/labels/good%20first%20issue) | [GitHub](https://github.com/wez/wezterm) |
 | [**Poly (Good First Issues)**](https://github.com/RitualDev-Lab/poly) | `TypeScript` | Shell completion scripts, poly doctor JSON tests, outdated formatting, and MCP examples | [Browse Issues](https://github.com/RitualDev-Lab/poly/labels/good%20first%20issue) | [GitHub](https://github.com/RitualDev-Lab/poly) |
+| [**Free Model Aggregator**](https://github.com/aryanpatelx/free-model-aggregator) | `TypeScript` | Contributors for request conversion, catalog validation, and streaming edge cases using Node 24 and synthetic inputs. | [Browse Issues](https://github.com/aryanpatelx/free-model-aggregator/issues) | [GitHub](https://github.com/aryanpatelx/free-model-aggregator) |
 
 ### <a id="devops-cloud-tools"></a>DevOps & Cloud Tools (1)
 
