@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Open Projects](https://img.shields.io/badge/Projects-34_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Open Projects](https://img.shields.io/badge/Projects-35_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Browser 2D/3D Floor Plan CAD & Blueprint Studio](#browser-2d3d-floor-plan-cad-blueprint-studio) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity) • [Self-Hosted Personal Cloud](#self-hosted-personal-cloud)
+[AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Browser 2D/3D Floor Plan CAD & Blueprint Studio](#browser-2d3d-floor-plan-cad-blueprint-studio) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Localization and developer tools](#localization-and-developer-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity) • [Self-Hosted Personal Cloud](#self-hosted-personal-cloud)
 
 ---
 
@@ -65,6 +65,12 @@
 | Project | Language | Seeking Contributions For | Good First Issues | Repo |
 | :--- | :---: | :--- | :---: | :---: |
 | [**Infracost**](https://github.com/infracost/infracost) | `Go` | Cloud resource mapping, pricing estimators, CLI features, and documentation | [Browse Issues](https://github.com/infracost/infracost/labels/good%20first%20issue) | [GitHub](https://github.com/infracost/infracost) |
+
+### <a id="localization-and-developer-tools"></a>Localization and developer tools (1)
+
+| Project | Language | Seeking Contributions For | Good First Issues | Repo |
+| :--- | :---: | :--- | :---: | :---: |
+| [**Locale Check**](https://github.com/volkan-creator/locale-check) | `Python` |  | [Browse Issues](undefined) | [GitHub](https://github.com/volkan-creator/locale-check) |
 
 ### <a id="marketing-analytics"></a>Marketing & Analytics (1)
 

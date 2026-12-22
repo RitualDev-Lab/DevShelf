@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 718 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 719 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -6265,3 +6265,13 @@ This is a public Streamable...
 - **URL**: https://aryanpatelx.github.io/free-model-aggregator
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/free-model-aggregator.html
 - **Description**: Convert chat requests between OpenAI, Gemini and Anthropic formats offline in the browser or CLI. Contributors can help with request conversion, catalog validation and streaming edge cases using Node 24 and synthetic inputs.
+
+### Locale Check
+- **Category**: Localization and developer tools
+- **Pricing Model**: Open source with unlimited local checks. Requires Python 3.10 or newer.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No account or API key required for the local CLI.
+- **URL**: https://github.com/volkan-creator/locale-check/blob/main/contributing.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/locale-check.html
+- **Description**: Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.

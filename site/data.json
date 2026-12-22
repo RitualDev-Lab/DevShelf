@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-22T04:09:54.589Z",
-  "totalCount": 718,
-  "reposCount": 468,
+  "updatedAt": "2026-12-22T15:44:42.320Z",
+  "totalCount": 719,
+  "reposCount": 469,
   "facets": {
-    "repos": 468
+    "repos": 469
   },
   "counts": {
     "aiTools": 130,
@@ -13,7 +13,7 @@
     "freeCloud": 77,
     "perks": 31,
     "boilerplates": 44,
-    "contributors": 34
+    "contributors": 35
   },
   "resources": [
     {
@@ -25614,6 +25614,39 @@
       "section": "Contributors Wanted",
       "tokenFootprint": 145,
       "compactedTokens": 51,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-22"
+    },
+    {
+      "name": "Locale Check",
+      "category": "Localization and developer tools",
+      "description": "Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.",
+      "repo": "https://github.com/volkan-creator/locale-check",
+      "url": "https://github.com/volkan-creator/locale-check/blob/main/contributing.md",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No account or API key required for the local CLI.",
+      "freeTier": "Open source with unlimited local checks. Requires Python 3.10 or newer.",
+      "featured": false,
+      "tags": [
+        "python",
+        "localization",
+        "i18n",
+        "json",
+        "cli",
+        "good first issue"
+      ],
+      "type": "contributors",
+      "section": "Contributors Wanted",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
       "sandboxScore": 9,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,
