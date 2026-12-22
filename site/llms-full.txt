@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 718 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 719 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2844,6 +2844,16 @@
 - **URL**: https://github.com/davidvoitenko/proxy-workbench
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/proxy-workbench.html
 - **Description**: Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.
+
+### LumioUI CLI
+- **Category**: React Native UI components
+- **Pricing Model**: All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: No account or key required for the free components
+- **URL**: https://lumioui.com/docs/cli
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lumioui-cli.html
+- **Description**: Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
