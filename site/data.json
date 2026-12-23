@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-23T04:36:13.756Z",
-  "totalCount": 723,
-  "reposCount": 472,
+  "updatedAt": "2026-12-23T16:55:45.458Z",
+  "totalCount": 724,
+  "reposCount": 473,
   "facets": {
-    "repos": 472
+    "repos": 473
   },
   "counts": {
-    "aiTools": 130,
+    "aiTools": 131,
     "cliTools": 178,
     "testingQa": 82,
     "apis": 146,
@@ -4787,6 +4787,38 @@
       "section": "AI Agents & Local LLMs",
       "tokenFootprint": 215,
       "compactedTokens": 75,
+      "sandboxScore": 9.1,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-23"
+    },
+    {
+      "name": "BestMCPServers",
+      "category": "MCP Server Directory & Catalog",
+      "description": "Open, searchable directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, and VS Code, backed by a PR-driven GitHub catalog.",
+      "repo": "https://github.com/bestmcpservers/best-mcp-servers",
+      "url": "https://bestmcpservers.ai",
+      "language": "TypeScript",
+      "license": "MIT",
+      "auth": "No key required",
+      "freeTier": "100% free and open-source directory; no login required to browse or copy install configs.",
+      "featured": false,
+      "tags": [
+        "mcp",
+        "ai-agents",
+        "claude",
+        "cursor",
+        "directory"
+      ],
+      "type": "ai",
+      "section": "AI Agents & Local LLMs",
+      "tokenFootprint": 205,
+      "compactedTokens": 72,
       "sandboxScore": 9.1,
       "sandboxTier": "Zero-Leak Verified",
       "zeroLeakVerified": true,

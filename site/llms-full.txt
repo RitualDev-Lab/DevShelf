@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1209,6 +1209,16 @@
 - **URL**: https://github.com/aigovdev/aigov-core
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/aigov-core.html
 - **Description**: AIGov Core – Open-source runtime for evaluating authorization rules and recording audit evidence for agent actions. Submitted by the maintainer with AI assistance.
+
+### BestMCPServers
+- **Category**: MCP Server Directory & Catalog
+- **Pricing Model**: 100% free and open-source directory; no login required to browse or copy install configs.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: No key required
+- **URL**: https://bestmcpservers.ai
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bestmcpservers.html
+- **Description**: Open, searchable directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, and VS Code, backed by a PR-driven GitHub catalog.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
