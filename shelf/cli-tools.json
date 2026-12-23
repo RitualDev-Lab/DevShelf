@@ -2012,5 +2012,21 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "Network Doctor",
+    "category": "Network Troubleshooting",
+    "description": "Network troubleshooting CLI/TUI for Linux, macOS and Windows; selected checks make network requests and explain results in plain English with technical evidence. Update checks are optional; the separate paid diagnosis service is paused. Release attestations are not OS code signing.",
+    "repo": "https://github.com/heymaikol/network-doctor",
+    "url": "https://networkdoctor.dev",
+    "language": "Go",
+    "license": "Apache-2.0",
+    "auth": "No account or API key required for the CLI/TUI.",
+    "freeTier": "Free and open source; no subscription required to use the application.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["networking", "troubleshooting", "diagnostics", "cli", "tui", "go"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
