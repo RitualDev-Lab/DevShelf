@@ -2012,5 +2012,17 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "ads-txt-preflight",
+    "category": "Developer Utilities",
+    "description": "Compares two local ads.txt snapshots and reports missing seller records by line number before a hosting change. Runs as a Python command or as an Agent Skill for web apps, games and data sites.",
+    "repo": "https://github.com/greenham13/ads-txt-preflight",
+    "language": "Python 3.8+",
+    "license": "Custom permission in README for copying and running the tool, including on commercial sites. No open-source license declared.",
+    "auth": "None",
+    "freeTier": "Free local checks with no expiry, account, network access or usage limit.",
+    "featured": false,
+    "tags": ["ads.txt", "python", "cli", "hosting", "agent-skill"]
   }
 ]
