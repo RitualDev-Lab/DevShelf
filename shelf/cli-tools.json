@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "PhotonData",
+    "category": "Local market data",
+    "description": "Python package and CLI for keeping market data in local Parquet files and querying them with DuckDB. The linked example makes two sample price files and finds a revised close.",
+    "repo": "https://github.com/photon-research/photondata",
+    "url": "https://photonresearch.dev/photondata-snapshots",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No account is needed to run the example or query local files. Some optional data providers require their own API key.",
+    "freeTier": "MIT-licensed local software with no subscription, credit card or query quota. Optional external data feeds have their own terms.",
+    "featured": false,
+    "tags": ["python", "cli", "duckdb", "parquet", "market-data"]
   }
 ]
