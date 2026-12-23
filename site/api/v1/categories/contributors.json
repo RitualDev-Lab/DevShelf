@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-22T04:09:54.589Z",
+  "updatedAt": "2026-12-23T04:36:13.756Z",
   "slug": "contributors",
   "name": "Contributors Wanted / Up for Grabs",
-  "count": 34,
+  "count": 35,
   "items": [
     {
       "name": "Zed",
@@ -129,7 +129,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "ast-grep",
@@ -388,7 +388,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "Excalidraw",
@@ -546,7 +546,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "Chatwoot",
@@ -608,7 +608,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "Affine",
@@ -639,7 +639,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "Dub.co",
@@ -753,7 +753,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "AgentShield (Good First Issues)",
@@ -794,7 +794,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "DBShield (Good First Issues)",
@@ -835,7 +835,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "SkillPrism (Good First Issues)",
@@ -876,7 +876,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "PromptShield (Good First Issues)",
@@ -917,7 +917,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "FinePrintAI (Good First Issues)",
@@ -958,7 +958,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "mcp-builder-kit (Good First Issues)",
@@ -999,7 +999,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "Poly (Good First Issues)",
@@ -1040,7 +1040,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "Awesome AI Agent Security (Good First Issues)",
@@ -1081,7 +1081,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "BharatBox Web",
@@ -1122,7 +1122,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "TrueDraft CAD",
@@ -1158,7 +1158,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
     },
     {
       "name": "Free Model Aggregator",
@@ -1190,7 +1190,40 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-22"
+      "lastCommit": "2026-12-23"
+    },
+    {
+      "name": "Locale Check",
+      "category": "Localization and developer tools",
+      "description": "Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.",
+      "repo": "https://github.com/volkan-creator/locale-check",
+      "url": "https://github.com/volkan-creator/locale-check",
+      "language": "Python",
+      "license": "MIT",
+      "featured": false,
+      "tags": [
+        "python",
+        "localization",
+        "i18n",
+        "json",
+        "cli",
+        "good first issue"
+      ],
+      "seeking": "Python contributors to help explain type errors, summarize findings, or support piped input.",
+      "goodFirstIssues": "https://github.com/volkan-creator/locale-check/issues",
+      "type": "contributors",
+      "section": "Contributors Wanted",
+      "tokenFootprint": 155,
+      "compactedTokens": 54,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-23"
     }
   ]
 }

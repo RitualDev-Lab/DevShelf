@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 718 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2845,6 +2845,26 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/proxy-workbench.html
 - **Description**: Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.
 
+### XXF JSON Diff
+- **Category**: Developer Utilities
+- **Pricing Model**: Free without a trial period, card or subscription. The browser comparison accepts up to 2 MiB per document.
+- **License**: Proprietary (public source, no open-source license declared)
+- **Language**: TypeScript
+- **Auth**: No sign-in or API key required.
+- **URL**: https://xxf.app/tools/json-diff
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/xxf-json-diff.html
+- **Description**: Compare two JSON responses locally in a browser. Object key order is ignored, and an optional comparison mode ignores array order while preserving duplicate values.
+
+### LumioUI CLI
+- **Category**: React Native UI components
+- **Pricing Model**: All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: No account or key required for the free components
+- **URL**: https://lumioui.com/docs/cli
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lumioui-cli.html
+- **Description**: Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.
+
 ### MockForge AI
 - **Category**: Browser & E2E Testing
 - **Pricing Model**: See official site for free access and limits
@@ -3592,6 +3612,24 @@
 - **URL**: https://github.com/usermax83/note-return
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/note-return.html
 - **Description**: See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns.
+
+### XMLer
+- **Category**: Contract & Schema Testing
+- **Pricing Model**: All seven tools are free and process XML locally in the browser.
+- **Auth**: No account or API key
+- **URL**: https://xmler.com/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/xmler.html
+- **Description**: XMLer reports the line and column of XML errors such as mismatched tags and undeclared namespace prefixes. Its viewer links XPath 1.0 matches to source lines, and the editor can rename matching elements in bulk.
+
+### junit-collision-check
+- **Category**: Test report diagnostics
+- **Pricing Model**: 100% open source; local use, no service quota, trial or payment.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No account or API key required.
+- **URL**: https://github.com/sunxiuguo/junit-collision-check
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/junit-collision-check.html
+- **Description**: Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
@@ -6265,3 +6303,12 @@ This is a public Streamable...
 - **URL**: https://aryanpatelx.github.io/free-model-aggregator
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/free-model-aggregator.html
 - **Description**: Convert chat requests between OpenAI, Gemini and Anthropic formats offline in the browser or CLI. Contributors can help with request conversion, catalog validation and streaming edge cases using Node 24 and synthetic inputs.
+
+### Locale Check
+- **Category**: Localization and developer tools
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python
+- **URL**: https://github.com/volkan-creator/locale-check
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/locale-check.html
+- **Description**: Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.

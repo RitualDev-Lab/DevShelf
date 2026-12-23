@@ -366,5 +366,18 @@
     "tags": ["typescript", "nodejs", "cli", "good-first-issue", "ollama"],
     "seeking": "Contributors for request conversion, catalog validation, and streaming edge cases using Node 24 and synthetic inputs.",
     "goodFirstIssues": "https://github.com/aryanpatelx/free-model-aggregator/issues"
+  },
+  {
+    "name": "Locale Check",
+    "category": "Localization and developer tools",
+    "description": "Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.",
+    "repo": "https://github.com/volkan-creator/locale-check",
+    "url": "https://github.com/volkan-creator/locale-check",
+    "language": "Python",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["python", "localization", "i18n", "json", "cli", "good first issue"],
+    "seeking": "Python contributors to help explain type errors, summarize findings, or support piped input.",
+    "goodFirstIssues": "https://github.com/volkan-creator/locale-check/issues"
   }
 ]

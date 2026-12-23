@@ -1986,5 +1986,31 @@
     "codeSigned": false,
     "tags": ["cli", "network-diagnostics", "http", "python"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "XXF JSON Diff",
+    "category": "Developer Utilities",
+    "description": "Compare two JSON responses locally in a browser. Object key order is ignored, and an optional comparison mode ignores array order while preserving duplicate values.",
+    "repo": "https://github.com/sufaith/xxf-json-frontend-toolbox",
+    "url": "https://xxf.app/tools/json-diff",
+    "language": "TypeScript",
+    "license": "Proprietary (public source, no open-source license declared)",
+    "auth": "No sign-in or API key required.",
+    "freeTier": "Free without a trial period, card or subscription. The browser comparison accepts up to 2 MiB per document.",
+    "featured": false,
+    "tags": ["json", "diff", "api", "testing", "browser"]
+  },
+  {
+    "name": "LumioUI CLI",
+    "category": "React Native UI components",
+    "description": "Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.",
+    "repo": "https://github.com/lumioui/cli",
+    "url": "https://lumioui.com/docs/cli",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "No account or key required for the free components",
+    "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
+    "featured": false,
+    "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
   }
 ]
