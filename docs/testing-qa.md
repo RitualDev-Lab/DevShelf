@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-80_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-82_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
+[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
@@ -69,7 +69,7 @@
 | [**Loki**](https://github.com/oblador/loki) | `JavaScript` | `MIT` | Visual regression testing for Storybook stories across Chrome and Android with Git diffs. | [GitHub](https://github.com/oblador/loki) |
 | [**Lost-Pixel**](https://github.com/lost-pixel/lost-pixel) | `TypeScript` | `MIT` | Open source visual regression testing engine for Storybook, Next.js, Ladle, and standalone websites. | [GitHub](https://github.com/lost-pixel/lost-pixel) |
 
-### <a id="contract-schema-testing"></a>Contract & Schema Testing (9)
+### <a id="contract-schema-testing"></a>Contract & Schema Testing (10)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -82,6 +82,7 @@
 | [**Flight Tool-Calling Evals**](https://github.com/gusgordon/flight-itinerary-tool-calling-evals) | `JavaScript` | `MIT` | Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip. | [GitHub](https://github.com/gusgordon/flight-itinerary-tool-calling-evals) |
 | [**YAMLer**](undefined) | `` | `` | Browser-based YAML editor and YAML validator with schema checks for Docker Compose and five Kubernetes resource types. It also checks GitHub Actions job dependencies, previews fixes for duplicate keys and compares YAML files by path and value. | [GitHub](undefined) |
 | [**Note Return**](https://github.com/usermax83/note-return) | `Python` | `Apache-2.0` | See why a chapter can pass every link check yet send readers to the wrong paragraph. This local Python regression example compares a bundled XML chapter with its XHTML proof and detects 12 deliberately introduced errors, including swapped footnote returns. | [GitHub](https://github.com/usermax83/note-return) |
+| [**XMLer**](undefined) | `` | `` | XMLer reports the line and column of XML errors such as mismatched tags and undeclared namespace prefixes. Its viewer links XPath 1.0 matches to source lines, and the editor can rename matching elements in bulk. | [GitHub](undefined) |
 
 ### <a id="error-tracking-and-application-observability"></a>Error tracking and application observability (1)
 
@@ -158,6 +159,12 @@
 | [**Faker**](https://github.com/faker-js/faker) | `TypeScript` | `MIT` | Generate massive amounts of realistic mock data in Node.js and the browser for robust testing environments. | [GitHub](https://github.com/faker-js/faker) |
 | [**Mimesis**](https://github.com/lk-geimfari/mimesis) | `Python` | `MIT` | High-performance Python library for generating realistic synthetic data in a variety of locales. | [GitHub](https://github.com/lk-geimfari/mimesis) |
 | [**Bogus**](https://github.com/bchavez/Bogus) | `C#` | `MIT` | A simple and sane fake data generator for .NET languages, ported from Faker.js with fluent syntax. | [GitHub](https://github.com/bchavez/Bogus) |
+
+### <a id="test-report-diagnostics"></a>Test report diagnostics (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**junit-collision-check**](https://github.com/sunxiuguo/junit-collision-check) | `Python` | `MIT` | Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo. | [GitHub](https://github.com/sunxiuguo/junit-collision-check) |
 
 ### <a id="testing-qa-reliability"></a>Testing & QA Reliability (2)
 
