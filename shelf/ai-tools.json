@@ -1468,5 +1468,18 @@
       "rust",
       "self-hosted"
     ]
+  },
+  {
+    "name": "BestMCPServers",
+    "category": "MCP Server Directory & Catalog",
+    "description": "Open, searchable directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, and VS Code, backed by a PR-driven GitHub catalog.",
+    "repo": "https://github.com/bestmcpservers/best-mcp-servers",
+    "url": "https://bestmcpservers.ai",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% free and open-source directory; no login required to browse or copy install configs.",
+    "featured": false,
+    "tags": ["mcp", "ai-agents", "claude", "cursor", "directory"]
   }
 ]
