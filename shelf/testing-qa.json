@@ -848,5 +848,24 @@
     "freeTier": "100% open source; local use, no service quota, trial or payment.",
     "featured": false,
     "tags": ["junit", "testing", "qa", "ci", "python", "diagnostics"]
+  },
+  {
+    "name": "Prism UI Localization",
+    "repo": "https://github.com/ThamaraiselvanS2005/prism",
+    "url": "https://thamaraiselvans2005.github.io/prism",
+    "category": "Browser & E2E Testing",
+    "description": "Compare clipped and wrapped labels at larger text sizes in five languages. Check JSON translation files locally and inspect keyboard focus and axe-core findings with the desktop scanner.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "MIT-licensed local checks with no monthly quota. Website scans require Node.js and a Chromium browser.",
+    "featured": false,
+    "tags": [
+      "accessibility",
+      "localization",
+      "playwright",
+      "testing",
+      "i18n"
+    ]
   }
 ]
