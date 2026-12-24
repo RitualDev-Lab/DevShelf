@@ -1,14 +1,14 @@
 {
   "updatedAt": "2026-12-23T04:36:13.756Z",
-  "totalCount": 723,
-  "reposCount": 472,
+  "totalCount": 724,
+  "reposCount": 473,
   "facets": {
-    "repos": 472
+    "repos": 473
   },
   "counts": {
     "aiTools": 130,
     "cliTools": 178,
-    "testingQa": 82,
+    "testingQa": 83,
     "apis": 146,
     "freeCloud": 77,
     "perks": 31,
@@ -14032,6 +14032,27 @@
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
       "lastCommit": "2026-12-23"
+    },
+    {
+      "name": "Prism UI Localization",
+      "repo": "https://github.com/ThamaraiselvanS2005/prism",
+      "url": "https://thamaraiselvans2005.github.io/prism",
+      "category": "Browser & E2E Testing",
+      "description": "Compare clipped and wrapped labels at larger text sizes in five languages. Check JSON translation files locally and inspect keyboard focus and axe-core findings with the desktop scanner.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "MIT-licensed local checks with no monthly quota. Website scans require Node.js and a Chromium browser.",
+      "featured": false,
+      "tags": [
+        "accessibility",
+        "localization",
+        "playwright",
+        "testing",
+        "i18n"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability"
     },
     {
       "name": "Left Unsaid Public Site Information",
