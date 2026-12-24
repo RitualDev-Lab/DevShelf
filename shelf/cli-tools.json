@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "pdf-redaction-audit",
+    "category": "PDF Redaction & Metadata Security Auditor",
+    "description": "Zero-dependency MIT-licensed Node.js CLI that inspects PDF files locally for unapplied /Redact annotations, hidden text under black-box overlays, incremental %%EOF save history, and XMP or /Info metadata leaks.",
+    "repo": "https://github.com/pdffields/pdf-redaction-audit",
+    "url": "https://pdffields.com/pdf-redaction-checker",
+    "language": "JavaScript (Node.js)",
+    "license": "MIT",
+    "auth": "No account or key required",
+    "freeTier": "100% free and open-source under MIT with zero runtime dependencies and no usage limits.",
+    "featured": false,
+    "tags": ["pdf", "security", "redaction", "privacy", "forensics", "cli"]
   }
 ]
