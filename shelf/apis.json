@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "Tronergy Price API",
+    "category": "Finance & Crypto",
+    "description": "Returns the current price of TRON energy in TRX and its hourly history as JSON. Useful for showing what a USDT (TRC-20) transfer will cost. The prices are Tronergy's own. Reading them is free and needs no account. Renting energy is a separate paid service and is not part of this entry. We are...",
+    "url": "https://docs.tronergy.io/docs/api/pricing",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Limited per IP address, the current limits for each endpoint are in the linked documentation. No key, account or payment is needed.",
+    "https": true
   }
 ]
