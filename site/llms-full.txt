@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4806,6 +4806,14 @@ This is a public Streamable...
 - **URL**: https://a7s.ai/docs/api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/a7s-analytics-a7sai.html
 - **Description**: Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team.
+
+### SportScore API
+- **Category**: Entertainment & Media
+- **Pricing Model**: About 10,000 requests per day per IP
+- **Auth**: No Key
+- **URL**: https://sportscore.com/developers
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sportscore-api.html
+- **Description**: Live scores, fixtures, results, standings, top scorers and player stats for football, basketball, tennis and cricket as JSON. Free use needs a visible "Powered by SportScore" link.
 
 ### Supabase
 - **Category**: Databases & BaaS
