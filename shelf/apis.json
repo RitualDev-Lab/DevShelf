@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "SportScore API",
+    "category": "Entertainment & Media",
+    "description": "Live scores, fixtures, results, standings, top scorers and player stats for football, basketball, tennis and cricket as JSON. Free use needs a visible \"Powered by SportScore\" link.",
+    "url": "https://sportscore.com/developers",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "About 10,000 requests per day per IP",
+    "https": true
   }
 ]
