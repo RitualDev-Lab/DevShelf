@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4806,6 +4806,14 @@ This is a public Streamable...
 - **URL**: https://a7s.ai/docs/api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/a7s-analytics-a7sai.html
 - **Description**: Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team.
+
+### NextReset API
+- **Category**: Public AI quota-reset data for developers
+- **Pricing Model**: Free read-only access; no published numeric quota. Cache responses for at least 5 minutes and respect rate limits.
+- **Auth**: No key required
+- **URL**: https://nextreset.org
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/nextreset-api.html
+- **Description**: Public read-only JSON snapshots of Codex and Google Antigravity reset status, history and source evidence for developer dashboards and alerts. The linked repo provides Codex open data and local MCP tools; no personal account data is exposed.
 
 ### Supabase
 - **Category**: Databases & BaaS

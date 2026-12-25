@@ -1596,5 +1596,16 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "NextReset API",
+    "category": "Public AI quota-reset data for developers",
+    "description": "Public read-only JSON snapshots of Codex and Google Antigravity reset status, history and source evidence for developer dashboards and alerts. The linked repo provides Codex open data and local MCP tools; no personal account data is exposed.",
+    "url": "https://nextreset.org",
+    "auth": "No key required",
+    "cors": "Yes",
+    "rateLimit": "Free read-only access; no published numeric quota. Cache responses for at least 5 minutes and respect rate limits.",
+    "https": true,
+    "tags": ["codex", "antigravity", "quota-reset", "developer-api", "open-data"]
   }
 ]
