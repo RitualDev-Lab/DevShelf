@@ -2012,5 +2012,26 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "Matlack for Claude",
+    "category": "CLI & Developer Productivity",
+    "description": "A Claude Code plugin for drafting proposals, quotes, and PDF signature requests with Matlack. It connects to Matlack’s hosted MCP server to check document status and opens Matlack for the user to confirm each send.",
+    "repo": "https://github.com/ankurmans/matlack-claude-plugin",
+    "url": "https://matlack.io/",
+    "language": "Claude Code plugin, Markdown skills and JSON manifests",
+    "license": "MIT",
+    "featured": false,
+    "auth": "Matlack account. Connect the hosted server through OAuth in supported Claude clients.",
+    "freeTier": "The plugin is free and open source. The hosted Matlack service has a free plan with monthly sending limits and optional paid plans.",
+    "nativeBinary": false,
+    "installDocsUrl": "https://github.com/ankurmans/matlack-claude-plugin#setup",
+    "installDocsLabel": "Plugin setup",
+    "tags": [
+      "claude-code",
+      "proposals",
+      "e-signatures",
+      "mcp"
+    ]
   }
 ]
