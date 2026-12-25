@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -4806,6 +4806,14 @@ This is a public Streamable...
 - **URL**: https://a7s.ai/docs/api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/a7s-analytics-a7sai.html
 - **Description**: Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team.
+
+### DeedArc Public API
+- **Category**: Finance & Crypto
+- **Pricing Model**: Free guest access; current usage guidance is on the official documentation page.
+- **Auth**: No Key
+- **URL**: https://deedarc.com/rest-api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/deedarc-public-api.html
+- **Description**: Free guest API for indicative UK bridging finance quotes, scenario calculations and DeedArc contact support.
 
 ### Supabase
 - **Category**: Databases & BaaS

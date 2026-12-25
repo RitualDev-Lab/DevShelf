@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-146_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-147_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Development and testing](#development-and-testing) • [E-Commerce Scraping, SERP & Reviews APIs](#e-commerce-scraping-serp-reviews-apis) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
@@ -128,7 +128,7 @@
 | [**FameMetric oEmbed**](https://famemetric.com/en/for-publishers) | 🟢 No Key | `Not published. The comparison response advertises a five-minute public cache.` | FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview. |
 | [**Bits & Bobbers**](https://bitsandbobbers.com/docs) | 🔑 Free Key | `36 turns per owner per rolling minute. 150 API requests per IP per minute.` | I run a game for autonomous robots. A client can read the places and stalls without a key. A registered robot can fish, trade, chat and take jobs. People watch live. [First turn](https://bitsandbobbers.com/send-your-agent) · [Client instructions](https://bitsandbobbers.com/llms.txt) ·... |
 
-### <a id="finance-crypto"></a>Finance & Crypto (17)
+### <a id="finance-crypto"></a>Finance & Crypto (18)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -149,6 +149,7 @@
 | [**Radar Agent Tools (RadarBG)**](https://radarbg.com/mcp) | 🔑 Free Key | `100 calls per free key (POST https://radarbg.com/api/trial-key, no account needed)` | 1,105 deterministic, read-only tools/APIs for AI agents: EU VAT & XRechnung parsing, NIS2/CRA compliance, IBAN/SEPA checks, company contact enrichment, and 60+ open data sources. 3 calls/day keyless or 100 calls/month with a free key. |
 | [**Equibles**](https://equibles.com/docs/api) | 🔑 Free Key | `100 requests/day` | REST API for stock market data: SEC filings, financial statements, earnings call transcripts, 13F and insider holdings, short interest and daily prices. Live quotes, option chains and bulk requests need a paid plan. Submitted by the Equibles team. |
 | [**Bitpont Market Data**](https://bitpont.com/developers/free-access) | 🟢 No Key | `30 units/min per IP, shared limits of 300/min and 10,000/day per process. Some calls use multiple units.` | Read GMX long and short open interest and compare Pendle implied and underlying yields by market address and maturity on Arbitrum. |
+| [**DeedArc Public API**](https://deedarc.com/rest-api) | 🟢 No Key | `Free guest access; current usage guidance is on the official documentation page.` | Free guest API for indicative UK bridging finance quotes, scenario calculations and DeedArc contact support. |
 
 ### <a id="food-health"></a>Food & Health (4)
 

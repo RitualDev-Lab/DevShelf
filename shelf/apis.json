@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "DeedArc Public API",
+    "category": "Finance & Crypto",
+    "description": "Free guest API for indicative UK bridging finance quotes, scenario calculations and DeedArc contact support.",
+    "url": "https://deedarc.com/rest-api",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "Free guest access; current usage guidance is on the official documentation page.",
+    "https": true
   }
 ]
