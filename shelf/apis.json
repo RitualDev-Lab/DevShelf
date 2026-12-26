@@ -1483,6 +1483,16 @@
     "https": true
   },
   {
+    "name": "Inola Decider",
+    "url": "https://inola.ai/docs/models/decider/",
+    "category": "AI & Machine Learning",
+    "description": "Fast model API that reads a document and answers your questions about it, each answer with a probability and with the probability that the document does not hold the answer. Free plan, no card.",
+    "auth": "Free API Key",
+    "cors": "No",
+    "rateLimit": "Free plan: up to 30,000 documents a month in batch, 15,000 real-time",
+    "https": true
+  },
+  {
     "name": "TidalFrame AI Demo API",
     "category": "Development and testing",
     "description": "Compare JSON results for two booking plans that both assign 1,840 passengers, but only one gives two travelers the same seat. Two other read-only simulations cover stock splits and security prioritization.",
