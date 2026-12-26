@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2864,6 +2864,16 @@
 - **URL**: https://lumioui.com/docs/cli
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lumioui-cli.html
 - **Description**: Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.
+
+### Network Doctor
+- **Category**: Network Troubleshooting
+- **Pricing Model**: Free and open source; no subscription required to use the application.
+- **License**: Apache-2.0
+- **Language**: Go
+- **Auth**: No account or API key required for the CLI/TUI.
+- **URL**: https://networkdoctor.dev
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/network-doctor.html
+- **Description**: Network troubleshooting CLI/TUI for Linux, macOS and Windows; selected checks make network requests and explain results in plain English with technical evidence. Update checks are optional; the separate paid diagnosis service is paused. Release attestations are not OS code signing.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
