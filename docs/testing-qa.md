@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-82_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-83_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
+[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Server-Sent Events replay and reconnect testing](#server-sent-events-replay-and-reconnect-testing) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
@@ -145,6 +145,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Treseko Community**](https://github.com/treseko/treseko-platform) | `Python (FastAPI), TypeScript` | `AGPL-3.0-or-later` | Self-hosted test management for teams to organize test cases, suites, manual and API executions, evidence, and reports. Treseko Community is open source under AGPL-3.0-or-later. | [GitHub](https://github.com/treseko/treseko-platform) |
+
+### <a id="server-sent-events-replay-and-reconnect-testing"></a>Server-Sent Events replay and reconnect testing (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**SSE Tape**](https://github.com/anlan666/sse-tape) | `JavaScript (Node.js 20+ and browser)` | `MIT` | Replay a saved SSE response on localhost, cut the connection at a chosen event and test resume with Last-Event-ID. The browser inspector highlights missing or repeated IDs with built-in stream fixtures. | [GitHub](https://github.com/anlan666/sse-tape) |
 
 ### <a id="technical-seo-ai-bot-release-testing"></a>Technical SEO & AI-Bot Release Testing (1)
 

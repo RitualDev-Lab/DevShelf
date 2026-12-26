@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3630,6 +3630,16 @@
 - **URL**: https://github.com/sunxiuguo/junit-collision-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/junit-collision-check.html
 - **Description**: Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.
+
+### SSE Tape
+- **Category**: Server-Sent Events replay and reconnect testing
+- **Pricing Model**: Fully open source. Local replay and browser inspection are free with no service quota.
+- **License**: MIT
+- **Language**: JavaScript (Node.js 20+ and browser)
+- **Auth**: No account or API key required
+- **URL**: https://anlan666.github.io/sse-tape
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sse-tape.html
+- **Description**: Replay a saved SSE response on localhost, cut the connection at a chosen event and test resume with Last-Event-ID. The browser inspector highlights missing or repeated IDs with built-in stream fixtures.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
