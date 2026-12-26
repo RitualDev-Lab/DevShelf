@@ -848,5 +848,18 @@
     "freeTier": "100% open source; local use, no service quota, trial or payment.",
     "featured": false,
     "tags": ["junit", "testing", "qa", "ci", "python", "diagnostics"]
+  },
+  {
+    "name": "Blind Fate",
+    "category": "Stateful regression testing and replay",
+    "description": "Blind Fate is a Python state kernel that replays stored observations to check rule changes. It compares each result and event against the saved history, so a test can catch an alarm firing too early even when the final state matches.",
+    "repo": "https://github.com/evilpeach1/blind-fate",
+    "url": "https://github.com/evilpeach1/blind-fate/blob/main/readme.md",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "Fully open source under the MIT license. Runs locally without a subscription or hosted service.",
+    "featured": false,
+    "tags": ["python", "replay", "regression-testing", "sqlite", "state-management"]
   }
 ]

@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3630,6 +3630,16 @@
 - **URL**: https://github.com/sunxiuguo/junit-collision-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/junit-collision-check.html
 - **Description**: Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.
+
+### Blind Fate
+- **Category**: Stateful regression testing and replay
+- **Pricing Model**: Fully open source under the MIT license. Runs locally without a subscription or hosted service.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No account or API key required.
+- **URL**: https://github.com/evilpeach1/blind-fate/blob/main/readme.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/blind-fate.html
+- **Description**: Blind Fate is a Python state kernel that replays stored observations to check rule changes. It compares each result and event against the saved history, so a test can catch an alarm firing too early even when the final state matches.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
