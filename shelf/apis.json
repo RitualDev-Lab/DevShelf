@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "TovaHub VPS Deposit Options",
+    "category": "Finance & Crypto",
+    "description": "Our free TovaHub API lists supported networks, token addresses and decimals for USDC, USDT and USDG deposits to a VPS account. GET https://tovahub.com/api/v1/deposits shows which networks are available without issuing a deposit address or placing an order.",
+    "url": "https://tovahub.com/docs/api/get_deposit_options/",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "120 requests per minute per IP per server process, shared across the HTTP API. Respect Retry-After on HTTP 429.",
+    "https": true
   }
 ]
