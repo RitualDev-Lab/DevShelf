@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2864,6 +2864,16 @@
 - **URL**: https://lumioui.com/docs/cli
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lumioui-cli.html
 - **Description**: Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.
+
+### ads-txt-preflight
+- **Category**: Developer Utilities
+- **Pricing Model**: Free local checks with no expiry, account, network access or usage limit.
+- **License**: Custom permission in README for copying and running the tool, including on commercial sites. No open-source license declared.
+- **Language**: Python 3.8+
+- **Auth**: None
+- **URL**: https://github.com/greenham13/ads-txt-preflight
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/ads-txt-preflight.html
+- **Description**: Compares two local ads.txt snapshots and reports missing seller records by line number before a hosting change. Runs as a Python command or as an Agent Skill for web apps, games and data sites.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
