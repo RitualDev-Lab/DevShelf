@@ -848,5 +848,18 @@
     "freeTier": "100% open source; local use, no service quota, trial or payment.",
     "featured": false,
     "tags": ["junit", "testing", "qa", "ci", "python", "diagnostics"]
+  },
+  {
+    "name": "SSE Tape",
+    "category": "Server-Sent Events replay and reconnect testing",
+    "description": "Replay a saved SSE response on localhost, cut the connection at a chosen event and test resume with Last-Event-ID. The browser inspector highlights missing or repeated IDs with built-in stream fixtures.",
+    "repo": "https://github.com/anlan666/sse-tape",
+    "url": "https://anlan666.github.io/sse-tape",
+    "language": "JavaScript (Node.js 20+ and browser)",
+    "license": "MIT",
+    "auth": "No account or API key required",
+    "freeTier": "Fully open source. Local replay and browser inspection are free with no service quota.",
+    "featured": false,
+    "tags": ["sse", "server-sent-events", "testing", "streaming", "nodejs"]
   }
 ]
