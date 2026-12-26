@@ -1946,7 +1946,7 @@
   {
     "name": "VPN Builder",
     "category": "Cloudflare deployment utilities",
-    "description": "Create your own VPN for free in 4 simple steps. No coding, rented servers or paid VPN subscription; connect compatible devices with a QR code. Open-source for Windows, macOS and Linux. Requires Cloudflare and Gcore accounts, subject to provider limits. System proxy by default; optional TUN.",
+    "description": "Set up your own VPN in four steps with a free open-source app for Windows, macOS and Linux, then scan a QR code on a compatible phone. Cloudflare and Gcore accounts, quotas and terms apply, including Cloudflare’s written permission rule for providing VPN or proxy services.",
     "repo": "https://github.com/nikitea/vpn-builder",
     "url": "https://nikitea.github.io/vpn-builder/en",
     "language": "TypeScript",
