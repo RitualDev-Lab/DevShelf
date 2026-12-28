@@ -379,5 +379,16 @@
     "tags": ["python", "localization", "i18n", "json", "cli", "good first issue"],
     "seeking": "Python contributors to help explain type errors, summarize findings, or support piped input.",
     "goodFirstIssues": "https://github.com/volkan-creator/locale-check/issues"
+  },
+  {
+    "name": "WinHarbor",
+    "repo": "https://github.com/AtsukiMC/WinHarbor",
+    "url": "https://winharbor.hikariserver.com/",
+    "category": "Linux Desktop & Compatibility",
+    "description": "GTK desktop app and CLI for opening local Linux files in compatible Windows applications through Wine.",
+    "seeking": "GTK accessibility, error messages, and Linux desktop integration tests",
+    "goodFirstIssues": "https://github.com/AtsukiMC/WinHarbor/labels/good%20first%20issue",
+    "language": "Python",
+    "license": "MIT"
   }
 ]
