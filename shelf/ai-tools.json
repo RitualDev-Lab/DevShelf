@@ -1469,4 +1469,18 @@
       "self-hosted"
     ]
   }
+,
+  {
+    "name": "DIYPets",
+    "category": "MCP server / desktop companion",
+    "description": "Desktop mascot built in Rust with a native MCP server that lets agents customize it; bring your own mascot or use the built-in one.",
+    "repo": "https://github.com/smresponsibilities/diypets",
+    "url": "https://diypets.com",
+    "language": "Rust",
+    "license": "MIT",
+    "auth": "No account or API key required for local use.",
+    "freeTier": "Open source under MIT; runs locally with no subscription.",
+    "featured": false,
+    "tags": ["mcp", "desktop-pet", "rust", "open-source", "self-hosted"]
+  }
 ]
