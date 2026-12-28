@@ -1,2016 +1,2650 @@
 [
-  {
-    "name": "FinePrint AI",
-    "repo": "https://github.com/RitualDev-Lab/FinePrintAI",
-    "category": "Developer Utilities",
-    "description": "In-memory legal contract, lease, and NDA scanner grading risk A-F with automated attorney-grade redline amendments.",
-    "language": "TypeScript / Python",
-    "license": "Proprietary / Community",
-    "featured": true,
-    "goodFirstIssues": "https://github.com/RitualDev-Lab/FinePrintAI/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"],
-    "firstParty": true,
-    "editorialNote": "RitualDev Studio First-Party / Affiliated Project"
-  },
-  {
-    "name": "lazygit",
-    "repo": "https://github.com/jesseduffield/lazygit",
-    "category": "Git & Version Control",
-    "description": "Simple, fast terminal UI for git commands with interactive rebasing and visual diff navigation.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/jesseduffield/lazygit/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "ripgrep",
-    "repo": "https://github.com/BurntSushi/ripgrep",
-    "category": "Terminal & Search",
-    "description": "Ultra-fast line-oriented search tool that recursively searches directories for a regex pattern while respecting gitignore.",
-    "language": "Rust",
-    "license": "MIT / UNLICENSE",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/BurntSushi/ripgrep/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "eza",
-    "repo": "https://github.com/eza-community/eza",
-    "category": "Terminal & Shell",
-    "description": "A modern, maintained replacement for ls with colors, git status integration, icons, and tree views.",
-    "language": "Rust",
-    "license": "EUPL-1.2",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/eza-community/eza/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "fzf",
-    "repo": "https://github.com/junegunn/fzf",
-    "category": "Terminal & Shell",
-    "description": "General-purpose command-line fuzzy finder with blazing speed and interactive shell bindings.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/junegunn/fzf/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "agent-browser",
-    "repo": "https://github.com/vercel-labs/agent-browser",
-    "category": "Developer Tools",
-    "description": "Open-source browser automation CLI for AI agents, with a fast Rust core and Node.js fallback for navigation, forms, screenshots, and structured page interaction.",
-    "language": "Rust / TypeScript",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/vercel-labs/agent-browser/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "bat",
-    "repo": "https://github.com/sharkdp/bat",
-    "category": "Terminal & Shell",
-    "description": "Cat clone with syntax highlighting and Git integration for dozens of programming languages.",
-    "language": "Rust",
-    "license": "MIT / Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/sharkdp/bat/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "delta",
-    "repo": "https://github.com/dandavison/delta",
-    "category": "Git & Version Control",
-    "description": "A syntax-highlighting pager for git, diff, and grep output with side-by-side views and line numbers.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/dandavison/delta/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "hyperfine",
-    "repo": "https://github.com/sharkdp/hyperfine",
-    "category": "Benchmarking & Performance",
-    "description": "Command-line benchmarking tool with statistical analysis, warmup runs, and parametric sweeps.",
-    "language": "Rust",
-    "license": "MIT / Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/sharkdp/hyperfine/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "tldr",
-    "repo": "https://github.com/tldr-pages/tldr",
-    "category": "Developer Tools",
-    "description": "Collaborative, simplified community man pages focusing on practical, real-world command examples.",
-    "language": "Markdown",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/tldr-pages/tldr/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "dust",
-    "repo": "https://github.com/bootandy/dust",
-    "category": "Disk & Storage",
-    "description": "A more intuitive version of du in Rust providing instant visual disk usage breakdown in terminal.",
-    "language": "Rust",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/bootandy/dust/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "procs",
-    "repo": "https://github.com/dalance/procs",
-    "category": "System & Process Monitoring",
-    "description": "A modern replacement for ps with color highlighting, multi-column search, and process tree view.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/dalance/procs/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "bottom",
-    "repo": "https://github.com/ClementTsang/bottom",
-    "category": "System & Process Monitoring",
-    "description": "Cross-platform graphical process and system monitor with customizable terminal charts and widgets.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/ClementTsang/bottom/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "curlie",
-    "repo": "https://github.com/rs/curlie",
-    "category": "HTTP & Network",
-    "description": "The power of curl with the ease of use and human-friendly terminal output of HTTPie.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/rs/curlie/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "Starship",
-    "repo": "https://github.com/starship/starship",
-    "category": "Terminal & Shell",
-    "description": "The minimal, blazing-fast, and infinitely customizable cross-shell prompt for any shell (Bash, Zsh, Fish, PowerShell).",
-    "language": "Rust",
-    "license": "ISC",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/starship/starship/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "zoxide",
-    "repo": "https://github.com/ajeetdsouza/zoxide",
-    "category": "Terminal Navigation",
-    "description": "Smarter cd command inspired by z and autojump: learns your navigation habits to jump to directories in fewer keystrokes.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/ajeetdsouza/zoxide/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "gh-dash",
-    "repo": "https://github.com/dlvhdr/gh-dash",
-    "category": "GitHub Workflow & TUI",
-    "description": "Beautiful terminal user interface dashboard extension for GitHub CLI to manage pull requests and issues effortlessly.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/dlvhdr/gh-dash/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "HTTPie",
-    "repo": "https://github.com/httpie/cli",
-    "category": "HTTP & Network",
-    "description": "Modern, user-friendly command-line HTTP client for API debugging with clean JSON formatting, colorized output, and sessions.",
-    "language": "Python",
-    "license": "BSD-3-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/httpie/cli/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "fd",
-    "repo": "https://github.com/sharkdp/fd",
-    "category": "Terminal & Search",
-    "description": "A simple, fast, and user-friendly alternative to find with intuitive syntax and colorized terminal output.",
-    "language": "Rust",
-    "license": "Apache-2.0 / MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/sharkdp/fd/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "btop",
-    "repo": "https://github.com/aristocratos/btop",
-    "category": "OS & Hardware Utilities",
-    "description": "Resource monitor that shows usage and stats for processor, memory, disks, network, and processes with responsive graphs.",
-    "language": "C++",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/aristocratos/btop/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "k9s",
-    "repo": "https://github.com/derailed/k9s",
-    "category": "DevOps & Containers",
-    "description": "Kubernetes CLI to manage your clusters in style, observe real-time events, and troubleshoot workloads.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/derailed/k9s/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "act",
-    "repo": "https://github.com/nektos/act",
-    "category": "DevOps & Containers",
-    "description": "Run your GitHub Actions locally inside Docker containers for fast, offline CI/CD pipeline iteration.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/nektos/act/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "duf",
-    "repo": "https://github.com/muesli/duf",
-    "category": "OS & Hardware Utilities",
-    "description": "Disk Usage/Free utility, a colorful and user-friendly modern replacement for df.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/muesli/duf/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "tokei",
-    "repo": "https://github.com/XAMPPRocky/tokei",
-    "category": "Terminal & Shell",
-    "description": "Blazingly fast CLI utility that counts code, lines, comments, and blank spaces across hundreds of programming languages.",
-    "language": "Rust",
-    "license": "MIT / Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/XAMPPRocky/tokei/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "xh",
-    "repo": "https://github.com/ducaale/xh",
-    "category": "HTTP & Network",
-    "description": "Friendly and fast tool for sending HTTP requests with intuitive syntax, colorized output, and native curl translation.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/ducaale/xh/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "doggo",
-    "repo": "https://github.com/mr-karan/doggo",
-    "category": "HTTP & Network",
-    "description": "Modern command-line DNS client with colorful output, support for DoH, DoT, and DNSCrypt protocols.",
-    "language": "Go",
-    "license": "GPL-3.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/mr-karan/doggo/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "fx",
-    "repo": "https://github.com/antonmedv/fx",
-    "category": "Terminal & Shell",
-    "description": "Terminal JSON viewer and interactive streaming processor supporting JavaScript, Python, and Ruby one-liners.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/antonmedv/fx/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "jless",
-    "repo": "https://github.com/PaulJuliusMartinez/jless",
-    "category": "Terminal & Shell",
-    "description": "Command-line JSON viewer designed for reading, exploring, and querying JSON objects with Vim-style navigation.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/PaulJuliusMartinez/jless/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "lazysql",
-    "repo": "https://github.com/jorgerojas26/lazysql",
-    "category": "Database & SQL",
-    "description": "Cross-platform terminal UI database management tool for PostgreSQL, MySQL, and SQLite.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/jorgerojas26/lazysql/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "gum",
-    "repo": "https://github.com/charmbracelet/gum",
-    "category": "Terminal & Shell",
-    "description": "A tool for glamorous shell scripts with interactive prompts, file pickers, filters, and spin animations.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/charmbracelet/gum/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "vhs",
-    "repo": "https://github.com/charmbracelet/vhs",
-    "category": "Terminal & Shell",
-    "description": "Write terminal GIFs as code, automatically testing and generating high-resolution recordings for documentation.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/charmbracelet/vhs/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "glow",
-    "repo": "https://github.com/charmbracelet/glow",
-    "category": "Terminal & Shell",
-    "description": "Terminal-based markdown reader designed for reading documentation directly in the shell with beautiful formatting.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/charmbracelet/glow/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "dive",
-    "repo": "https://github.com/wagoodman/dive",
-    "category": "DevOps & Containers",
-    "description": "Tool for exploring a Docker image, layer contents, and discovering ways to shrink your image size.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/wagoodman/dive/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "lazydocker",
-    "repo": "https://github.com/jesseduffield/lazydocker",
-    "category": "DevOps & Containers",
-    "description": "A simple terminal UI for both Docker and docker-compose, written in Go with the gocui library.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/jesseduffield/lazydocker/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "usql",
-    "repo": "https://github.com/xo/usql",
-    "category": "Database & SQL",
-    "description": "Universal command-line interface for PostgreSQL, MySQL, SQLite, Oracle, ClickHouse, and 20+ database systems.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/xo/usql/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "gping",
-    "repo": "https://github.com/orf/gping",
-    "category": "HTTP & Network",
-    "description": "Ping, but with a live line graph rendering network latency trends right inside your terminal.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/orf/gping/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "bandwhich",
-    "repo": "https://github.com/imsnif/bandwhich",
-    "category": "HTTP & Network",
-    "description": "Terminal bandwidth utilization tool that sniffs network packets to determine process bandwidth usage.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/imsnif/bandwhich/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "choose",
-    "repo": "https://github.com/theryangeary/choose",
-    "category": "Terminal & Shell",
-    "description": "Human-friendly, fast alternative to cut and awk with intuitive zero-indexed field selection.",
-    "language": "Rust",
-    "license": "GPL-3.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/theryangeary/choose/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "sd",
-    "repo": "https://github.com/chmln/sd",
-    "category": "Terminal & Search",
-    "description": "Intuitive find & replace CLI, modern replacement for sed with regex and smart case support.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/chmln/sd/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "mcfly",
-    "repo": "https://github.com/cantino/mcfly",
-    "category": "Terminal & Shell",
-    "description": "Neural network-powered shell history search that prioritizes commands by directory context and exit status.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/cantino/mcfly/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "yazi",
-    "repo": "https://github.com/sxyazi/yazi",
-    "category": "Terminal & Shell",
-    "description": "Blazingly fast terminal file manager written in Rust, based on async I/O with image preview support.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/sxyazi/yazi/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "helix",
-    "repo": "https://github.com/helix-editor/helix",
-    "category": "Developer Tools",
-    "description": "Post-modern modal text editor built in Rust with built-in Language Server Protocol (LSP) and Tree-sitter syntax highlighting.",
-    "language": "Rust",
-    "license": "MPL-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/helix-editor/helix/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "zellij",
-    "repo": "https://github.com/zellij-org/zellij",
-    "category": "Terminal & Shell",
-    "description": "A terminal workspace and multiplexer with batteries included, floating panes, and WebAssembly plugin system.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/zellij-org/zellij/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "nnn",
-    "repo": "https://github.com/jarun/nnn",
-    "category": "Terminal & Shell",
-    "description": "Tiny, lightning-fast terminal file manager with disk usage analyzer, batch renamer, and app launcher.",
-    "language": "C",
-    "license": "BSD-2-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/jarun/nnn/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "ranger",
-    "repo": "https://github.com/ranger/ranger",
-    "category": "Terminal & Shell",
-    "description": "VIM-inspired console file manager with multi-column display and automatic file preview.",
-    "language": "Python",
-    "license": "GPL-3.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/ranger/ranger/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "broot",
-    "repo": "https://github.com/Canop/broot",
-    "category": "Terminal & Shell",
-    "description": "A new way to see and navigate directory trees, find files, and launch commands quickly.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/Canop/broot/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "superfile",
-    "repo": "https://github.com/yorukot/superfile",
-    "category": "Terminal & Shell",
-    "description": "Fancy and modern terminal file manager with sleek UI, file previews, and keyboard navigation.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/yorukot/superfile/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "htop",
-    "repo": "https://github.com/htop-dev/htop",
-    "category": "OS & Hardware Utilities",
-    "description": "Interactive cross-platform process viewer with colorful meters and process tree view.",
-    "language": "C",
-    "license": "GPL-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/htop-dev/htop/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "glances",
-    "repo": "https://github.com/nicolargo/glances",
-    "category": "OS & Hardware Utilities",
-    "description": "Cross-platform system monitoring tool with web interface and REST API export.",
-    "language": "Python",
-    "license": "LGPL-3.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/nicolargo/glances/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "fastfetch",
-    "repo": "https://github.com/fastfetch-cli/fastfetch",
-    "category": "OS & Hardware Utilities",
-    "description": "Neofetch-like tool for fetching system information and displaying it prettily, written in pure C.",
-    "language": "C",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/fastfetch-cli/fastfetch/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "ncdu",
-    "repo": "https://code.blicky.net/yorhel/ncdu",
-    "category": "OS & Hardware Utilities",
-    "description": "Disk usage analyzer with an ncurses interface, designed to find space hogs on remote servers.",
-    "language": "C",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://code.blicky.net/yorhel/ncdu",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"],
-    "status": "Needs Maintenance"
-  },
-  {
-    "name": "gdu",
-    "repo": "https://github.com/dundee/gdu",
-    "category": "OS & Hardware Utilities",
-    "description": "Fast console disk usage analyzer with console GUI written in Go, specifically optimized for SSDs.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/dundee/gdu/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "curl",
-    "url": "https://curl.se/",
-    "repo": "https://github.com/curl/curl",
-    "category": "HTTP & Network",
-    "description": "Command-line tool and library for transferring data with URLs, supporting HTTP, HTTPS, FTP, and many other protocols.",
-    "language": "C",
-    "license": "curl",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/curl/curl/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "aria2",
-    "repo": "https://github.com/aria2/aria2",
-    "category": "HTTP & Network",
-    "description": "Ultra-fast multi-protocol and multi-source command-line download utility (HTTP, HTTPS, FTP, BitTorrent).",
-    "language": "C++",
-    "license": "GPL-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/aria2/aria2/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "croc",
-    "repo": "https://github.com/schollz/croc",
-    "category": "HTTP & Network",
-    "description": "Easily and securely send files or folders between any two computers using relay and end-to-end encryption.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/schollz/croc/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "magic-wormhole",
-    "repo": "https://github.com/magic-wormhole/magic-wormhole",
-    "category": "HTTP & Network",
-    "description": "Securely get things from one computer to another using short, human-pronounceable one-time codes.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/magic-wormhole/magic-wormhole/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "trippy",
-    "repo": "https://github.com/fujiapple852/trippy",
-    "category": "HTTP & Network",
-    "description": "A network diagnostic tool combining the functionality of traceroute and ping with interactive TUI.",
-    "language": "Rust",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/fujiapple852/trippy/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "mitmproxy",
-    "repo": "https://github.com/mitmproxy/mitmproxy",
-    "category": "HTTP & Network",
-    "description": "An interactive, SSL-capable intercepting HTTP proxy for penetration testers and software developers.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/mitmproxy/mitmproxy/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "websocat",
-    "repo": "https://github.com/vi/websocat",
-    "category": "HTTP & Network",
-    "description": "Command-line client for WebSockets, like netcat or curl for ws:// and wss:// endpoints.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/vi/websocat/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "grpcurl",
-    "repo": "https://github.com/fullstorydev/grpcurl",
-    "category": "HTTP & Network",
-    "description": "Like cURL, but for gRPC: command-line tool that lets you interact with gRPC servers via reflection.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/fullstorydev/grpcurl/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "gh",
-    "repo": "https://github.com/cli/cli",
-    "category": "Git & Version Control",
-    "description": "GitHub's official command line tool to manage pull requests, issues, releases, and repository workflows.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": true,
-    "goodFirstIssues": "https://github.com/cli/cli/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "glab",
-    "repo": "https://gitlab.com/gitlab-org/cli",
-    "category": "Git & Version Control",
-    "description": "GitLab's official open source CLI tool bringing GitLab features directly to your terminal.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://gitlab.com/gitlab-org/cli/-/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "git-cliff",
-    "repo": "https://github.com/orhun/git-cliff",
-    "category": "Git & Version Control",
-    "description": "Highly customizable changelog generator based on conventional commits and Git history.",
-    "language": "Rust",
-    "license": "Apache-2.0 / MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/orhun/git-cliff/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "onefetch",
-    "repo": "https://github.com/o2sh/onefetch",
-    "category": "Git & Version Control",
-    "description": "Git repository summary information tool written in Rust that displays project stats directly in terminal.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/o2sh/onefetch/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "gitleaks",
-    "repo": "https://github.com/gitleaks/gitleaks",
-    "category": "Git & Version Control",
-    "description": "Protect and discover secrets & sensitive data like passwords, API keys, and tokens in git repositories.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/gitleaks/gitleaks/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "trufflehog",
-    "repo": "https://github.com/trufflesecurity/trufflehog",
-    "category": "Git & Version Control",
-    "description": "Find leaked credentials and secrets across git commit history, filesystems, and S3 buckets.",
-    "language": "Go",
-    "license": "AGPL-3.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/trufflesecurity/trufflehog/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "osv-scanner",
-    "repo": "https://github.com/google/osv-scanner",
-    "category": "DevOps & Containers",
-    "description": "Vulnerability scanner written in Go that checks your dependencies against the Open Source Vulnerability database.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/google/osv-scanner/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "tmux",
-    "repo": "https://github.com/tmux/tmux",
-    "category": "Terminal & Shell",
-    "description": "Terminal multiplexer that lets you switch easily between several programs in one terminal and detach sessions.",
-    "language": "C",
-    "license": "ISC",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/tmux/tmux/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "atuin",
-    "repo": "https://github.com/atuinsh/atuin",
-    "category": "Terminal & Shell",
-    "description": "Magical shell history sync and search tool with SQLite database backing and end-to-end encryption.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/atuinsh/atuin/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "thefuck",
-    "repo": "https://github.com/nvbn/thefuck",
-    "category": "Terminal & Shell",
-    "description": "Magnificent app that corrects errors in your previous console commands automatically.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/nvbn/thefuck/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "direnv",
-    "repo": "https://github.com/direnv/direnv",
-    "category": "Terminal & Shell",
-    "description": "Unclutter your .profile by loading and unloading environment variables depending on the current directory.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/direnv/direnv/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "mise",
-    "repo": "https://github.com/jdx/mise",
-    "category": "Developer Tools",
-    "description": "Front-end to your dev environment: polyglot runtime executor, environment variable manager, and task runner.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/jdx/mise/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "asdf-vm",
-    "repo": "https://github.com/asdf-vm/asdf",
-    "category": "Developer Tools",
-    "description": "Multiple runtime version manager with a single CLI and unified configuration for Node.js, Python, Ruby, and more.",
-    "language": "Shell",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/asdf-vm/asdf/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "pnpm",
-    "repo": "https://github.com/pnpm/pnpm",
-    "category": "Developer Tools",
-    "description": "Fast, disk space efficient package manager using hard links and content-addressable storage.",
-    "language": "TypeScript",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/pnpm/pnpm/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "bun",
-    "repo": "https://github.com/oven-sh/bun",
-    "category": "Developer Tools",
-    "description": "Incredibly fast JavaScript and TypeScript runtime, bundler, test runner, and package manager written in Zig.",
-    "language": "Zig / C++",
-    "license": "MIT",
-    "featured": true,
-    "goodFirstIssues": "https://github.com/oven-sh/bun/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "deno",
-    "repo": "https://github.com/denoland/deno",
-    "category": "Developer Tools",
-    "description": "Secure runtime for JavaScript and TypeScript with built-in web standards and package management.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/denoland/deno/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "jq",
-    "repo": "https://github.com/jqlang/jq",
-    "category": "Terminal & Search",
-    "description": "Command-line JSON processor: flexible, lightweight, and powerful slice, filter, and map utility.",
-    "language": "C",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/jqlang/jq/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "yq",
-    "repo": "https://github.com/mikefarah/yq",
-    "category": "Terminal & Search",
-    "description": "Portable command-line YAML, JSON, XML, CSV, and properties processor written in Go.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/mikefarah/yq/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "miller",
-    "repo": "https://github.com/johnkerl/miller",
-    "category": "Terminal & Search",
-    "description": "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and JSON.",
-    "language": "Go",
-    "license": "BSD-2-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/johnkerl/miller/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "csvkit",
-    "repo": "https://github.com/wireservice/csvkit",
-    "category": "Terminal & Search",
-    "description": "A suite of command-line tools for converting to and working with CSV, the king of tabular formats.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/wireservice/csvkit/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "pandoc",
-    "repo": "https://github.com/jgm/pandoc",
-    "category": "Developer Tools",
-    "description": "Universal markup converter that translates between Markdown, LaTeX, HTML, PDF, Docx, and 40+ formats.",
-    "language": "Haskell",
-    "license": "GPL-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/jgm/pandoc/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "typos-cli",
-    "repo": "https://github.com/crate-ci/typos",
-    "category": "Developer Tools",
-    "description": "Source code spell checker that finds and corrects typos in source code with low false positives.",
-    "language": "Rust",
-    "license": "Apache-2.0 / MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/crate-ci/typos/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "vale",
-    "repo": "https://github.com/errata-ai/vale",
-    "category": "Developer Tools",
-    "description": "Syntax-aware linter for prose and documentation supporting Google, Microsoft, and custom style guides.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/errata-ai/vale/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "RowSafe",
-    "repo": "https://github.com/rowsafe/rowsafe",
-    "url": "https://rowsafe.sh",
-    "category": "Database & SQL",
-    "description": "Apache-2.0 PostgreSQL CLI and MCP tools for health diagnostics and tuning, plus a Linux server agent for backups to your own storage, recovery checkpoints and weekly restore tests.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false
-  },
-  {
-    "name": "pgcli",
-    "repo": "https://github.com/dbcli/pgcli",
-    "category": "Database & SQL",
-    "description": "Postgres CLI with auto-completion and syntax highlighting, table formatting, and smart completions.",
-    "language": "Python",
-    "license": "BSD-3-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/dbcli/pgcli/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "mycli",
-    "repo": "https://github.com/dbcli/mycli",
-    "category": "Database & SQL",
-    "description": "A terminal client for MySQL, MariaDB, and Percona with auto-completion and syntax highlighting.",
-    "language": "Python",
-    "license": "BSD-3-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/dbcli/mycli/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "iredis",
-    "repo": "https://github.com/laixintao/iredis",
-    "category": "Database & SQL",
-    "description": "A terminal client for Redis with auto-completion and syntax highlighting, command suggestions, and hints.",
-    "language": "Python",
-    "license": "BSD-3-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/laixintao/iredis/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "litecli",
-    "repo": "https://github.com/dbcli/litecli",
-    "category": "Database & SQL",
-    "description": "CLI for SQLite databases with auto-completion and syntax highlighting.",
-    "language": "Python",
-    "license": "BSD-3-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/dbcli/litecli/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "stern",
-    "repo": "https://github.com/stern/stern",
-    "category": "DevOps & Containers",
-    "description": "Multi pod and container log tailing for Kubernetes with regex filtering and color-coded stream output.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/stern/stern/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "kubectx",
-    "repo": "https://github.com/ahmetb/kubectx",
-    "category": "DevOps & Containers",
-    "description": "Faster way to switch between clusters and namespaces in kubectl with fuzzy search integration.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/ahmetb/kubectx/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "helm",
-    "repo": "https://github.com/helm/helm",
-    "category": "DevOps & Containers",
-    "description": "The package manager for Kubernetes: define, install, and upgrade complex Kubernetes applications.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/helm/helm/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "kustomize",
-    "repo": "https://github.com/kubernetes-sigs/kustomize",
-    "category": "DevOps & Containers",
-    "description": "Customization of Kubernetes YAML configurations without templates, using patch layers and overlays.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/kubernetes-sigs/kustomize/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "minikube",
-    "repo": "https://github.com/kubernetes/minikube",
-    "category": "DevOps & Containers",
-    "description": "Run Kubernetes locally on Windows, macOS, and Linux with automated cluster provisioning.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/kubernetes/minikube/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "kind",
-    "repo": "https://github.com/kubernetes-sigs/kind",
-    "category": "DevOps & Containers",
-    "description": "Kubernetes IN Docker: tool for running local Kubernetes clusters using Docker container nodes.",
-    "language": "Go",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/kubernetes-sigs/kind/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "dasel",
-    "repo": "https://github.com/TomWright/dasel",
-    "category": "Terminal & Search",
-    "description": "Query and update data structures using selectors from the command line across JSON, YAML, TOML, and XML.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/TomWright/dasel/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "zenith",
-    "repo": "https://github.com/bvaisvil/zenith",
-    "category": "OS & Hardware Utilities",
-    "description": "Terminal system monitor with zooming, historical graphs, process trees, and disk/network I/O tracking.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/bvaisvil/zenith/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "diskonaut",
-    "repo": "https://github.com/imsnif/diskonaut",
-    "category": "OS & Hardware Utilities",
-    "description": "Terminal visual disk space navigator that visually maps out filesystems to locate large directories.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/imsnif/diskonaut/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "ctop",
-    "repo": "https://github.com/bcicen/ctop",
-    "category": "DevOps & Containers",
-    "description": "Top-like interface for container metrics, real-time memory and CPU consumption for Docker and Kubernetes.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/bcicen/ctop/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "speedtest-cli",
-    "repo": "https://github.com/sivel/speedtest-cli",
-    "category": "HTTP & Network",
-    "description": "Command line interface for testing internet bandwidth using speedtest.net servers without flash/browser.",
-    "language": "Python",
-    "license": "Apache-2.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/sivel/speedtest-cli/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "git-sizer",
-    "repo": "https://github.com/github/git-sizer",
-    "category": "Git & Version Control",
-    "description": "Compute various size metrics for a Git repository to detect large files, bloated commits, or excessive branches.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/github/git-sizer/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "cz-cli",
-    "repo": "https://github.com/commitizen/cz-cli",
-    "category": "Git & Version Control",
-    "description": "The commitizen command line utility that prompts developers for conventional commit messages.",
-    "language": "JavaScript",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/commitizen/cz-cli/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "volta",
-    "repo": "https://github.com/volta-cli/volta",
-    "category": "Developer Tools",
-    "description": "The hassle-free JavaScript tool manager that automatically switches Node.js and package manager versions per project.",
-    "language": "Rust",
-    "license": "BSD-2-Clause",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/volta-cli/volta/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "q",
-    "repo": "https://github.com/harelba/q",
-    "category": "Terminal & Search",
-    "description": "Execute SQL-like queries directly on CSV, TSV, and tabular text files without loading into a database.",
-    "language": "Python",
-    "license": "GPL-3.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/harelba/q/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "lf",
-    "repo": "https://github.com/gokcehan/lf",
-    "category": "Terminal & Shell",
-    "description": "Terminal file manager written in Go, heavily inspired by ranger with faster startup and server/client architecture.",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/gokcehan/lf/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "inxi",
-    "repo": "https://github.com/smxi/inxi",
-    "category": "OS & Hardware Utilities",
-    "description": "Full featured CLI system information tool designed for troubleshooting hardware and system configurations.",
-    "language": "Perl",
-    "license": "GPL-3.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/smxi/inxi/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "Codex Quota Overlay",
-    "repo": "https://github.com/cpys/codex-quota-overlay",
-    "category": "Dev Utilities & Libraries",
-    "description": "An independent, open-source Codex Desktop companion for Windows and macOS. It displays quota limits, reset times, and reset credits, with a local Quota Center for pace and history. I am a maintainer of this independent project; it is not affiliated with or endorsed by OpenAI.",
-    "language": "JavaScript / Electron, with C# and Swift native helpers",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Web Performance Budget Gate",
-    "repo": "https://github.com/edilec/web-performance-budget-gate",
-    "category": "CLI & Developer Productivity",
-    "description": "Offline Node.js CLI that checks captured Lighthouse JSON against declared route-level performance budgets and reports a completed budget failure. It does not run Lighthouse or measure a live page.",
-    "language": "JavaScript (Node.js 22+)",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Hyperconsciousness",
-    "repo": "https://github.com/louis030195/hyperconsciousness",
-    "category": "CLI & Developer Productivity",
-    "description": "Developer-alpha encrypted, append-only knowledge store with a Rust CLI and MCP server. Developers can sync signed records across devices and give agents scoped, expiring access to notes.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Image Format Readiness",
-    "repo": "https://github.com/edilec/image-format-readiness",
-    "category": "CLI & Developer Productivity",
-    "description": "Offline Node.js CLI that checks exported HTML and local image files for declared dimensions, aspect ratio, alternative text, loading declarations, pinned format policy, and byte budgets. It reports pass, fail, or incomplete evidence; it does not optimize images or test live browser compatibility.",
-    "language": "JavaScript (Node.js 22+)",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Docs Link Integrity Checker",
-    "repo": "https://github.com/edilec/docs-link-integrity-checker",
-    "category": "CLI & Developer Productivity",
-    "description": "Offline Node.js CLI that checks Markdown and HTML links, local targets and anchors inside a bounded documentation root. It never fetches external URLs; without an imported status for them, the report stays incomplete rather than passing silently.",
-    "language": "JavaScript (Node.js 22+)",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "OpenAPI Example Validator",
-    "repo": "https://github.com/edilec/openapi-example-validator",
-    "category": "CLI & Developer Productivity",
-    "description": "Offline Node.js CLI that checks examples in local JSON OpenAPI 3.0 and 3.1 descriptions against the schema for their operation and media type. It reports unsupported checks as incomplete instead of treating them as a pass.",
-    "language": "JavaScript (Node.js 22+)",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "OrkasVideoStudio",
-    "repo": "https://github.com/Orkas-AI/Orkas-VideoStudio",
-    "category": "CLI & Developer Productivity",
-    "description": "Local-first TypeScript CLI and MCP toolkit for coding agents to compose, edit, and assemble videos from editable plan.json timelines. Core editing and transcription need no API keys; optional generation features use your own provider keys.",
-    "language": "TypeScript",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Shipvela publishing plugin and skills",
-    "repo": "https://github.com/stefanautomateed/shipvela-codex",
-    "category": "CLI & Developer Productivity",
-    "description": "MIT-licensed publishing skills and MCP client configuration for coding agents to stage website files, review deployments, and track status. Enables direct website publishing from agent workflows without requiring code generation or a self-hosted server.",
-    "language": "Markdown, JSON, CLI",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "LeanFPS",
-    "repo": "https://github.com/Jamailar/leanfps",
-    "url": "https://leanfps.com",
-    "category": "OS & Hardware Utilities",
-    "description": "Open-source Windows performance utility built in Rust and egui. Features game detection, ETW FPS recording, safe tweak undo, and crash recovery without modifying game files.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "securityWarning": "[UNVERIFIED BINARY - UNSIGNED]"
-  },
-  {
-    "name": "Solaris Dev Shop",
-    "repo": "https://github.com/Shaisolaris/solaris-dev-shop",
-    "category": "Dev Utilities & Libraries",
-    "description": "Free MIT skill library. A deterministic Python router assigns one accountable lead and, when needed, supporting specialist skills. It does not start agents, call a model, or require an account.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false,
-    "status": "Needs Maintenance"
-  },
-  {
-    "name": "DateParser Kotlin",
-    "repo": "https://github.com/Alox1d/dateparser-kotlin",
-    "category": "Dev Utilities & Libraries",
-    "description": "MIT Kotlin Multiplatform library for offline natural-language date and time parsing in Russian and English. Published Android (API 26+), JVM and iOS variants resolve supported phrases against an explicit reference time and timezone for use in task/reminder forms.",
-    "language": "Kotlin Multiplatform, kotlinx-datetime",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "ClonePeek",
-    "repo": "https://github.com/harshitethic/clonepeek",
-    "category": "CLI & Developer Productivity",
-    "description": "Read-only Python CLI and GitHub Action that inventories first-run repository execution hooks (npm scripts, VS Code tasks, devcontainers, and MCP process settings) and generates review reports without executing project code.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Bubo",
-    "repo": "https://github.com/mountainowl/bubo",
-    "category": "CLI & Developer Productivity",
-    "description": "Bubo is a self-hosted AI code reviewer for GitHub pull requests and GitLab merge requests. It runs with an operator-chosen LLM, posts evidence-backed inline findings, and provides auditable quality, governance, provenance, cost, and ROI data.",
-    "language": "Python",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "StoneSVN",
-    "repo": "https://github.com/firzen/StoneSVN",
-    "category": "CLI & Developer Productivity",
-    "description": "MIT-licensed SVN desktop client for Windows, macOS and Linux, developed from OrcaSVN. It helps developers switch working copies, review diffs, choose files/directories to commit and shelve selected text hunks through the locally installed SVN CLI.",
-    "language": "Rust, Vue 3, TypeScript, Tauri 2",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "vhr-bench",
-    "repo": "https://github.com/vpshostreview/vhr-vps-benchmark",
-    "category": "CLI & Developer Productivity",
-    "description": "Single MIT-licensed Bash script that benchmarks a Linux server in about a minute with sysbench CPU and memory tests and fio 4k random read and write IOPS. It asks before installing sysbench or fio and sends nothing anywhere unless you pass an upload token.",
-    "language": "Bash",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/vpshostreview/vhr-vps-benchmark/issues"
-  },
-  {
-    "name": "Flisk",
-    "repo": "https://github.com/flisk-sh/flisk",
-    "category": "DevOps & Infrastructure",
-    "description": "Generate and run your whole tech stack without the setup pain. One command from empty folder to running stack.",
-    "language": "TypeScript",
-    "license": "MIT",
-    "featured": false,
-    "statusTags": ["No Card Required", "100% Free"],
-    "goodFirstIssues": "https://github.com/flisk-sh/flisk/issues"
-  },
-  {
-    "name": "Cloady MCP",
-    "repo": "https://github.com/Cloady/cloady-mcp",
-    "category": "CLI & Developer Productivity",
-    "description": "An open-source MCP server that lets compatible AI coding assistants deploy and manage Cloady applications and databases, inspect logs, and work with hosting resources through the Cloady API. The npm package runs locally over stdio and authenticates with the developer's Cloady API token.",
-    "language": "TypeScript, Node.js 20+, Model Context Protocol SDK; npm package `@cloady/mcp`.",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Kilobat CLI",
-    "repo": "https://github.com/seifip/kilobat-cli",
-    "category": "CLI & Developer Productivity",
-    "description": "I built Kilobat CLI for macOS network monitoring and diagnostics, with an interactive terminal interface, JSON output and a local MCP server for agents. The GPL-licensed CLI is a separate project from the proprietary desktop app.",
-    "language": "Swift",
-    "license": "GPL-3.0-only",
-    "featured": false
-  },
-  {
-    "name": "mcp-builder-kit",
-    "repo": "https://github.com/RitualDev-Lab/mcp-builder-kit",
-    "category": "Developer Toolkits & MCP",
-    "description": "Production toolkit and scaffolding engine for Model Context Protocol (MCP) servers. Generates typed TypeScript and FastMCP Python servers, converts OpenAPI specs into tools, and includes a live testing studio.",
-    "language": "TypeScript",
-    "license": "Apache-2.0",
-    "featured": true,
-    "firstParty": true,
-    "editorialNote": "RitualDev Studio First-Party / Affiliated Project"
-  },
-  {
-    "name": "FastMCP",
-    "repo": "https://github.com/jlowin/fastmcp",
-    "category": "Developer Toolkits & MCP",
-    "description": "High-level, idiomatic Python framework for building Model Context Protocol servers. Features fast decorator-based tool definitions, automatic Pydantic schema validation, and stdio/SSE transport support.",
-    "language": "Python",
-    "license": "Apache-2.0",
-    "featured": false
-  },
-  {
-    "name": "Stagehand",
-    "repo": "https://github.com/browserbase/stagehand",
-    "category": "Automation & Browser Testing",
-    "description": "AI-powered web browsing automation SDK built on Playwright. Uses natural language commands (act, extract, observe) to interact with dynamic web applications without brittle XPath or CSS selector scripts.",
-    "language": "TypeScript",
-    "license": "MIT",
-    "featured": false
-  },
-  {
-    "name": "Crawlee",
-    "repo": "https://github.com/apify/crawlee",
-    "category": "Web Scraping & Crawling",
-    "description": "Scalable web scraping and browser automation library for Node.js and Python. Handles automatic proxy rotation, request queuing, headless Playwright/Puppeteer rendering, and session fingerprint evasion.",
-    "language": "TypeScript / JavaScript",
-    "license": "Apache-2.0",
-    "featured": false
-  },
-  {
-    "name": "E2B Code Interpreter",
-    "repo": "https://github.com/e2b-dev/E2B",
-    "category": "Sandboxing & Cloud Execution",
-    "description": "Secure cloud sandboxing platform designed specifically for autonomous AI agents. Spawns isolated, microVM execution environments in milliseconds to run untrusted agent code, charts, and shell commands safely.",
-    "language": "Python / TypeScript",
-    "license": "Apache-2.0",
-    "featured": false
-  },
-  {
-    "name": "Akii: SEO & AI Search Optimizer",
-    "category": "CLI & Developer Productivity",
-    "description": "A free Claude Code plugin that audits sites, checks links, plans content and creates JSON-LD. It runs in the Claude Code terminal on macOS and Linux.",
-    "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
-    "language": "Claude Code plugin, Markdown skills and agents, Bash hooks, JSON manifests",
-    "license": "MIT",
-    "featured": false,
-    "installNote": "To install the plugin, open Claude Code and run these as two separate commands:",
-    "installCommands": [
-      "/plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
-      "/plugin install akii-seo-ai-search-optimizer@akii"
-    ],
-    "installDocsUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer#installation",
-    "installDocsLabel": "Official installation instructions"
-  },
-  {
-    "name": "uv",
-    "repo": "https://github.com/astral-sh/uv",
-    "category": "Package Management & Runtimes",
-    "description": "Extremely fast Python package installer and resolver written in Rust, 10-100x faster than pip.",
-    "language": "Rust",
-    "license": "Apache-2.0 / MIT",
-    "featured": true,
-    "goodFirstIssues": "https://github.com/astral-sh/uv/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "DuckDB",
-    "repo": "https://github.com/duckdb/duckdb",
-    "category": "Database & SQL",
-    "description": "High-performance analytical in-process SQL database management system designed for fast OLAP queries.",
-    "language": "C++",
-    "license": "MIT",
-    "featured": true,
-    "goodFirstIssues": "https://github.com/duckdb/duckdb/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "just",
-    "repo": "https://github.com/casey/just",
-    "category": "Build & Task Automation",
-    "description": "Handy, modern command runner to save and run project-specific recipes without make syntax quirks.",
-    "language": "Rust",
-    "license": "CC0-1.0",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/casey/just/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "difftastic",
-    "repo": "https://github.com/Wilfred/difftastic",
-    "category": "Git & Version Control",
-    "description": "Syntax-aware diff tool that compares files based on their syntax tree using tree-sitter rather than line-by-line.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/Wilfred/difftastic/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"]
-  },
-  {
-    "name": "Wix to Notion Reference Connector",
-    "category": "Wix and Notion workflow reference",
-    "description": "MIT Python CLI reference for mapping Wix enquiry payloads into Notion, with durable-queue recovery and a synthetic local demo. Live-provider delivery is unverified; server-side configuration is required.",
-    "repo": "https://github.com/dragonacademy4/wix-notion-reference",
-    "language": "Python 3.11+; Linux/macOS (POSIX locking)",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["wix", "notion", "python", "workflow", "reference"]
-  },
-  {
-    "name": "Nexus Shell",
-    "repo": "https://github.com/viewer12/Nexus-Shell-Releases",
-    "category": "DevOps & Infrastructure",
-    "description": "Native SSH workspace for managing Linux servers from Mac, iPhone and iPad. Basic Mac SSH is free for personal, non-commercial use. Pro adds SFTP, Docker management and server monitoring on Mac.",
-    "language": "Swift",
-    "license": "Proprietary",
-    "nativeBinary": true,
-    "codeSigned": true,
-    "freeTierLimits": "Basic SSH on the Mac website build is available for personal, non-commercial use. Pro features and commercial use require a license.",
-    "installCommand": "brew install --cask viewer12/tap/nexus-shell",
-    "installNote": "Website build for Apple Silicon on macOS 14.2 or later.",
-    "installDocsUrl": "https://nexusshell.app/en/",
-    "installDocsLabel": "Nexus Shell downloads and edition details"
-  },
-  {
-    "name": "BrandShield",
-    "category": "Free Domain, RDAP, USPTO Trademark & Typosquatting CLI",
-    "description": "100% free, zero-paywall CLI and web tool that checks domain availability across 78+ TLDs via IANA RDAP, scans USPTO trademarks, verifies social/package handles, and detects 28-variant typosquatting domains.",
-    "repo": "https://github.com/zcoldwater/brandshield-cli",
-    "url": "https://brand-checker.appwrite.network",
-    "language": "JavaScript",
-    "license": "MIT",
-    "featured": false,
-    "tags": [
-      "domain",
-      "rdap",
-      "dns",
-      "trademark",
-      "typosquatting",
-      "cli",
-      "osint",
-      "security",
-      "free"
-    ]
-  },
-  {
-    "name": "Qorx CLI",
-    "category": "Local source-code retrieval",
-    "description": "Qorx builds a local index of a workspace and returns matching source lines with filenames and line numbers. Developers can use the Rust CLI to inspect a small evidence pack before passing code to an AI tool.",
-    "repo": "https://github.com/bbrainfuckk/qorx",
-    "url": "https://github.com/bbrainfuckk/qorx/blob/main/docs/install.md",
-    "language": "Rust",
-    "license": "AGPL-3.0-only",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "tags": ["rust", "cli", "code search"],
-    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
-  },
-  {
-    "name": "WebDecoy Node SDK",
-    "category": "TypeScript library for testing local bot-detection rules",
-    "description": "This MIT-licensed SDK lets Node.js developers test local tripwires and rate limits without an API key. The repository includes a runnable Express playground and examples for comparing rule decisions in monitor and enforce modes.",
-    "repo": "https://github.com/webdecoy/node",
-    "url": "https://webdecoy.com/product/sdks",
-    "language": "TypeScript / Node.js",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["nodejs", "typescript", "middleware", "bot-detection", "express"]
-  },
-  {
-    "name": "Vertov CLI",
-    "category": "Screen recordings from the terminal",
-    "description": "A zero-dependency Node CLI for Vertov. List screen recordings, copy their share links, or open the browser recorder. It works with the AGPL self-hosted server or the hosted service and authenticates with a workspace API key.",
-    "repo": "https://github.com/ankurmans/vertov-screen-recorder",
-    "url": "https://github.com/ankurmans/vertov-screen-recorder/tree/main/cli",
-    "language": "JavaScript (Node.js 18+)",
-    "license": "AGPL-3.0",
-    "featured": false,
-    "tags": ["cli", "screen-recording", "video", "developer-utilities"]
-  },
-  {
-    "name": "Poly Cloud Remote Cache",
-    "category": "Build Tools & Monorepo Caching",
-    "description": "High-throughput remote artifact caching and distributed task cache service for Poly polyglot monorepos with content-addressable storage and multi-tier quotas.",
-    "repo": "https://github.com/RitualDev-Lab/poly-cloud-api",
-    "url": "https://github.com/RitualDev-Lab/poly-cloud-api",
-    "language": "TypeScript / Node.js",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["monorepo", "remote-cache", "build-system", "cli", "caching"]
-  },
-  {
-    "name": "FlashLane",
-    "category": "OS Utilities & System Flashing",
-    "description": "Universal high-speed bootable ISO and IMG USB writer with native Rust engine, verify checksums, and built-in PXE network boot server.",
-    "repo": "https://github.com/RitualDev-Lab/FlashLane",
-    "url": "https://github.com/RitualDev-Lab/FlashLane",
-    "language": "TypeScript / Rust",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["usb-flasher", "bootable-usb", "system-utility", "iso-writer", "cross-platform"]
-  },
-  {
-    "name": "FCaptcha",
-    "category": "Self-hosted CAPTCHA verification for web developers",
-    "description": "FCaptcha is an MIT-licensed verifier for web forms. The Docker install and runnable Next.js, Hono, FastAPI, and Supabase examples show how to verify a form token on a developer-controlled backend.",
-    "repo": "https://github.com/webdecoy/fcaptcha",
-    "url": "https://docs.webdecoy.com/fcaptcha",
-    "language": "Go, JavaScript / Node.js",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["captcha", "self-hosted", "docker", "developer-tools"]
-  },
-  {
-    "name": "Agenterm",
-    "category": "Remote Terminal MCP",
-    "description": "A self-hostable MCP server for temporary remote terminal troubleshooting with an existing AI agent. The target user runs one invitation command to download and start the Rust CLI, approves access, and can see commands and output or disconnect.",
-    "repo": "https://github.com/heming9/agenterm",
-    "url": "https://agenterm.net",
-    "language": "Go server, Rust CLI",
-    "license": "Apache-2.0",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "tags": ["mcp", "remote-terminal", "self-hosted", "troubleshooting", "rust", "go"],
-    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
-  },
-  {
-    "name": "TheoremOS",
-    "category": "Lean 4 verification and research replay",
-    "description": "TheoremOS is a Linux CLI and workbench for reviewing mathematical proof attempts and checking each original statement with Lean 4. Its preset replay runs a failed candidate and a repair on the same pinned Lean toolchain without a model key.",
-    "repo": "https://github.com/huggingmath/theorem-os",
-    "url": "https://github.com/huggingmath/theorem-os/blob/main/readme_en.md",
-    "language": "TypeScript / Bun",
-    "license": "AGPL-3.0-only",
-    "featured": false,
-    "tags": ["lean4", "formal-verification", "reproducibility", "theorem-proving"]
-  },
-  {
-    "name": "Migration Redirect Guard",
-    "category": "Website migration redirect validation",
-    "description": "Dependency-free Node.js CLI that checks explicit old-to-new URL mappings, records redirect paths as JSON, and fails CI when destinations differ. Includes a GitHub Actions workflow for migration checks.",
-    "repo": "https://github.com/abhinavm27/migration-redirect-guard",
-    "language": "JavaScript / Node.js 22+",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["redirects", "website-migration", "cli", "testing", "github-actions"]
-  },
-  {
-    "name": "EverythingConnect",
-    "category": "Local agent tool gateway",
-    "description": "Local tool gateway exposing ConnectIR definitions through CLI, MCP, ACP and OpenAPI, with dry runs and receipts. Native installers are published; the macOS build script uses ad-hoc signing and notarization is not established.",
-    "repo": "https://github.com/jiangxingfan1-coder/everythingconnect",
-    "url": "https://everythingconnect.pages.dev",
-    "language": "TypeScript / Node.js",
-    "license": "Apache-2.0",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "tags": ["mcp", "cli", "acp", "openapi", "local-tools"],
-    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
-  },
-  {
-    "name": "Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)",
-    "category": "TypeScript SDK for the Hyperliquid REST and WebSocket APIs",
-    "description": "MIT-licensed Node.js and TypeScript SDK for the Hyperliquid API, with typed REST and WebSocket clients, built-in request signing for orders and transfers, and automatic WebSocket reconnect and resubscribe. Runs in Node.js, Bun, Deno, Cloudflare Workers and the browser, with runnable examples and...",
-    "repo": "https://github.com/sieblyio/hyperliquid-api",
-    "url": "https://siebly.io/sdk/hyperliquid/javascript",
-    "language": "TypeScript / Node.js",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["hyperliquid", "typescript", "nodejs", "sdk", "websocket", "api-client"]
-  },
-  {
-    "name": "TokenDefrag",
-    "category": "Coding-agent context and token measurement",
-    "description": "Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it, with an opt-in live mode and offline savings estimates. A paired mock eval sent 37.3% fewer prompt tokens; real-session savings are estimates, not measured bills.",
-    "repo": "https://github.com/yuseferi/token-defrag",
-    "language": "Go",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["cli", "claude-code", "opencode", "token-usage", "cost-estimation"]
-  },
-  {
-    "name": "Siebly Bybit JavaScript SDK (bybit-api)",
-    "category": "TypeScript SDK for the Bybit V5 REST and WebSocket APIs",
-    "description": "MIT-licensed Node.js and TypeScript SDK for the Bybit V5 API, with typed REST, WebSocket and WebSocket API clients, built-in request signing and automatic WebSocket reconnect and resubscribe. Runs in Node.js and the browser, with runnable examples and testnet support.",
-    "repo": "https://github.com/sieblyio/bybit-api",
-    "url": "https://siebly.io/sdk/bybit/javascript",
-    "language": "TypeScript / Node.js",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["bybit", "typescript", "nodejs", "sdk", "websocket", "api-client"]
-  },
-  {
-    "name": "MCP Env Presence",
-    "category": "Developer Utilities",
-    "description": "Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library.",
-    "repo": "https://github.com/cooldk/kunavo-examples",
-    "url": "https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence",
-    "language": "Python 3.9+",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["python", "cli", "environment-variables", "debugging", "offline"]
-  },
-  {
-    "name": "Poly",
-    "category": "Build Tools & Monorepo Caching",
-    "description": "Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution.",
-    "repo": "https://github.com/RitualDev-Lab/poly",
-    "url": "https://poly.ritualdev.in",
-    "language": "TypeScript / Node.js",
-    "license": "MIT",
-    "featured": true,
-    "tags": ["monorepo", "polyglot", "cli", "build-system", "mcp", "remote-cache"]
-  },
-  {
-    "name": "Work Address Agent Tracker",
-    "category": "Coding-agent session tracking",
-    "description": "An open-source CLI that records supported Claude Code and Codex session activity. It sends records to the Work Address dashboard so teams can report coding-agent time separately from human project hours.",
-    "repo": "https://github.com/work-address/dashboard",
-    "url": "https://github.com/work-address/dashboard/tree/main/packages/agent-tracker",
-    "language": "TypeScript / Node.js",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["cli", "coding agents", "claude code", "codex", "time tracking"]
-  },
-  {
-    "name": "Event JSON-LD Checker",
-    "category": "Structured data command-line checker",
-    "description": "A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.",
-    "repo": "https://github.com/rrishijain/event-jsonld-checker",
-    "language": "JavaScript / Node.js",
-    "license": "MIT",
-    "featured": false,
-    "tags": ["json-ld", "schema-org", "event", "cli", "nodejs"]
-  },
-  {
-    "name": "Azure Bill Check",
-    "category": "Cloud cost analysis",
-    "description": "Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.",
-    "repo": "https://github.com/bgwinanature/azure-bill-check",
-    "language": "Python",
-    "license": "MIT",
-    "auth": "None",
-    "freeTier": "Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.",
-    "featured": false,
-    "tags": ["azure", "finops", "focus", "csv", "python"]
-  },
-  {
-    "name": "Depyore",
-    "category": "Dependency recovery and reproducibility",
-    "description": "Restore an old Python or Node.js checkout using a known-good date or an existing npm lockfile. Depyore creates a separate recovery environment, can run a check you choose, and writes a JSON report.",
-    "repo": "https://github.com/uniqueopensource/depyore",
-    "language": "Python 3.11+ with uv; Node.js and npm for Node projects",
-    "license": "MIT",
-    "auth": "No account or API key required for public dependencies.",
-    "freeTier": "Free and open source under MIT; runs locally without a paid service.",
-    "featured": false,
-    "tags": ["dependency-recovery", "python", "nodejs", "npm", "uv", "cli", "reproducibility"]
-  },
-  {
-    "name": "Stack Credits",
-    "category": "Cloud cost planning",
-    "description": "Match npm and Python dependencies to startup credit programs locally. The CLI groups repeated providers, links to their official terms and flags billing questions before you count savings.",
-    "repo": "https://github.com/fliclabs/creditable-mcp/tree/main/plugins/stack-credits",
-    "url": "https://creditable.vc/startup-credits-by-stack",
-    "language": "JavaScript (Node.js 22+)",
-    "license": "MIT",
-    "auth": "No key or account required",
-    "freeTier": "Free offline scans of up to 24 files per run, 512 KiB per file and 2 MiB total. No usage quota. MIT code. The catalog credits startupcredits.fyi under CC BY 4.0. Providers determine eligibility separately.",
-    "featured": false,
-    "tags": ["npm", "python", "finops", "cli", "startup-credits"]
-  },
-  {
-    "name": "Qilivo",
-    "category": "Browser-based developer utilities",
-    "description": "Qilivo is an open-source collection of browser utilities for comparing JSON responses, formatting data and inspecting file metadata locally without uploading files.",
-    "repo": "https://github.com/qilivo/qilivo",
-    "url": "https://qilivo.com",
-    "language": "TypeScript, Astro, Web browser",
-    "license": "MIT",
-    "auth": "No account or API key required",
-    "freeTier": "Free and open source. No subscription or usage quota. Four tools require local setup.",
-    "featured": false,
-    "tags": ["json", "diff", "csv", "metadata", "typescript", "browser"]
-  },
-  {
-    "name": "Grok University CN – Bilingual MP4 tools",
-    "category": "Video localization",
-    "description": "Builds dual-audio MP4 files from a screencast, timed cues and separate voice recordings. Checks the original video and audio packets and timestamps so viewers can compare both narrations against the same footage.",
-    "repo": "https://github.com/jordanxjason08-ironman/grok-university-cn",
-    "url": "https://github.com/jordanxjason08-ironman/grok-university-cn/tree/main/tools/video",
-    "language": "Python 3.12, FFmpeg",
-    "license": "Apache-2.0",
-    "auth": "No key required",
-    "freeTier": "Unlimited local processing with your own media and voice recordings.",
-    "featured": false,
-    "tags": ["ffmpeg", "python", "captions", "dubbing"]
-  },
-  {
-    "name": "MaxGrowth AI Crawler & robots.txt Audit CLI",
-    "category": "AI Search & robots.txt Auditing CLI",
-    "description": "Zero-dependency Python 3 CLI and free companion web checker to audit robots.txt access for 10+ AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Bytespider) plus llms.txt and sitemap.xml readiness. Maintained by MaxGrowth.ai (Beijing PocketAIGC Tech).",
-    "repo": "https://github.com/pocketaigc/ai-crawler-robots-audit",
-    "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
-    "language": "Python",
-    "license": "MIT",
-    "auth": "No key required",
-    "freeTier": "100% open-source MIT CLI and permanent free no-signup web checker",
-    "featured": false,
-    "tags": ["seo", "geo", "robots-txt", "llms-txt", "ai-crawlers", "python", "cli"]
-  },
-  {
-    "name": "NeoMundi Evidence Verify",
-    "category": "Offline AI evidence verification",
-    "description": "Python CLI that verifies archived AI evidence, detached attestations, and OpenTimestamps proof bindings offline. No API key is required.",
-    "repo": "https://github.com/neomundi-io/neomundi-evidence-gateway",
-    "url": "https://pypi.org/project/neomundi-evidence-verify",
-    "language": "Python",
-    "license": "Apache-2.0",
-    "auth": "No key required for the CLI",
-    "freeTier": "Open-source local package, without a service quota.",
-    "featured": false,
-    "tags": ["cli", "auditing", "evidence", "verification", "python"]
-  },
-  {
-    "name": "Codex OSS Starter",
-    "category": "Markdown link review",
-    "description": "This offline Python CLI compares folders, commits or staged edits to flag working Markdown links that now land on the wrong instructions. Try `python3 demo.py` to see two Setup sections swap places (submitted by the maintainer with AI assistance).",
-    "repo": "https://github.com/dioexodus99/codex-oss-starter",
-    "language": "Python",
-    "license": "MIT",
-    "auth": "None",
-    "freeTier": "Fully open source, no quotas or paid services required.",
-    "featured": false,
-    "tags": ["markdown", "documentation", "git", "link-checker", "python", "cli"]
-  },
-  {
-    "name": "CRAGate — EU CRA & BSI TR-03183-2 Release Gate",
-    "category": "EU CRA & SBOM Compliance CI/CD",
-    "description": "Open-source MIT GitHub Action and npm CLI (npx cragate-cli) that validates CycloneDX/SPDX SBOMs against BSI TR-03183-2 v2.1.0, checks OSV.dev and CISA KEV advisories, and outputs SARIF 2.1.0 for EU CRA Art. 14 readiness.",
-    "repo": "https://github.com/mikolajgolowski/cragate-action",
-    "url": "https://cragate.techrelis.com",
-    "language": "JavaScript / Node.js",
-    "license": "MIT",
-    "auth": "No key required",
-    "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
-    "featured": false,
-    "tags": ["sbom", "cra", "security", "ci-cd", "github-action", "cli"]
-  },
-  {
-    "name": "IAP Break-Even",
-    "category": "Web-based developer utility for subscription app economics",
-    "description": "A browser-based TypeScript model for app developers to forecast cash payback, subscription churn and AI token costs. The English calculator exports a 24-month CSV, and the full dashboard supports offline use.",
-    "repo": "https://github.com/dot1226/iap-break-even",
-    "url": "https://dot1226.github.io/iap-break-even/payback",
-    "language": "TypeScript",
-    "license": "MIT",
-    "auth": "No login or API key required",
-    "freeTier": "Open source with unlimited local simulations and exports.",
-    "featured": false,
-    "tags": ["subscription", "app-development", "unit-economics", "cash-flow", "iap"]
-  },
-  {
-    "name": "OptionClock — lease-schedule-engine",
-    "category": "Commercial Lease Schedule & Finance Engine",
-    "description": "Zero-dependency MIT TypeScript engine and npm package (lease-schedule-engine) that computes commercial lease option windows, stepped and CPI-U escalations with caps/floors, operational straight-line schedules, rollover risk, and RFC 5545 .ics calendar exports.",
-    "repo": "https://github.com/mikolajgolowski/lease-schedule-engine",
-    "url": "https://optionclock.techrelis.com",
-    "language": "TypeScript / Node.js",
-    "license": "MIT",
-    "auth": "No key required",
-    "freeTier": "100% open-source MIT TypeScript library & npm package (lease-schedule-engine) + permanent free zero-signup web calculator",
-    "featured": false,
-    "tags": ["typescript", "finance", "lease", "ics", "npm", "zero-dependencies"]
-  },
-  {
-    "name": "fivem-fxmanifest-lint",
-    "category": "Linting, FiveM resource manifests",
-    "description": "A dependency-free Python CLI that validates FiveM fxmanifest.lua resource manifests as text and never executes Lua, so it runs in CI without a game binary or a running server.",
-    "repo": "https://github.com/rpscripts/fivem-fxmanifest-lint",
-    "url": "https://rpscripts.net/tools/fxmanifest-generator",
-    "language": "Python",
-    "license": "MIT",
-    "auth": "No key required",
-    "freeTier": "100% open source under MIT. No account, no quota, no paid tier.",
-    "featured": false,
-    "tags": ["linting", "fivem", "lua", "fxmanifest", "ci", "python", "game-modding"]
-  },
-  {
-    "name": "Pitstop",
-    "category": "Developer Utilities",
-    "description": "Run a long Claude Code task across context windows using a local checkpoint, or give each item in a checklist a fresh session. The CLI uses tmux and keeps results on disk.",
-    "repo": "https://github.com/jackpas23/pitstop",
-    "url": "https://jackpas23.github.io/pitstop",
-    "language": "Python",
-    "license": "MIT",
-    "auth": "No Pitstop account. Running model tasks requires Claude Code authentication.",
-    "freeTier": "Open source with no Pitstop limits on use. Local setup and queue previews work offline. Claude usage is billed separately under the user's own plan.",
-    "featured": false,
-    "tags": ["claude-code", "tmux", "context-management", "task-queue", "python"]
-  },
-  {
-    "name": "UsageLoop",
-    "category": "Developer Utilities",
-    "description": "Schedule your first five-hour Codex window before work on Windows or Linux and keep the next ones rolling after eligible resets. UsageLoop skips the request if a window is already running.",
-    "repo": "https://github.com/benthompsondev/usageloop",
-    "installDocsUrl": "https://benthompsondev.github.io/usageloop/#download",
-    "language": "Python",
-    "license": "MIT",
-    "auth": "Signed-in ChatGPT desktop app or Codex CLI and a verified five-hour reset for scheduling",
-    "freeTier": "Free and open source. Each start uses a little of your existing Codex allowance. The Windows installer is unsigned.",
-    "nativeBinary": true,
-    "codeSigned": false,
-    "securityWarning": "The Windows installer is unsigned. SHA-256 checksums are available on GitHub Releases.",
-    "featured": false,
-    "tags": ["codex", "chatgpt", "usage-tracking", "scheduling", "windows", "linux"]
-  },
-  {
-    "name": "KINETIK DOCX Check",
-    "category": "DOCX export validation",
-    "description": "An offline CLI that checks generated Word files for collapsed line breaks in code or JSON, table property ordering and footnote separator markers. It returns JSON and optional strict exit codes for automation.",
-    "repo": "https://github.com/sai-parivar/kinetik-docx-check",
-    "url": "https://github.com/sai-parivar/kinetik-docx-check/blob/main/workflows.md",
-    "language": "Python 3.10+",
-    "license": "MIT",
-    "auth": "No key or account required",
-    "freeTier": "Free MIT-licensed local CLI with unlimited runs. Each input can be up to 2,900,000 bytes. The separate hosted repair service is optional and outside this submission.",
-    "featured": false,
-    "tags": ["docx", "word", "cli", "python", "nodejs", "line-breaks", "document-generation"]
-  },
-  {
-    "name": "Tarbloom",
-    "category": "npm release checks",
-    "description": "Compare two npm tarballs locally to catch missing entry files and dropped exports before publishing. The Node.js CLI can fail CI on size growth and write a Markdown report for review.",
-    "repo": "https://github.com/jintkim12/tarbloom",
-    "url": "https://jintkim12.github.io/tarbloom",
-    "language": "JavaScript",
-    "license": "MIT",
-    "auth": "No account or API key required",
-    "freeTier": "Free and open source with no usage quota. Each compressed input is limited to 32 MiB.",
-    "featured": false,
-    "tags": ["npm", "cli", "javascript", "tarball", "release", "ci"]
-  },
-  {
-    "name": "rfrp",
-    "category": "Networking",
-    "description": "A high-performance Rust implementation of core frp features for NAT traversal. Compatibility mode works with existing frp clients or servers, while native mode supports TLS 1.3, automatic compression and per-user access controls. A dashboard shows live traffic.",
-    "repo": "https://github.com/huchengsheng/rfrp",
-    "url": "https://github.com/huchengsheng/rfrp/blob/main/docs/frp.md",
-    "language": "Rust",
-    "license": "MIT",
-    "auth": "No hosted account required. The self-hosted gateway generates a connection key in native mode.",
-    "freeTier": "MIT-licensed with no software usage quota. Users supply their own gateway and bandwidth.",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "tags": ["rust", "cli", "networking", "reverse-proxy", "tunneling", "frp"],
-    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
-  },
-  {
-    "name": "Chunk Fold",
-    "category": "Log deduplication",
-    "description": "Groups repeated JSONL results from CI jobs and agent tools locally. Retrieve any original by ID or fold repeated text blocks and restore the file byte for byte.",
-    "repo": "https://github.com/balanov/chunk-fold",
-    "url": "https://balanov.github.io/chunk-fold",
-    "language": "JavaScript / Node.js 22.18+",
-    "license": "Apache-2.0",
-    "auth": "None",
-    "freeTier": "Free and open source. Local input limit: 4 MiB; up to 4,096 events per JSONL batch.",
-    "featured": false,
-    "tags": ["cli", "ci", "jsonl", "logs", "deduplication", "developer-tools"]
-  },
-  {
-    "name": "Termexo",
-    "category": "Terminal Workspaces",
-    "description": "Run Claude Code, Codex and ordinary shells side by side in project workspaces on Windows, macOS and Linux. A floating window shows which terminal needs input, and an optional self-hosted server lets you reconnect from a browser.",
-    "repo": "https://github.com/gemron/termexo",
-    "url": "https://termexo.com",
-    "language": "TypeScript / Rust",
-    "license": "MIT",
-    "auth": "No Termexo account or API key for local use. Remote access uses host credentials.",
-    "freeTier": "MIT open source with no Termexo usage limits. Users supply their own agent CLIs, model access and hosting. External providers may charge.",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "tags": ["terminal", "coding-agents", "claude-code", "codex", "self-hosted"],
-    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
-  },
-  {
-    "name": "F*ck Data Brokers",
-    "category": "Privacy & Data Rights",
-    "description": "Local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests to data brokers. It supports manual submission or optional mail integrations and does not treat message acceptance as proof of deletion.",
-    "repo": "https://github.com/gary23w/f-ck_data_brokers",
-    "url": "https://databrokers.dev/",
-    "language": "Python 3.8+",
-    "license": "MIT",
-    "auth": "No account or API key required for local and manual workflows. Optional mail integrations use the user's own provider credentials.",
-    "freeTier": "Free and open source with no usage quota. Users supply their own mail provider only if they enable sending or reply sync.",
-    "pypi": "fuck-data-brokers",
-    "installCommand": "pip install fuck-data-brokers",
-    "goodFirstIssues": "https://github.com/gary23w/f-ck_data_brokers/issues",
-    "nativeBinary": false,
-    "featured": false,
-    "tags": ["privacy", "data-brokers", "data-rights", "cli", "mcp", "python", "local-first"]
-  },
-  {
-    "name": "VPN Builder",
-    "category": "Cloudflare deployment utilities",
-    "description": "Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.",
-    "repo": "https://github.com/nikitea/vpn-builder",
-    "url": "https://nikitea.github.io/vpn-builder/en",
-    "language": "TypeScript",
-    "license": "MIT",
-    "auth": "Cloudflare via Wrangler OAuth and a Gcore account. The Gcore API token is optional for manual CDN setup.",
-    "freeTier": "The desktop app is MIT licensed, with no paid feature gate. Cloudflare and Gcore set their own account limits and prices.",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "tags": ["cloudflare", "deployment", "desktop", "electron", "gcore", "typescript"],
-    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
-  },
-  {
-    "name": "Claude Limit Saver",
-    "repo": "https://github.com/aaqilmohamedkt/claude-limit-saver",
-    "category": "CLI & Developer Productivity",
-    "description": "Local Rust CLI that compresses LLM prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network or API key.",
-    "language": "Rust",
-    "license": "MIT",
-    "featured": false,
-    "goodFirstIssues": "https://github.com/aaqilmohamedkt/claude-limit-saver/issues",
-    "statusTags": ["100% Offline-Friendly", "No Card Required"],
-    "installCommand": "cargo install claude-limit-saver",
-    "tags": ["cli", "claude", "llm", "prompt-compression", "token-optimization", "rust"]
-  },
-  {
-    "name": "Proxy Workbench",
-    "category": "HTTP connection diagnostics",
-    "description": "Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.",
-    "repo": "https://github.com/davidvoitenko/proxy-workbench",
-    "language": "Python",
-    "license": "MIT",
-    "auth": "No vendor account or API key needed for local use.",
-    "freeTier": "MIT-licensed local and self-hosted application, not a hosted free tier. No service quota imposed by the publisher.",
-    "featured": false,
-    "nativeBinary": true,
-    "codeSigned": false,
-    "tags": ["cli", "network-diagnostics", "http", "python"],
-    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
-  },
-  {
-    "name": "XXF JSON Diff",
-    "category": "Developer Utilities",
-    "description": "Compare two JSON responses locally in a browser. Object key order is ignored, and an optional comparison mode ignores array order while preserving duplicate values.",
-    "repo": "https://github.com/sufaith/xxf-json-frontend-toolbox",
-    "url": "https://xxf.app/tools/json-diff",
-    "language": "TypeScript",
-    "license": "Proprietary (public source, no open-source license declared)",
-    "auth": "No sign-in or API key required.",
-    "freeTier": "Free without a trial period, card or subscription. The browser comparison accepts up to 2 MiB per document.",
-    "featured": false,
-    "tags": ["json", "diff", "api", "testing", "browser"]
-  },
-  {
-    "name": "LumioUI CLI",
-    "category": "React Native UI components",
-    "description": "Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.",
-    "repo": "https://github.com/lumioui/cli",
-    "url": "https://lumioui.com/docs/cli",
-    "language": "TypeScript",
-    "license": "MIT",
-    "auth": "No account or key required for the free components",
-    "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
-    "featured": false,
-    "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
-  }
+ {
+  "name": "FinePrint AI",
+  "repo": "https://github.com/RitualDev-Lab/FinePrintAI",
+  "category": "Developer Utilities",
+  "description": "In-memory legal contract, lease, and NDA scanner grading risk A-F with automated attorney-grade redline amendments.",
+  "language": "TypeScript / Python",
+  "license": "Proprietary / Community",
+  "featured": true,
+  "goodFirstIssues": "https://github.com/RitualDev-Lab/FinePrintAI/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ],
+  "firstParty": true,
+  "editorialNote": "RitualDev Studio First-Party / Affiliated Project"
+ },
+ {
+  "name": "lazygit",
+  "repo": "https://github.com/jesseduffield/lazygit",
+  "category": "Git & Version Control",
+  "description": "Simple, fast terminal UI for git commands with interactive rebasing and visual diff navigation.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/jesseduffield/lazygit/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "ripgrep",
+  "repo": "https://github.com/BurntSushi/ripgrep",
+  "category": "Terminal & Search",
+  "description": "Ultra-fast line-oriented search tool that recursively searches directories for a regex pattern while respecting gitignore.",
+  "language": "Rust",
+  "license": "MIT / UNLICENSE",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/BurntSushi/ripgrep/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "eza",
+  "repo": "https://github.com/eza-community/eza",
+  "category": "Terminal & Shell",
+  "description": "A modern, maintained replacement for ls with colors, git status integration, icons, and tree views.",
+  "language": "Rust",
+  "license": "EUPL-1.2",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/eza-community/eza/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "fzf",
+  "repo": "https://github.com/junegunn/fzf",
+  "category": "Terminal & Shell",
+  "description": "General-purpose command-line fuzzy finder with blazing speed and interactive shell bindings.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/junegunn/fzf/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "agent-browser",
+  "repo": "https://github.com/vercel-labs/agent-browser",
+  "category": "Developer Tools",
+  "description": "Open-source browser automation CLI for AI agents, with a fast Rust core and Node.js fallback for navigation, forms, screenshots, and structured page interaction.",
+  "language": "Rust / TypeScript",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/vercel-labs/agent-browser/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "bat",
+  "repo": "https://github.com/sharkdp/bat",
+  "category": "Terminal & Shell",
+  "description": "Cat clone with syntax highlighting and Git integration for dozens of programming languages.",
+  "language": "Rust",
+  "license": "MIT / Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/sharkdp/bat/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "delta",
+  "repo": "https://github.com/dandavison/delta",
+  "category": "Git & Version Control",
+  "description": "A syntax-highlighting pager for git, diff, and grep output with side-by-side views and line numbers.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/dandavison/delta/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "hyperfine",
+  "repo": "https://github.com/sharkdp/hyperfine",
+  "category": "Benchmarking & Performance",
+  "description": "Command-line benchmarking tool with statistical analysis, warmup runs, and parametric sweeps.",
+  "language": "Rust",
+  "license": "MIT / Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/sharkdp/hyperfine/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "tldr",
+  "repo": "https://github.com/tldr-pages/tldr",
+  "category": "Developer Tools",
+  "description": "Collaborative, simplified community man pages focusing on practical, real-world command examples.",
+  "language": "Markdown",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/tldr-pages/tldr/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "dust",
+  "repo": "https://github.com/bootandy/dust",
+  "category": "Disk & Storage",
+  "description": "A more intuitive version of du in Rust providing instant visual disk usage breakdown in terminal.",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/bootandy/dust/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "procs",
+  "repo": "https://github.com/dalance/procs",
+  "category": "System & Process Monitoring",
+  "description": "A modern replacement for ps with color highlighting, multi-column search, and process tree view.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/dalance/procs/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "bottom",
+  "repo": "https://github.com/ClementTsang/bottom",
+  "category": "System & Process Monitoring",
+  "description": "Cross-platform graphical process and system monitor with customizable terminal charts and widgets.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/ClementTsang/bottom/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "curlie",
+  "repo": "https://github.com/rs/curlie",
+  "category": "HTTP & Network",
+  "description": "The power of curl with the ease of use and human-friendly terminal output of HTTPie.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/rs/curlie/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "Starship",
+  "repo": "https://github.com/starship/starship",
+  "category": "Terminal & Shell",
+  "description": "The minimal, blazing-fast, and infinitely customizable cross-shell prompt for any shell (Bash, Zsh, Fish, PowerShell).",
+  "language": "Rust",
+  "license": "ISC",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/starship/starship/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "zoxide",
+  "repo": "https://github.com/ajeetdsouza/zoxide",
+  "category": "Terminal Navigation",
+  "description": "Smarter cd command inspired by z and autojump: learns your navigation habits to jump to directories in fewer keystrokes.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/ajeetdsouza/zoxide/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "gh-dash",
+  "repo": "https://github.com/dlvhdr/gh-dash",
+  "category": "GitHub Workflow & TUI",
+  "description": "Beautiful terminal user interface dashboard extension for GitHub CLI to manage pull requests and issues effortlessly.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/dlvhdr/gh-dash/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "HTTPie",
+  "repo": "https://github.com/httpie/cli",
+  "category": "HTTP & Network",
+  "description": "Modern, user-friendly command-line HTTP client for API debugging with clean JSON formatting, colorized output, and sessions.",
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/httpie/cli/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "fd",
+  "repo": "https://github.com/sharkdp/fd",
+  "category": "Terminal & Search",
+  "description": "A simple, fast, and user-friendly alternative to find with intuitive syntax and colorized terminal output.",
+  "language": "Rust",
+  "license": "Apache-2.0 / MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/sharkdp/fd/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "btop",
+  "repo": "https://github.com/aristocratos/btop",
+  "category": "OS & Hardware Utilities",
+  "description": "Resource monitor that shows usage and stats for processor, memory, disks, network, and processes with responsive graphs.",
+  "language": "C++",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/aristocratos/btop/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "k9s",
+  "repo": "https://github.com/derailed/k9s",
+  "category": "DevOps & Containers",
+  "description": "Kubernetes CLI to manage your clusters in style, observe real-time events, and troubleshoot workloads.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/derailed/k9s/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "act",
+  "repo": "https://github.com/nektos/act",
+  "category": "DevOps & Containers",
+  "description": "Run your GitHub Actions locally inside Docker containers for fast, offline CI/CD pipeline iteration.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/nektos/act/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "duf",
+  "repo": "https://github.com/muesli/duf",
+  "category": "OS & Hardware Utilities",
+  "description": "Disk Usage/Free utility, a colorful and user-friendly modern replacement for df.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/muesli/duf/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "tokei",
+  "repo": "https://github.com/XAMPPRocky/tokei",
+  "category": "Terminal & Shell",
+  "description": "Blazingly fast CLI utility that counts code, lines, comments, and blank spaces across hundreds of programming languages.",
+  "language": "Rust",
+  "license": "MIT / Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/XAMPPRocky/tokei/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "xh",
+  "repo": "https://github.com/ducaale/xh",
+  "category": "HTTP & Network",
+  "description": "Friendly and fast tool for sending HTTP requests with intuitive syntax, colorized output, and native curl translation.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/ducaale/xh/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "doggo",
+  "repo": "https://github.com/mr-karan/doggo",
+  "category": "HTTP & Network",
+  "description": "Modern command-line DNS client with colorful output, support for DoH, DoT, and DNSCrypt protocols.",
+  "language": "Go",
+  "license": "GPL-3.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/mr-karan/doggo/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "fx",
+  "repo": "https://github.com/antonmedv/fx",
+  "category": "Terminal & Shell",
+  "description": "Terminal JSON viewer and interactive streaming processor supporting JavaScript, Python, and Ruby one-liners.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/antonmedv/fx/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "jless",
+  "repo": "https://github.com/PaulJuliusMartinez/jless",
+  "category": "Terminal & Shell",
+  "description": "Command-line JSON viewer designed for reading, exploring, and querying JSON objects with Vim-style navigation.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/PaulJuliusMartinez/jless/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "lazysql",
+  "repo": "https://github.com/jorgerojas26/lazysql",
+  "category": "Database & SQL",
+  "description": "Cross-platform terminal UI database management tool for PostgreSQL, MySQL, and SQLite.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/jorgerojas26/lazysql/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "gum",
+  "repo": "https://github.com/charmbracelet/gum",
+  "category": "Terminal & Shell",
+  "description": "A tool for glamorous shell scripts with interactive prompts, file pickers, filters, and spin animations.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/charmbracelet/gum/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "vhs",
+  "repo": "https://github.com/charmbracelet/vhs",
+  "category": "Terminal & Shell",
+  "description": "Write terminal GIFs as code, automatically testing and generating high-resolution recordings for documentation.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/charmbracelet/vhs/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "glow",
+  "repo": "https://github.com/charmbracelet/glow",
+  "category": "Terminal & Shell",
+  "description": "Terminal-based markdown reader designed for reading documentation directly in the shell with beautiful formatting.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/charmbracelet/glow/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "dive",
+  "repo": "https://github.com/wagoodman/dive",
+  "category": "DevOps & Containers",
+  "description": "Tool for exploring a Docker image, layer contents, and discovering ways to shrink your image size.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/wagoodman/dive/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "lazydocker",
+  "repo": "https://github.com/jesseduffield/lazydocker",
+  "category": "DevOps & Containers",
+  "description": "A simple terminal UI for both Docker and docker-compose, written in Go with the gocui library.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/jesseduffield/lazydocker/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "usql",
+  "repo": "https://github.com/xo/usql",
+  "category": "Database & SQL",
+  "description": "Universal command-line interface for PostgreSQL, MySQL, SQLite, Oracle, ClickHouse, and 20+ database systems.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/xo/usql/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "gping",
+  "repo": "https://github.com/orf/gping",
+  "category": "HTTP & Network",
+  "description": "Ping, but with a live line graph rendering network latency trends right inside your terminal.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/orf/gping/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "bandwhich",
+  "repo": "https://github.com/imsnif/bandwhich",
+  "category": "HTTP & Network",
+  "description": "Terminal bandwidth utilization tool that sniffs network packets to determine process bandwidth usage.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/imsnif/bandwhich/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "choose",
+  "repo": "https://github.com/theryangeary/choose",
+  "category": "Terminal & Shell",
+  "description": "Human-friendly, fast alternative to cut and awk with intuitive zero-indexed field selection.",
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/theryangeary/choose/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "sd",
+  "repo": "https://github.com/chmln/sd",
+  "category": "Terminal & Search",
+  "description": "Intuitive find & replace CLI, modern replacement for sed with regex and smart case support.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/chmln/sd/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "mcfly",
+  "repo": "https://github.com/cantino/mcfly",
+  "category": "Terminal & Shell",
+  "description": "Neural network-powered shell history search that prioritizes commands by directory context and exit status.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/cantino/mcfly/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "yazi",
+  "repo": "https://github.com/sxyazi/yazi",
+  "category": "Terminal & Shell",
+  "description": "Blazingly fast terminal file manager written in Rust, based on async I/O with image preview support.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/sxyazi/yazi/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "helix",
+  "repo": "https://github.com/helix-editor/helix",
+  "category": "Developer Tools",
+  "description": "Post-modern modal text editor built in Rust with built-in Language Server Protocol (LSP) and Tree-sitter syntax highlighting.",
+  "language": "Rust",
+  "license": "MPL-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/helix-editor/helix/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "zellij",
+  "repo": "https://github.com/zellij-org/zellij",
+  "category": "Terminal & Shell",
+  "description": "A terminal workspace and multiplexer with batteries included, floating panes, and WebAssembly plugin system.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/zellij-org/zellij/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "nnn",
+  "repo": "https://github.com/jarun/nnn",
+  "category": "Terminal & Shell",
+  "description": "Tiny, lightning-fast terminal file manager with disk usage analyzer, batch renamer, and app launcher.",
+  "language": "C",
+  "license": "BSD-2-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/jarun/nnn/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "ranger",
+  "repo": "https://github.com/ranger/ranger",
+  "category": "Terminal & Shell",
+  "description": "VIM-inspired console file manager with multi-column display and automatic file preview.",
+  "language": "Python",
+  "license": "GPL-3.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/ranger/ranger/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "broot",
+  "repo": "https://github.com/Canop/broot",
+  "category": "Terminal & Shell",
+  "description": "A new way to see and navigate directory trees, find files, and launch commands quickly.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/Canop/broot/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "superfile",
+  "repo": "https://github.com/yorukot/superfile",
+  "category": "Terminal & Shell",
+  "description": "Fancy and modern terminal file manager with sleek UI, file previews, and keyboard navigation.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/yorukot/superfile/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "htop",
+  "repo": "https://github.com/htop-dev/htop",
+  "category": "OS & Hardware Utilities",
+  "description": "Interactive cross-platform process viewer with colorful meters and process tree view.",
+  "language": "C",
+  "license": "GPL-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/htop-dev/htop/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "glances",
+  "repo": "https://github.com/nicolargo/glances",
+  "category": "OS & Hardware Utilities",
+  "description": "Cross-platform system monitoring tool with web interface and REST API export.",
+  "language": "Python",
+  "license": "LGPL-3.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/nicolargo/glances/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "fastfetch",
+  "repo": "https://github.com/fastfetch-cli/fastfetch",
+  "category": "OS & Hardware Utilities",
+  "description": "Neofetch-like tool for fetching system information and displaying it prettily, written in pure C.",
+  "language": "C",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/fastfetch-cli/fastfetch/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "ncdu",
+  "repo": "https://code.blicky.net/yorhel/ncdu",
+  "category": "OS & Hardware Utilities",
+  "description": "Disk usage analyzer with an ncurses interface, designed to find space hogs on remote servers.",
+  "language": "C",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://code.blicky.net/yorhel/ncdu",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ],
+  "status": "Needs Maintenance"
+ },
+ {
+  "name": "gdu",
+  "repo": "https://github.com/dundee/gdu",
+  "category": "OS & Hardware Utilities",
+  "description": "Fast console disk usage analyzer with console GUI written in Go, specifically optimized for SSDs.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/dundee/gdu/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "curl",
+  "url": "https://curl.se/",
+  "repo": "https://github.com/curl/curl",
+  "category": "HTTP & Network",
+  "description": "Command-line tool and library for transferring data with URLs, supporting HTTP, HTTPS, FTP, and many other protocols.",
+  "language": "C",
+  "license": "curl",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/curl/curl/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "aria2",
+  "repo": "https://github.com/aria2/aria2",
+  "category": "HTTP & Network",
+  "description": "Ultra-fast multi-protocol and multi-source command-line download utility (HTTP, HTTPS, FTP, BitTorrent).",
+  "language": "C++",
+  "license": "GPL-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/aria2/aria2/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "croc",
+  "repo": "https://github.com/schollz/croc",
+  "category": "HTTP & Network",
+  "description": "Easily and securely send files or folders between any two computers using relay and end-to-end encryption.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/schollz/croc/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "magic-wormhole",
+  "repo": "https://github.com/magic-wormhole/magic-wormhole",
+  "category": "HTTP & Network",
+  "description": "Securely get things from one computer to another using short, human-pronounceable one-time codes.",
+  "language": "Python",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/magic-wormhole/magic-wormhole/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "trippy",
+  "repo": "https://github.com/fujiapple852/trippy",
+  "category": "HTTP & Network",
+  "description": "A network diagnostic tool combining the functionality of traceroute and ping with interactive TUI.",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/fujiapple852/trippy/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "mitmproxy",
+  "repo": "https://github.com/mitmproxy/mitmproxy",
+  "category": "HTTP & Network",
+  "description": "An interactive, SSL-capable intercepting HTTP proxy for penetration testers and software developers.",
+  "language": "Python",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/mitmproxy/mitmproxy/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "websocat",
+  "repo": "https://github.com/vi/websocat",
+  "category": "HTTP & Network",
+  "description": "Command-line client for WebSockets, like netcat or curl for ws:// and wss:// endpoints.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/vi/websocat/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "grpcurl",
+  "repo": "https://github.com/fullstorydev/grpcurl",
+  "category": "HTTP & Network",
+  "description": "Like cURL, but for gRPC: command-line tool that lets you interact with gRPC servers via reflection.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/fullstorydev/grpcurl/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "gh",
+  "repo": "https://github.com/cli/cli",
+  "category": "Git & Version Control",
+  "description": "GitHub's official command line tool to manage pull requests, issues, releases, and repository workflows.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": true,
+  "goodFirstIssues": "https://github.com/cli/cli/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "glab",
+  "repo": "https://gitlab.com/gitlab-org/cli",
+  "category": "Git & Version Control",
+  "description": "GitLab's official open source CLI tool bringing GitLab features directly to your terminal.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://gitlab.com/gitlab-org/cli/-/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "git-cliff",
+  "repo": "https://github.com/orhun/git-cliff",
+  "category": "Git & Version Control",
+  "description": "Highly customizable changelog generator based on conventional commits and Git history.",
+  "language": "Rust",
+  "license": "Apache-2.0 / MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/orhun/git-cliff/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "onefetch",
+  "repo": "https://github.com/o2sh/onefetch",
+  "category": "Git & Version Control",
+  "description": "Git repository summary information tool written in Rust that displays project stats directly in terminal.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/o2sh/onefetch/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "gitleaks",
+  "repo": "https://github.com/gitleaks/gitleaks",
+  "category": "Git & Version Control",
+  "description": "Protect and discover secrets & sensitive data like passwords, API keys, and tokens in git repositories.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/gitleaks/gitleaks/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "trufflehog",
+  "repo": "https://github.com/trufflesecurity/trufflehog",
+  "category": "Git & Version Control",
+  "description": "Find leaked credentials and secrets across git commit history, filesystems, and S3 buckets.",
+  "language": "Go",
+  "license": "AGPL-3.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/trufflesecurity/trufflehog/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "osv-scanner",
+  "repo": "https://github.com/google/osv-scanner",
+  "category": "DevOps & Containers",
+  "description": "Vulnerability scanner written in Go that checks your dependencies against the Open Source Vulnerability database.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/google/osv-scanner/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "tmux",
+  "repo": "https://github.com/tmux/tmux",
+  "category": "Terminal & Shell",
+  "description": "Terminal multiplexer that lets you switch easily between several programs in one terminal and detach sessions.",
+  "language": "C",
+  "license": "ISC",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/tmux/tmux/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "atuin",
+  "repo": "https://github.com/atuinsh/atuin",
+  "category": "Terminal & Shell",
+  "description": "Magical shell history sync and search tool with SQLite database backing and end-to-end encryption.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/atuinsh/atuin/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "thefuck",
+  "repo": "https://github.com/nvbn/thefuck",
+  "category": "Terminal & Shell",
+  "description": "Magnificent app that corrects errors in your previous console commands automatically.",
+  "language": "Python",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/nvbn/thefuck/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "direnv",
+  "repo": "https://github.com/direnv/direnv",
+  "category": "Terminal & Shell",
+  "description": "Unclutter your .profile by loading and unloading environment variables depending on the current directory.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/direnv/direnv/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "mise",
+  "repo": "https://github.com/jdx/mise",
+  "category": "Developer Tools",
+  "description": "Front-end to your dev environment: polyglot runtime executor, environment variable manager, and task runner.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/jdx/mise/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "asdf-vm",
+  "repo": "https://github.com/asdf-vm/asdf",
+  "category": "Developer Tools",
+  "description": "Multiple runtime version manager with a single CLI and unified configuration for Node.js, Python, Ruby, and more.",
+  "language": "Shell",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/asdf-vm/asdf/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "pnpm",
+  "repo": "https://github.com/pnpm/pnpm",
+  "category": "Developer Tools",
+  "description": "Fast, disk space efficient package manager using hard links and content-addressable storage.",
+  "language": "TypeScript",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/pnpm/pnpm/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "bun",
+  "repo": "https://github.com/oven-sh/bun",
+  "category": "Developer Tools",
+  "description": "Incredibly fast JavaScript and TypeScript runtime, bundler, test runner, and package manager written in Zig.",
+  "language": "Zig / C++",
+  "license": "MIT",
+  "featured": true,
+  "goodFirstIssues": "https://github.com/oven-sh/bun/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "deno",
+  "repo": "https://github.com/denoland/deno",
+  "category": "Developer Tools",
+  "description": "Secure runtime for JavaScript and TypeScript with built-in web standards and package management.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/denoland/deno/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "jq",
+  "repo": "https://github.com/jqlang/jq",
+  "category": "Terminal & Search",
+  "description": "Command-line JSON processor: flexible, lightweight, and powerful slice, filter, and map utility.",
+  "language": "C",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/jqlang/jq/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "yq",
+  "repo": "https://github.com/mikefarah/yq",
+  "category": "Terminal & Search",
+  "description": "Portable command-line YAML, JSON, XML, CSV, and properties processor written in Go.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/mikefarah/yq/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "miller",
+  "repo": "https://github.com/johnkerl/miller",
+  "category": "Terminal & Search",
+  "description": "Miller is like awk, sed, cut, join, and sort for name-indexed data such as CSV, TSV, and JSON.",
+  "language": "Go",
+  "license": "BSD-2-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/johnkerl/miller/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "csvkit",
+  "repo": "https://github.com/wireservice/csvkit",
+  "category": "Terminal & Search",
+  "description": "A suite of command-line tools for converting to and working with CSV, the king of tabular formats.",
+  "language": "Python",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/wireservice/csvkit/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "pandoc",
+  "repo": "https://github.com/jgm/pandoc",
+  "category": "Developer Tools",
+  "description": "Universal markup converter that translates between Markdown, LaTeX, HTML, PDF, Docx, and 40+ formats.",
+  "language": "Haskell",
+  "license": "GPL-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/jgm/pandoc/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "typos-cli",
+  "repo": "https://github.com/crate-ci/typos",
+  "category": "Developer Tools",
+  "description": "Source code spell checker that finds and corrects typos in source code with low false positives.",
+  "language": "Rust",
+  "license": "Apache-2.0 / MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/crate-ci/typos/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "vale",
+  "repo": "https://github.com/errata-ai/vale",
+  "category": "Developer Tools",
+  "description": "Syntax-aware linter for prose and documentation supporting Google, Microsoft, and custom style guides.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/errata-ai/vale/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "RowSafe",
+  "repo": "https://github.com/rowsafe/rowsafe",
+  "url": "https://rowsafe.sh",
+  "category": "Database & SQL",
+  "description": "Apache-2.0 PostgreSQL CLI and MCP tools for health diagnostics and tuning, plus a Linux server agent for backups to your own storage, recovery checkpoints and weekly restore tests.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false
+ },
+ {
+  "name": "pgcli",
+  "repo": "https://github.com/dbcli/pgcli",
+  "category": "Database & SQL",
+  "description": "Postgres CLI with auto-completion and syntax highlighting, table formatting, and smart completions.",
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/dbcli/pgcli/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "mycli",
+  "repo": "https://github.com/dbcli/mycli",
+  "category": "Database & SQL",
+  "description": "A terminal client for MySQL, MariaDB, and Percona with auto-completion and syntax highlighting.",
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/dbcli/mycli/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "iredis",
+  "repo": "https://github.com/laixintao/iredis",
+  "category": "Database & SQL",
+  "description": "A terminal client for Redis with auto-completion and syntax highlighting, command suggestions, and hints.",
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/laixintao/iredis/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "litecli",
+  "repo": "https://github.com/dbcli/litecli",
+  "category": "Database & SQL",
+  "description": "CLI for SQLite databases with auto-completion and syntax highlighting.",
+  "language": "Python",
+  "license": "BSD-3-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/dbcli/litecli/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "stern",
+  "repo": "https://github.com/stern/stern",
+  "category": "DevOps & Containers",
+  "description": "Multi pod and container log tailing for Kubernetes with regex filtering and color-coded stream output.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/stern/stern/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "kubectx",
+  "repo": "https://github.com/ahmetb/kubectx",
+  "category": "DevOps & Containers",
+  "description": "Faster way to switch between clusters and namespaces in kubectl with fuzzy search integration.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/ahmetb/kubectx/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "helm",
+  "repo": "https://github.com/helm/helm",
+  "category": "DevOps & Containers",
+  "description": "The package manager for Kubernetes: define, install, and upgrade complex Kubernetes applications.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/helm/helm/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "kustomize",
+  "repo": "https://github.com/kubernetes-sigs/kustomize",
+  "category": "DevOps & Containers",
+  "description": "Customization of Kubernetes YAML configurations without templates, using patch layers and overlays.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/kubernetes-sigs/kustomize/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "minikube",
+  "repo": "https://github.com/kubernetes/minikube",
+  "category": "DevOps & Containers",
+  "description": "Run Kubernetes locally on Windows, macOS, and Linux with automated cluster provisioning.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/kubernetes/minikube/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "kind",
+  "repo": "https://github.com/kubernetes-sigs/kind",
+  "category": "DevOps & Containers",
+  "description": "Kubernetes IN Docker: tool for running local Kubernetes clusters using Docker container nodes.",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/kubernetes-sigs/kind/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "dasel",
+  "repo": "https://github.com/TomWright/dasel",
+  "category": "Terminal & Search",
+  "description": "Query and update data structures using selectors from the command line across JSON, YAML, TOML, and XML.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/TomWright/dasel/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "zenith",
+  "repo": "https://github.com/bvaisvil/zenith",
+  "category": "OS & Hardware Utilities",
+  "description": "Terminal system monitor with zooming, historical graphs, process trees, and disk/network I/O tracking.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/bvaisvil/zenith/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "diskonaut",
+  "repo": "https://github.com/imsnif/diskonaut",
+  "category": "OS & Hardware Utilities",
+  "description": "Terminal visual disk space navigator that visually maps out filesystems to locate large directories.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/imsnif/diskonaut/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "ctop",
+  "repo": "https://github.com/bcicen/ctop",
+  "category": "DevOps & Containers",
+  "description": "Top-like interface for container metrics, real-time memory and CPU consumption for Docker and Kubernetes.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/bcicen/ctop/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "speedtest-cli",
+  "repo": "https://github.com/sivel/speedtest-cli",
+  "category": "HTTP & Network",
+  "description": "Command line interface for testing internet bandwidth using speedtest.net servers without flash/browser.",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/sivel/speedtest-cli/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "git-sizer",
+  "repo": "https://github.com/github/git-sizer",
+  "category": "Git & Version Control",
+  "description": "Compute various size metrics for a Git repository to detect large files, bloated commits, or excessive branches.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/github/git-sizer/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "cz-cli",
+  "repo": "https://github.com/commitizen/cz-cli",
+  "category": "Git & Version Control",
+  "description": "The commitizen command line utility that prompts developers for conventional commit messages.",
+  "language": "JavaScript",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/commitizen/cz-cli/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "volta",
+  "repo": "https://github.com/volta-cli/volta",
+  "category": "Developer Tools",
+  "description": "The hassle-free JavaScript tool manager that automatically switches Node.js and package manager versions per project.",
+  "language": "Rust",
+  "license": "BSD-2-Clause",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/volta-cli/volta/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "q",
+  "repo": "https://github.com/harelba/q",
+  "category": "Terminal & Search",
+  "description": "Execute SQL-like queries directly on CSV, TSV, and tabular text files without loading into a database.",
+  "language": "Python",
+  "license": "GPL-3.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/harelba/q/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "lf",
+  "repo": "https://github.com/gokcehan/lf",
+  "category": "Terminal & Shell",
+  "description": "Terminal file manager written in Go, heavily inspired by ranger with faster startup and server/client architecture.",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/gokcehan/lf/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "inxi",
+  "repo": "https://github.com/smxi/inxi",
+  "category": "OS & Hardware Utilities",
+  "description": "Full featured CLI system information tool designed for troubleshooting hardware and system configurations.",
+  "language": "Perl",
+  "license": "GPL-3.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/smxi/inxi/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "Codex Quota Overlay",
+  "repo": "https://github.com/cpys/codex-quota-overlay",
+  "category": "Dev Utilities & Libraries",
+  "description": "An independent, open-source Codex Desktop companion for Windows and macOS. It displays quota limits, reset times, and reset credits, with a local Quota Center for pace and history. I am a maintainer of this independent project; it is not affiliated with or endorsed by OpenAI.",
+  "language": "JavaScript / Electron, with C# and Swift native helpers",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Web Performance Budget Gate",
+  "repo": "https://github.com/edilec/web-performance-budget-gate",
+  "category": "CLI & Developer Productivity",
+  "description": "Offline Node.js CLI that checks captured Lighthouse JSON against declared route-level performance budgets and reports a completed budget failure. It does not run Lighthouse or measure a live page.",
+  "language": "JavaScript (Node.js 22+)",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Hyperconsciousness",
+  "repo": "https://github.com/louis030195/hyperconsciousness",
+  "category": "CLI & Developer Productivity",
+  "description": "Developer-alpha encrypted, append-only knowledge store with a Rust CLI and MCP server. Developers can sync signed records across devices and give agents scoped, expiring access to notes.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Image Format Readiness",
+  "repo": "https://github.com/edilec/image-format-readiness",
+  "category": "CLI & Developer Productivity",
+  "description": "Offline Node.js CLI that checks exported HTML and local image files for declared dimensions, aspect ratio, alternative text, loading declarations, pinned format policy, and byte budgets. It reports pass, fail, or incomplete evidence; it does not optimize images or test live browser compatibility.",
+  "language": "JavaScript (Node.js 22+)",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Docs Link Integrity Checker",
+  "repo": "https://github.com/edilec/docs-link-integrity-checker",
+  "category": "CLI & Developer Productivity",
+  "description": "Offline Node.js CLI that checks Markdown and HTML links, local targets and anchors inside a bounded documentation root. It never fetches external URLs; without an imported status for them, the report stays incomplete rather than passing silently.",
+  "language": "JavaScript (Node.js 22+)",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "OpenAPI Example Validator",
+  "repo": "https://github.com/edilec/openapi-example-validator",
+  "category": "CLI & Developer Productivity",
+  "description": "Offline Node.js CLI that checks examples in local JSON OpenAPI 3.0 and 3.1 descriptions against the schema for their operation and media type. It reports unsupported checks as incomplete instead of treating them as a pass.",
+  "language": "JavaScript (Node.js 22+)",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "OrkasVideoStudio",
+  "repo": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+  "category": "CLI & Developer Productivity",
+  "description": "Local-first TypeScript CLI and MCP toolkit for coding agents to compose, edit, and assemble videos from editable plan.json timelines. Core editing and transcription need no API keys; optional generation features use your own provider keys.",
+  "language": "TypeScript",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Shipvela publishing plugin and skills",
+  "repo": "https://github.com/stefanautomateed/shipvela-codex",
+  "category": "CLI & Developer Productivity",
+  "description": "MIT-licensed publishing skills and MCP client configuration for coding agents to stage website files, review deployments, and track status. Enables direct website publishing from agent workflows without requiring code generation or a self-hosted server.",
+  "language": "Markdown, JSON, CLI",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "LeanFPS",
+  "repo": "https://github.com/Jamailar/leanfps",
+  "url": "https://leanfps.com",
+  "category": "OS & Hardware Utilities",
+  "description": "Open-source Windows performance utility built in Rust and egui. Features game detection, ETW FPS recording, safe tweak undo, and crash recovery without modifying game files.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "securityWarning": "[UNVERIFIED BINARY - UNSIGNED]"
+ },
+ {
+  "name": "Solaris Dev Shop",
+  "repo": "https://github.com/Shaisolaris/solaris-dev-shop",
+  "category": "Dev Utilities & Libraries",
+  "description": "Free MIT skill library. A deterministic Python router assigns one accountable lead and, when needed, supporting specialist skills. It does not start agents, call a model, or require an account.",
+  "language": "Python",
+  "license": "MIT",
+  "featured": false,
+  "status": "Needs Maintenance"
+ },
+ {
+  "name": "DateParser Kotlin",
+  "repo": "https://github.com/Alox1d/dateparser-kotlin",
+  "category": "Dev Utilities & Libraries",
+  "description": "MIT Kotlin Multiplatform library for offline natural-language date and time parsing in Russian and English. Published Android (API 26+), JVM and iOS variants resolve supported phrases against an explicit reference time and timezone for use in task/reminder forms.",
+  "language": "Kotlin Multiplatform, kotlinx-datetime",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "ClonePeek",
+  "repo": "https://github.com/harshitethic/clonepeek",
+  "category": "CLI & Developer Productivity",
+  "description": "Read-only Python CLI and GitHub Action that inventories first-run repository execution hooks (npm scripts, VS Code tasks, devcontainers, and MCP process settings) and generates review reports without executing project code.",
+  "language": "Python",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Bubo",
+  "repo": "https://github.com/mountainowl/bubo",
+  "category": "CLI & Developer Productivity",
+  "description": "Bubo is a self-hosted AI code reviewer for GitHub pull requests and GitLab merge requests. It runs with an operator-chosen LLM, posts evidence-backed inline findings, and provides auditable quality, governance, provenance, cost, and ROI data.",
+  "language": "Python",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "StoneSVN",
+  "repo": "https://github.com/firzen/StoneSVN",
+  "category": "CLI & Developer Productivity",
+  "description": "MIT-licensed SVN desktop client for Windows, macOS and Linux, developed from OrcaSVN. It helps developers switch working copies, review diffs, choose files/directories to commit and shelve selected text hunks through the locally installed SVN CLI.",
+  "language": "Rust, Vue 3, TypeScript, Tauri 2",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "vhr-bench",
+  "repo": "https://github.com/vpshostreview/vhr-vps-benchmark",
+  "category": "CLI & Developer Productivity",
+  "description": "Single MIT-licensed Bash script that benchmarks a Linux server in about a minute with sysbench CPU and memory tests and fio 4k random read and write IOPS. It asks before installing sysbench or fio and sends nothing anywhere unless you pass an upload token.",
+  "language": "Bash",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/vpshostreview/vhr-vps-benchmark/issues"
+ },
+ {
+  "name": "Flisk",
+  "repo": "https://github.com/flisk-sh/flisk",
+  "category": "DevOps & Infrastructure",
+  "description": "Generate and run your whole tech stack without the setup pain. One command from empty folder to running stack.",
+  "language": "TypeScript",
+  "license": "MIT",
+  "featured": false,
+  "statusTags": [
+   "No Card Required",
+   "100% Free"
+  ],
+  "goodFirstIssues": "https://github.com/flisk-sh/flisk/issues"
+ },
+ {
+  "name": "Cloady MCP",
+  "repo": "https://github.com/Cloady/cloady-mcp",
+  "category": "CLI & Developer Productivity",
+  "description": "An open-source MCP server that lets compatible AI coding assistants deploy and manage Cloady applications and databases, inspect logs, and work with hosting resources through the Cloady API. The npm package runs locally over stdio and authenticates with the developer's Cloady API token.",
+  "language": "TypeScript, Node.js 20+, Model Context Protocol SDK; npm package `@cloady/mcp`.",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Kilobat CLI",
+  "repo": "https://github.com/seifip/kilobat-cli",
+  "category": "CLI & Developer Productivity",
+  "description": "I built Kilobat CLI for macOS network monitoring and diagnostics, with an interactive terminal interface, JSON output and a local MCP server for agents. The GPL-licensed CLI is a separate project from the proprietary desktop app.",
+  "language": "Swift",
+  "license": "GPL-3.0-only",
+  "featured": false
+ },
+ {
+  "name": "mcp-builder-kit",
+  "repo": "https://github.com/RitualDev-Lab/mcp-builder-kit",
+  "category": "Developer Toolkits & MCP",
+  "description": "Production toolkit and scaffolding engine for Model Context Protocol (MCP) servers. Generates typed TypeScript and FastMCP Python servers, converts OpenAPI specs into tools, and includes a live testing studio.",
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "featured": true,
+  "firstParty": true,
+  "editorialNote": "RitualDev Studio First-Party / Affiliated Project"
+ },
+ {
+  "name": "FastMCP",
+  "repo": "https://github.com/jlowin/fastmcp",
+  "category": "Developer Toolkits & MCP",
+  "description": "High-level, idiomatic Python framework for building Model Context Protocol servers. Features fast decorator-based tool definitions, automatic Pydantic schema validation, and stdio/SSE transport support.",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "featured": false
+ },
+ {
+  "name": "Stagehand",
+  "repo": "https://github.com/browserbase/stagehand",
+  "category": "Automation & Browser Testing",
+  "description": "AI-powered web browsing automation SDK built on Playwright. Uses natural language commands (act, extract, observe) to interact with dynamic web applications without brittle XPath or CSS selector scripts.",
+  "language": "TypeScript",
+  "license": "MIT",
+  "featured": false
+ },
+ {
+  "name": "Crawlee",
+  "repo": "https://github.com/apify/crawlee",
+  "category": "Web Scraping & Crawling",
+  "description": "Scalable web scraping and browser automation library for Node.js and Python. Handles automatic proxy rotation, request queuing, headless Playwright/Puppeteer rendering, and session fingerprint evasion.",
+  "language": "TypeScript / JavaScript",
+  "license": "Apache-2.0",
+  "featured": false
+ },
+ {
+  "name": "E2B Code Interpreter",
+  "repo": "https://github.com/e2b-dev/E2B",
+  "category": "Sandboxing & Cloud Execution",
+  "description": "Secure cloud sandboxing platform designed specifically for autonomous AI agents. Spawns isolated, microVM execution environments in milliseconds to run untrusted agent code, charts, and shell commands safely.",
+  "language": "Python / TypeScript",
+  "license": "Apache-2.0",
+  "featured": false
+ },
+ {
+  "name": "Akii: SEO & AI Search Optimizer",
+  "category": "CLI & Developer Productivity",
+  "description": "A free Claude Code plugin that audits sites, checks links, plans content and creates JSON-LD. It runs in the Claude Code terminal on macOS and Linux.",
+  "repo": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+  "language": "Claude Code plugin, Markdown skills and agents, Bash hooks, JSON manifests",
+  "license": "MIT",
+  "featured": false,
+  "installNote": "To install the plugin, open Claude Code and run these as two separate commands:",
+  "installCommands": [
+   "/plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+   "/plugin install akii-seo-ai-search-optimizer@akii"
+  ],
+  "installDocsUrl": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer#installation",
+  "installDocsLabel": "Official installation instructions"
+ },
+ {
+  "name": "uv",
+  "repo": "https://github.com/astral-sh/uv",
+  "category": "Package Management & Runtimes",
+  "description": "Extremely fast Python package installer and resolver written in Rust, 10-100x faster than pip.",
+  "language": "Rust",
+  "license": "Apache-2.0 / MIT",
+  "featured": true,
+  "goodFirstIssues": "https://github.com/astral-sh/uv/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "DuckDB",
+  "repo": "https://github.com/duckdb/duckdb",
+  "category": "Database & SQL",
+  "description": "High-performance analytical in-process SQL database management system designed for fast OLAP queries.",
+  "language": "C++",
+  "license": "MIT",
+  "featured": true,
+  "goodFirstIssues": "https://github.com/duckdb/duckdb/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "just",
+  "repo": "https://github.com/casey/just",
+  "category": "Build & Task Automation",
+  "description": "Handy, modern command runner to save and run project-specific recipes without make syntax quirks.",
+  "language": "Rust",
+  "license": "CC0-1.0",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/casey/just/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "difftastic",
+  "repo": "https://github.com/Wilfred/difftastic",
+  "category": "Git & Version Control",
+  "description": "Syntax-aware diff tool that compares files based on their syntax tree using tree-sitter rather than line-by-line.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/Wilfred/difftastic/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ]
+ },
+ {
+  "name": "Wix to Notion Reference Connector",
+  "category": "Wix and Notion workflow reference",
+  "description": "MIT Python CLI reference for mapping Wix enquiry payloads into Notion, with durable-queue recovery and a synthetic local demo. Live-provider delivery is unverified; server-side configuration is required.",
+  "repo": "https://github.com/dragonacademy4/wix-notion-reference",
+  "language": "Python 3.11+; Linux/macOS (POSIX locking)",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "wix",
+   "notion",
+   "python",
+   "workflow",
+   "reference"
+  ]
+ },
+ {
+  "name": "Nexus Shell",
+  "repo": "https://github.com/viewer12/Nexus-Shell-Releases",
+  "category": "DevOps & Infrastructure",
+  "description": "Native SSH workspace for managing Linux servers from Mac, iPhone and iPad. Basic Mac SSH is free for personal, non-commercial use. Pro adds SFTP, Docker management and server monitoring on Mac.",
+  "language": "Swift",
+  "license": "Proprietary",
+  "nativeBinary": true,
+  "codeSigned": true,
+  "freeTierLimits": "Basic SSH on the Mac website build is available for personal, non-commercial use. Pro features and commercial use require a license.",
+  "installCommand": "brew install --cask viewer12/tap/nexus-shell",
+  "installNote": "Website build for Apple Silicon on macOS 14.2 or later.",
+  "installDocsUrl": "https://nexusshell.app/en/",
+  "installDocsLabel": "Nexus Shell downloads and edition details"
+ },
+ {
+  "name": "BrandShield",
+  "category": "Free Domain, RDAP, USPTO Trademark & Typosquatting CLI",
+  "description": "100% free, zero-paywall CLI and web tool that checks domain availability across 78+ TLDs via IANA RDAP, scans USPTO trademarks, verifies social/package handles, and detects 28-variant typosquatting domains.",
+  "repo": "https://github.com/zcoldwater/brandshield-cli",
+  "url": "https://brand-checker.appwrite.network",
+  "language": "JavaScript",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "domain",
+   "rdap",
+   "dns",
+   "trademark",
+   "typosquatting",
+   "cli",
+   "osint",
+   "security",
+   "free"
+  ]
+ },
+ {
+  "name": "Qorx CLI",
+  "category": "Local source-code retrieval",
+  "description": "Qorx builds a local index of a workspace and returns matching source lines with filenames and line numbers. Developers can use the Rust CLI to inspect a small evidence pack before passing code to an AI tool.",
+  "repo": "https://github.com/bbrainfuckk/qorx",
+  "url": "https://github.com/bbrainfuckk/qorx/blob/main/docs/install.md",
+  "language": "Rust",
+  "license": "AGPL-3.0-only",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "tags": [
+   "rust",
+   "cli",
+   "code search"
+  ],
+  "statusTags": [
+   "[UNVERIFIED BINARY - UNSIGNED]"
+  ]
+ },
+ {
+  "name": "WebDecoy Node SDK",
+  "category": "TypeScript library for testing local bot-detection rules",
+  "description": "This MIT-licensed SDK lets Node.js developers test local tripwires and rate limits without an API key. The repository includes a runnable Express playground and examples for comparing rule decisions in monitor and enforce modes.",
+  "repo": "https://github.com/webdecoy/node",
+  "url": "https://webdecoy.com/product/sdks",
+  "language": "TypeScript / Node.js",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "nodejs",
+   "typescript",
+   "middleware",
+   "bot-detection",
+   "express"
+  ]
+ },
+ {
+  "name": "Vertov CLI",
+  "category": "Screen recordings from the terminal",
+  "description": "A zero-dependency Node CLI for Vertov. List screen recordings, copy their share links, or open the browser recorder. It works with the AGPL self-hosted server or the hosted service and authenticates with a workspace API key.",
+  "repo": "https://github.com/ankurmans/vertov-screen-recorder",
+  "url": "https://github.com/ankurmans/vertov-screen-recorder/tree/main/cli",
+  "language": "JavaScript (Node.js 18+)",
+  "license": "AGPL-3.0",
+  "featured": false,
+  "tags": [
+   "cli",
+   "screen-recording",
+   "video",
+   "developer-utilities"
+  ]
+ },
+ {
+  "name": "Poly Cloud Remote Cache",
+  "category": "Build Tools & Monorepo Caching",
+  "description": "High-throughput remote artifact caching and distributed task cache service for Poly polyglot monorepos with content-addressable storage and multi-tier quotas.",
+  "repo": "https://github.com/RitualDev-Lab/poly-cloud-api",
+  "url": "https://github.com/RitualDev-Lab/poly-cloud-api",
+  "language": "TypeScript / Node.js",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "monorepo",
+   "remote-cache",
+   "build-system",
+   "cli",
+   "caching"
+  ]
+ },
+ {
+  "name": "FlashLane",
+  "category": "OS Utilities & System Flashing",
+  "description": "Universal high-speed bootable ISO and IMG USB writer with native Rust engine, verify checksums, and built-in PXE network boot server.",
+  "repo": "https://github.com/RitualDev-Lab/FlashLane",
+  "url": "https://github.com/RitualDev-Lab/FlashLane",
+  "language": "TypeScript / Rust",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "usb-flasher",
+   "bootable-usb",
+   "system-utility",
+   "iso-writer",
+   "cross-platform"
+  ]
+ },
+ {
+  "name": "FCaptcha",
+  "category": "Self-hosted CAPTCHA verification for web developers",
+  "description": "FCaptcha is an MIT-licensed verifier for web forms. The Docker install and runnable Next.js, Hono, FastAPI, and Supabase examples show how to verify a form token on a developer-controlled backend.",
+  "repo": "https://github.com/webdecoy/fcaptcha",
+  "url": "https://docs.webdecoy.com/fcaptcha",
+  "language": "Go, JavaScript / Node.js",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "captcha",
+   "self-hosted",
+   "docker",
+   "developer-tools"
+  ]
+ },
+ {
+  "name": "Agenterm",
+  "category": "Remote Terminal MCP",
+  "description": "A self-hostable MCP server for temporary remote terminal troubleshooting with an existing AI agent. The target user runs one invitation command to download and start the Rust CLI, approves access, and can see commands and output or disconnect.",
+  "repo": "https://github.com/heming9/agenterm",
+  "url": "https://agenterm.net",
+  "language": "Go server, Rust CLI",
+  "license": "Apache-2.0",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "tags": [
+   "mcp",
+   "remote-terminal",
+   "self-hosted",
+   "troubleshooting",
+   "rust",
+   "go"
+  ],
+  "statusTags": [
+   "[UNVERIFIED BINARY - UNSIGNED]"
+  ]
+ },
+ {
+  "name": "TheoremOS",
+  "category": "Lean 4 verification and research replay",
+  "description": "TheoremOS is a Linux CLI and workbench for reviewing mathematical proof attempts and checking each original statement with Lean 4. Its preset replay runs a failed candidate and a repair on the same pinned Lean toolchain without a model key.",
+  "repo": "https://github.com/huggingmath/theorem-os",
+  "url": "https://github.com/huggingmath/theorem-os/blob/main/readme_en.md",
+  "language": "TypeScript / Bun",
+  "license": "AGPL-3.0-only",
+  "featured": false,
+  "tags": [
+   "lean4",
+   "formal-verification",
+   "reproducibility",
+   "theorem-proving"
+  ]
+ },
+ {
+  "name": "Migration Redirect Guard",
+  "category": "Website migration redirect validation",
+  "description": "Dependency-free Node.js CLI that checks explicit old-to-new URL mappings, records redirect paths as JSON, and fails CI when destinations differ. Includes a GitHub Actions workflow for migration checks.",
+  "repo": "https://github.com/abhinavm27/migration-redirect-guard",
+  "language": "JavaScript / Node.js 22+",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "redirects",
+   "website-migration",
+   "cli",
+   "testing",
+   "github-actions"
+  ]
+ },
+ {
+  "name": "EverythingConnect",
+  "category": "Local agent tool gateway",
+  "description": "Local tool gateway exposing ConnectIR definitions through CLI, MCP, ACP and OpenAPI, with dry runs and receipts. Native installers are published; the macOS build script uses ad-hoc signing and notarization is not established.",
+  "repo": "https://github.com/jiangxingfan1-coder/everythingconnect",
+  "url": "https://everythingconnect.pages.dev",
+  "language": "TypeScript / Node.js",
+  "license": "Apache-2.0",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "tags": [
+   "mcp",
+   "cli",
+   "acp",
+   "openapi",
+   "local-tools"
+  ],
+  "statusTags": [
+   "[UNVERIFIED BINARY - UNSIGNED]"
+  ]
+ },
+ {
+  "name": "Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)",
+  "category": "TypeScript SDK for the Hyperliquid REST and WebSocket APIs",
+  "description": "MIT-licensed Node.js and TypeScript SDK for the Hyperliquid API, with typed REST and WebSocket clients, built-in request signing for orders and transfers, and automatic WebSocket reconnect and resubscribe. Runs in Node.js, Bun, Deno, Cloudflare Workers and the browser, with runnable examples and...",
+  "repo": "https://github.com/sieblyio/hyperliquid-api",
+  "url": "https://siebly.io/sdk/hyperliquid/javascript",
+  "language": "TypeScript / Node.js",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "hyperliquid",
+   "typescript",
+   "nodejs",
+   "sdk",
+   "websocket",
+   "api-client"
+  ]
+ },
+ {
+  "name": "TokenDefrag",
+  "category": "Coding-agent context and token measurement",
+  "description": "Cuts prompt tokens in long Claude Code and OpenCode sessions by shortening bulky tool output before the model reads it, with an opt-in live mode and offline savings estimates. A paired mock eval sent 37.3% fewer prompt tokens; real-session savings are estimates, not measured bills.",
+  "repo": "https://github.com/yuseferi/token-defrag",
+  "language": "Go",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "cli",
+   "claude-code",
+   "opencode",
+   "token-usage",
+   "cost-estimation"
+  ]
+ },
+ {
+  "name": "Siebly Bybit JavaScript SDK (bybit-api)",
+  "category": "TypeScript SDK for the Bybit V5 REST and WebSocket APIs",
+  "description": "MIT-licensed Node.js and TypeScript SDK for the Bybit V5 API, with typed REST, WebSocket and WebSocket API clients, built-in request signing and automatic WebSocket reconnect and resubscribe. Runs in Node.js and the browser, with runnable examples and testnet support.",
+  "repo": "https://github.com/sieblyio/bybit-api",
+  "url": "https://siebly.io/sdk/bybit/javascript",
+  "language": "TypeScript / Node.js",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "bybit",
+   "typescript",
+   "nodejs",
+   "sdk",
+   "websocket",
+   "api-client"
+  ]
+ },
+ {
+  "name": "MCP Env Presence",
+  "category": "Developer Utilities",
+  "description": "Python CLI that reports whether explicitly named environment variables are unset, empty, or present, without printing their values. It checks only its own process and runs offline with the standard library.",
+  "repo": "https://github.com/cooldk/kunavo-examples",
+  "url": "https://github.com/cooldk/kunavo-examples/tree/main/mcp-env-presence",
+  "language": "Python 3.9+",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "python",
+   "cli",
+   "environment-variables",
+   "debugging",
+   "offline"
+  ]
+ },
+ {
+  "name": "Poly",
+  "category": "Build Tools & Monorepo Caching",
+  "description": "Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution.",
+  "repo": "https://github.com/RitualDev-Lab/poly",
+  "url": "https://poly.ritualdev.in",
+  "language": "TypeScript / Node.js",
+  "license": "MIT",
+  "featured": true,
+  "tags": [
+   "monorepo",
+   "polyglot",
+   "cli",
+   "build-system",
+   "mcp",
+   "remote-cache"
+  ]
+ },
+ {
+  "name": "Work Address Agent Tracker",
+  "category": "Coding-agent session tracking",
+  "description": "An open-source CLI that records supported Claude Code and Codex session activity. It sends records to the Work Address dashboard so teams can report coding-agent time separately from human project hours.",
+  "repo": "https://github.com/work-address/dashboard",
+  "url": "https://github.com/work-address/dashboard/tree/main/packages/agent-tracker",
+  "language": "TypeScript / Node.js",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "cli",
+   "coding agents",
+   "claude code",
+   "codex",
+   "time tracking"
+  ]
+ },
+ {
+  "name": "Event JSON-LD Checker",
+  "category": "Structured data command-line checker",
+  "description": "A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example.",
+  "repo": "https://github.com/rrishijain/event-jsonld-checker",
+  "language": "JavaScript / Node.js",
+  "license": "MIT",
+  "featured": false,
+  "tags": [
+   "json-ld",
+   "schema-org",
+   "event",
+   "cli",
+   "nodejs"
+  ]
+ },
+ {
+  "name": "Azure Bill Check",
+  "category": "Cloud cost analysis",
+  "description": "Compare one Azure resource's usage charges before and after a change using local FOCUS CSV exports. The script excludes the change day and flags missing usage days.",
+  "repo": "https://github.com/bgwinanature/azure-bill-check",
+  "language": "Python",
+  "license": "MIT",
+  "auth": "None",
+  "freeTier": "Unlimited local use under the MIT license. Requires Python 3.9 or later. Run python3 bill_check.py --example to try it with fictional data.",
+  "featured": false,
+  "tags": [
+   "azure",
+   "finops",
+   "focus",
+   "csv",
+   "python"
+  ]
+ },
+ {
+  "name": "Depyore",
+  "category": "Dependency recovery and reproducibility",
+  "description": "Restore an old Python or Node.js checkout using a known-good date or an existing npm lockfile. Depyore creates a separate recovery environment, can run a check you choose, and writes a JSON report.",
+  "repo": "https://github.com/uniqueopensource/depyore",
+  "language": "Python 3.11+ with uv; Node.js and npm for Node projects",
+  "license": "MIT",
+  "auth": "No account or API key required for public dependencies.",
+  "freeTier": "Free and open source under MIT; runs locally without a paid service.",
+  "featured": false,
+  "tags": [
+   "dependency-recovery",
+   "python",
+   "nodejs",
+   "npm",
+   "uv",
+   "cli",
+   "reproducibility"
+  ]
+ },
+ {
+  "name": "Stack Credits",
+  "category": "Cloud cost planning",
+  "description": "Match npm and Python dependencies to startup credit programs locally. The CLI groups repeated providers, links to their official terms and flags billing questions before you count savings.",
+  "repo": "https://github.com/fliclabs/creditable-mcp/tree/main/plugins/stack-credits",
+  "url": "https://creditable.vc/startup-credits-by-stack",
+  "language": "JavaScript (Node.js 22+)",
+  "license": "MIT",
+  "auth": "No key or account required",
+  "freeTier": "Free offline scans of up to 24 files per run, 512 KiB per file and 2 MiB total. No usage quota. MIT code. The catalog credits startupcredits.fyi under CC BY 4.0. Providers determine eligibility separately.",
+  "featured": false,
+  "tags": [
+   "npm",
+   "python",
+   "finops",
+   "cli",
+   "startup-credits"
+  ]
+ },
+ {
+  "name": "Qilivo",
+  "category": "Browser-based developer utilities",
+  "description": "Qilivo is an open-source collection of browser utilities for comparing JSON responses, formatting data and inspecting file metadata locally without uploading files.",
+  "repo": "https://github.com/qilivo/qilivo",
+  "url": "https://qilivo.com",
+  "language": "TypeScript, Astro, Web browser",
+  "license": "MIT",
+  "auth": "No account or API key required",
+  "freeTier": "Free and open source. No subscription or usage quota. Four tools require local setup.",
+  "featured": false,
+  "tags": [
+   "json",
+   "diff",
+   "csv",
+   "metadata",
+   "typescript",
+   "browser"
+  ]
+ },
+ {
+  "name": "Grok University CN – Bilingual MP4 tools",
+  "category": "Video localization",
+  "description": "Builds dual-audio MP4 files from a screencast, timed cues and separate voice recordings. Checks the original video and audio packets and timestamps so viewers can compare both narrations against the same footage.",
+  "repo": "https://github.com/jordanxjason08-ironman/grok-university-cn",
+  "url": "https://github.com/jordanxjason08-ironman/grok-university-cn/tree/main/tools/video",
+  "language": "Python 3.12, FFmpeg",
+  "license": "Apache-2.0",
+  "auth": "No key required",
+  "freeTier": "Unlimited local processing with your own media and voice recordings.",
+  "featured": false,
+  "tags": [
+   "ffmpeg",
+   "python",
+   "captions",
+   "dubbing"
+  ]
+ },
+ {
+  "name": "MaxGrowth AI Crawler & robots.txt Audit CLI",
+  "category": "AI Search & robots.txt Auditing CLI",
+  "description": "Zero-dependency Python 3 CLI and free companion web checker to audit robots.txt access for 10+ AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Bytespider) plus llms.txt and sitemap.xml readiness. Maintained by MaxGrowth.ai (Beijing PocketAIGC Tech).",
+  "repo": "https://github.com/pocketaigc/ai-crawler-robots-audit",
+  "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+  "language": "Python",
+  "license": "MIT",
+  "auth": "No key required",
+  "freeTier": "100% open-source MIT CLI and permanent free no-signup web checker",
+  "featured": false,
+  "tags": [
+   "seo",
+   "geo",
+   "robots-txt",
+   "llms-txt",
+   "ai-crawlers",
+   "python",
+   "cli"
+  ]
+ },
+ {
+  "name": "NeoMundi Evidence Verify",
+  "category": "Offline AI evidence verification",
+  "description": "Python CLI that verifies archived AI evidence, detached attestations, and OpenTimestamps proof bindings offline. No API key is required.",
+  "repo": "https://github.com/neomundi-io/neomundi-evidence-gateway",
+  "url": "https://pypi.org/project/neomundi-evidence-verify",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "auth": "No key required for the CLI",
+  "freeTier": "Open-source local package, without a service quota.",
+  "featured": false,
+  "tags": [
+   "cli",
+   "auditing",
+   "evidence",
+   "verification",
+   "python"
+  ]
+ },
+ {
+  "name": "Codex OSS Starter",
+  "category": "Markdown link review",
+  "description": "This offline Python CLI compares folders, commits or staged edits to flag working Markdown links that now land on the wrong instructions. Try `python3 demo.py` to see two Setup sections swap places (submitted by the maintainer with AI assistance).",
+  "repo": "https://github.com/dioexodus99/codex-oss-starter",
+  "language": "Python",
+  "license": "MIT",
+  "auth": "None",
+  "freeTier": "Fully open source, no quotas or paid services required.",
+  "featured": false,
+  "tags": [
+   "markdown",
+   "documentation",
+   "git",
+   "link-checker",
+   "python",
+   "cli"
+  ]
+ },
+ {
+  "name": "CRAGate — EU CRA & BSI TR-03183-2 Release Gate",
+  "category": "EU CRA & SBOM Compliance CI/CD",
+  "description": "Open-source MIT GitHub Action and npm CLI (npx cragate-cli) that validates CycloneDX/SPDX SBOMs against BSI TR-03183-2 v2.1.0, checks OSV.dev and CISA KEV advisories, and outputs SARIF 2.1.0 for EU CRA Art. 14 readiness.",
+  "repo": "https://github.com/mikolajgolowski/cragate-action",
+  "url": "https://cragate.techrelis.com",
+  "language": "JavaScript / Node.js",
+  "license": "MIT",
+  "auth": "No key required",
+  "freeTier": "100% free open-source MIT GitHub Action & npm CLI (npx cragate-cli) + permanent free zero-signup web checker",
+  "featured": false,
+  "tags": [
+   "sbom",
+   "cra",
+   "security",
+   "ci-cd",
+   "github-action",
+   "cli"
+  ]
+ },
+ {
+  "name": "IAP Break-Even",
+  "category": "Web-based developer utility for subscription app economics",
+  "description": "A browser-based TypeScript model for app developers to forecast cash payback, subscription churn and AI token costs. The English calculator exports a 24-month CSV, and the full dashboard supports offline use.",
+  "repo": "https://github.com/dot1226/iap-break-even",
+  "url": "https://dot1226.github.io/iap-break-even/payback",
+  "language": "TypeScript",
+  "license": "MIT",
+  "auth": "No login or API key required",
+  "freeTier": "Open source with unlimited local simulations and exports.",
+  "featured": false,
+  "tags": [
+   "subscription",
+   "app-development",
+   "unit-economics",
+   "cash-flow",
+   "iap"
+  ]
+ },
+ {
+  "name": "OptionClock — lease-schedule-engine",
+  "category": "Commercial Lease Schedule & Finance Engine",
+  "description": "Zero-dependency MIT TypeScript engine and npm package (lease-schedule-engine) that computes commercial lease option windows, stepped and CPI-U escalations with caps/floors, operational straight-line schedules, rollover risk, and RFC 5545 .ics calendar exports.",
+  "repo": "https://github.com/mikolajgolowski/lease-schedule-engine",
+  "url": "https://optionclock.techrelis.com",
+  "language": "TypeScript / Node.js",
+  "license": "MIT",
+  "auth": "No key required",
+  "freeTier": "100% open-source MIT TypeScript library & npm package (lease-schedule-engine) + permanent free zero-signup web calculator",
+  "featured": false,
+  "tags": [
+   "typescript",
+   "finance",
+   "lease",
+   "ics",
+   "npm",
+   "zero-dependencies"
+  ]
+ },
+ {
+  "name": "fivem-fxmanifest-lint",
+  "category": "Linting, FiveM resource manifests",
+  "description": "A dependency-free Python CLI that validates FiveM fxmanifest.lua resource manifests as text and never executes Lua, so it runs in CI without a game binary or a running server.",
+  "repo": "https://github.com/rpscripts/fivem-fxmanifest-lint",
+  "url": "https://rpscripts.net/tools/fxmanifest-generator",
+  "language": "Python",
+  "license": "MIT",
+  "auth": "No key required",
+  "freeTier": "100% open source under MIT. No account, no quota, no paid tier.",
+  "featured": false,
+  "tags": [
+   "linting",
+   "fivem",
+   "lua",
+   "fxmanifest",
+   "ci",
+   "python",
+   "game-modding"
+  ]
+ },
+ {
+  "name": "Pitstop",
+  "category": "Developer Utilities",
+  "description": "Run a long Claude Code task across context windows using a local checkpoint, or give each item in a checklist a fresh session. The CLI uses tmux and keeps results on disk.",
+  "repo": "https://github.com/jackpas23/pitstop",
+  "url": "https://jackpas23.github.io/pitstop",
+  "language": "Python",
+  "license": "MIT",
+  "auth": "No Pitstop account. Running model tasks requires Claude Code authentication.",
+  "freeTier": "Open source with no Pitstop limits on use. Local setup and queue previews work offline. Claude usage is billed separately under the user's own plan.",
+  "featured": false,
+  "tags": [
+   "claude-code",
+   "tmux",
+   "context-management",
+   "task-queue",
+   "python"
+  ]
+ },
+ {
+  "name": "UsageLoop",
+  "category": "Developer Utilities",
+  "description": "Schedule your first five-hour Codex window before work on Windows or Linux and keep the next ones rolling after eligible resets. UsageLoop skips the request if a window is already running.",
+  "repo": "https://github.com/benthompsondev/usageloop",
+  "installDocsUrl": "https://benthompsondev.github.io/usageloop/#download",
+  "language": "Python",
+  "license": "MIT",
+  "auth": "Signed-in ChatGPT desktop app or Codex CLI and a verified five-hour reset for scheduling",
+  "freeTier": "Free and open source. Each start uses a little of your existing Codex allowance. The Windows installer is unsigned.",
+  "nativeBinary": true,
+  "codeSigned": false,
+  "securityWarning": "The Windows installer is unsigned. SHA-256 checksums are available on GitHub Releases.",
+  "featured": false,
+  "tags": [
+   "codex",
+   "chatgpt",
+   "usage-tracking",
+   "scheduling",
+   "windows",
+   "linux"
+  ]
+ },
+ {
+  "name": "KINETIK DOCX Check",
+  "category": "DOCX export validation",
+  "description": "An offline CLI that checks generated Word files for collapsed line breaks in code or JSON, table property ordering and footnote separator markers. It returns JSON and optional strict exit codes for automation.",
+  "repo": "https://github.com/sai-parivar/kinetik-docx-check",
+  "url": "https://github.com/sai-parivar/kinetik-docx-check/blob/main/workflows.md",
+  "language": "Python 3.10+",
+  "license": "MIT",
+  "auth": "No key or account required",
+  "freeTier": "Free MIT-licensed local CLI with unlimited runs. Each input can be up to 2,900,000 bytes. The separate hosted repair service is optional and outside this submission.",
+  "featured": false,
+  "tags": [
+   "docx",
+   "word",
+   "cli",
+   "python",
+   "nodejs",
+   "line-breaks",
+   "document-generation"
+  ]
+ },
+ {
+  "name": "Tarbloom",
+  "category": "npm release checks",
+  "description": "Compare two npm tarballs locally to catch missing entry files and dropped exports before publishing. The Node.js CLI can fail CI on size growth and write a Markdown report for review.",
+  "repo": "https://github.com/jintkim12/tarbloom",
+  "url": "https://jintkim12.github.io/tarbloom",
+  "language": "JavaScript",
+  "license": "MIT",
+  "auth": "No account or API key required",
+  "freeTier": "Free and open source with no usage quota. Each compressed input is limited to 32 MiB.",
+  "featured": false,
+  "tags": [
+   "npm",
+   "cli",
+   "javascript",
+   "tarball",
+   "release",
+   "ci"
+  ]
+ },
+ {
+  "name": "rfrp",
+  "category": "Networking",
+  "description": "A high-performance Rust implementation of core frp features for NAT traversal. Compatibility mode works with existing frp clients or servers, while native mode supports TLS 1.3, automatic compression and per-user access controls. A dashboard shows live traffic.",
+  "repo": "https://github.com/huchengsheng/rfrp",
+  "url": "https://github.com/huchengsheng/rfrp/blob/main/docs/frp.md",
+  "language": "Rust",
+  "license": "MIT",
+  "auth": "No hosted account required. The self-hosted gateway generates a connection key in native mode.",
+  "freeTier": "MIT-licensed with no software usage quota. Users supply their own gateway and bandwidth.",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "tags": [
+   "rust",
+   "cli",
+   "networking",
+   "reverse-proxy",
+   "tunneling",
+   "frp"
+  ],
+  "statusTags": [
+   "[UNVERIFIED BINARY - UNSIGNED]"
+  ]
+ },
+ {
+  "name": "Chunk Fold",
+  "category": "Log deduplication",
+  "description": "Groups repeated JSONL results from CI jobs and agent tools locally. Retrieve any original by ID or fold repeated text blocks and restore the file byte for byte.",
+  "repo": "https://github.com/balanov/chunk-fold",
+  "url": "https://balanov.github.io/chunk-fold",
+  "language": "JavaScript / Node.js 22.18+",
+  "license": "Apache-2.0",
+  "auth": "None",
+  "freeTier": "Free and open source. Local input limit: 4 MiB; up to 4,096 events per JSONL batch.",
+  "featured": false,
+  "tags": [
+   "cli",
+   "ci",
+   "jsonl",
+   "logs",
+   "deduplication",
+   "developer-tools"
+  ]
+ },
+ {
+  "name": "Termexo",
+  "category": "Terminal Workspaces",
+  "description": "Run Claude Code, Codex and ordinary shells side by side in project workspaces on Windows, macOS and Linux. A floating window shows which terminal needs input, and an optional self-hosted server lets you reconnect from a browser.",
+  "repo": "https://github.com/gemron/termexo",
+  "url": "https://termexo.com",
+  "language": "TypeScript / Rust",
+  "license": "MIT",
+  "auth": "No Termexo account or API key for local use. Remote access uses host credentials.",
+  "freeTier": "MIT open source with no Termexo usage limits. Users supply their own agent CLIs, model access and hosting. External providers may charge.",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "tags": [
+   "terminal",
+   "coding-agents",
+   "claude-code",
+   "codex",
+   "self-hosted"
+  ],
+  "statusTags": [
+   "[UNVERIFIED BINARY - UNSIGNED]"
+  ]
+ },
+ {
+  "name": "F*ck Data Brokers",
+  "category": "Privacy & Data Rights",
+  "description": "Local-first Python CLI, desktop workflow, and MCP server for preparing and tracking data-access, deletion, and opt-out requests to data brokers. It supports manual submission or optional mail integrations and does not treat message acceptance as proof of deletion.",
+  "repo": "https://github.com/gary23w/f-ck_data_brokers",
+  "url": "https://databrokers.dev/",
+  "language": "Python 3.8+",
+  "license": "MIT",
+  "auth": "No account or API key required for local and manual workflows. Optional mail integrations use the user's own provider credentials.",
+  "freeTier": "Free and open source with no usage quota. Users supply their own mail provider only if they enable sending or reply sync.",
+  "pypi": "fuck-data-brokers",
+  "installCommand": "pip install fuck-data-brokers",
+  "goodFirstIssues": "https://github.com/gary23w/f-ck_data_brokers/issues",
+  "nativeBinary": false,
+  "featured": false,
+  "tags": [
+   "privacy",
+   "data-brokers",
+   "data-rights",
+   "cli",
+   "mcp",
+   "python",
+   "local-first"
+  ]
+ },
+ {
+  "name": "VPN Builder",
+  "category": "Cloudflare deployment utilities",
+  "description": "Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.",
+  "repo": "https://github.com/nikitea/vpn-builder",
+  "url": "https://nikitea.github.io/vpn-builder/en",
+  "language": "TypeScript",
+  "license": "MIT",
+  "auth": "Cloudflare via Wrangler OAuth and a Gcore account. The Gcore API token is optional for manual CDN setup.",
+  "freeTier": "The desktop app is MIT licensed, with no paid feature gate. Cloudflare and Gcore set their own account limits and prices.",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "tags": [
+   "cloudflare",
+   "deployment",
+   "desktop",
+   "electron",
+   "gcore",
+   "typescript"
+  ],
+  "statusTags": [
+   "[UNVERIFIED BINARY - UNSIGNED]"
+  ]
+ },
+ {
+  "name": "Claude Limit Saver",
+  "repo": "https://github.com/aaqilmohamedkt/claude-limit-saver",
+  "category": "CLI & Developer Productivity",
+  "description": "Local Rust CLI that compresses LLM prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network or API key.",
+  "language": "Rust",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/aaqilmohamedkt/claude-limit-saver/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required"
+  ],
+  "installCommand": "cargo install claude-limit-saver",
+  "tags": [
+   "cli",
+   "claude",
+   "llm",
+   "prompt-compression",
+   "token-optimization",
+   "rust"
+  ]
+ },
+ {
+  "name": "Proxy Workbench",
+  "category": "HTTP connection diagnostics",
+  "description": "Python CLI and desktop tool that discovers free proxy candidates, checks actual HTTP responses against endpoints you are authorized to test, and exports matching results.",
+  "repo": "https://github.com/davidvoitenko/proxy-workbench",
+  "language": "Python",
+  "license": "MIT",
+  "auth": "No vendor account or API key needed for local use.",
+  "freeTier": "MIT-licensed local and self-hosted application, not a hosted free tier. No service quota imposed by the publisher.",
+  "featured": false,
+  "nativeBinary": true,
+  "codeSigned": false,
+  "tags": [
+   "cli",
+   "network-diagnostics",
+   "http",
+   "python"
+  ],
+  "statusTags": [
+   "[UNVERIFIED BINARY - UNSIGNED]"
+  ]
+ },
+ {
+  "name": "XXF JSON Diff",
+  "category": "Developer Utilities",
+  "description": "Compare two JSON responses locally in a browser. Object key order is ignored, and an optional comparison mode ignores array order while preserving duplicate values.",
+  "repo": "https://github.com/sufaith/xxf-json-frontend-toolbox",
+  "url": "https://xxf.app/tools/json-diff",
+  "language": "TypeScript",
+  "license": "Proprietary (public source, no open-source license declared)",
+  "auth": "No sign-in or API key required.",
+  "freeTier": "Free without a trial period, card or subscription. The browser comparison accepts up to 2 MiB per document.",
+  "featured": false,
+  "tags": [
+   "json",
+   "diff",
+   "api",
+   "testing",
+   "browser"
+  ]
+ },
+ {
+  "name": "LumioUI CLI",
+  "category": "React Native UI components",
+  "description": "Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.",
+  "repo": "https://github.com/lumioui/cli",
+  "url": "https://lumioui.com/docs/cli",
+  "language": "TypeScript",
+  "license": "MIT",
+  "auth": "No account or key required for the free components",
+  "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
+  "featured": false,
+  "tags": [
+   "react-native",
+   "expo",
+   "ui-components",
+   "animation",
+   "cli"
+  ]
+ },
+ {
+  "name": "BloodKit",
+  "repo": "https://github.com/z99wE/BloodKit",
+  "category": "Developer Utilities",
+  "description": "Zero-dependency CLI and GitHub Action that packages Blood code as WebAssembly npm modules with generated JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation.",
+  "language": "TypeScript",
+  "license": "MIT",
+  "featured": false,
+  "goodFirstIssues": "https://github.com/z99wE/BloodKit/issues",
+  "statusTags": [
+   "100% Offline-Friendly",
+   "No Card Required",
+   "Zero Runtime Dependencies"
+  ]
+ }
 ]
