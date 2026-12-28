@@ -2,8 +2,8 @@
   "version": "1.1.6",
   "docs": "https://devshelf.ritualdev.in/docs/api.html",
   "license": "https://github.com/RitualDev-Lab/DevShelf/blob/main/LICENSE",
-  "updatedAt": "2026-12-23T04:36:13.756Z",
-  "totalCount": 723,
+  "updatedAt": "2026-12-28T13:16:47.014Z",
+  "totalCount": 724,
   "tools": [
     {
       "name": "PromptShield",
@@ -44,7 +44,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AgentShield",
@@ -85,7 +85,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "mcp-monetize",
@@ -123,7 +123,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MCPShelf",
@@ -164,7 +164,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "HOL Guard",
@@ -425,7 +425,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AnythingLLM",
@@ -463,7 +463,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Flowise",
@@ -500,7 +500,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Langflow",
@@ -615,7 +615,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Fabric",
@@ -689,7 +689,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "OpenHands",
@@ -728,7 +728,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Continue",
@@ -839,7 +839,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "PrivateGPT",
@@ -949,7 +949,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Khoj",
@@ -1392,7 +1392,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SearXNG",
@@ -1541,7 +1541,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "TGI (Text Generation Inference)",
@@ -1652,7 +1652,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ExLlamaV2",
@@ -1726,7 +1726,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Aphrodite Engine",
@@ -1763,7 +1763,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AutoGPT",
@@ -1799,7 +1799,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CrewAI",
@@ -1835,7 +1835,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AutoGen",
@@ -1909,7 +1909,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ChatDev",
@@ -1945,7 +1945,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SuperAGI",
@@ -1982,7 +1982,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Unsloth",
@@ -2092,7 +2092,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AutoAWQ",
@@ -2128,7 +2128,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AutoGPTQ",
@@ -2164,7 +2164,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "bitsandbytes",
@@ -2383,7 +2383,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Guidance",
@@ -2528,7 +2528,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "InvokeAI",
@@ -2564,7 +2564,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Fooocus",
@@ -2600,7 +2600,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "LLaVA",
@@ -2636,7 +2636,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Segment Anything (SAM)",
@@ -2745,7 +2745,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Kokoro-TTS",
@@ -2854,7 +2854,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Faster-Whisper",
@@ -2890,7 +2890,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "pgvector",
@@ -3145,7 +3145,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "LMQL",
@@ -3255,7 +3255,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "DSPy",
@@ -3327,7 +3327,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GPTCache",
@@ -3399,7 +3399,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Eigenwise Toolshed",
@@ -3430,7 +3430,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Tale",
@@ -3494,7 +3494,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "DBShield",
@@ -3528,7 +3528,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Pydantic AI",
@@ -3715,7 +3715,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MarkItDown",
@@ -3780,7 +3780,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "easi.run",
@@ -3818,7 +3818,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "npmscan",
@@ -3916,7 +3916,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GitHub MCP Server",
@@ -4188,7 +4188,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SmarToken MCP",
@@ -4465,7 +4465,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Muxflow",
@@ -4507,7 +4507,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AX Engine SGLang",
@@ -4548,7 +4548,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ProPR",
@@ -4593,7 +4593,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "NoNudge",
@@ -4635,7 +4635,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AgentsChat",
@@ -4676,7 +4676,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Orbi",
@@ -4720,7 +4720,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Agent Roundtable",
@@ -4751,7 +4751,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AIGov Core",
@@ -4784,7 +4784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FinePrint AI",
@@ -4822,7 +4822,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "lazygit",
@@ -4895,7 +4895,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "eza",
@@ -5258,7 +5258,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "curlie",
@@ -5660,7 +5660,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "xh",
@@ -5805,7 +5805,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "lazysql",
@@ -6456,7 +6456,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "superfile",
@@ -6639,7 +6639,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "gdu",
@@ -6712,7 +6712,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "aria2",
@@ -7038,7 +7038,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "git-cliff",
@@ -8234,7 +8234,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "zenith",
@@ -8812,7 +8812,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Shipvela publishing plugin and skills",
@@ -8879,7 +8879,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Solaris Dev Shop",
@@ -8911,7 +8911,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "DateParser Kotlin",
@@ -8942,7 +8942,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ClonePeek",
@@ -9035,7 +9035,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "vhr-bench",
@@ -9134,7 +9134,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Kilobat CLI",
@@ -9199,7 +9199,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FastMCP",
@@ -9324,7 +9324,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Akii: SEO & AI Search Optimizer",
@@ -9506,7 +9506,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Wix to Notion Reference Connector",
@@ -9581,7 +9581,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "BrandShield",
@@ -9784,7 +9784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FlashLane",
@@ -9823,7 +9823,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FCaptcha",
@@ -10187,7 +10187,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Poly",
@@ -10228,7 +10228,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Work Address Agent Tracker",
@@ -10267,7 +10267,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Event JSON-LD Checker",
@@ -10305,7 +10305,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Azure Bill Check",
@@ -10345,7 +10345,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Depyore",
@@ -10387,7 +10387,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Stack Credits",
@@ -10428,7 +10428,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Qilivo",
@@ -10471,7 +10471,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Grok University CN – Bilingual MP4 tools",
@@ -10511,7 +10511,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MaxGrowth AI Crawler & robots.txt Audit CLI",
@@ -10554,7 +10554,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "NeoMundi Evidence Verify",
@@ -10595,7 +10595,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Codex OSS Starter",
@@ -10636,7 +10636,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CRAGate — EU CRA & BSI TR-03183-2 Release Gate",
@@ -10679,7 +10679,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "IAP Break-Even",
@@ -10721,7 +10721,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "OptionClock — lease-schedule-engine",
@@ -10764,7 +10764,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "fivem-fxmanifest-lint",
@@ -10808,7 +10808,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Pitstop",
@@ -10850,7 +10850,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "UsageLoop",
@@ -10895,7 +10895,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "KINETIK DOCX Check",
@@ -10938,7 +10938,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Tarbloom",
@@ -10971,7 +10971,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "rfrp",
@@ -11009,7 +11009,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Chunk Fold",
@@ -11042,7 +11042,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Termexo",
@@ -11079,7 +11079,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "F*ck Data Brokers",
@@ -11117,7 +11117,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "VPN Builder",
@@ -11155,7 +11155,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Claude Limit Saver",
@@ -11191,7 +11191,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Proxy Workbench",
@@ -11226,7 +11226,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "XXF JSON Diff",
@@ -11258,7 +11258,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "LumioUI CLI",
@@ -11290,7 +11290,44 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
+    },
+    {
+      "name": "TurnCrate",
+      "category": "Session backup and search",
+      "description": "TurnCrate backs up Codex CLI and Claude Code transcripts locally, storing identical blocks once across files. Search the archive by phrase or session ID and restore one verified JSONL file without unpacking the rest.",
+      "repo": "https://github.com/libi-dev/turncrate",
+      "url": "https://libi-dev.github.io/turncrate/codex",
+      "language": "Go",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "Free and open source, with no usage quotas. Archives are local and unencrypted.",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "tags": [
+        "codex-cli",
+        "claude-code",
+        "backup",
+        "jsonl",
+        "deduplication"
+      ],
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MockForge AI",
@@ -11324,7 +11361,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Agent QA",
@@ -11847,7 +11884,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Axe-core",
@@ -12071,7 +12108,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Trivy",
@@ -12170,7 +12207,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Newman",
@@ -12431,7 +12468,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Appium",
@@ -12527,7 +12564,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "WebdriverIO",
@@ -12850,7 +12887,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Brakeman",
@@ -13044,7 +13081,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Pixelmatch",
@@ -13270,7 +13307,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Testcontainers",
@@ -13428,7 +13465,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -13466,7 +13503,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Treseko Community",
@@ -13592,7 +13629,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Sprite Atlas PNG & JSON Validator",
@@ -13629,7 +13666,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Telemetry Tracker",
@@ -13671,7 +13708,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Backend Failure Atlas",
@@ -13710,7 +13747,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ShardEval",
@@ -13742,7 +13779,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "IndexGuard SEO & AI-Bot Release Gate",
@@ -13784,7 +13821,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Evowl — AI Agent Browser Tester",
@@ -13825,7 +13862,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "LLM Route Mock",
@@ -13865,7 +13902,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Flight Tool-Calling Evals",
@@ -13897,7 +13934,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "YAMLer",
@@ -13926,7 +13963,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Note Return",
@@ -13959,7 +13996,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "XMLer",
@@ -13988,7 +14025,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "junit-collision-check",
@@ -14020,7 +14057,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Left Unsaid Public Site Information",
@@ -14052,7 +14089,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open-Meteo",
@@ -14090,7 +14127,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GroqCloud Free Tier",
@@ -14127,7 +14164,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "JSONPlaceholder",
@@ -14164,7 +14201,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Hugging Face Serverless Inference",
@@ -14201,7 +14238,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ipapi.co",
@@ -14239,7 +14276,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CoinGecko Free API",
@@ -14275,7 +14312,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Rest Countries",
@@ -14313,7 +14350,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "PokeAPI",
@@ -14351,7 +14388,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open Library",
@@ -14388,7 +14425,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ReqRes",
@@ -14425,7 +14462,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ipify",
@@ -14462,7 +14499,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "DummyJSON",
@@ -14499,7 +14536,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Nominatim OpenStreetMap",
@@ -14537,7 +14574,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ExchangeRate-API",
@@ -14574,7 +14611,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Cat Facts",
@@ -14611,7 +14648,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Dog API",
@@ -14647,7 +14684,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Frankfurter",
@@ -14684,7 +14721,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "NASA Open APIs",
@@ -14721,7 +14758,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open Food Facts",
@@ -14758,7 +14795,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open Brewery DB",
@@ -14795,7 +14832,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Rick and Morty API",
@@ -14832,7 +14869,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Gutendex",
@@ -14869,7 +14906,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "7Timer!",
@@ -14906,7 +14943,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "IP-API",
@@ -14943,7 +14980,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Dictionary API",
@@ -14980,7 +15017,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "RoboHash",
@@ -15017,7 +15054,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "DiceBear",
@@ -15054,7 +15091,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Universities List API",
@@ -15090,7 +15127,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Zippopotam.us",
@@ -15127,7 +15164,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Chuck Norris Jokes API",
@@ -15164,7 +15201,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Bored API",
@@ -15201,7 +15238,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Agify.io",
@@ -15238,7 +15275,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Genderize.io",
@@ -15275,7 +15312,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Nationalize.io",
@@ -15312,7 +15349,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "RandomUser.me",
@@ -15349,7 +15386,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Httpbin.org",
@@ -15386,7 +15423,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "RequestBin",
@@ -15423,7 +15460,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Postman Echo",
@@ -15460,7 +15497,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "JSONBin.io",
@@ -15498,7 +15535,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Mocky.io",
@@ -15535,7 +15572,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Beeceptor",
@@ -15572,7 +15609,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Binlist",
@@ -15609,7 +15646,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Hacker News Firebase API",
@@ -15645,7 +15682,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Dev.to API",
@@ -15681,7 +15718,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Reddit JSON API",
@@ -15717,7 +15754,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Wikipedia REST API",
@@ -15754,7 +15791,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Wikidata SPARQL API",
@@ -15791,7 +15828,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Archive.org API",
@@ -15827,7 +15864,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Geocode.xyz",
@@ -15863,7 +15900,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Sunrise-Sunset.org API",
@@ -15899,7 +15936,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "USGS Earthquake API",
@@ -15936,7 +15973,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "OpenSky Network API",
@@ -15973,7 +16010,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "TVMaze API",
@@ -16009,7 +16046,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "The Movie Database (TMDB) API",
@@ -16046,7 +16083,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AniList GraphQL API",
@@ -16082,7 +16119,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Jikan API",
@@ -16119,7 +16156,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open Trivia DB",
@@ -16155,7 +16192,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "xkcd JSON API",
@@ -16191,7 +16228,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "PoetryDB",
@@ -16228,7 +16265,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Quotable API",
@@ -16264,7 +16301,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Advice Slip API",
@@ -16301,7 +16338,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Cataas (Cat as a service)",
@@ -16338,7 +16375,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "RandomFox API",
@@ -16375,7 +16412,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Shibe.Online",
@@ -16413,7 +16450,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FishWatch API",
@@ -16450,7 +16487,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SpaceX REST API",
@@ -16486,7 +16523,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Launch Library 2",
@@ -16522,7 +16559,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Solar System OpenData API",
@@ -16559,7 +16596,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "QR Code Generator API",
@@ -16596,7 +16633,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "URLhaus Malware API",
@@ -16632,7 +16669,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Have I Been Pwned Pwned Passwords",
@@ -16669,7 +16706,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Coinpaprika API",
@@ -16706,7 +16743,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CryptoCompare API",
@@ -16744,7 +16781,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open-Meteo Air Quality",
@@ -16780,7 +16817,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open Library Covers API",
@@ -16817,7 +16854,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Meme Generator API",
@@ -16853,7 +16890,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "JokeAPI",
@@ -16890,7 +16927,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Deck of Cards API",
@@ -16927,7 +16964,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Open Source Licenses API",
@@ -16963,7 +17000,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "REST Countries v3",
@@ -17000,7 +17037,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Carbon Interface API",
@@ -17037,7 +17074,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Genderize API",
@@ -17075,7 +17112,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Agify API",
@@ -17113,7 +17150,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Nationalize API",
@@ -17151,7 +17188,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Public APIs Index",
@@ -17188,7 +17225,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ipinfo.io Lite",
@@ -17224,7 +17261,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Big Data Cloud Free IP",
@@ -17260,7 +17297,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Free Dictionary",
@@ -17297,7 +17334,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Bored API Mirror",
@@ -17334,7 +17371,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Corporate Bullshit Generator",
@@ -17371,7 +17408,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Evil Insult Generator",
@@ -17407,7 +17444,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Geek Jokes API",
@@ -17443,7 +17480,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Kanye Rest",
@@ -17480,7 +17517,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Tronald Dump API",
@@ -17517,7 +17554,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FoxPics",
@@ -17554,7 +17591,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Court Rules",
@@ -17586,7 +17623,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Arcmira: YouTube Transcript Search",
@@ -17618,7 +17655,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Caption-Pack API",
@@ -17654,7 +17691,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Invokely",
@@ -17686,7 +17723,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CurlShot",
@@ -17718,7 +17755,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CareJobs.Now Open Healthcare Jobs and Pay Data",
@@ -17750,7 +17787,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "QuelLLM",
@@ -17784,7 +17821,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "unicum.gg",
@@ -17817,7 +17854,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AgentSandboxes",
@@ -17849,7 +17886,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Agent Wallet Index",
@@ -17881,7 +17918,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CreditUnions",
@@ -17913,7 +17950,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Bucketlist.nl Dream of the Day",
@@ -17945,7 +17982,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Datacircle",
@@ -17982,7 +18019,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "链小知区块链 (Lianxiaozhi)",
@@ -18014,7 +18051,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "BeliefState Company Coverage API",
@@ -18047,7 +18084,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Cloudbrowser REST API",
@@ -18079,7 +18116,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Anansi Haven (hosted remote MCP server)",
@@ -18112,7 +18149,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MacroDial Public Knowledge API",
@@ -18144,7 +18181,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FairValid Customer API and MCP Integration",
@@ -18216,7 +18253,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Melega Space Public Read API",
@@ -18254,7 +18291,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "IQInsight MCP",
@@ -18286,7 +18323,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Pool Care Calculators MCP",
@@ -18318,7 +18355,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "WordSearchClub MCP",
@@ -18351,7 +18388,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "JotOak MCP",
@@ -18384,7 +18421,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Raploom MCP",
@@ -18416,7 +18453,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Bigger vs Measurements MCP",
@@ -18448,7 +18485,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FameMetric oEmbed",
@@ -18480,7 +18517,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Nameidea MCP",
@@ -18513,7 +18550,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Keenable",
@@ -18545,7 +18582,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MAILALO Public Discovery API",
@@ -18588,7 +18625,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Giky API Model Catalog",
@@ -18629,7 +18666,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GimmeProxy",
@@ -18669,7 +18706,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "500Toolbox",
@@ -18705,7 +18742,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "G Maps Crawl Search API",
@@ -18747,7 +18784,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "TronixRent TRON Resource Quotes",
@@ -18779,7 +18816,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MARCO Connect public SDK descriptor",
@@ -18811,7 +18848,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Onyxcine PDF API",
@@ -18858,7 +18895,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Lead Scorer MCP",
@@ -18890,7 +18927,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "TidalFrame AI Demo API",
@@ -18929,7 +18966,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Pangolinfo",
@@ -18970,7 +19007,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Hydromancer Reservoir",
@@ -19003,7 +19040,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Steam Korea Launch Price Check",
@@ -19035,7 +19072,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Health Vietnam",
@@ -19076,7 +19113,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "EU E-Invoice Pre-Flight Validator API",
@@ -19109,7 +19146,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Radar Agent Tools (RadarBG)",
@@ -19141,7 +19178,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Equibles",
@@ -19173,7 +19210,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Bitpont Market Data",
@@ -19206,7 +19243,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Bits & Bobbers",
@@ -19229,7 +19266,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "A7s Analytics (A7s.ai)",
@@ -19252,7 +19289,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Supabase",
@@ -19288,7 +19325,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Neon",
@@ -19323,7 +19360,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Cloudflare Workers",
@@ -19357,7 +19394,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Clerk",
@@ -19391,7 +19428,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Resend",
@@ -19425,7 +19462,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "PocketBase",
@@ -19461,7 +19498,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Appwrite",
@@ -19496,7 +19533,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Fly.io",
@@ -19530,7 +19567,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Render",
@@ -19565,7 +19602,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Koyeb",
@@ -19600,7 +19637,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Auth.js",
@@ -19634,7 +19671,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Better Auth",
@@ -19668,7 +19705,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Lucia",
@@ -19703,7 +19740,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SuperTokens",
@@ -19739,7 +19776,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Logto",
@@ -19774,7 +19811,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Coolify",
@@ -19810,7 +19847,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Dokku",
@@ -19846,7 +19883,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CapRover",
@@ -19881,7 +19918,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Easypanel",
@@ -19915,7 +19952,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Turso",
@@ -19950,7 +19987,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Upstash",
@@ -19985,7 +20022,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "PostHog",
@@ -20021,7 +20058,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Umami",
@@ -20057,7 +20094,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Directus",
@@ -20091,7 +20128,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Strapi",
@@ -20126,7 +20163,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MinIO",
@@ -20162,7 +20199,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GlitchTip",
@@ -20198,7 +20235,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Meilisearch",
@@ -20234,7 +20271,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Typesense",
@@ -20270,7 +20307,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Qdrant Cloud",
@@ -20306,7 +20343,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Railway",
@@ -20342,7 +20379,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Oracle Cloud Always Free",
@@ -20376,7 +20413,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Deno Deploy",
@@ -20409,7 +20446,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Vercel",
@@ -20443,7 +20480,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Netlify",
@@ -20478,7 +20515,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Cloudflare Pages",
@@ -20512,7 +20549,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GitHub Pages",
@@ -20546,7 +20583,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GitLab Pages",
@@ -20580,7 +20617,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Glitch",
@@ -20614,7 +20651,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "deed.page",
@@ -20647,7 +20684,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Sandscale",
@@ -20678,7 +20715,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Aiven Free Tier",
@@ -20712,7 +20749,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MongoDB Atlas",
@@ -20746,7 +20783,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Redis Cloud",
@@ -20781,7 +20818,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CockroachDB Serverless",
@@ -20815,7 +20852,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "TiDB Serverless",
@@ -20850,7 +20887,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Backblaze B2",
@@ -20883,7 +20920,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Scaleway Stardust & Object Storage",
@@ -20917,7 +20954,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Keycloak",
@@ -20953,7 +20990,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Authentik",
@@ -20987,7 +21024,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Authelia",
@@ -21021,7 +21058,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Zitadel",
@@ -21057,7 +21094,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FusionAuth",
@@ -21091,7 +21128,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Casdoor",
@@ -21125,7 +21162,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Ory Kratos",
@@ -21160,7 +21197,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Portainer Community",
@@ -21196,7 +21233,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Nginx Proxy Manager",
@@ -21232,7 +21269,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Traefik Community",
@@ -21266,7 +21303,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Caddy Web Server",
@@ -21300,7 +21337,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "CasaOS",
@@ -21335,7 +21372,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Umbrel",
@@ -21369,7 +21406,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "YunoHost",
@@ -21403,7 +21440,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "RabbitMQ",
@@ -21437,7 +21474,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Eclipse Mosquitto",
@@ -21471,7 +21508,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "EMQX",
@@ -21504,7 +21541,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Brevo (formerly Sendinblue)",
@@ -21538,7 +21575,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SendGrid Free Tier",
@@ -21572,7 +21609,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Mailgun Free Foundation",
@@ -21607,7 +21644,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Plausible Analytics Self-Hosted",
@@ -21643,7 +21680,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Grafana OSS",
@@ -21677,7 +21714,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Prometheus",
@@ -21713,7 +21750,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Uptime Kuma",
@@ -21748,7 +21785,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Dragonfly",
@@ -21782,7 +21819,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SiteWatcher",
@@ -21859,7 +21896,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Gregale Free",
@@ -21901,7 +21938,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "BosBase",
@@ -21933,7 +21970,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "JetBrains Free Open Source License",
@@ -21964,7 +22001,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Sentry for Open Source",
@@ -21996,7 +22033,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GitHub for Startups",
@@ -22026,7 +22063,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AWS Activate Founders",
@@ -22057,7 +22094,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Google Cloud for Startups",
@@ -22087,7 +22124,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "DigitalOcean Open Source Sponsorship",
@@ -22117,7 +22154,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Postman Open Source Sponsorship",
@@ -22147,7 +22184,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Datadog for Open Source",
@@ -22178,7 +22215,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "BrowserStack Open Source",
@@ -22208,7 +22245,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Docker Open Source Community",
@@ -22239,7 +22276,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "JetBrains Mono",
@@ -22269,7 +22306,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Fira Code",
@@ -22299,7 +22336,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Cascadia Code",
@@ -22329,7 +22366,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GitHub Student Developer Pack",
@@ -22359,7 +22396,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Microsoft for Startups Founders Hub",
@@ -22390,7 +22427,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Cloudflare for Open Source",
@@ -22422,7 +22459,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "1Password for Open Source",
@@ -22453,7 +22490,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Netlify for Open Source",
@@ -22486,7 +22523,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Vercel for Open Source",
@@ -22518,7 +22555,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "GitLab for Open Source",
@@ -22549,7 +22586,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Atlassian Open Source Project Licensing",
@@ -22579,7 +22616,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "JetBrains Student Pack",
@@ -22610,7 +22647,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Notion for Education",
@@ -22641,7 +22678,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Twilio Startups Program",
@@ -22672,7 +22709,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Figma for Education",
@@ -22703,7 +22740,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "MongoDB for Startups",
@@ -22734,7 +22771,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Codecov for Open Source",
@@ -22765,7 +22802,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Crowdin for Open Source",
@@ -22796,7 +22833,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Termius for Students",
@@ -22826,7 +22863,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Snyk for Open Source",
@@ -22857,7 +22894,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "12happy for Open Source",
@@ -22887,7 +22924,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AstroWind Starter",
@@ -23046,7 +23083,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Go Clean Architecture API",
@@ -23536,7 +23573,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SaaS Boilerplate by BoxyHQ",
@@ -24549,7 +24586,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Zed",
@@ -24675,7 +24712,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "ast-grep",
@@ -24934,7 +24971,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Excalidraw",
@@ -25092,7 +25129,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Chatwoot",
@@ -25154,7 +25191,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Affine",
@@ -25185,7 +25222,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Dub.co",
@@ -25299,7 +25336,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "AgentShield (Good First Issues)",
@@ -25340,7 +25377,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "DBShield (Good First Issues)",
@@ -25381,7 +25418,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "SkillPrism (Good First Issues)",
@@ -25422,7 +25459,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "PromptShield (Good First Issues)",
@@ -25463,7 +25500,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "FinePrintAI (Good First Issues)",
@@ -25504,7 +25541,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "mcp-builder-kit (Good First Issues)",
@@ -25545,7 +25582,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Poly (Good First Issues)",
@@ -25586,7 +25623,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Awesome AI Agent Security (Good First Issues)",
@@ -25627,7 +25664,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "BharatBox Web",
@@ -25668,7 +25705,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "TrueDraft CAD",
@@ -25704,7 +25741,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Free Model Aggregator",
@@ -25736,7 +25773,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     },
     {
       "name": "Locale Check",
@@ -25769,7 +25806,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2026-12-28"
     }
   ]
 }

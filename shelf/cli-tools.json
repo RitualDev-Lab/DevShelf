@@ -2012,5 +2012,21 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "TurnCrate",
+    "category": "Session backup and search",
+    "description": "TurnCrate backs up Codex CLI and Claude Code transcripts locally, storing identical blocks once across files. Search the archive by phrase or session ID and restore one verified JSONL file without unpacking the rest.",
+    "repo": "https://github.com/libi-dev/turncrate",
+    "url": "https://libi-dev.github.io/turncrate/codex",
+    "language": "Go",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "Free and open source, with no usage quotas. Archives are local and unencrypted.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["codex-cli", "claude-code", "backup", "jsonl", "deduplication"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
