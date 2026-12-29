@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "Codex Reset Tracker",
+    "category": "Development & Testing",
+    "description": "Free read-only JSON for public Codex resets, pending announcements and banked grants, with timestamps and links to original posts. I maintain this independent tracker. It has no access to personal usage limits.",
+    "url": "https://codex-reset.opentunnel.asia/en/guide/reset-api",
+    "auth": "No Key",
+    "cors": "No",
+    "rateLimit": "No published request quota. Avoid rapid polling.",
+    "https": true
   }
 ]
