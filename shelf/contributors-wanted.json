@@ -379,5 +379,18 @@
     "tags": ["python", "localization", "i18n", "json", "cli", "good first issue"],
     "seeking": "Python contributors to help explain type errors, summarize findings, or support piped input.",
     "goodFirstIssues": "https://github.com/volkan-creator/locale-check/issues"
+  },
+  {
+    "name": "RepoReady",
+    "category": "Good first issues · Developer onboarding",
+    "description": "Browser and GitHub Action checklist for missing contributor docs, README setup hints and cross-platform filename conflicts. Beginner-friendly issues are available.",
+    "repo": "https://github.com/ozgungul09/repoready",
+    "url": "https://ozgungul09.github.io/RepoReady",
+    "language": "JavaScript / Node.js 24",
+    "license": "MIT",
+    "auth": "No login or API key required for browser use",
+    "freeTier": "Free and MIT-licensed. Live scans use GitHub's unauthenticated public API rate limits; local README checker works offline.",
+    "featured": false,
+    "tags": ["github", "readme", "contributor-onboarding", "github-actions", "good-first-issue"]
   }
 ]

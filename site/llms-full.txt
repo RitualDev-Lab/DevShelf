@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -6312,3 +6312,13 @@ This is a public Streamable...
 - **URL**: https://github.com/volkan-creator/locale-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/locale-check.html
 - **Description**: Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.
+
+### RepoReady
+- **Category**: Good first issues · Developer onboarding
+- **Pricing Model**: Free and MIT-licensed. Live scans use GitHub's unauthenticated public API rate limits; local README checker works offline.
+- **License**: MIT
+- **Language**: JavaScript / Node.js 24
+- **Auth**: No login or API key required for browser use
+- **URL**: https://ozgungul09.github.io/RepoReady
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/repoready.html
+- **Description**: Browser and GitHub Action checklist for missing contributor docs, README setup hints and cross-platform filename conflicts. Beginner-friendly issues are available.

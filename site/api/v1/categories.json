@@ -1,6 +1,6 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-23T04:36:13.756Z",
+  "updatedAt": "2026-12-29T15:27:14.997Z",
   "totalCategories": 8,
   "categories": [
     {
@@ -48,7 +48,7 @@
     {
       "slug": "contributors",
       "name": "Contributors Wanted / Up for Grabs",
-      "count": 35,
+      "count": 36,
       "endpoint": "https://devshelf.ritualdev.in/api/v1/categories/contributors.json"
     }
   ]
