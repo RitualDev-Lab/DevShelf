@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "BulkMail",
+    "category": "Development & Testing",
+    "description": "Transactional email API. Send verification codes, account notices and order updates from your own domain with one HTTP request. DKIM signing, delivery records and webhooks are included. I run this service.",
+    "url": "https://bulkmail.dev/en/docs",
+    "auth": "Free API Key",
+    "cors": "No",
+    "rateLimit": "5 emails a day, 150 a month, no credit card",
+    "https": true
   }
 ]
