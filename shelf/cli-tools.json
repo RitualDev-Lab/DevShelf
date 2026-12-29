@@ -2012,5 +2012,21 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "az2aws",
+    "category": "AWS CLI authentication",
+    "description": "Sign in to the AWS CLI and SDKs through Microsoft Entra ID with SAML and browser-based MFA. Named profiles can refresh temporary AWS role credentials on demand.",
+    "repo": "https://github.com/kuma0128/az2aws",
+    "url": "https://github.com/kuma0128/az2aws/blob/main/readme.md",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "An existing Microsoft Entra ID account with access to an AWS SAML application and an assigned IAM role.",
+    "freeTier": "MIT-licensed CLI with no usage cap. AWS and Microsoft services are separate.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["aws", "aws-cli", "entra-id", "saml", "mfa", "sso"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
