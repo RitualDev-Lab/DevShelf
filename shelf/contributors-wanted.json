@@ -379,5 +379,18 @@
     "tags": ["python", "localization", "i18n", "json", "cli", "good first issue"],
     "seeking": "Python contributors to help explain type errors, summarize findings, or support piped input.",
     "goodFirstIssues": "https://github.com/volkan-creator/locale-check/issues"
+  },
+  {
+    "name": "CS Learn Hub",
+    "category": "Community & Education",
+    "description": "We built CS Learn Hub so beginners can predict the output of a Python loop, check their answer and try a browser lesson without signing up. First-time contributors can write an if/elif question or test the private sharing fallback in Playwright.",
+    "repo": "https://github.com/lyshuen/cs-learn-hub",
+    "url": "https://cslearnhub.vercel.app/practice/python-range",
+    "language": "TypeScript",
+    "license": "MIT (software), CC BY-NC-SA 4.0 (lessons and artwork)",
+    "auth": "No account or API key required",
+    "freeTier": "All 64 lessons and practice questions are free, with no trial or usage quota. Interactive lessons require JavaScript. Progress stays in the browser.",
+    "featured": false,
+    "tags": ["education", "python", "computer-science", "typescript", "playwright"]
   }
 ]

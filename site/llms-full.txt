@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -6312,3 +6312,13 @@ This is a public Streamable...
 - **URL**: https://github.com/volkan-creator/locale-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/locale-check.html
 - **Description**: Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.
+
+### CS Learn Hub
+- **Category**: Community & Education
+- **Pricing Model**: All 64 lessons and practice questions are free, with no trial or usage quota. Interactive lessons require JavaScript. Progress stays in the browser.
+- **License**: MIT (software), CC BY-NC-SA 4.0 (lessons and artwork)
+- **Language**: TypeScript
+- **Auth**: No account or API key required
+- **URL**: https://cslearnhub.vercel.app/practice/python-range
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/cs-learn-hub.html
+- **Description**: We built CS Learn Hub so beginners can predict the output of a Python loop, check their answer and try a browser lesson without signing up. First-time contributors can write an if/elif question or test the private sharing fallback in Playwright.

@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Open Projects](https://img.shields.io/badge/Projects-35_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Open Projects](https://img.shields.io/badge/Projects-36_Seeking_Contributors-brightgreen?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & MCP Registries](#ai-mcp-registries) • [AI Agent Security](#ai-agent-security) • [AI Prompt Firewall & DLP](#ai-prompt-firewall-dlp) • [Browser 2D/3D Floor Plan CAD & Blueprint Studio](#browser-2d3d-floor-plan-cad-blueprint-studio) • [Community & Education](#community-education) • [Database Security](#database-security) • [Developer Utilities & CLI](#developer-utilities-cli) • [DevOps & Cloud Tools](#devops-cloud-tools) • [Localization and developer tools](#localization-and-developer-tools) • [Marketing & Analytics](#marketing-analytics) • [MCP Context Optimization](#mcp-context-optimization) • [MCP Server Tooling](#mcp-server-tooling) • [Open Source Discovery](#open-source-discovery) • [Open-Source SaaS & Web Apps](#open-source-saas-web-apps) • [Privacy-First Legal AI](#privacy-first-legal-ai) • [Productivity & Design](#productivity-design) • [Productivity & Notes](#productivity-notes) • [Security & Identity](#security-identity) • [Self-Hosted Personal Cloud](#self-hosted-personal-cloud)
@@ -36,11 +36,12 @@
 | :--- | :---: | :--- | :---: | :---: |
 | [**TrueDraft CAD**](https://github.com/truedraftcad/truedraft-cad) | `TypeScript, Svelte` | Contributors for 2D/3D CAD drafting features, DXF/STL/OBJ/GLB export fidelity, and self-hosting docs. | [Browse Issues](https://github.com/truedraftcad/truedraft-cad/issues) | [GitHub](https://github.com/truedraftcad/truedraft-cad) |
 
-### <a id="community-education"></a>Community & Education (1)
+### <a id="community-education"></a>Community & Education (2)
 
 | Project | Language | Seeking Contributions For | Good First Issues | Repo |
 | :--- | :---: | :--- | :---: | :---: |
 | [**freeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp) | `TypeScript` | Curriculum improvements, UI localization, starter issues, and mobile app features | [Browse Issues](https://github.com/freeCodeCamp/freeCodeCamp/labels/first%20timers%20only) | [GitHub](https://github.com/freeCodeCamp/freeCodeCamp) |
+| [**CS Learn Hub**](https://github.com/lyshuen/cs-learn-hub) | `TypeScript` |  | [Browse Issues](undefined) | [GitHub](https://github.com/lyshuen/cs-learn-hub) |
 
 ### <a id="database-security"></a>Database Security (1)
 
