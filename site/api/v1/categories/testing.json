@@ -2585,7 +2585,7 @@
       "category": "Contract & Schema Testing",
       "description": "Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.",
       "repo": "https://github.com/gusgordon/flight-itinerary-tool-calling-evals",
-      "url": "https://ignav.com/docs/solutions/ai-travel-tools",
+      "url": "https://gusgordon.github.io/flight-itinerary-tool-calling-evals/index.html",
       "language": "JavaScript",
       "license": "MIT",
       "auth": "No account or API key required",

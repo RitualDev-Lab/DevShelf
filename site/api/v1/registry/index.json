@@ -7299,15 +7299,15 @@
       "section": "Testing & QA Reliability",
       "description": "Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.",
       "repository": "https://github.com/gusgordon/flight-itinerary-tool-calling-evals",
-      "url": "https://ignav.com/docs/solutions/ai-travel-tools",
+      "url": "https://gusgordon.github.io/flight-itinerary-tool-calling-evals/index.html",
       "license": "MIT",
       "language": "JavaScript",
       "featured": false,
-      "verificationDigest": "6b27ba47c0a14013ac4b79d14955cb4858e75ece8a9f9f0e6470cd751a0bccac",
+      "verificationDigest": "7b7449fe89ba2ba6b874ffb028dbca3af6deac8764eae7622ac865fd0f1b9453",
       "metadataStatus": {
         "schemaValidated": true,
         "nativeBinary": false,
-        "verifiedAt": "2026-12-23T04:36:13.756Z"
+        "verifiedAt": "2026-12-29T00:30:57.212Z"
       }
     },
     {

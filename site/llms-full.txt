@@ -3591,7 +3591,7 @@
 - **License**: MIT
 - **Language**: JavaScript
 - **Auth**: No account or API key required
-- **URL**: https://ignav.com/docs/solutions/ai-travel-tools
+- **URL**: https://gusgordon.github.io/flight-itinerary-tool-calling-evals/index.html
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/flight-tool-calling-evals.html
 - **Description**: Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.
 
