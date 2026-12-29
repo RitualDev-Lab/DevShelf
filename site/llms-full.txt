@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3630,6 +3630,16 @@
 - **URL**: https://github.com/sunxiuguo/junit-collision-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/junit-collision-check.html
 - **Description**: Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.
+
+### SuiteGrid
+- **Category**: JUnit XML report viewer
+- **Pricing Model**: Free and open source. Each comparison accepts up to 30 XML files, 20 MiB total and 50,000 test cases.
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No account or API key required.
+- **URL**: https://libi-dev.github.io/suitegrid/demo.html
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/suitegrid.html
+- **Description**: Compare JUnit XML reports from multiple CI runs in a single offline HTML file. See which tests passed after a retry, disappeared from the latest report or slowed down, then export the comparison as JSON.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other

@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-82_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-83_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
+[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [JUnit XML report viewer](#junit-xml-report-viewer) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
@@ -89,6 +89,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Telemetry Tracker**](https://github.com/telemetry-tracker/telemetry-tracker) | `TypeScript / Node.js` | `MIT` | Telemetry Tracker collects application errors and events and displays them in a dashboard. The MIT-licensed server can be self-hosted with PostgreSQL; an optional free hosted tier is available for side projects. | [GitHub](https://github.com/telemetry-tracker/telemetry-tracker) |
+
+### <a id="junit-xml-report-viewer"></a>JUnit XML report viewer (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**SuiteGrid**](https://github.com/libi-dev/suitegrid) | `JavaScript` | `MIT` | Compare JUnit XML reports from multiple CI runs in a single offline HTML file. See which tests passed after a retry, disappeared from the latest report or slowed down, then export the comparison as JSON. | [GitHub](https://github.com/libi-dev/suitegrid) |
 
 ### <a id="mobile-device-testing"></a>Mobile & Device Testing (1)
 

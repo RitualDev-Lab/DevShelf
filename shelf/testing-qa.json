@@ -848,5 +848,18 @@
     "freeTier": "100% open source; local use, no service quota, trial or payment.",
     "featured": false,
     "tags": ["junit", "testing", "qa", "ci", "python", "diagnostics"]
+  },
+  {
+    "name": "SuiteGrid",
+    "category": "JUnit XML report viewer",
+    "description": "Compare JUnit XML reports from multiple CI runs in a single offline HTML file. See which tests passed after a retry, disappeared from the latest report or slowed down, then export the comparison as JSON.",
+    "repo": "https://github.com/libi-dev/suitegrid",
+    "url": "https://libi-dev.github.io/suitegrid/demo.html",
+    "language": "JavaScript",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "Free and open source. Each comparison accepts up to 30 XML files, 20 MiB total and 50,000 test cases.",
+    "featured": false,
+    "tags": ["junit-xml", "test-report", "continuous-integration", "flaky-tests", "offline"]
   }
 ]
