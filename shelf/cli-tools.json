@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "TabRetake",
+    "category": "Browser automation",
+    "description": "Record a web app walkthrough as editable JSON and replay it after UI changes. The CLI renders README GIFs and vertical MP4 videos locally.",
+    "repo": "https://github.com/gnawbit/tabretake",
+    "url": "https://gnawbit.github.io/tabretake",
+    "language": "JavaScript / Node.js",
+    "license": "MIT",
+    "auth": "No account or API key required",
+    "freeTier": "Free and open source with no usage limits",
+    "featured": false,
+    "tags": ["cli", "playwright", "readme", "gif", "video"]
   }
 ]
