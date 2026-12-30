@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "Agent Parts",
+    "category": "Development & Testing",
+    "description": "Search tool profiles by interface over REST. Find MCP servers that document OAuth and a read-only option on the same connection, then check the linked sources.",
+    "url": "https://agentparts.dev/data",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "120 requests per minute per IP, shared by REST and MCP. After HTTP 429, wait 60 seconds.",
+    "https": true
   }
 ]
