@@ -2012,5 +2012,28 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "ShotCache",
+    "category": "Media pipeline caching and incremental builds",
+    "description": "Local-first build system for code-driven animation and creative AI pipelines. Reuses verified scene, narration and rendering artifacts across edits, supports targeted builds and portable cache bundles, and uses existing ComfyUI, Blender or custom command tools.",
+    "repo": "https://github.com/42potatohead/shotcache",
+    "language": "Python 3.11+, optional Node.js CLI launcher",
+    "license": "MIT",
+    "auth": "No key required for local CLI; optional hosted TTS providers require user's own API key and explicit approval.",
+    "freeTier": "100% MIT open-source CLI, no ShotCache subscription or card. Optional hosted model/API services may incur separate charges.",
+    "featured": false,
+    "tags": [
+      "cli",
+      "python",
+      "video",
+      "animation",
+      "ffmpeg",
+      "build-system",
+      "caching",
+      "comfyui",
+      "blender",
+      "agent-skills"
+    ]
   }
 ]
