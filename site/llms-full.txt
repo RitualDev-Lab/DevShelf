@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3630,6 +3630,16 @@
 - **URL**: https://github.com/sunxiuguo/junit-collision-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/junit-collision-check.html
 - **Description**: Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.
+
+### check-expiry-action
+- **Category**: CI expiry checks
+- **Pricing Model**: Open source, no action fee or built-in usage quota. Runner usage and registry rate limits apply.
+- **License**: MIT
+- **Language**: Python 3 (standard library), Bash
+- **Auth**: No account, token or API key needed by the action.
+- **URL**: https://github.com/hal-boring-utils/check-expiry-action
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/check-expiry-action.html
+- **Description**: This GitHub Action checks TLS certificate expiry and queries RDAP for domain registration expiry on the workflow runner. It reports missing registration dates as unknown and can fail the run when a date is required.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other

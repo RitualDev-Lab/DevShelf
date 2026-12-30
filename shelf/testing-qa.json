@@ -848,5 +848,17 @@
     "freeTier": "100% open source; local use, no service quota, trial or payment.",
     "featured": false,
     "tags": ["junit", "testing", "qa", "ci", "python", "diagnostics"]
+  },
+  {
+    "name": "check-expiry-action",
+    "category": "CI expiry checks",
+    "description": "This GitHub Action checks TLS certificate expiry and queries RDAP for domain registration expiry on the workflow runner. It reports missing registration dates as unknown and can fail the run when a date is required.",
+    "repo": "https://github.com/hal-boring-utils/check-expiry-action",
+    "language": "Python 3 (standard library), Bash",
+    "license": "MIT",
+    "auth": "No account, token or API key needed by the action.",
+    "freeTier": "Open source, no action fee or built-in usage quota. Runner usage and registry rate limits apply.",
+    "featured": false,
+    "tags": ["github-actions", "ci", "tls", "rdap", "domain-expiry"]
   }
 ]
