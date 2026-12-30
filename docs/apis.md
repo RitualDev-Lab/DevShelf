@@ -4,14 +4,14 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-146_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-147_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Development and testing](#development-and-testing) • [E-Commerce Scraping, SERP & Reviews APIs](#e-commerce-scraping-serp-reviews-apis) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
 
 ---
 
-### <a id="ai-machine-learning"></a>AI & Machine Learning (9)
+### <a id="ai-machine-learning"></a>AI & Machine Learning (10)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -24,6 +24,7 @@
 | [**Keenable**](https://docs.keenable.ai) | 🟢 No Key | `A free API key gives 100,000 requests/month, then $4 per 1,000; keyless calls are limited per IP (no fixed number published)` | Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs. |
 | [**Giky API Model Catalog**](https://gikyapi.com/docs#section-3) | 🟢 No Key | `No numeric rate limit published for the read-only catalog endpoint.` | Read-only JSON catalog of image and video AI models with availability, supported input parameters, and published USD pricing at https://gikyapi.com/api/catalog (no key or account required). |
 | [**Lead Scorer MCP**](https://lead-scorer.com/docs/mcp) | 🔑 Free Key | `The free CRM includes MCP access without a trial or credit card. The published MCP guide gives limits by operation rather than a single request quota. Some enrichment tools consume credits.` | Connect an AI agent to a B2B workspace over OAuth MCP to monitor market conversations, schedule approved LinkedIn content, score leads, and track sales opportunities. |
+| [**Altworthy MCP lookup API**](https://altworthy.com/agents) | 🟢 No Key | `1,000 products returned per person or address per day, across the ten public lookup tools.` | Search for alternatives to Big Tech apps and compare ownership, pricing and licences with dated sources. The public JSON-RPC endpoint at https://altworthy.com/mcp uses MCP over Streamable HTTP. |
 
 ### <a id="animals-fun"></a>Animals & Fun (16)
 

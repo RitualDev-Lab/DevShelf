@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "Altworthy MCP lookup API",
+    "category": "AI & Machine Learning",
+    "description": "Search for alternatives to Big Tech apps and compare ownership, pricing and licences with dated sources. The public JSON-RPC endpoint at https://altworthy.com/mcp uses MCP over Streamable HTTP.",
+    "url": "https://altworthy.com/agents",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "1,000 products returned per person or address per day, across the ten public lookup tools.",
+    "https": true
   }
 ]
