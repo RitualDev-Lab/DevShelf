@@ -2012,5 +2012,21 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "Agent Preflight",
+    "category": "Git worktree / local development verification",
+    "description": "Read-only Go CLI checks one literal loopback endpoint against the intended Git checkout; match/different/unknown does not prove served content. Stable v0.2.1 is Linux x86-64; unsigned Mac/Windows previews have limited modes. Maintainer submission with AI assistance.",
+    "repo": "https://github.com/gamail767yo-a11y/agent-preflight",
+    "url": "https://gamail767yo-a11y.github.io/agent-preflight",
+    "language": "Go; Git on PATH; stable Linux uses procfs",
+    "license": "MIT",
+    "auth": "No account, key or network service required for local diagnostic",
+    "freeTier": "100% MIT open source, no paid tier or quota. Stable Linux x86-64; macOS/Windows separate preview ZIP archives. Windows passive observation returns unknown.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["git", "worktree", "cli", "linux", "loopback", "development", "testing"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
