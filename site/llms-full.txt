@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -3444,6 +3444,15 @@
 - **URL**: https://github.com/testcontainers/testcontainers-java
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/testcontainers.html
 - **Description**: Java library that supports JUnit tests, providing lightweight throwaway instances of Docker databases.
+
+### honest-green
+- **Category**: Unit & Integration Testing
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python
+- **URL**: https://github.com/Master-626/honest-green
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/honest-green.html
+- **Description**: Offline CLI and Agent Skill that audit a Git diff for skipped, deleted or weakened tests and CI commands changed to ignore failures, and can replay the original tests against the new code.
 
 ### Clockshift
 - **Category**: Testing & QA Reliability

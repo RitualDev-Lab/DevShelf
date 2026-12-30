@@ -4,7 +4,7 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-82_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-83_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
 [API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
@@ -173,7 +173,7 @@
 | [**Clockshift**](https://github.com/brodyga45/clockshift-dst-check) | `JavaScript / Node.js and browser Intl` | `MIT` | Find missing or repeated local clock times in daily and weekly schedules, with CSV export and a weekday filter. Includes a browser UI and a dependency-free Node.js CLI; scheduler execution policy must be checked separately. | [GitHub](https://github.com/brodyga45/clockshift-dst-check) |
 | [**OutageFence by Slanta Cause**](https://github.com/jn6825rsr7-afk/outagefence) | `JavaScript / Node.js 22+, with no third-party runtime packages.` | `MIT — copyright 2026 Slanta Cause.` | OutageFence is a free, MIT-licensed local HTTP fault-injection CLI by Slanta Cause that checks whether synthetic sensitive values reach forbidden configured destinations when dependencies fail. It requires positive controls and exercised faults, then emits offline HTML, JSON, Markdown and JUnit... | [GitHub](https://github.com/jn6825rsr7-afk/outagefence) |
 
-### <a id="unit-integration-testing"></a>Unit & Integration Testing (4)
+### <a id="unit-integration-testing"></a>Unit & Integration Testing (5)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -181,6 +181,7 @@
 | [**Jest**](https://github.com/jestjs/jest) | `TypeScript` | `MIT` | Delightful JavaScript testing framework with a focus on simplicity, snapshots, and zero configuration. | [GitHub](https://github.com/jestjs/jest) |
 | [**Stryker**](https://github.com/stryker-mutator/stryker-js) | `TypeScript` | `Apache-2.0` | Mutation testing framework for JavaScript and TypeScript to ensure your unit test suite actually catches bugs. | [GitHub](https://github.com/stryker-mutator/stryker-js) |
 | [**⭐ Testcontainers**](https://github.com/testcontainers/testcontainers-java) | `Java` | `MIT` | Java library that supports JUnit tests, providing lightweight throwaway instances of Docker databases. | [GitHub](https://github.com/testcontainers/testcontainers-java) |
+| [**honest-green**](https://github.com/Master-626/honest-green) | `Python` | `MIT` | Offline CLI and Agent Skill that audit a Git diff for skipped, deleted or weakened tests and CI commands changed to ignore failures, and can replay the original tests against the new code. | [GitHub](https://github.com/Master-626/honest-green) |
 
 ### <a id="website-migration-csv-validation"></a>Website migration CSV validation (1)
 

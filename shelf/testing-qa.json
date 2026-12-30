@@ -622,6 +622,16 @@
     "goodFirstIssues": "https://github.com/testcontainers/testcontainers-java/issues"
   },
   {
+    "name": "honest-green",
+    "repo": "https://github.com/Master-626/honest-green",
+    "category": "Unit & Integration Testing",
+    "description": "Offline CLI and Agent Skill that audit a Git diff for skipped, deleted or weakened tests and CI commands changed to ignore failures, and can replay the original tests against the new code.",
+    "language": "Python",
+    "license": "MIT",
+    "nativeBinary": false,
+    "tags": ["testing", "test integrity", "code review", "ai coding agents", "pre-commit", "ci"]
+  },
+  {
     "name": "Clockshift",
     "repo": "https://github.com/brodyga45/clockshift-dst-check",
     "category": "Testing & QA Reliability",
