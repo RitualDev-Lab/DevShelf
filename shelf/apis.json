@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "Vaneform",
+    "category": "Other",
+    "description": "Look up estimated monthly visits and registration details for a public domain. Compare up to three domains on the free plan.",
+    "url": "https://vaneform.com/docs/api",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "100 research credits per UTC month. Each key allows 60 requests per minute and 5,000 per day. The monthly credit allowance still applies.",
+    "https": true
   }
 ]
