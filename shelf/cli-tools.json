@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "AibotOps Community",
+    "category": "System & Process Monitoring",
+    "description": "Monitor CPU, memory and root disk usage on up to three Linux hosts over SSH, then open a browser terminal from the affected host. Optional AI explains fresh readings without executing commands.",
+    "repo": "https://github.com/whatmryang/aibotops-community",
+    "url": "https://jyops.cn/en/products.html",
+    "language": "Python",
+    "license": "Apache-2.0",
+    "auth": "A local admin password and SSH access to the monitored hosts. No external AI account is required for monitoring.",
+    "freeTier": "Self-hosted Community edition: one administrator, up to three Linux hosts, no time limit or subscription. Hosting and optional model services may cost extra.",
+    "featured": false,
+    "tags": ["linux", "ssh", "monitoring", "docker-compose", "alerts"]
   }
 ]
