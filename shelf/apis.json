@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "The Jobs API US Sample",
+    "category": "Development & Testing",
+    "description": "Build a job search screen with 500 real US postings refreshed daily at midnight UTC. Filter by title, city, state or remote work and page through results without a key. The full international feed requires a separate account.",
+    "url": "https://thejobsapi.com/docs",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Up to 90 requests per minute per IP, subject to shared capacity. Up to 100 jobs per page.",
+    "https": true
   }
 ]
