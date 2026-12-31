@@ -1596,5 +1596,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "ShortsMonkey",
+    "category": "Entertainment & Media",
+    "description": "Find YouTube Shorts and long-form videos whose views are unusually high for the channel's subscriber count. A server-side app can also retrieve trending videos and inspect a single video by ID.",
+    "url": "https://shortsmonkey.com/en/docs",
+    "auth": "Free API Key",
+    "cors": "No",
+    "rateLimit": "10 data calls per account per day. No subscription or time-limited trial. [Usage details](https://www.shortsmonkey.com/en/docs/credits)",
+    "https": true
   }
 ]
