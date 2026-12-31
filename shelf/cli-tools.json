@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "Mergestorm CLI",
+    "category": "Code review from the terminal",
+    "description": "Review a Git branch before opening a pull request and read findings as terminal output or JSON. The same client can run tests remotely on Mergestorm Cloud.",
+    "repo": "https://github.com/marginsystems/mergestorm-cli",
+    "url": "https://mergestorm.ai/ai-code-review",
+    "language": "TypeScript / Node.js",
+    "license": "MIT (CLI source)",
+    "auth": "A Mergestorm account and sign-in or API key are required for the hosted services.",
+    "freeTier": "40 monthly credits for public reviews and Cyclone patches in any repository. Private reviews have a one-time trial of 25 credits for up to 14 days, then 10 free credits monthly. Usage per review varies. No card required. https://mergestorm.ai/pricing",
+    "featured": false,
+    "tags": ["git", "github", "cli", "code review", "pull requests"]
   }
 ]
