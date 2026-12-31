@@ -2012,5 +2012,18 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "ConflictTwins",
+    "category": "Syncthing conflict review",
+    "description": "Scan a synced directory or a list of paths and group Syncthing conflict copies by expected original. Export missing paths and unparsed filenames as JSON without opening the contents of the synced files.",
+    "repo": "https://github.com/libi-dev/conflicttwins",
+    "url": "https://libi-dev.github.io/conflicttwins",
+    "language": "JavaScript (Node.js 20+ or a browser)",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "Free and open source. The local path list is limited to 2 MiB per scan.",
+    "featured": false,
+    "tags": ["syncthing", "cli", "file-management", "obsidian", "offline"]
   }
 ]
