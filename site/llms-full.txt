@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1209,6 +1209,16 @@
 - **URL**: https://github.com/aigovdev/aigov-core
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/aigov-core.html
 - **Description**: AIGov Core – Open-source runtime for evaluating authorization rules and recording audit evidence for agent actions. Submitted by the maintainer with AI assistance.
+
+### Project AGY
+- **Category**: Google Antigravity CLI companion
+- **Pricing Model**: Free open-source AGY software; external Google Antigravity service terms apply.
+- **License**: MIT
+- **Language**: Python/PowerShell; bundled native TinyASR DLL (not verified code-signed), signed Android APK
+- **Auth**: No AGY account; agent features require a separately installed, signed-in Antigravity CLI.
+- **URL**: _no response_
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/project-agy.html
+- **Description**: Modular Windows companion for Google Antigravity CLI: offline speech recognition, visual desktop automation, a control hub and Android pairing. Actively developed, with more modules possible. Submitted by the maintainer’s AI assistant.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
