@@ -1509,5 +1509,20 @@
     "codeSigned": false,
     "tags": ["antigravity", "voice", "desktop automation", "mcp", "windows", "ai agents"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "VoxtMini",
+    "category": "Local speech to text",
+    "description": "Menu bar dictation for macOS. Press a shortcut, speak English, Chinese or Japanese, and the text goes into your editor, terminal or browser; the speech model runs on your Mac by default.",
+    "repo": "https://github.com/hehehai/voxtmini",
+    "url": "https://actnow.dev/voxtmini",
+    "language": "Go",
+    "license": "Apache-2.0",
+    "auth": "No key required",
+    "freeTier": "Free and open source, no usage limits",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": true,
+    "tags": ["macos", "dictation", "speech-to-text", "local-ai"]
   }
 ]
