@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { parseFormBody } from "../scripts/process-submission.js";
+import { findDuplicatesInCatalog } from "../scripts/fuzzy-duplicate-detector.js";
+import { apiDocumentationUrl, parseFormBody } from "../scripts/process-submission.js";
 
 test("parseFormBody parses structured GitHub Issue Form sections", () => {
   const body = [
@@ -47,4 +48,23 @@ test("parseFormBody falls back to free-form Markdown headings and bullets (Issue
   assert.equal(parsed.cors, "Yes");
   assert.match(parsed.rateLimit, /50 requests per IP per day/i);
   assert.doesNotMatch(parsed.description, /Oddbench/);
+});
+
+test("API links retain documentation sections without splitting duplicate identities", () => {
+  const url = apiDocumentationUrl("https://www.example.org/docs/?utm_source=link#PwnedPasswords");
+  assert.equal(url, "https://example.org/docs#PwnedPasswords");
+  assert.equal(
+    apiDocumentationUrl("https://example.org/docs#section-3"),
+    "https://example.org/docs#section-3",
+  );
+  assert.equal(
+    apiDocumentationUrl("https://example.org/docs#token=private"),
+    "https://example.org/docs",
+  );
+  assert.equal(apiDocumentationUrl(""), "");
+  const duplicate = findDuplicatesInCatalog(
+    { name: "Different name", url: "https://example.org/docs#other" },
+    [{ name: "Original", url }],
+  );
+  assert.ok(duplicate.isDuplicate);
 });
