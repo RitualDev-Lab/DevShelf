@@ -1606,5 +1606,15 @@
     "cors": "No",
     "rateLimit": "100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)",
     "https": true
+  },
+  {
+    "name": "CodeTrendy MCP",
+    "url": "https://codetrendy.com/mcp",
+    "category": "Development & Testing",
+    "description": "Hosted read-only MCP server (https://codetrendy.com/api/mcp, Streamable HTTP) to search a directory of software, SaaS and developer tools, read listing profiles and find alternatives. Paid listings rank first in results. Submitted by the CodeTrendy team.",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "600 tool calls per minute per IP without a session, or 120 per minute per MCP session. Over the limit it answers HTTP 429 with Retry-After.",
+    "https": true
   }
 ]
