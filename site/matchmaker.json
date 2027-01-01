@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T14:26:47.582Z",
-  "totalProjects": 33,
-  "totalOpenIssues": 81,
-  "activeProjects": 32,
+  "updatedAt": "2026-12-28T15:44:16.899Z",
+  "totalProjects": 35,
+  "totalOpenIssues": 83,
+  "activeProjects": 34,
   "staleProjects": 1,
   "projects": [
     {
@@ -24,10 +24,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 97354,
-      "forks": 12223,
-      "pushedAt": "2026-12-21T02:51:48Z",
-      "lastActivityRelative": "11h ago",
+      "stars": 97747,
+      "forks": 12275,
+      "pushedAt": "2026-12-27T15:57:30Z",
+      "lastActivityRelative": "23h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -52,10 +52,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 26443,
-      "forks": 1488,
-      "pushedAt": "2026-12-21T06:34:34Z",
-      "lastActivityRelative": "7h ago",
+      "stars": 26597,
+      "forks": 1440,
+      "pushedAt": "2026-12-28T14:02:15Z",
+      "lastActivityRelative": "1h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -80,10 +80,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 41352,
-      "forks": 2413,
-      "pushedAt": "2026-12-21T14:26:34Z",
-      "lastActivityRelative": "just now",
+      "stars": 41465,
+      "forks": 2424,
+      "pushedAt": "2026-12-28T15:39:01Z",
+      "lastActivityRelative": "5m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -149,10 +149,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 34363,
+      "stars": 34543,
       "forks": 2777,
-      "pushedAt": "2026-12-21T14:16:47Z",
-      "lastActivityRelative": "9m ago",
+      "pushedAt": "2026-12-28T14:46:49Z",
+      "lastActivityRelative": "57m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -177,10 +177,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 17159,
-      "forks": 554,
-      "pushedAt": "2026-12-21T01:26:29Z",
-      "lastActivityRelative": "13h ago",
+      "stars": 17256,
+      "forks": 567,
+      "pushedAt": "2026-12-28T09:04:27Z",
+      "lastActivityRelative": "6h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -205,12 +205,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 4696,
-      "forks": 230,
-      "pushedAt": "2026-12-21T08:48:04Z",
-      "lastActivityRelative": "5h ago",
+      "stars": 4701,
+      "forks": 232,
+      "pushedAt": "2026-12-22T04:31:16Z",
+      "lastActivityRelative": "6d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 6,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -233,12 +233,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 12652,
-      "forks": 703,
+      "stars": 12660,
+      "forks": 701,
       "pushedAt": "2026-12-21T14:18:50Z",
-      "lastActivityRelative": "7m ago",
+      "lastActivityRelative": "7d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 7,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -265,10 +265,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 29975,
-      "forks": 2021,
-      "pushedAt": "2026-12-21T01:03:40Z",
-      "lastActivityRelative": "13h ago",
+      "stars": 30130,
+      "forks": 2057,
+      "pushedAt": "2026-12-28T05:11:57Z",
+      "lastActivityRelative": "10h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -293,12 +293,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 20560,
-      "forks": 1777,
+      "stars": 20570,
+      "forks": 1780,
       "pushedAt": "2026-12-15T07:48:41Z",
-      "lastActivityRelative": "6d ago",
+      "lastActivityRelative": "13d ago",
       "staleWarning": false,
-      "daysInactive": 6,
+      "daysInactive": 13,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -321,13 +321,13 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 6829,
-      "forks": 230,
+      "stars": 6832,
+      "forks": 231,
       "pushedAt": "2025-09-24T14:59:31Z",
       "lastActivityRelative": "1y ago",
       "staleWarning": true,
-      "daysInactive": 452,
-      "staleReason": "Repository inactive for 452 days (>6 months)",
+      "daysInactive": 460,
+      "staleReason": "Repository inactive for 460 days (>6 months)",
       "maintenanceGrade": "D",
       "busFactorScore": 4.6
     },
@@ -351,9 +351,9 @@
         }
       ],
       "stars": 6052,
-      "forks": 2707,
-      "pushedAt": "2026-12-21T13:25:09Z",
-      "lastActivityRelative": "1h ago",
+      "forks": 2797,
+      "pushedAt": "2026-12-28T13:24:48Z",
+      "lastActivityRelative": "2h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -378,12 +378,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 460445,
-      "forks": 46915,
-      "pushedAt": "2026-12-21T05:55:05Z",
-      "lastActivityRelative": "8h ago",
+      "stars": 460668,
+      "forks": 46898,
+      "pushedAt": "2026-12-26T00:43:12Z",
+      "lastActivityRelative": "2d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 2,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -435,7 +435,7 @@
           "title": "canvas search results unstable",
           "url": "https://github.com/excalidraw/excalidraw/issues/9503",
           "createdAt": "2025-05-10T10:59:42Z",
-          "comments": 13,
+          "comments": 14,
           "labels": [
             "good first issue"
           ],
@@ -445,17 +445,17 @@
           "title": "Refactor point types ` { x, y }` to the proper unified point type in `@excalidraw/math`",
           "url": "https://github.com/excalidraw/excalidraw/issues/9297",
           "createdAt": "2025-03-24T14:10:41Z",
-          "comments": 19,
+          "comments": 22,
           "labels": [
             "good first issue"
           ],
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 137772,
-      "forks": 16703,
-      "pushedAt": "2026-12-21T10:54:24Z",
-      "lastActivityRelative": "3h ago",
+      "stars": 138245,
+      "forks": 16796,
+      "pushedAt": "2026-12-28T10:51:00Z",
+      "lastActivityRelative": "4h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -480,12 +480,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 50992,
-      "forks": 15974,
-      "pushedAt": "2026-11-13T19:35:07Z",
-      "lastActivityRelative": "1mo ago",
+      "stars": 51156,
+      "forks": 16038,
+      "pushedAt": "2026-12-25T12:21:41Z",
+      "lastActivityRelative": "3d ago",
       "staleWarning": false,
-      "daysInactive": 37,
+      "daysInactive": 3,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -508,12 +508,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 16164,
-      "forks": 3641,
-      "pushedAt": "2026-12-21T10:39:17Z",
-      "lastActivityRelative": "3h ago",
+      "stars": 16212,
+      "forks": 3658,
+      "pushedAt": "2026-12-24T14:36:43Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -536,10 +536,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 62505,
-      "forks": 10524,
-      "pushedAt": "2026-12-21T14:26:30Z",
-      "lastActivityRelative": "just now",
+      "stars": 62870,
+      "forks": 10604,
+      "pushedAt": "2026-12-28T15:40:44Z",
+      "lastActivityRelative": "3m ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -581,9 +581,9 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 56070,
-      "forks": 12103,
-      "pushedAt": "2026-12-21T04:05:57Z",
+      "stars": 56107,
+      "forks": 12097,
+      "pushedAt": "2026-12-28T05:11:21Z",
       "lastActivityRelative": "10h ago",
       "staleWarning": false,
       "daysInactive": 0,
@@ -617,7 +617,7 @@
           "title": "Feature Request to add chatwoot directly install in plesk apps",
           "url": "https://github.com/chatwoot/chatwoot/issues/6911",
           "createdAt": "2023-04-17T01:21:21Z",
-          "comments": 7,
+          "comments": 8,
           "labels": [
             "Good first issue",
             "feature-request",
@@ -666,12 +666,12 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 41738,
-      "forks": 10202,
-      "pushedAt": "2026-12-18T16:03:26Z",
-      "lastActivityRelative": "2d ago",
+      "stars": 42047,
+      "forks": 10271,
+      "pushedAt": "2026-12-25T15:27:06Z",
+      "lastActivityRelative": "3d ago",
       "staleWarning": false,
-      "daysInactive": 2,
+      "daysInactive": 3,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -694,12 +694,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 80736,
-      "forks": 6523,
-      "pushedAt": "2026-12-11T08:25:22Z",
-      "lastActivityRelative": "10d ago",
+      "stars": 81019,
+      "forks": 6549,
+      "pushedAt": "2026-12-23T00:41:54Z",
+      "lastActivityRelative": "5d ago",
       "staleWarning": false,
-      "daysInactive": 10,
+      "daysInactive": 5,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -722,10 +722,10 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 83160,
-      "forks": 6127,
-      "pushedAt": "2026-12-21T11:42:12Z",
-      "lastActivityRelative": "2h ago",
+      "stars": 83406,
+      "forks": 6043,
+      "pushedAt": "2026-12-28T15:42:56Z",
+      "lastActivityRelative": "just now",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -750,12 +750,12 @@
           "difficulty": "Starter Task"
         }
       ],
-      "stars": 25338,
+      "stars": 25362,
       "forks": 3448,
-      "pushedAt": "2026-12-17T06:26:53Z",
-      "lastActivityRelative": "4d ago",
+      "pushedAt": "2026-12-26T06:46:31Z",
+      "lastActivityRelative": "2d ago",
       "staleWarning": false,
-      "daysInactive": 4,
+      "daysInactive": 2,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -785,7 +785,7 @@
           "title": "N+1 query in sync_vendor_data - batch data_source lookups and event_record inserts",
           "url": "https://github.com/the-momentum/open-wearables/issues/492",
           "createdAt": "2026-02-19T13:22:43Z",
-          "comments": 3,
+          "comments": 4,
           "labels": [
             "good first issue",
             "backend",
@@ -827,10 +827,10 @@
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 2922,
-      "forks": 568,
-      "pushedAt": "2026-12-21T14:07:32Z",
-      "lastActivityRelative": "19m ago",
+      "stars": 2953,
+      "forks": 580,
+      "pushedAt": "2026-12-28T14:12:05Z",
+      "lastActivityRelative": "1h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -911,8 +911,8 @@
         }
       ],
       "stars": 2,
-      "forks": 12,
-      "pushedAt": "2026-12-21T08:30:55Z",
+      "forks": 15,
+      "pushedAt": "2026-12-28T10:27:36Z",
       "lastActivityRelative": "5h ago",
       "staleWarning": false,
       "daysInactive": 0,
@@ -952,9 +952,9 @@
         }
       ],
       "stars": 6,
-      "forks": 6,
-      "pushedAt": "2026-12-21T06:40:51Z",
-      "lastActivityRelative": "7h ago",
+      "forks": 5,
+      "pushedAt": "2026-12-28T06:41:27Z",
+      "lastActivityRelative": "9h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1005,8 +1005,8 @@
       ],
       "stars": 1,
       "forks": 1,
-      "pushedAt": "2026-12-21T06:40:26Z",
-      "lastActivityRelative": "7h ago",
+      "pushedAt": "2026-12-28T06:40:34Z",
+      "lastActivityRelative": "9h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1079,10 +1079,10 @@
       ],
       "stars": 3,
       "forks": 3,
-      "pushedAt": "2026-12-21T06:40:20Z",
-      "lastActivityRelative": "7h ago",
+      "pushedAt": "2026-12-24T05:36:26Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1142,10 +1142,10 @@
       ],
       "stars": 2,
       "forks": 1,
-      "pushedAt": "2026-12-14T10:19:35Z",
-      "lastActivityRelative": "7d ago",
+      "pushedAt": "2026-12-24T02:49:12Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 7,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1217,9 +1217,9 @@
       "stars": 0,
       "forks": 0,
       "pushedAt": "2026-12-21T06:49:17Z",
-      "lastActivityRelative": "7h ago",
+      "lastActivityRelative": "7d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 7,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1279,10 +1279,10 @@
       ],
       "stars": 3,
       "forks": 5,
-      "pushedAt": "2026-12-21T06:40:11Z",
-      "lastActivityRelative": "7h ago",
+      "pushedAt": "2026-12-24T03:43:55Z",
+      "lastActivityRelative": "4d ago",
       "staleWarning": false,
-      "daysInactive": 0,
+      "daysInactive": 4,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1320,8 +1320,8 @@
       ],
       "stars": 6,
       "forks": 4,
-      "pushedAt": "2026-12-21T06:50:20Z",
-      "lastActivityRelative": "7h ago",
+      "pushedAt": "2026-12-28T06:48:13Z",
+      "lastActivityRelative": "8h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1393,11 +1393,11 @@
         }
       ],
       "stars": 0,
-      "forks": 7,
-      "pushedAt": "2026-12-15T20:58:52Z",
-      "lastActivityRelative": "5d ago",
+      "forks": 9,
+      "pushedAt": "2026-12-21T17:55:30Z",
+      "lastActivityRelative": "6d ago",
       "staleWarning": false,
-      "daysInactive": 5,
+      "daysInactive": 6,
       "maintenanceGrade": "B",
       "busFactorScore": 4.6
     },
@@ -1408,43 +1408,13 @@
       "language": "TypeScript / Node.js",
       "seeking": "Browser tests, Hindi documentation improvements for the web workspace, and device testing for the Android beta APK",
       "description": "Self-hosted personal cloud workspace combining files, photo albums, notes, reminders, and spreadsheets on your own server.",
-      "openGoodFirstIssuesCount": 34,
+      "openGoodFirstIssuesCount": 27,
       "issues": [
-        {
-          "title": "v3.1 · Check alternate URLs on project subpaths",
-          "url": "https://github.com/itspsr/bharatbox/issues/100",
-          "createdAt": "2026-12-20T16:34:04Z",
-          "comments": 0,
-          "labels": [
-            "good first issue"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "v3.1 · Add an accessible label check to the Sheets video",
-          "url": "https://github.com/itspsr/bharatbox/issues/99",
-          "createdAt": "2026-12-20T16:34:00Z",
-          "comments": 0,
-          "labels": [
-            "good first issue"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
         {
           "title": "v3.1 · Check OCR fixtures for repeatable ordering",
           "url": "https://github.com/itspsr/bharatbox/issues/98",
           "createdAt": "2026-12-20T16:33:56Z",
-          "comments": 0,
-          "labels": [
-            "good first issue"
-          ],
-          "difficulty": "Beginner Friendly"
-        },
-        {
-          "title": "v3.1 · Test direct navigation to the Hindi download section",
-          "url": "https://github.com/itspsr/bharatbox/issues/97",
-          "createdAt": "2026-12-20T16:33:51Z",
-          "comments": 0,
+          "comments": 1,
           "labels": [
             "good first issue"
           ],
@@ -1454,6 +1424,36 @@
           "title": "v3.1 · Review the Hinglish restore glossary",
           "url": "https://github.com/itspsr/bharatbox/issues/96",
           "createdAt": "2026-12-20T16:33:46Z",
+          "comments": 1,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Review Hindi labels for restore conflict choices",
+          "url": "https://github.com/itspsr/bharatbox/issues/79",
+          "createdAt": "2026-12-20T10:07:20Z",
+          "comments": 1,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Review Tamil history and checkpoint labels",
+          "url": "https://github.com/itspsr/bharatbox/issues/78",
+          "createdAt": "2026-12-20T10:07:17Z",
+          "comments": 1,
+          "labels": [
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        },
+        {
+          "title": "Add a synthetic skewed receipt to the OCR lab",
+          "url": "https://github.com/itspsr/bharatbox/issues/68",
+          "createdAt": "2026-12-20T05:06:40Z",
           "comments": 0,
           "labels": [
             "good first issue"
@@ -1462,9 +1462,9 @@
         }
       ],
       "stars": 0,
-      "forks": 2,
-      "pushedAt": "2026-12-21T11:48:37Z",
-      "lastActivityRelative": "2h ago",
+      "forks": 3,
+      "pushedAt": "2026-12-28T12:04:21Z",
+      "lastActivityRelative": "3h ago",
       "staleWarning": false,
       "daysInactive": 0,
       "maintenanceGrade": "B",
@@ -1480,29 +1480,89 @@
       "openGoodFirstIssuesCount": 2,
       "issues": [
         {
-          "title": "Add L-shaped staircase with landing architectural fixture symbol",
-          "url": "https://github.com/truedraftcad/truedraft-cad/issues/2",
-          "createdAt": "2026-12-10T11:20:33Z",
+          "title": "Render U-turn and spiral staircases with true stepped geometry in 3D, PDF, DXF, OBJ, and STL",
+          "url": "https://github.com/truedraftcad/truedraft-cad/issues/10",
+          "createdAt": "2026-12-26T14:16:27Z",
           "comments": 0,
           "labels": [
+            "enhancement",
             "good first issue"
           ],
           "difficulty": "Beginner Friendly"
         },
         {
-          "title": "Add optional metric + imperial dual-unit dimension labels to Blueprint PDF export",
-          "url": "https://github.com/truedraftcad/truedraft-cad/issues/1",
-          "createdAt": "2026-12-10T11:19:59Z",
+          "title": "Add Copy / Paste & Duplicate (Ctrl+C / Ctrl+V / Ctrl+D) for fixtures and text notes",
+          "url": "https://github.com/truedraftcad/truedraft-cad/issues/9",
+          "createdAt": "2026-12-26T14:14:49Z",
           "comments": 0,
           "labels": [
+            "enhancement",
             "good first issue"
           ],
           "difficulty": "Beginner Friendly"
         }
       ],
-      "stars": 13,
-      "forks": 10,
-      "pushedAt": "2026-12-20T14:26:31Z",
+      "stars": 17,
+      "forks": 13,
+      "pushedAt": "2026-12-28T14:43:24Z",
+      "lastActivityRelative": "1h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "Free Model Aggregator",
+      "repo": "https://github.com/aryanpatelx/free-model-aggregator",
+      "category": "Developer Utilities & CLI",
+      "language": "TypeScript",
+      "seeking": "Contributors for request conversion, catalog validation, and streaming edge cases using Node 24 and synthetic inputs.",
+      "description": "Convert chat requests between OpenAI, Gemini and Anthropic formats offline in the browser or CLI. Contributors can help with request conversion, catalog validation and streaming edge cases using Node 24 and synthetic inputs.",
+      "openGoodFirstIssuesCount": 1,
+      "issues": [
+        {
+          "title": "Explore open issues & help wanted in Free Model Aggregator",
+          "url": "https://github.com/aryanpatelx/free-model-aggregator/issues",
+          "labels": [
+            "good first issue",
+            "help wanted"
+          ],
+          "difficulty": "Starter Task"
+        }
+      ],
+      "stars": 34,
+      "forks": 37,
+      "pushedAt": "2026-12-28T06:40:25Z",
+      "lastActivityRelative": "9h ago",
+      "staleWarning": false,
+      "daysInactive": 0,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6
+    },
+    {
+      "name": "Locale Check",
+      "repo": "https://github.com/volkan-creator/locale-check",
+      "category": "Localization and developer tools",
+      "language": "Python",
+      "seeking": "Python contributors to help explain type errors, summarize findings, or support piped input.",
+      "description": "Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.",
+      "openGoodFirstIssuesCount": 1,
+      "issues": [
+        {
+          "title": "Report the line and column of an invalid YAML catalog",
+          "url": "https://github.com/volkan-creator/locale-check/issues/16",
+          "createdAt": "2026-12-22T20:11:22Z",
+          "comments": 2,
+          "labels": [
+            "enhancement",
+            "good first issue"
+          ],
+          "difficulty": "Beginner Friendly"
+        }
+      ],
+      "stars": 1,
+      "forks": 5,
+      "pushedAt": "2026-12-26T20:28:01Z",
       "lastActivityRelative": "yesterday",
       "staleWarning": false,
       "daysInactive": 1,
