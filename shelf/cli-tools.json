@@ -1424,6 +1424,20 @@
     "statusTags": ["100% Offline-Friendly", "No Card Required"]
   },
   {
+    "name": "Task",
+    "repo": "https://github.com/go-task/task",
+    "url": "https://taskfile.dev",
+    "category": "Build & Task Automation",
+    "description": "A cross-platform task runner that reads Taskfile.yml definitions to run build and development workflows.",
+    "language": "Go",
+    "license": "MIT",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"],
+    "tags": ["cli", "build", "task-runner", "automation", "go"]
+  },
+  {
     "name": "difftastic",
     "repo": "https://github.com/Wilfred/difftastic",
     "category": "Git & Version Control",
