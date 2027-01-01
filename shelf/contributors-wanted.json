@@ -390,5 +390,44 @@
     "goodFirstIssues": "https://github.com/AtsukiMC/WinHarbor/labels/good%20first%20issue",
     "language": "Python",
     "license": "MIT"
+  },
+  {
+    "name": "CS Learn Hub",
+    "category": "Community & Education",
+    "description": "We built CS Learn Hub so beginners can predict the output of a Python loop, check their answer and try a browser lesson without signing up. First-time contributors can write an if/elif question or test the private sharing fallback in Playwright.",
+    "repo": "https://github.com/lyshuen/cs-learn-hub",
+    "url": "https://cslearnhub.vercel.app/practice/python-range",
+    "language": "TypeScript",
+    "license": "MIT (software), CC BY-NC-SA 4.0 (lessons and artwork)",
+    "featured": false,
+    "tags": ["education", "python", "computer-science", "typescript", "playwright"],
+    "seeking": "Bug fixes, Documentation, Features",
+    "goodFirstIssues": "https://github.com/lyshuen/cs-learn-hub/issues?q=is%3Aopen+label%3A%22good+first+issue%22"
+  },
+  {
+    "name": "RepoReady",
+    "category": "Good first issues · Developer onboarding",
+    "description": "Browser and GitHub Action checklist for missing contributor docs, README setup hints and cross-platform filename conflicts. Beginner-friendly issues are available.",
+    "repo": "https://github.com/ozgungul09/repoready",
+    "url": "https://ozgungul09.github.io/RepoReady",
+    "language": "JavaScript / Node.js 24",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["github", "readme", "contributor-onboarding", "github-actions", "good-first-issue"],
+    "seeking": "Bug fixes, Documentation, Features",
+    "goodFirstIssues": "https://github.com/ozgungul09/repoready/issues?q=is%3Aopen+label%3A%22good+first+issue%22"
+  },
+  {
+    "name": "CloneCheck",
+    "category": "Developer Utilities & CLI",
+    "description": "CloneCheck checks Git paths for filenames that can break Windows checkouts. Contributors can run a one-minute browser scan and report unclear rename warnings or verify scan completion with a screen reader.",
+    "repo": "https://github.com/chaucong0/clonecheck",
+    "url": "https://chaucong0.github.io/CloneCheck",
+    "language": "JavaScript",
+    "license": "MIT",
+    "featured": false,
+    "tags": ["git", "windows", "accessibility", "testing", "javascript"],
+    "seeking": "Bug fixes, Documentation, Features",
+    "goodFirstIssues": "https://github.com/chaucong0/clonecheck/issues?q=is%3Aopen+label%3A%22good+first+issue%22"
   }
 ]
