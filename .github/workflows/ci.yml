@@ -47,11 +47,11 @@ jobs:
       - name: Check URL Sanitization & Duplicates
         run: pnpm run validate:links
 
+      - name: Build Site & Generated Artifacts
+        run: pnpm run build
+
       - name: Run Test Suite
         run: pnpm test
-
-      - name: Test Build Pipeline
-        run: pnpm run build
 
       - name: Check Code Formatting
         run: pnpm run format:check
