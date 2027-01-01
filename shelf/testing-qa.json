@@ -848,5 +848,17 @@
     "freeTier": "100% open source; local use, no service quota, trial or payment.",
     "featured": false,
     "tags": ["junit", "testing", "qa", "ci", "python", "diagnostics"]
+  },
+  {
+    "name": "skilltrigger",
+    "category": "Testing & QA Reliability",
+    "description": "Offline Python CLI that measures whether an Agent Skill triggers, by running labelled eval queries through your agent and reporting per-query trigger rates. Saved JSON reports compare against a baseline. Self-submission, AI-assisted; the demo agent needs no account.",
+    "repo": "https://github.com/lsszz2100/skilltrigger",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No account or API key required; the built-in demo agent runs offline, and a real agent uses your own CLI.",
+    "freeTier": "100% open source; local use, no service quota, trial or payment.",
+    "featured": false,
+    "tags": ["agent-skills", "eval", "testing", "qa", "cli", "python"]
   }
 ]
