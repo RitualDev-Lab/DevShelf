@@ -2326,5 +2326,18 @@
     "freeTier": "100% free and open source; runs locally with no service quota.",
     "featured": false,
     "tags": ["python", "cli", "ci", "devops", "logs", "testing", "coding-agents"]
+  },
+  {
+    "name": "Rowfox",
+    "category": "CSV reconciliation",
+    "description": "Rowfox compares exports against source files by key and flags missing rows, duplicate IDs and changed values even when totals match. It runs locally and supports reviewed validation rules.",
+    "repo": "https://github.com/danielfullsite/rowfox",
+    "url": "https://danielfullsite.github.io/rowfox",
+    "language": "Python 3.10+",
+    "license": "MIT",
+    "auth": "No key or account required",
+    "freeTier": "Open source. Unlimited local runs. File size and row limits depend on the command.",
+    "featured": false,
+    "tags": ["csv", "cli", "python", "reconciliation", "data-validation", "testing"]
   }
 ]
