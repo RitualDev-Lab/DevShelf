@@ -796,7 +796,7 @@
     "category": "Contract & Schema Testing",
     "description": "Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.",
     "repo": "https://github.com/gusgordon/flight-itinerary-tool-calling-evals",
-    "url": "https://ignav.com/docs/solutions/ai-travel-tools",
+    "url": "https://gusgordon.github.io/flight-itinerary-tool-calling-evals/index.html",
     "language": "JavaScript",
     "license": "MIT",
     "auth": "No account or API key required",
@@ -911,5 +911,28 @@
     "freeTier": "Open source, no action fee or built-in usage quota. Runner usage and registry rate limits apply.",
     "featured": false,
     "tags": ["github-actions", "ci", "tls", "rdap", "domain-expiry"]
+  },
+  {
+    "name": "honest-green",
+    "repo": "https://github.com/Master-626/honest-green",
+    "category": "Unit & Integration Testing",
+    "description": "Offline CLI and Agent Skill that audit a Git diff for skipped, deleted or weakened tests and CI commands changed to ignore failures, and can replay the original tests against the new code.",
+    "language": "Python",
+    "license": "MIT",
+    "nativeBinary": false,
+    "tags": ["testing", "test integrity", "code review", "ai coding agents", "pre-commit", "ci"]
+  },
+  {
+    "name": "Prism UI Localization",
+    "repo": "https://github.com/ThamaraiselvanS2005/prism",
+    "url": "https://thamaraiselvans2005.github.io/prism",
+    "category": "Browser & E2E Testing",
+    "description": "Compare clipped and wrapped labels at larger text sizes in five languages. Check JSON translation files locally and inspect keyboard focus and axe-core findings with the desktop scanner.",
+    "language": "JavaScript",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "MIT-licensed local checks with no monthly quota. Website scans require Node.js and a Chromium browser.",
+    "featured": false,
+    "tags": ["accessibility", "localization", "playwright", "testing", "i18n"]
   }
 ]
