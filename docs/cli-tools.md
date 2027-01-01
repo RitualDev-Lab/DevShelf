@@ -4,12 +4,18 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-179_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total CLI Tools](https://img.shields.io/badge/CLI_Tools-200_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI Search & robots.txt Auditing CLI](#ai-search-robotstxt-auditing-cli) • [Automation & Browser Testing](#automation-browser-testing) • [Benchmarking & Performance](#benchmarking-performance) • [Browser-based developer utilities](#browser-based-developer-utilities) • [Build & Task Automation](#build-task-automation) • [Build Tools & Monorepo Caching](#build-tools-monorepo-caching) • [CLI & Developer Productivity](#cli-developer-productivity) • [Cloud cost analysis](#cloud-cost-analysis) • [Cloud cost planning](#cloud-cost-planning) • [Cloudflare deployment utilities](#cloudflare-deployment-utilities) • [Coding-agent context and token measurement](#coding-agent-context-and-token-measurement) • [Coding-agent session tracking](#coding-agent-session-tracking) • [Commercial Lease Schedule & Finance Engine](#commercial-lease-schedule-finance-engine) • [Database & SQL](#database-sql) • [Dependency recovery and reproducibility](#dependency-recovery-and-reproducibility) • [Dev Utilities & Libraries](#dev-utilities-libraries) • [Developer Toolkits & MCP](#developer-toolkits-mcp) • [Developer Tools](#developer-tools) • [Developer Utilities](#developer-utilities) • [DevOps & Containers](#devops-containers) • [DevOps & Infrastructure](#devops-infrastructure) • [Disk & Storage](#disk-storage) • [DOCX export validation](#docx-export-validation) • [EU CRA & SBOM Compliance CI/CD](#eu-cra-sbom-compliance-cicd) • [Free Domain, RDAP, USPTO Trademark & Typosquatting CLI](#free-domain-rdap-uspto-trademark-typosquatting-cli) • [Git & Version Control](#git-version-control) • [GitHub Workflow & TUI](#github-workflow-tui) • [HTTP & Network](#http-network) • [HTTP connection diagnostics](#http-connection-diagnostics) • [Lean 4 verification and research replay](#lean-4-verification-and-research-replay) • [Linting, FiveM resource manifests](#linting-fivem-resource-manifests) • [Local agent tool gateway](#local-agent-tool-gateway) • [Local source-code retrieval](#local-source-code-retrieval) • [Log deduplication](#log-deduplication) • [Markdown link review](#markdown-link-review) • [Networking](#networking) • [npm release checks](#npm-release-checks) • [Offline AI evidence verification](#offline-ai-evidence-verification) • [OS & Hardware Utilities](#os-hardware-utilities) • [OS Utilities & System Flashing](#os-utilities-system-flashing) • [Package Management & Runtimes](#package-management-runtimes) • [Privacy & Data Rights](#privacy-data-rights) • [React Native UI components](#react-native-ui-components) • [Remote Terminal MCP](#remote-terminal-mcp) • [Sandboxing & Cloud Execution](#sandboxing-cloud-execution) • [Screen recordings from the terminal](#screen-recordings-from-the-terminal) • [Self-hosted CAPTCHA verification for web developers](#self-hosted-captcha-verification-for-web-developers) • [Structured data command-line checker](#structured-data-command-line-checker) • [System & Process Monitoring](#system-process-monitoring) • [Terminal & Search](#terminal-search) • [Terminal & Shell](#terminal-shell) • [Terminal Navigation](#terminal-navigation) • [Terminal Workspaces](#terminal-workspaces) • [TypeScript library for testing local bot-detection rules](#typescript-library-for-testing-local-bot-detection-rules) • [TypeScript SDK for the Bybit V5 REST and WebSocket APIs](#typescript-sdk-for-the-bybit-v5-rest-and-websocket-apis) • [TypeScript SDK for the Hyperliquid REST and WebSocket APIs](#typescript-sdk-for-the-hyperliquid-rest-and-websocket-apis) • [Video localization](#video-localization) • [Web Scraping & Crawling](#web-scraping-crawling) • [Web-based developer utility for subscription app economics](#web-based-developer-utility-for-subscription-app-economics) • [Website migration redirect validation](#website-migration-redirect-validation) • [Wix and Notion workflow reference](#wix-and-notion-workflow-reference)
+[87 browser-based tools for file conversion, images, text and units](#87-browser-based-tools-for-file-conversion-images-text-and-units) • [AI Search & robots.txt Auditing CLI](#ai-search-robotstxt-auditing-cli) • [Automation & Browser Testing](#automation-browser-testing) • [AWS CLI authentication](#aws-cli-authentication) • [Benchmarking & Performance](#benchmarking-performance) • [Browser automation](#browser-automation) • [Browser-based developer utilities](#browser-based-developer-utilities) • [Build & Task Automation](#build-task-automation) • [Build Tools & Monorepo Caching](#build-tools-monorepo-caching) • [CI log triage and AI coding workflows](#ci-log-triage-and-ai-coding-workflows) • [CLI & Developer Productivity](#cli-developer-productivity) • [Cloud cost analysis](#cloud-cost-analysis) • [Cloud cost planning](#cloud-cost-planning) • [Cloudflare deployment utilities](#cloudflare-deployment-utilities) • [Code review from the terminal](#code-review-from-the-terminal) • [Coding-agent context and token measurement](#coding-agent-context-and-token-measurement) • [Coding-agent session tracking](#coding-agent-session-tracking) • [Commercial Lease Schedule & Finance Engine](#commercial-lease-schedule-finance-engine) • [CSV reconciliation](#csv-reconciliation) • [Database & SQL](#database-sql) • [Dependency recovery and reproducibility](#dependency-recovery-and-reproducibility) • [Dev Utilities & Libraries](#dev-utilities-libraries) • [Developer Toolkits & MCP](#developer-toolkits-mcp) • [Developer Tools](#developer-tools) • [Developer Utilities](#developer-utilities) • [DevOps & Containers](#devops-containers) • [DevOps & Infrastructure](#devops-infrastructure) • [Disk & Storage](#disk-storage) • [DOCX export validation](#docx-export-validation) • [EU CRA & SBOM Compliance CI/CD](#eu-cra-sbom-compliance-cicd) • [Free Domain, RDAP, USPTO Trademark & Typosquatting CLI](#free-domain-rdap-uspto-trademark-typosquatting-cli) • [Git & Version Control](#git-version-control) • [Git worktree / local development verification](#git-worktree-local-development-verification) • [GitHub Actions critical path analysis](#github-actions-critical-path-analysis) • [GitHub Actions workflow visualizer](#github-actions-workflow-visualizer) • [GitHub Workflow & TUI](#github-workflow-tui) • [HTTP & Network](#http-network) • [HTTP connection diagnostics](#http-connection-diagnostics) • [Lean 4 verification and research replay](#lean-4-verification-and-research-replay) • [Linting, FiveM resource manifests](#linting-fivem-resource-manifests) • [Local agent tool gateway](#local-agent-tool-gateway) • [Local market data](#local-market-data) • [Local source-code retrieval](#local-source-code-retrieval) • [Log deduplication](#log-deduplication) • [Markdown link review](#markdown-link-review) • [MCP agent debugging](#mcp-agent-debugging) • [Media pipeline caching and incremental builds](#media-pipeline-caching-and-incremental-builds) • [Network Troubleshooting](#network-troubleshooting) • [Networking](#networking) • [npm Dependency Review · CI](#npm-dependency-review-ci) • [npm release checks](#npm-release-checks) • [Offline AI evidence verification](#offline-ai-evidence-verification) • [OS & Hardware Utilities](#os-hardware-utilities) • [OS Utilities & System Flashing](#os-utilities-system-flashing) • [Package Management & Runtimes](#package-management-runtimes) • [PDF Redaction & Metadata Security Auditor](#pdf-redaction-metadata-security-auditor) • [Privacy & Data Rights](#privacy-data-rights) • [React Native UI components](#react-native-ui-components) • [Remote Terminal MCP](#remote-terminal-mcp) • [Sandboxing & Cloud Execution](#sandboxing-cloud-execution) • [Screen recordings from the terminal](#screen-recordings-from-the-terminal) • [Self-hosted CAPTCHA verification for web developers](#self-hosted-captcha-verification-for-web-developers) • [Session backup and search](#session-backup-and-search) • [Structured data command-line checker](#structured-data-command-line-checker) • [Syncthing conflict review](#syncthing-conflict-review) • [System & Process Monitoring](#system-process-monitoring) • [Terminal & Search](#terminal-search) • [Terminal & Shell](#terminal-shell) • [Terminal Navigation](#terminal-navigation) • [Terminal Workspaces](#terminal-workspaces) • [TypeScript library for testing local bot-detection rules](#typescript-library-for-testing-local-bot-detection-rules) • [TypeScript SDK for the Bybit V5 REST and WebSocket APIs](#typescript-sdk-for-the-bybit-v5-rest-and-websocket-apis) • [TypeScript SDK for the Hyperliquid REST and WebSocket APIs](#typescript-sdk-for-the-hyperliquid-rest-and-websocket-apis) • [Versioned visual feedback for AI coding agents](#versioned-visual-feedback-for-ai-coding-agents) • [Video localization](#video-localization) • [Web Scraping & Crawling](#web-scraping-crawling) • [Web-based developer utility for subscription app economics](#web-based-developer-utility-for-subscription-app-economics) • [Website migration redirect validation](#website-migration-redirect-validation) • [Wix and Notion workflow reference](#wix-and-notion-workflow-reference)
 
 ---
+
+### <a id="87-browser-based-tools-for-file-conversion-images-text-and-units"></a>87 browser-based tools for file conversion, images, text and units (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**FileForge**](https://github.com/andronaft/fileforge) | `JavaScript (static web app; Python build tooling)` | `MIT` | FileForge is a free, MIT-licensed web toolkit with 87 tools for converting files, images, documents and running calculations — PDF, image, text and unit tools that run entirely in the browser, with no signup required. Built by Dre Dev alongside the CoatCalc MCP server. | [GitHub](https://github.com/andronaft/fileforge) |
 
 ### <a id="ai-search-robotstxt-auditing-cli"></a>AI Search & robots.txt Auditing CLI (1)
 
@@ -23,11 +29,23 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**Stagehand**](https://github.com/browserbase/stagehand) | `TypeScript` | `MIT` | AI-powered web browsing automation SDK built on Playwright. Uses natural language commands (act, extract, observe) to interact with dynamic web applications without brittle XPath or CSS selector scripts. | [GitHub](https://github.com/browserbase/stagehand) |
 
+### <a id="aws-cli-authentication"></a>AWS CLI authentication (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**az2aws**](https://github.com/kuma0128/az2aws) | `TypeScript` | `MIT` | Sign in to the AWS CLI and SDKs through Microsoft Entra ID with SAML and browser-based MFA. Named profiles can refresh temporary AWS role credentials on demand. | [GitHub](https://github.com/kuma0128/az2aws) |
+
 ### <a id="benchmarking-performance"></a>Benchmarking & Performance (1)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**hyperfine**](https://github.com/sharkdp/hyperfine) | `Rust` | `MIT / Apache-2.0` | Command-line benchmarking tool with statistical analysis, warmup runs, and parametric sweeps. | [GitHub](https://github.com/sharkdp/hyperfine) |
+
+### <a id="browser-automation"></a>Browser automation (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**TabRetake**](https://github.com/gnawbit/tabretake) | `JavaScript / Node.js` | `MIT` | Record a web app walkthrough as editable JSON and replay it after UI changes. The CLI renders README GIFs and vertical MP4 videos locally. | [GitHub](https://github.com/gnawbit/tabretake) |
 
 ### <a id="browser-based-developer-utilities"></a>Browser-based developer utilities (1)
 
@@ -35,11 +53,12 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**Qilivo**](https://github.com/qilivo/qilivo) | `TypeScript, Astro, Web browser` | `MIT` | Qilivo is an open-source collection of browser utilities for comparing JSON responses, formatting data and inspecting file metadata locally without uploading files. | [GitHub](https://github.com/qilivo/qilivo) |
 
-### <a id="build-task-automation"></a>Build & Task Automation (1)
+### <a id="build-task-automation"></a>Build & Task Automation (2)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**just**](https://github.com/casey/just) | `Rust` | `CC0-1.0` | Handy, modern command runner to save and run project-specific recipes without make syntax quirks. | [GitHub](https://github.com/casey/just) |
+| [**Task**](https://github.com/go-task/task) | `Go` | `MIT` | A cross-platform task runner that reads Taskfile.yml definitions to run build and development workflows. | [GitHub](https://github.com/go-task/task) |
 
 ### <a id="build-tools-monorepo-caching"></a>Build Tools & Monorepo Caching (2)
 
@@ -48,7 +67,13 @@
 | [**Poly Cloud Remote Cache**](https://github.com/RitualDev-Lab/poly-cloud-api) | `TypeScript / Node.js` | `MIT` | High-throughput remote artifact caching and distributed task cache service for Poly polyglot monorepos with content-addressable storage and multi-tier quotas. | [GitHub](https://github.com/RitualDev-Lab/poly-cloud-api) |
 | [**⭐ Poly**](https://github.com/RitualDev-Lab/poly) | `TypeScript / Node.js` | `MIT` | Universal polyglot package orchestrator, monorepo task runner, and MCP server for Node.js, Python, Rust, and Go with remote artifact caching and dependency graph execution. | [GitHub](https://github.com/RitualDev-Lab/poly) |
 
-### <a id="cli-developer-productivity"></a>CLI & Developer Productivity (15)
+### <a id="ci-log-triage-and-ai-coding-workflows"></a>CI log triage and AI coding workflows (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Failure Capsule**](https://github.com/artemmyasnikov96-creator/failure-capsule) | `Python` | `MIT` | Offline Python CLI that extracts failure context from CI logs, groups duplicates, masks common secret patterns on a best-effort basis, and produces byte-budgeted text or JSON reports for maintainers and coding agents. | [GitHub](https://github.com/artemmyasnikov96-creator/failure-capsule) |
+
+### <a id="cli-developer-productivity"></a>CLI & Developer Productivity (16)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
@@ -67,6 +92,7 @@
 | [**Kilobat CLI**](https://github.com/seifip/kilobat-cli) | `Swift` | `GPL-3.0-only` | I built Kilobat CLI for macOS network monitoring and diagnostics, with an interactive terminal interface, JSON output and a local MCP server for agents. The GPL-licensed CLI is a separate project from the proprietary desktop app. | [GitHub](https://github.com/seifip/kilobat-cli) |
 | [**Akii: SEO & AI Search Optimizer**](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) | `Claude Code plugin, Markdown skills and agents, Bash hooks, JSON manifests` | `MIT` | A free Claude Code plugin that audits sites, checks links, plans content and creates JSON-LD. It runs in the Claude Code terminal on macOS and Linux. | [GitHub](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) |
 | [**Claude Limit Saver**](https://github.com/aaqilmohamedkt/claude-limit-saver) | `Rust` | `MIT` | Local Rust CLI that compresses LLM prompts and context, estimates tokens, dedupes logs, compacts JSON, summarizes long chats, and tracks usage budgets so Claude limits last longer. Zero dependencies, no network or API key. | [GitHub](https://github.com/aaqilmohamedkt/claude-limit-saver) |
+| [**Matlack for Claude**](https://github.com/ankurmans/matlack-claude-plugin) | `Claude Code plugin, Markdown skills and JSON manifests` | `MIT` | A Claude Code plugin for drafting proposals, quotes, and PDF signature requests with Matlack. It connects to Matlack’s hosted MCP server to check document status and opens Matlack for the user to confirm each send. | [GitHub](https://github.com/ankurmans/matlack-claude-plugin) |
 
 ### <a id="cloud-cost-analysis"></a>Cloud cost analysis (1)
 
@@ -84,7 +110,13 @@
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
-| [**VPN Builder**](https://github.com/nikitea/vpn-builder) | `TypeScript` | `MIT` | Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings. | [GitHub](https://github.com/nikitea/vpn-builder) |
+| [**VPN Builder**](https://github.com/nikitea/vpn-builder) | `TypeScript` | `MIT` | Set up your own VPN in four steps with a free open-source app for Windows, macOS and Linux, then scan a QR code on a compatible phone. Cloudflare and Gcore accounts, quotas and terms apply, including Cloudflare’s written permission rule for providing VPN or proxy services. | [GitHub](https://github.com/nikitea/vpn-builder) |
+
+### <a id="code-review-from-the-terminal"></a>Code review from the terminal (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Mergestorm CLI**](https://github.com/marginsystems/mergestorm-cli) | `TypeScript / Node.js` | `MIT (CLI source)` | Review a Git branch before opening a pull request and read findings as terminal output or JSON. The same client can run tests remotely on Mergestorm Cloud. | [GitHub](https://github.com/marginsystems/mergestorm-cli) |
 
 ### <a id="coding-agent-context-and-token-measurement"></a>Coding-agent context and token measurement (1)
 
@@ -103,6 +135,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**OptionClock — lease-schedule-engine**](https://github.com/mikolajgolowski/lease-schedule-engine) | `TypeScript / Node.js` | `MIT` | Zero-dependency MIT TypeScript engine and npm package (lease-schedule-engine) that computes commercial lease option windows, stepped and CPI-U escalations with caps/floors, operational straight-line schedules, rollover risk, and RFC 5545 .ics calendar exports. | [GitHub](https://github.com/mikolajgolowski/lease-schedule-engine) |
+
+### <a id="csv-reconciliation"></a>CSV reconciliation (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Rowfox**](https://github.com/danielfullsite/rowfox) | `Python 3.10+` | `MIT` | Rowfox compares exports against source files by key and flags missing rows, duplicate IDs and changed values even when totals match. It runs locally and supports reviewed validation rules. | [GitHub](https://github.com/danielfullsite/rowfox) |
 
 ### <a id="database-sql"></a>Database & SQL (8)
 
@@ -230,6 +268,24 @@
 | [**cz-cli**](https://github.com/commitizen/cz-cli) | `JavaScript` | `MIT` | The commitizen command line utility that prompts developers for conventional commit messages. | [GitHub](https://github.com/commitizen/cz-cli) |
 | [**difftastic**](https://github.com/Wilfred/difftastic) | `Rust` | `MIT` | Syntax-aware diff tool that compares files based on their syntax tree using tree-sitter rather than line-by-line. | [GitHub](https://github.com/Wilfred/difftastic) |
 
+### <a id="git-worktree-local-development-verification"></a>Git worktree / local development verification (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Agent Preflight**](https://github.com/gamail767yo-a11y/agent-preflight) | `Go; Git on PATH; stable Linux uses procfs` | `MIT` | Read-only Go CLI checks one literal loopback endpoint against the intended Git checkout; match/different/unknown does not prove served content. Stable v0.2.1 is Linux x86-64; unsigned Mac/Windows previews have limited modes. Maintainer submission with AI assistance. | [GitHub](https://github.com/gamail767yo-a11y/agent-preflight) |
+
+### <a id="github-actions-critical-path-analysis"></a>GitHub Actions critical path analysis (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Runbend**](https://github.com/chidori31/runbend) | `TypeScript / Node.js` | `MIT` | Runbend replays a completed GitHub Actions run to estimate which job or step changes would shorten CI. Its CLI can also find the smallest total cut in job time for a deadline and export an interactive offline report. | [GitHub](https://github.com/chidori31/runbend) |
+
+### <a id="github-actions-workflow-visualizer"></a>GitHub Actions workflow visualizer (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**WorkflowXRay**](https://github.com/jaimecab/workflowxray) | `TypeScript / Node.js` | `Apache-2.0` | WorkflowXRay turns GitHub Actions YAML into an interactive job graph. Developers can inspect matrix combinations and estimate runner costs before a push, or run checks locally with the Node.js CLI. | [GitHub](https://github.com/jaimecab/workflowxray) |
+
 ### <a id="github-workflow-tui"></a>GitHub Workflow & TUI (1)
 
 | Tool | Language | License | Description | Links |
@@ -280,6 +336,12 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**EverythingConnect**](https://github.com/jiangxingfan1-coder/everythingconnect) | `TypeScript / Node.js` | `Apache-2.0` | Local tool gateway exposing ConnectIR definitions through CLI, MCP, ACP and OpenAPI, with dry runs and receipts. Native installers are published; the macOS build script uses ad-hoc signing and notarization is not established. | [GitHub](https://github.com/jiangxingfan1-coder/everythingconnect) |
 
+### <a id="local-market-data"></a>Local market data (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**PhotonData**](https://github.com/photon-research/photondata) | `Python` | `MIT` | Python package and CLI for keeping market data in local Parquet files and querying them with DuckDB. The linked example makes two sample price files and finds a revised close. | [GitHub](https://github.com/photon-research/photondata) |
+
 ### <a id="local-source-code-retrieval"></a>Local source-code retrieval (1)
 
 | Tool | Language | License | Description | Links |
@@ -298,11 +360,35 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**Codex OSS Starter**](https://github.com/dioexodus99/codex-oss-starter) | `Python` | `MIT` | This offline Python CLI compares folders, commits or staged edits to flag working Markdown links that now land on the wrong instructions. Try `python3 demo.py` to see two Setup sections swap places (submitted by the maintainer with AI assistance). | [GitHub](https://github.com/dioexodus99/codex-oss-starter) |
 
+### <a id="mcp-agent-debugging"></a>MCP agent debugging (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**RetrySift**](https://github.com/faridahmadkan/retrysift) | `Python` | `Apache-2.0` | Local Python CLI that groups recurring MCP tool errors across agent runs and shows which retries recovered. Developers can compare prompt versions on matched tasks and inspect tool results alongside independent task outcomes. | [GitHub](https://github.com/faridahmadkan/retrysift) |
+
+### <a id="media-pipeline-caching-and-incremental-builds"></a>Media pipeline caching and incremental builds (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**ShotCache**](https://github.com/42potatohead/shotcache) | `Python 3.11+, optional Node.js CLI launcher` | `MIT` | Local-first build system for code-driven animation and creative AI pipelines. Reuses verified scene, narration and rendering artifacts across edits, supports targeted builds and portable cache bundles, and uses existing ComfyUI, Blender or custom command tools. | [GitHub](https://github.com/42potatohead/shotcache) |
+
+### <a id="network-troubleshooting"></a>Network Troubleshooting (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Network Doctor**](https://github.com/heymaikol/network-doctor) | `Go` | `Apache-2.0` | Network troubleshooting CLI/TUI for Linux, macOS and Windows; selected checks make network requests and explain results in plain English with technical evidence. Update checks are optional; the separate paid diagnosis service is paused. Release attestations are not OS code signing. | [GitHub](https://github.com/heymaikol/network-doctor) |
+
 ### <a id="networking"></a>Networking (1)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**rfrp**](https://github.com/huchengsheng/rfrp) | `Rust` | `MIT` | A high-performance Rust implementation of core frp features for NAT traversal. Compatibility mode works with existing frp clients or servers, while native mode supports TLS 1.3, automatic compression and per-user access controls. A dashboard shows live traffic. | [GitHub](https://github.com/huchengsheng/rfrp) |
+
+### <a id="npm-dependency-review-ci"></a>npm Dependency Review · CI (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**LockGuard**](https://github.com/timaaa2005/lockguard) | `JavaScript / Node.js 24` | `MIT` | Offline Node.js CLI and GitHub Action comparing npm v2/v3 lockfiles for review-worthy metadata changes (install script declarations, same-version integrity and source changes). No dependency installation; not a vulnerability scanner. AI-assisted project. | [GitHub](https://github.com/timaaa2005/lockguard) |
 
 ### <a id="npm-release-checks"></a>npm release checks (1)
 
@@ -344,6 +430,12 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**⭐ uv**](https://github.com/astral-sh/uv) | `Rust` | `Apache-2.0 / MIT` | Extremely fast Python package installer and resolver written in Rust, 10-100x faster than pip. | [GitHub](https://github.com/astral-sh/uv) |
 
+### <a id="pdf-redaction-metadata-security-auditor"></a>PDF Redaction & Metadata Security Auditor (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**pdf-redaction-audit**](https://github.com/pdffields/pdf-redaction-audit) | `JavaScript (Node.js)` | `MIT` | Zero-dependency MIT-licensed Node.js CLI that inspects PDF files locally for unapplied /Redact annotations, hidden text under black-box overlays, incremental %%EOF save history, and XMP or /Info metadata leaks. | [GitHub](https://github.com/pdffields/pdf-redaction-audit) |
+
 ### <a id="privacy-data-rights"></a>Privacy & Data Rights (1)
 
 | Tool | Language | License | Description | Links |
@@ -380,18 +472,31 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**FCaptcha**](https://github.com/webdecoy/fcaptcha) | `Go, JavaScript / Node.js` | `MIT` | FCaptcha is an MIT-licensed verifier for web forms. The Docker install and runnable Next.js, Hono, FastAPI, and Supabase examples show how to verify a form token on a developer-controlled backend. | [GitHub](https://github.com/webdecoy/fcaptcha) |
 
+### <a id="session-backup-and-search"></a>Session backup and search (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**TurnCrate**](https://github.com/libi-dev/turncrate) | `Go` | `MIT` | TurnCrate backs up Codex CLI and Claude Code transcripts locally, storing identical blocks once across files. Search the archive by phrase or session ID and restore one verified JSONL file without unpacking the rest. | [GitHub](https://github.com/libi-dev/turncrate) |
+
 ### <a id="structured-data-command-line-checker"></a>Structured data command-line checker (1)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Event JSON-LD Checker**](https://github.com/rrishijain/event-jsonld-checker) | `JavaScript / Node.js` | `MIT` | A dependency-free Node.js CLI that checks Event JSON-LD for missing names or locations, invalid dates, reversed chronology, and missing virtual locations. It runs offline and includes a fictional example. | [GitHub](https://github.com/rrishijain/event-jsonld-checker) |
 
-### <a id="system-process-monitoring"></a>System & Process Monitoring (2)
+### <a id="syncthing-conflict-review"></a>Syncthing conflict review (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**ConflictTwins**](https://github.com/libi-dev/conflicttwins) | `JavaScript (Node.js 20+ or a browser)` | `MIT` | Scan a synced directory or a list of paths and group Syncthing conflict copies by expected original. Export missing paths and unparsed filenames as JSON without opening the contents of the synced files. | [GitHub](https://github.com/libi-dev/conflicttwins) |
+
+### <a id="system-process-monitoring"></a>System & Process Monitoring (3)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**procs**](https://github.com/dalance/procs) | `Rust` | `MIT` | A modern replacement for ps with color highlighting, multi-column search, and process tree view. | [GitHub](https://github.com/dalance/procs) |
 | [**bottom**](https://github.com/ClementTsang/bottom) | `Rust` | `MIT` | Cross-platform graphical process and system monitor with customizable terminal charts and widgets. | [GitHub](https://github.com/ClementTsang/bottom) |
+| [**AibotOps Community**](https://github.com/whatmryang/aibotops-community) | `Python` | `Apache-2.0` | Monitor CPU, memory and root disk usage on up to three Linux hosts over SSH, then open a browser terminal from the affected host. Optional AI explains fresh readings without executing commands. | [GitHub](https://github.com/whatmryang/aibotops-community) |
 
 ### <a id="terminal-search"></a>Terminal & Search (9)
 
@@ -464,6 +569,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Siebly Hyperliquid JavaScript SDK (@siebly/hyperliquid-api)**](https://github.com/sieblyio/hyperliquid-api) | `TypeScript / Node.js` | `MIT` | MIT-licensed Node.js and TypeScript SDK for the Hyperliquid API, with typed REST and WebSocket clients, built-in request signing for orders and transfers, and automatic WebSocket reconnect and resubscribe. Runs in Node.js, Bun, Deno, Cloudflare Workers and the browser, with runnable examples and... | [GitHub](https://github.com/sieblyio/hyperliquid-api) |
+
+### <a id="versioned-visual-feedback-for-ai-coding-agents"></a>Versioned visual feedback for AI coding agents (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Floop CLI**](https://github.com/lijma/floop-client) | `Python 3.10+` | `MIT` | Publish HTML builds or live URLs, then read version-scoped visual comments, app feedback, and opt-in errors from your terminal. Give coding agents structured evidence to reproduce issues and verify fixes. | [GitHub](https://github.com/lijma/floop-client) |
 
 ### <a id="video-localization"></a>Video localization (1)
 

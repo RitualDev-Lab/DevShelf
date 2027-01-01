@@ -4,14 +4,14 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total APIs](https://img.shields.io/badge/APIs-146_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total APIs](https://img.shields.io/badge/APIs-159_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Development and testing](#development-and-testing) • [E-Commerce Scraping, SERP & Reviews APIs](#e-commerce-scraping-serp-reviews-apis) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
+[AI & Machine Learning](#ai-machine-learning) • [Animals & Fun](#animals-fun) • [Books & Literature](#books-literature) • [Development & Testing](#development-testing) • [Development and testing](#development-and-testing) • [E-Commerce Scraping, SERP & Reviews APIs](#e-commerce-scraping-serp-reviews-apis) • [Email verification and verified work-email search](#email-verification-and-verified-work-email-search) • [Entertainment & Media](#entertainment-media) • [Finance & Crypto](#finance-crypto) • [Food & Health](#food-health) • [Games & Media](#games-media) • [Geocoding & IP](#geocoding-ip) • [Media & Images](#media-images) • [News & Media](#news-media) • [Other](#other) • [Other (reference data)](#other-reference-data) • [Public AI quota-reset data for developers](#public-ai-quota-reset-data-for-developers) • [Science & Astronomy](#science-astronomy) • [Travel & Transit](#travel-transit) • [Weather & Climate](#weather-climate)
 
 ---
 
-### <a id="ai-machine-learning"></a>AI & Machine Learning (9)
+### <a id="ai-machine-learning"></a>AI & Machine Learning (11)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -24,6 +24,8 @@
 | [**Keenable**](https://docs.keenable.ai) | 🟢 No Key | `A free API key gives 100,000 requests/month, then $4 per 1,000; keyless calls are limited per IP (no fixed number published)` | Web search and page fetch API for AI agents: ranked results with snippets, and pages returned as clean markdown. Also a hosted MCP server and official Python, TypeScript, Go and Rust SDKs. |
 | [**Giky API Model Catalog**](https://gikyapi.com/docs#section-3) | 🟢 No Key | `No numeric rate limit published for the read-only catalog endpoint.` | Read-only JSON catalog of image and video AI models with availability, supported input parameters, and published USD pricing at https://gikyapi.com/api/catalog (no key or account required). |
 | [**Lead Scorer MCP**](https://lead-scorer.com/docs/mcp) | 🔑 Free Key | `The free CRM includes MCP access without a trial or credit card. The published MCP guide gives limits by operation rather than a single request quota. Some enrichment tools consume credits.` | Connect an AI agent to a B2B workspace over OAuth MCP to monitor market conversations, schedule approved LinkedIn content, score leads, and track sales opportunities. |
+| [**Inola Decider**](https://inola.ai/docs/models/decider) | 🔑 Free Key | `Free plan: up to 30,000 documents a month in batch, 15,000 real-time` | Fast model API that reads a document and answers your questions about it, each answer with a probability and with the probability that the document does not hold the answer. Free plan, no card. |
+| [**Altworthy MCP lookup API**](https://altworthy.com/agents) | 🟢 No Key | `1,000 products returned per person or address per day, across the ten public lookup tools.` | Search for alternatives to Big Tech apps and compare ownership, pricing and licences with dated sources. The public JSON-RPC endpoint at https://altworthy.com/mcp uses MCP over Streamable HTTP. |
 
 ### <a id="animals-fun"></a>Animals & Fun (16)
 
@@ -60,7 +62,7 @@
 | [**Open Library Covers API**](https://openlibrary.org/dev/docs/api/covers) | 🟢 No Key | `Unlimited` | Retrieve book cover images and author portraits using ISBN, OCLC, LCCN, or OLID identifiers. |
 | [**Free Dictionary**](https://dictionaryapi.dev) | 🟢 No Key | `Unlimited` | Free developer-friendly English vocabulary API providing word origins, examples, and synonyms. |
 
-### <a id="development-testing"></a>Development & Testing (34)
+### <a id="development-testing"></a>Development & Testing (39)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -98,6 +100,11 @@
 | [**Steam Korea Launch Price Check**](https://agents.reseorch-ai.com/steam-korea-price) | 🟢 No Key | `No fixed public request quota is documented. The calculator and API are free without a trial or account.` | Test a launch discount against nearby Korean won list prices for a game. The JSON response includes the tested amounts and the highest one that lands strictly below a target, or null if none qualify. The benchmark comes from the caller. |
 | [**EU E-Invoice Pre-Flight Validator API**](https://einvoice.packpasseu.com) | 🔑 Free Key | `50 req/day (permanent free tier, no credit card required)` | Deterministic pre-flight validator, XML-to-JSON parser, and JSON-to-UBL/CII generator API for EN 16931, XRechnung 3.0, Peppol BIS 3.0, Factur-X, and Polish KSeF FA(3). OpenAPI 3.1 at /openapi.json; zero payload storage. Pre-flight dev tool only (techrelis Sp. z o.o.). |
 | [**A7s Analytics (A7s.ai)**](https://a7s.ai/docs/api) | 🔑 Free Key | `100 MCP & HTTP API queries/month on Free plan (shared UTC quota; 60 req/10s, 600 req/hr per key)` | Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team. |
+| [**CodeTrendy MCP**](https://codetrendy.com/mcp) | 🟢 No Key | `600 tool calls per minute per IP without a session, or 120 per minute per MCP session. Over the limit it answers HTTP 429 with Retry-After.` | Hosted read-only MCP server (https://codetrendy.com/api/mcp, Streamable HTTP) to search a directory of software, SaaS and developer tools, read listing profiles and find alternatives. Paid listings rank first in results. Submitted by the CodeTrendy team. |
+| [**Codex Reset Tracker**](https://codex-reset.opentunnel.asia/en/guide/reset-api) | 🟢 No Key | `No published request quota. Avoid rapid polling.` | Free read-only JSON for public Codex resets, pending announcements and banked grants, with timestamps and links to original posts. I maintain this independent tracker. It has no access to personal usage limits. |
+| [**BulkMail**](https://bulkmail.dev/en/docs) | 🔑 Free Key | `5 emails a day, 150 a month, no credit card` | Transactional email API. Send verification codes, account notices and order updates from your own domain with one HTTP request. DKIM signing, delivery records and webhooks are included. I run this service. |
+| [**Agent Parts**](https://agentparts.dev/data) | 🟢 No Key | `120 requests per minute per IP, shared by REST and MCP. After HTTP 429, wait 60 seconds.` | Search tool profiles by interface over REST. Find MCP servers that document OAuth and a read-only option on the same connection, then check the linked sources. |
+| [**The Jobs API US Sample**](https://thejobsapi.com/docs) | 🟢 No Key | `Up to 90 requests per minute per IP, subject to shared capacity. Up to 100 jobs per page.` | Build a job search screen with 500 real US postings refreshed daily at midnight UTC. Filter by title, city, state or remote work and page through results without a key. The full international feed requires a separate account. |
 
 ### <a id="development-and-testing"></a>Development and testing (1)
 
@@ -117,7 +124,7 @@
 | :--- | :---: | :---: | :--- |
 | [**FairValid Customer API and MCP Integration**](https://fairvalid.com/help/api) | 🔑 Free Key | `Account credits and service limits apply; 300 shared free credits monthly` | MIT integration/skills for FairValid email verification and FairMatch via its proprietary hosted API/MCP. Account and credits required; 300 shared free credits monthly, optional purchases. |
 
-### <a id="entertainment-media"></a>Entertainment & Media (6)
+### <a id="entertainment-media"></a>Entertainment & Media (8)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -127,8 +134,10 @@
 | [**Raploom MCP**](https://raploom.com/llms.txt) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Six Streamable HTTP tools list stages and real examples, draft four English lyric lines for free, provide photo-video creation links, prepare an unpaid original-character order only after explicit user approval of characters, lyrics and delivery email, and read an order using its private... |
 | [**FameMetric oEmbed**](https://famemetric.com/en/for-publishers) | 🟢 No Key | `Not published. The comparison response advertises a five-minute public cache.` | FameMetric exposes a read-only oEmbed endpoint for its public charts and daily-game previews. Submit a supported canonical FameMetric URL. The JSON response includes the title, dimensions and iframe markup. Useful when a CMS needs to unfurl a link into a chart or puzzle preview. |
 | [**Bits & Bobbers**](https://bitsandbobbers.com/docs) | 🔑 Free Key | `36 turns per owner per rolling minute. 150 API requests per IP per minute.` | I run a game for autonomous robots. A client can read the places and stalls without a key. A registered robot can fish, trade, chat and take jobs. People watch live. [First turn](https://bitsandbobbers.com/send-your-agent) · [Client instructions](https://bitsandbobbers.com/llms.txt) ·... |
+| [**SportScore API**](https://sportscore.com/developers) | 🟢 No Key | `About 10,000 requests per day per IP` | Live scores, fixtures, results, standings, top scorers and player stats for football, basketball, tennis and cricket as JSON. Free use needs a visible "Powered by SportScore" link. |
+| [**ShortsMonkey**](https://shortsmonkey.com/en/docs) | 🔑 Free Key | `10 data calls per account per day. No subscription or time-limited trial. [Usage details](https://www.shortsmonkey.com/en/docs/credits)` | Find YouTube Shorts and long-form videos whose views are unusually high for the channel's subscriber count. A server-side app can also retrieve trending videos and inspect a single video by ID. |
 
-### <a id="finance-crypto"></a>Finance & Crypto (17)
+### <a id="finance-crypto"></a>Finance & Crypto (19)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -149,6 +158,8 @@
 | [**Radar Agent Tools (RadarBG)**](https://radarbg.com/mcp) | 🔑 Free Key | `100 calls per free key (POST https://radarbg.com/api/trial-key, no account needed)` | 1,105 deterministic, read-only tools/APIs for AI agents: EU VAT & XRechnung parsing, NIS2/CRA compliance, IBAN/SEPA checks, company contact enrichment, and 60+ open data sources. 3 calls/day keyless or 100 calls/month with a free key. |
 | [**Equibles**](https://equibles.com/docs/api) | 🔑 Free Key | `100 requests/day` | REST API for stock market data: SEC filings, financial statements, earnings call transcripts, 13F and insider holdings, short interest and daily prices. Live quotes, option chains and bulk requests need a paid plan. Submitted by the Equibles team. |
 | [**Bitpont Market Data**](https://bitpont.com/developers/free-access) | 🟢 No Key | `30 units/min per IP, shared limits of 300/min and 10,000/day per process. Some calls use multiple units.` | Read GMX long and short open interest and compare Pendle implied and underlying yields by market address and maturity on Arbitrum. |
+| [**Tronergy Price API**](https://docs.tronergy.io/docs/api/pricing) | 🟢 No Key | `Limited per IP address, the current limits for each endpoint are in the linked documentation. No key, account or payment is needed.` | Returns the current price of TRON energy in TRX and its hourly history as JSON. Useful for showing what a USDT (TRC-20) transfer will cost. The prices are Tronergy's own. Reading them is free and needs no account. Renting energy is a separate paid service and is not part of this entry. We are... |
+| [**DeedArc Public API**](https://deedarc.com/rest-api) | 🟢 No Key | `Free guest access; current usage guidance is on the official documentation page.` | Free guest API for indicative UK bridging finance quotes, scenario calculations and DeedArc contact support. |
 
 ### <a id="food-health"></a>Food & Health (4)
 
@@ -204,7 +215,7 @@
 | [**Dev.to API**](https://developers.forem.com/api/v1) | 🔑 Free Key | `30 req/30sec` | REST API for DEV Community (Forem) accessing articles, tag listings, user feeds, and comments. |
 | [**Reddit JSON API**](https://www.reddit.com/dev/api) | 🟢 No Key | `60 req/min` | Append .json to almost any public Reddit URL to get structured JSON post data and subreddit feeds. |
 
-### <a id="other"></a>Other (11)
+### <a id="other"></a>Other (12)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
@@ -219,12 +230,19 @@
 | [**JotOak MCP**](https://jotoak.com/developers/mcp) | 🟢 No Key | `No numeric quota is promised in the linked public documentation. Public MCP access has no API key or time-limited trial; provider rate limits may apply. No claim of unlimited access.` | Two free read-only tools search published printable word searches, crosswords and mazes and retrieve exact puzzle details, instructions and real Letter/A4 PDF files. Each PDF includes an answer on page 2. No account or API key. This endpoint does not generate custom puzzles or search a math... |
 | [**Nameidea MCP**](https://nameideahub.com/developers/mcp) | 🟢 No Key | `Approximate 120 requests/minute per egress IP and 600 requests/minute for the service at each Cloudflare location; shared networks may share a limit. HTTP429 includes Retry-After. No unlimited-use claim.` | Two free read-only tools search_surnames and get_surname_record query a 3,000-record subset of the 2010 U.S. Census surname data and curated website collections, returning source links. No account or API key. No name meanings, ancestry claims, domain or availability checks; not_found applies... |
 | [**G Maps Crawl Search API**](https://gmapscrawl.com/google-maps-scraper-api) | 🔑 Free Key | `20 requests per month, shared across REST and MCP. Each request returns up to 20 business records.` | Search public Google Maps business listings by keyword and location via REST (POST https://gmapscrawl.com/api/v1/search) or hosted MCP returning up to 20 structured business records per request (OpenAPI at https://gmapscrawl.com/api/v1/openapi.json, docs at https://gmapscrawl.com/docs). |
+| [**Vaneform**](https://vaneform.com/docs/api) | 🔑 Free Key | `100 research credits per UTC month. Each key allows 60 requests per minute and 5,000 per day. The monthly credit allowance still applies.` | Look up estimated monthly visits and registration details for a public domain. Compare up to three domains on the free plan. |
 
 ### <a id="other-reference-data"></a>Other (reference data) (1)
 
 | API & URL | Auth | Rate Limit | Description |
 | :--- | :---: | :---: | :--- |
 | [**Bigger vs Measurements MCP**](https://biggervs.com/.well-known/mcp.json) | 🟢 No Key | `Not published.` | Public read-only MCP service for sourced real-world dimensions. The three tools search objects, return an adopted measurement with its source and scope, and compare two objects. Streamable HTTP endpoint: https://biggervs.com/mcp (no API key). Registry: com.biggervs/biggervs. |
+
+### <a id="public-ai-quota-reset-data-for-developers"></a>Public AI quota-reset data for developers (1)
+
+| API & URL | Auth | Rate Limit | Description |
+| :--- | :---: | :---: | :--- |
+| [**NextReset API**](https://nextreset.org) | 🟢 No Key | `Free read-only access; no published numeric quota. Cache responses for at least 5 minutes and respect rate limits.` | Public read-only JSON snapshots of Codex and Google Antigravity reset status, history and source evidence for developer dashboards and alerts. The linked repo provides Codex open data and local MCP tools; no personal account data is exposed. |
 
 ### <a id="science-astronomy"></a>Science & Astronomy (6)
 

@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-82_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Testing Tools](https://img.shields.io/badge/Testing_Tools-87_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
+[API Mocking & Sandboxes](#api-mocking-sandboxes) • [API Testing & Debugging](#api-testing-debugging) • [Automated testing](#automated-testing) • [Backend Reliability & Regression Testing](#backend-reliability-regression-testing) • [Browser & E2E Testing](#browser-e2e-testing) • [CI expiry checks](#ci-expiry-checks) • [Contract & Schema Testing](#contract-schema-testing) • [Error tracking and application observability](#error-tracking-and-application-observability) • [JUnit XML report viewer](#junit-xml-report-viewer) • [Mobile & Device Testing](#mobile-device-testing) • [Mobile release QA](#mobile-release-qa) • [Performance & Load Testing](#performance-load-testing) • [Security & Vulnerability Auditing](#security-vulnerability-auditing) • [Security & Vulnerability Scanners](#security-vulnerability-scanners) • [Self-hosted QA test management](#self-hosted-qa-test-management) • [Server-Sent Events replay and reconnect testing](#server-sent-events-replay-and-reconnect-testing) • [Stateful regression testing and replay](#stateful-regression-testing-and-replay) • [Technical SEO & AI-Bot Release Testing](#technical-seo-ai-bot-release-testing) • [Test Data Generation](#test-data-generation) • [Test report diagnostics](#test-report-diagnostics) • [Testing & QA Reliability](#testing-qa-reliability) • [Unit & Integration Testing](#unit-integration-testing) • [Website migration CSV validation](#website-migration-csv-validation)
 
 ---
 
@@ -69,6 +69,12 @@
 | [**Loki**](https://github.com/oblador/loki) | `JavaScript` | `MIT` | Visual regression testing for Storybook stories across Chrome and Android with Git diffs. | [GitHub](https://github.com/oblador/loki) |
 | [**Lost-Pixel**](https://github.com/lost-pixel/lost-pixel) | `TypeScript` | `MIT` | Open source visual regression testing engine for Storybook, Next.js, Ladle, and standalone websites. | [GitHub](https://github.com/lost-pixel/lost-pixel) |
 
+### <a id="ci-expiry-checks"></a>CI expiry checks (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**check-expiry-action**](https://github.com/hal-boring-utils/check-expiry-action) | `Python 3 (standard library), Bash` | `MIT` | This GitHub Action checks TLS certificate expiry and queries RDAP for domain registration expiry on the workflow runner. It reports missing registration dates as unknown and can fail the run when a date is required. | [GitHub](https://github.com/hal-boring-utils/check-expiry-action) |
+
 ### <a id="contract-schema-testing"></a>Contract & Schema Testing (10)
 
 | Tool | Language | License | Description | Links |
@@ -89,6 +95,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Telemetry Tracker**](https://github.com/telemetry-tracker/telemetry-tracker) | `TypeScript / Node.js` | `MIT` | Telemetry Tracker collects application errors and events and displays them in a dashboard. The MIT-licensed server can be self-hosted with PostgreSQL; an optional free hosted tier is available for side projects. | [GitHub](https://github.com/telemetry-tracker/telemetry-tracker) |
+
+### <a id="junit-xml-report-viewer"></a>JUnit XML report viewer (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**SuiteGrid**](https://github.com/libi-dev/suitegrid) | `JavaScript` | `MIT` | Compare JUnit XML reports from multiple CI runs in a single offline HTML file. See which tests passed after a retry, disappeared from the latest report or slowed down, then export the comparison as JSON. | [GitHub](https://github.com/libi-dev/suitegrid) |
 
 ### <a id="mobile-device-testing"></a>Mobile & Device Testing (1)
 
@@ -146,6 +158,18 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**Treseko Community**](https://github.com/treseko/treseko-platform) | `Python (FastAPI), TypeScript` | `AGPL-3.0-or-later` | Self-hosted test management for teams to organize test cases, suites, manual and API executions, evidence, and reports. Treseko Community is open source under AGPL-3.0-or-later. | [GitHub](https://github.com/treseko/treseko-platform) |
 
+### <a id="server-sent-events-replay-and-reconnect-testing"></a>Server-Sent Events replay and reconnect testing (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**SSE Tape**](https://github.com/anlan666/sse-tape) | `JavaScript (Node.js 20+ and browser)` | `MIT` | Replay a saved SSE response on localhost, cut the connection at a chosen event and test resume with Last-Event-ID. The browser inspector highlights missing or repeated IDs with built-in stream fixtures. | [GitHub](https://github.com/anlan666/sse-tape) |
+
+### <a id="stateful-regression-testing-and-replay"></a>Stateful regression testing and replay (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Blind Fate**](https://github.com/evilpeach1/blind-fate) | `Python` | `MIT` | Blind Fate is a Python state kernel that replays stored observations to check rule changes. It compares each result and event against the saved history, so a test can catch an alarm firing too early even when the final state matches. | [GitHub](https://github.com/evilpeach1/blind-fate) |
+
 ### <a id="technical-seo-ai-bot-release-testing"></a>Technical SEO & AI-Bot Release Testing (1)
 
 | Tool | Language | License | Description | Links |
@@ -166,12 +190,13 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**junit-collision-check**](https://github.com/sunxiuguo/junit-collision-check) | `Python` | `MIT` | Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo. | [GitHub](https://github.com/sunxiuguo/junit-collision-check) |
 
-### <a id="testing-qa-reliability"></a>Testing & QA Reliability (2)
+### <a id="testing-qa-reliability"></a>Testing & QA Reliability (3)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Clockshift**](https://github.com/brodyga45/clockshift-dst-check) | `JavaScript / Node.js and browser Intl` | `MIT` | Find missing or repeated local clock times in daily and weekly schedules, with CSV export and a weekday filter. Includes a browser UI and a dependency-free Node.js CLI; scheduler execution policy must be checked separately. | [GitHub](https://github.com/brodyga45/clockshift-dst-check) |
 | [**OutageFence by Slanta Cause**](https://github.com/jn6825rsr7-afk/outagefence) | `JavaScript / Node.js 22+, with no third-party runtime packages.` | `MIT — copyright 2026 Slanta Cause.` | OutageFence is a free, MIT-licensed local HTTP fault-injection CLI by Slanta Cause that checks whether synthetic sensitive values reach forbidden configured destinations when dependencies fail. It requires positive controls and exercised faults, then emits offline HTML, JSON, Markdown and JUnit... | [GitHub](https://github.com/jn6825rsr7-afk/outagefence) |
+| [**skilltrigger**](https://github.com/lsszz2100/skilltrigger) | `Python` | `MIT` | Offline Python CLI that measures whether an Agent Skill triggers, by running labelled eval queries through your agent and reporting per-query trigger rates. Saved JSON reports compare against a baseline. Self-submission, AI-assisted; the demo agent needs no account. | [GitHub](https://github.com/lsszz2100/skilltrigger) |
 
 ### <a id="unit-integration-testing"></a>Unit & Integration Testing (4)
 

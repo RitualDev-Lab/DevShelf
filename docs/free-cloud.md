@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total Free Cloud](https://img.shields.io/badge/Free_Cloud-77_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total Free Cloud](https://img.shields.io/badge/Free_Cloud-78_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[Authentication & Security](#authentication-security) • [Cloud Hosting & PaaS](#cloud-hosting-paas) • [Databases & BaaS](#databases-baas) • [Messaging & Queues](#messaging-queues) • [Observability & Analytics](#observability-analytics) • [Search & Discovery](#search-discovery) • [Self-Hosted Cloud & PaaS](#self-hosted-cloud-paas) • [Storage & Buckets](#storage-buckets) • [Transactional Email](#transactional-email)
+[Authentication & Security](#authentication-security) • [CI/CD](#cicd) • [Cloud Hosting & PaaS](#cloud-hosting-paas) • [Databases & BaaS](#databases-baas) • [Messaging & Queues](#messaging-queues) • [Observability & Analytics](#observability-analytics) • [Search & Discovery](#search-discovery) • [Self-Hosted Cloud & PaaS](#self-hosted-cloud-paas) • [Storage & Buckets](#storage-buckets) • [Transactional Email](#transactional-email)
 
 ---
 
@@ -28,6 +28,12 @@
 | [**FusionAuth**](https://fusionauth.io) | `Free Community Edition with unlimited users and basic MFA` | Complete customer identity and access management system with fast setup and flexible user management APIs. | [Explore](https://fusionauth.io) |
 | [**Casdoor**](https://casdoor.org) | `100% Free & Open Source Apache-2.0` | UI-first open-source Identity and Access Management (IAM) / Single-Sign-On (SSO) platform with web UI. | [Explore](https://casdoor.org) |
 | [**Ory Kratos**](https://www.ory.sh/kratos) | `100% Free & Open Source Apache-2.0` | Cloud-native user management system and identity provider implementing login, registration, MFA, and social auth. | [Explore](https://www.ory.sh/kratos) |
+
+### <a id="cicd"></a>CI/CD (1)
+
+| Service | Free Tier Allowance | Description | Links |
+| :--- | :--- | :--- | :---: |
+| [**Zipline**](https://zipline.fast) | `12,000 vCPU-minutes every month on any runner size, which is 6,000 minutes on 2 vCPU, and 500 GiB of Actions cache. After that it is $0.001 per vCPU-minute.` | Zipline runs GitHub Actions jobs on hosted Linux x86-64 runners with 2 to 64 vCPU. You change the runs-on line of a job and keep the rest of the workflow. | [Explore](https://zipline.fast) |
 
 ### <a id="cloud-hosting-paas"></a>Cloud Hosting & PaaS (16)
 
