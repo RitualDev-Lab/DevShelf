@@ -1946,7 +1946,7 @@
   {
     "name": "VPN Builder",
     "category": "Cloudflare deployment utilities",
-    "description": "Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.",
+    "description": "Set up your own VPN in four steps with a free open-source app for Windows, macOS and Linux, then scan a QR code on a compatible phone. Cloudflare and Gcore accounts, quotas and terms apply, including Cloudflare’s written permission rule for providing VPN or proxy services.",
     "repo": "https://github.com/nikitea/vpn-builder",
     "url": "https://nikitea.github.io/vpn-builder/en",
     "language": "TypeScript",
