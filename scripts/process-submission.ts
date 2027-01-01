@@ -213,6 +213,18 @@ async function verifyUrl(urlStr: string): Promise<boolean> {
   }
 }
 
+// A section is useful to readers, but does not identify a different API.
+export function apiDocumentationUrl(raw: string): string {
+  const canonical = normalizeCanonicalUrl(raw);
+  try {
+    const { protocol, hash } = new URL(raw);
+    const isWeb = protocol === "https:" || protocol === "http:";
+    return isWeb && /^#[a-zA-Z][a-zA-Z0-9_.:-]*$/.test(hash) ? canonical + hash : canonical;
+  } catch {
+    return canonical;
+  }
+}
+
 async function run() {
   const issueBody = process.env.ISSUE_BODY;
   const issueLabels = (process.env.ISSUE_LABELS || "")
@@ -263,9 +275,8 @@ async function run() {
   ).trim();
 
   const cleanRepo = rawRepo ? normalizeCanonicalUrl(rawRepo.replace(/^-\s*repo:\s*/i, "")) : "";
-  const cleanWebsite = rawWebsite
-    ? normalizeCanonicalUrl(rawWebsite.replace(/^-\s*website:\s*/i, ""))
-    : "";
+  const website = rawWebsite.replace(/^-\s*website:\s*/i, "");
+  const cleanWebsite = normalizeCanonicalUrl(website);
   const primaryUrl = cleanWebsite || cleanRepo;
 
   let description = (
@@ -330,7 +341,7 @@ async function run() {
   };
 
   if (isApiShelf) {
-    item.url = cleanWebsite || cleanRepo;
+    item.url = apiDocumentationUrl(website) || cleanRepo;
     item.auth =
       (embedded?.auth as string) ||
       formData["authentication required"] ||
