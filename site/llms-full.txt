@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -6312,3 +6312,13 @@ This is a public Streamable...
 - **URL**: https://github.com/volkan-creator/locale-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/locale-check.html
 - **Description**: Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.
+
+### CloneCheck
+- **Category**: Developer Utilities & CLI
+- **Pricing Model**: Open source. Local CLI runs offline. Public browser scans use the GitHub API and are subject to its rate limits.
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No account or key required for the sample scan.
+- **URL**: https://chaucong0.github.io/CloneCheck
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/clonecheck.html
+- **Description**: CloneCheck checks Git paths for filenames that can break Windows checkouts. Contributors can run a one-minute browser scan and report unclear rename warnings or verify scan completion with a screen reader.

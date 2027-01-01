@@ -379,5 +379,18 @@
     "tags": ["python", "localization", "i18n", "json", "cli", "good first issue"],
     "seeking": "Python contributors to help explain type errors, summarize findings, or support piped input.",
     "goodFirstIssues": "https://github.com/volkan-creator/locale-check/issues"
+  },
+  {
+    "name": "CloneCheck",
+    "category": "Developer Utilities & CLI",
+    "description": "CloneCheck checks Git paths for filenames that can break Windows checkouts. Contributors can run a one-minute browser scan and report unclear rename warnings or verify scan completion with a screen reader.",
+    "repo": "https://github.com/chaucong0/clonecheck",
+    "url": "https://chaucong0.github.io/CloneCheck",
+    "language": "JavaScript",
+    "license": "MIT",
+    "auth": "No account or key required for the sample scan.",
+    "freeTier": "Open source. Local CLI runs offline. Public browser scans use the GitHub API and are subject to its rate limits.",
+    "featured": false,
+    "tags": ["git", "windows", "accessibility", "testing", "javascript"]
   }
 ]
