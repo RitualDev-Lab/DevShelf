@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 723 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -2864,6 +2864,16 @@
 - **URL**: https://lumioui.com/docs/cli
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lumioui-cli.html
 - **Description**: Adds animated React Native components and icons to an Expo app as source code you own, one command at a time. The CLI and 74 components are MIT licensed; a paid tier adds more components and screens.
+
+### LockGuard
+- **Category**: npm Dependency Review · CI
+- **Pricing Model**: 100% free and MIT-licensed; local use has no service quotas. GitHub Actions usage is subject to GitHub plan limits.
+- **License**: MIT
+- **Language**: JavaScript / Node.js 24
+- **Auth**: No account or API key needed for local CLI; GitHub Actions runtime for CI usage.
+- **URL**: https://github.com/marketplace/actions/lockguard-dependency-review
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lockguard.html
+- **Description**: Offline Node.js CLI and GitHub Action comparing npm v2/v3 lockfiles for review-worthy metadata changes (install script declarations, same-version integrity and source changes). No dependency installation; not a vulnerability scanner. AI-assisted project.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing

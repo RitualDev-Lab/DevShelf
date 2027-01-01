@@ -2012,5 +2012,26 @@
     "freeTier": "All MIT components and icons are free, with no quota. A separate paid tier adds more components and screen templates.",
     "featured": false,
     "tags": ["react-native", "expo", "ui-components", "animation", "cli"]
+  },
+  {
+    "name": "LockGuard",
+    "category": "npm Dependency Review · CI",
+    "description": "Offline Node.js CLI and GitHub Action comparing npm v2/v3 lockfiles for review-worthy metadata changes (install script declarations, same-version integrity and source changes). No dependency installation; not a vulnerability scanner. AI-assisted project.",
+    "repo": "https://github.com/timaaa2005/lockguard",
+    "url": "https://github.com/marketplace/actions/lockguard-dependency-review",
+    "language": "JavaScript / Node.js 24",
+    "license": "MIT",
+    "auth": "No account or API key needed for local CLI; GitHub Actions runtime for CI usage.",
+    "freeTier": "100% free and MIT-licensed; local use has no service quotas. GitHub Actions usage is subject to GitHub plan limits.",
+    "featured": false,
+    "tags": [
+      "npm",
+      "lockfile",
+      "dependency-review",
+      "github-actions",
+      "cli",
+      "nodejs",
+      "supply-chain"
+    ]
   }
 ]
