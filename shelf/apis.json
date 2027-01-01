@@ -1484,7 +1484,7 @@
   },
   {
     "name": "Inola Decider",
-    "url": "https://inola.ai/docs/models/decider/",
+    "url": "https://inola.ai/docs/models/decider",
     "category": "AI & Machine Learning",
     "description": "Fast model API that reads a document and answers your questions about it, each answer with a probability and with the probability that the document does not hold the answer. Free plan, no card.",
     "auth": "Free API Key",
@@ -1615,6 +1615,117 @@
     "auth": "No Key",
     "cors": "Yes",
     "rateLimit": "600 tool calls per minute per IP without a session, or 120 per minute per MCP session. Over the limit it answers HTTP 429 with Retry-After.",
+    "https": true
+  },
+  {
+    "name": "Tronergy Price API",
+    "category": "Finance & Crypto",
+    "description": "Returns the current price of TRON energy in TRX and its hourly history as JSON. Useful for showing what a USDT (TRC-20) transfer will cost. The prices are Tronergy's own. Reading them is free and needs no account. Renting energy is a separate paid service and is not part of this entry. We are...",
+    "url": "https://docs.tronergy.io/docs/api/pricing",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Limited per IP address, the current limits for each endpoint are in the linked documentation. No key, account or payment is needed.",
+    "https": true
+  },
+  {
+    "name": "DeedArc Public API",
+    "category": "Finance & Crypto",
+    "description": "Free guest API for indicative UK bridging finance quotes, scenario calculations and DeedArc contact support.",
+    "url": "https://deedarc.com/rest-api",
+    "auth": "No Key",
+    "cors": "Unknown",
+    "rateLimit": "Free guest access; current usage guidance is on the official documentation page.",
+    "https": true
+  },
+  {
+    "name": "NextReset API",
+    "category": "Public AI quota-reset data for developers",
+    "description": "Public read-only JSON snapshots of Codex and Google Antigravity reset status, history and source evidence for developer dashboards and alerts. The linked repo provides Codex open data and local MCP tools; no personal account data is exposed.",
+    "url": "https://nextreset.org",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Free read-only access; no published numeric quota. Cache responses for at least 5 minutes and respect rate limits.",
+    "https": true,
+    "tags": ["codex", "antigravity", "quota-reset", "developer-api", "open-data"]
+  },
+  {
+    "name": "SportScore API",
+    "category": "Entertainment & Media",
+    "description": "Live scores, fixtures, results, standings, top scorers and player stats for football, basketball, tennis and cricket as JSON. Free use needs a visible \"Powered by SportScore\" link.",
+    "url": "https://sportscore.com/developers",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "About 10,000 requests per day per IP",
+    "https": true
+  },
+  {
+    "name": "Codex Reset Tracker",
+    "category": "Development & Testing",
+    "description": "Free read-only JSON for public Codex resets, pending announcements and banked grants, with timestamps and links to original posts. I maintain this independent tracker. It has no access to personal usage limits.",
+    "url": "https://codex-reset.opentunnel.asia/en/guide/reset-api",
+    "auth": "No Key",
+    "cors": "No",
+    "rateLimit": "No published request quota. Avoid rapid polling.",
+    "https": true
+  },
+  {
+    "name": "BulkMail",
+    "category": "Development & Testing",
+    "description": "Transactional email API. Send verification codes, account notices and order updates from your own domain with one HTTP request. DKIM signing, delivery records and webhooks are included. I run this service.",
+    "url": "https://bulkmail.dev/en/docs",
+    "auth": "Free API Key",
+    "cors": "No",
+    "rateLimit": "5 emails a day, 150 a month, no credit card",
+    "https": true
+  },
+  {
+    "name": "Agent Parts",
+    "category": "Development & Testing",
+    "description": "Search tool profiles by interface over REST. Find MCP servers that document OAuth and a read-only option on the same connection, then check the linked sources.",
+    "url": "https://agentparts.dev/data",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "120 requests per minute per IP, shared by REST and MCP. After HTTP 429, wait 60 seconds.",
+    "https": true
+  },
+  {
+    "name": "Altworthy MCP lookup API",
+    "category": "AI & Machine Learning",
+    "description": "Search for alternatives to Big Tech apps and compare ownership, pricing and licences with dated sources. The public JSON-RPC endpoint at https://altworthy.com/mcp uses MCP over Streamable HTTP.",
+    "url": "https://altworthy.com/agents",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "1,000 products returned per person or address per day, across the ten public lookup tools.",
+    "https": true
+  },
+  {
+    "name": "ShortsMonkey",
+    "category": "Entertainment & Media",
+    "description": "Find YouTube Shorts and long-form videos whose views are unusually high for the channel's subscriber count. A server-side app can also retrieve trending videos and inspect a single video by ID.",
+    "url": "https://shortsmonkey.com/en/docs",
+    "auth": "Free API Key",
+    "cors": "No",
+    "rateLimit": "10 data calls per account per day. No subscription or time-limited trial. [Usage details](https://www.shortsmonkey.com/en/docs/credits)",
+    "https": true
+  },
+  {
+    "name": "The Jobs API US Sample",
+    "category": "Development & Testing",
+    "description": "Build a job search screen with 500 real US postings refreshed daily at midnight UTC. Filter by title, city, state or remote work and page through results without a key. The full international feed requires a separate account.",
+    "url": "https://thejobsapi.com/docs",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "Up to 90 requests per minute per IP, subject to shared capacity. Up to 100 jobs per page.",
+    "https": true
+  },
+  {
+    "name": "Vaneform",
+    "category": "Other",
+    "description": "Look up estimated monthly visits and registration details for a public domain. Compare up to three domains on the free plan.",
+    "url": "https://vaneform.com/docs/api",
+    "auth": "Free API Key",
+    "cors": "Yes",
+    "rateLimit": "100 research credits per UTC month. Each key allows 60 requests per minute and 5,000 per day. The monthly credit allowance still applies.",
     "https": true
   }
 ]

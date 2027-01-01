@@ -633,5 +633,17 @@
     "freeTier": "Free and open source. Runs on your own infrastructure, with storage and compute limited by your host.",
     "featured": false,
     "tags": ["postgresql", "baas", "self-hosted", "realtime", "s3", "mcp"]
+  },
+  {
+    "name": "Zipline",
+    "category": "CI/CD",
+    "description": "Zipline runs GitHub Actions jobs on hosted Linux x86-64 runners with 2 to 64 vCPU. You change the runs-on line of a job and keep the rest of the workflow.",
+    "repo": "https://github.com/zipline-ci/support",
+    "url": "https://zipline.fast",
+    "language": "GitHub Actions jobs on Ubuntu 24.04 or 26.04 virtual machines",
+    "license": "Proprietary hosted service. The linked repository is the public support tracker.",
+    "freeTier": "12,000 vCPU-minutes every month on any runner size, which is 6,000 minutes on 2 vCPU, and 500 GiB of Actions cache. After that it is $0.001 per vCPU-minute.",
+    "featured": false,
+    "tags": ["ci", "github-actions", "runners", "linux"]
   }
 ]

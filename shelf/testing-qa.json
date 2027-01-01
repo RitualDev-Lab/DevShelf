@@ -860,5 +860,56 @@
     "freeTier": "100% open source; local use, no service quota, trial or payment.",
     "featured": false,
     "tags": ["agent-skills", "eval", "testing", "qa", "cli", "python"]
+  },
+  {
+    "name": "SSE Tape",
+    "category": "Server-Sent Events replay and reconnect testing",
+    "description": "Replay a saved SSE response on localhost, cut the connection at a chosen event and test resume with Last-Event-ID. The browser inspector highlights missing or repeated IDs with built-in stream fixtures.",
+    "repo": "https://github.com/anlan666/sse-tape",
+    "url": "https://anlan666.github.io/sse-tape",
+    "language": "JavaScript (Node.js 20+ and browser)",
+    "license": "MIT",
+    "auth": "No account or API key required",
+    "freeTier": "Fully open source. Local replay and browser inspection are free with no service quota.",
+    "featured": false,
+    "tags": ["sse", "server-sent-events", "testing", "streaming", "nodejs"]
+  },
+  {
+    "name": "Blind Fate",
+    "category": "Stateful regression testing and replay",
+    "description": "Blind Fate is a Python state kernel that replays stored observations to check rule changes. It compares each result and event against the saved history, so a test can catch an alarm firing too early even when the final state matches.",
+    "repo": "https://github.com/evilpeach1/blind-fate",
+    "url": "https://github.com/evilpeach1/blind-fate/blob/main/readme.md",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "Fully open source under the MIT license. Runs locally without a subscription or hosted service.",
+    "featured": false,
+    "tags": ["python", "replay", "regression-testing", "sqlite", "state-management"]
+  },
+  {
+    "name": "SuiteGrid",
+    "category": "JUnit XML report viewer",
+    "description": "Compare JUnit XML reports from multiple CI runs in a single offline HTML file. See which tests passed after a retry, disappeared from the latest report or slowed down, then export the comparison as JSON.",
+    "repo": "https://github.com/libi-dev/suitegrid",
+    "url": "https://libi-dev.github.io/suitegrid/demo.html",
+    "language": "JavaScript",
+    "license": "MIT",
+    "auth": "No account or API key required.",
+    "freeTier": "Free and open source. Each comparison accepts up to 30 XML files, 20 MiB total and 50,000 test cases.",
+    "featured": false,
+    "tags": ["junit-xml", "test-report", "continuous-integration", "flaky-tests", "offline"]
+  },
+  {
+    "name": "check-expiry-action",
+    "category": "CI expiry checks",
+    "description": "This GitHub Action checks TLS certificate expiry and queries RDAP for domain registration expiry on the workflow runner. It reports missing registration dates as unknown and can fail the run when a date is required.",
+    "repo": "https://github.com/hal-boring-utils/check-expiry-action",
+    "language": "Python 3 (standard library), Bash",
+    "license": "MIT",
+    "auth": "No account, token or API key needed by the action.",
+    "freeTier": "Open source, no action fee or built-in usage quota. Runner usage and registry rate limits apply.",
+    "featured": false,
+    "tags": ["github-actions", "ci", "tls", "rdap", "domain-expiry"]
   }
 ]

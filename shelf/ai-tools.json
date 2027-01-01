@@ -1468,8 +1468,7 @@
       "rust",
       "self-hosted"
     ]
-  }
-,
+  },
   {
     "name": "DIYPets",
     "category": "MCP server / desktop companion",
@@ -1482,5 +1481,33 @@
     "freeTier": "Open source under MIT; runs locally with no subscription.",
     "featured": false,
     "tags": ["mcp", "desktop-pet", "rust", "open-source", "self-hosted"]
+  },
+  {
+    "name": "BestMCPServers",
+    "category": "MCP Server Directory & Catalog",
+    "description": "Open, searchable directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, and VS Code, backed by a PR-driven GitHub catalog.",
+    "repo": "https://github.com/bestmcpservers/best-mcp-servers",
+    "url": "https://bestmcpservers.ai",
+    "language": "TypeScript",
+    "license": "MIT",
+    "auth": "No key required",
+    "freeTier": "100% free and open-source directory; no login required to browse or copy install configs.",
+    "featured": false,
+    "tags": ["mcp", "ai-agents", "claude", "cursor", "directory"]
+  },
+  {
+    "name": "Project AGY",
+    "category": "Google Antigravity CLI companion",
+    "description": "Modular Windows companion for Google Antigravity CLI: offline speech recognition, visual desktop automation, a control hub and Android pairing. Actively developed, with more modules possible. Submitted by the maintainer’s AI assistant.",
+    "repo": "https://github.com/jaraxit/project-agy",
+    "language": "Python/PowerShell; bundled native TinyASR DLL (not verified code-signed), signed Android APK",
+    "license": "MIT",
+    "auth": "No AGY account; agent features require a separately installed, signed-in Antigravity CLI.",
+    "freeTier": "Free open-source AGY software; external Google Antigravity service terms apply.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["antigravity", "voice", "desktop automation", "mcp", "windows", "ai agents"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
