@@ -1509,5 +1509,17 @@
     "codeSigned": false,
     "tags": ["antigravity", "voice", "desktop automation", "mcp", "windows", "ai agents"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "Spark-X2.6",
+    "category": "On-device language models",
+    "description": "Run 1.7B and 4B language models locally for coding and tool use. The 4B reasoning preset in LM Studio supports direct answers and two reasoning levels.",
+    "repo": "https://github.com/xhtoken/spark-x2.6",
+    "language": "Model weights / Ollama, llama.cpp, LM Studio",
+    "license": "Apache-2.0",
+    "auth": "No API key required for local inference.",
+    "freeTier": "Open source. Users provide their own compute. External services may incur charges.",
+    "featured": false,
+    "tags": ["local-llm", "ollama", "gguf"]
   }
 ]
