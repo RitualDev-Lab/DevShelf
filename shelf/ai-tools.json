@@ -1509,5 +1509,20 @@
     "codeSigned": false,
     "tags": ["antigravity", "voice", "desktop automation", "mcp", "windows", "ai agents"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "SparkACEHarness",
+    "category": "Local agent runtime for office tasks",
+    "description": "Run small language models locally to create spreadsheets and reports, then check the files on disk. The included OfficeBench suite covers 20 tasks, from spreadsheet calculations to cross-document questions.",
+    "repo": "https://github.com/xhtoken/spark-ace-harness",
+    "language": "JavaScript / Node.js",
+    "license": "Apache-2.0",
+    "auth": "No API key for local inference",
+    "freeTier": "Free and open source. Local inference runs on your own hardware.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["local-llm", "agent", "office", "gguf", "mcp"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
