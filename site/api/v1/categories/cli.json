@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-23T06:12:24.162Z",
+  "updatedAt": "2027-01-02T07:31:57.629Z",
   "slug": "cli",
   "name": "CLI & Developer Productivity",
-  "count": 179,
+  "count": 199,
   "items": [
     {
       "name": "FinePrint AI",
@@ -41,7 +41,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "lazygit",
@@ -114,7 +114,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "eza",
@@ -477,7 +477,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "curlie",
@@ -879,7 +879,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "xh",
@@ -1024,7 +1024,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "lazysql",
@@ -1675,7 +1675,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "superfile",
@@ -1858,7 +1858,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "gdu",
@@ -1931,7 +1931,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "aria2",
@@ -2257,7 +2257,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "git-cliff",
@@ -3453,7 +3453,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "zenith",
@@ -4031,7 +4031,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Shipvela publishing plugin and skills",
@@ -4098,7 +4098,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Solaris Dev Shop",
@@ -4130,7 +4130,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "DateParser Kotlin",
@@ -4161,7 +4161,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "ClonePeek",
@@ -4254,7 +4254,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "vhr-bench",
@@ -4353,7 +4353,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Kilobat CLI",
@@ -4418,7 +4418,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "FastMCP",
@@ -4543,7 +4543,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Akii: SEO & AI Search Optimizer",
@@ -4692,6 +4692,41 @@
       "lastCommit": "2026-12-05"
     },
     {
+      "name": "Task",
+      "repo": "https://github.com/go-task/task",
+      "url": "https://taskfile.dev",
+      "category": "Build & Task Automation",
+      "description": "A cross-platform task runner that reads Taskfile.yml definitions to run build and development workflows.",
+      "language": "Go",
+      "license": "MIT",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "tags": [
+        "cli",
+        "build",
+        "task-runner",
+        "automation",
+        "go"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 150,
+      "compactedTokens": 53,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
       "name": "difftastic",
       "repo": "https://github.com/Wilfred/difftastic",
       "category": "Git & Version Control",
@@ -4725,7 +4760,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Wix to Notion Reference Connector",
@@ -4800,7 +4835,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "BrandShield",
@@ -5003,7 +5038,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "FlashLane",
@@ -5042,7 +5077,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "FCaptcha",
@@ -5406,7 +5441,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Poly",
@@ -5447,7 +5482,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Work Address Agent Tracker",
@@ -5486,7 +5521,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Event JSON-LD Checker",
@@ -5524,7 +5559,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Azure Bill Check",
@@ -5564,7 +5599,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Depyore",
@@ -5606,7 +5641,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Stack Credits",
@@ -5647,7 +5682,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Qilivo",
@@ -5690,7 +5725,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Grok University CN – Bilingual MP4 tools",
@@ -5730,7 +5765,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "MaxGrowth AI Crawler & robots.txt Audit CLI",
@@ -5773,7 +5808,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "NeoMundi Evidence Verify",
@@ -5814,7 +5849,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Codex OSS Starter",
@@ -5855,7 +5890,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "CRAGate — EU CRA & BSI TR-03183-2 Release Gate",
@@ -5898,7 +5933,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "IAP Break-Even",
@@ -5940,7 +5975,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "OptionClock — lease-schedule-engine",
@@ -5983,7 +6018,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "fivem-fxmanifest-lint",
@@ -6027,7 +6062,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Pitstop",
@@ -6069,7 +6104,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "UsageLoop",
@@ -6114,7 +6149,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "KINETIK DOCX Check",
@@ -6157,7 +6192,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Tarbloom",
@@ -6190,7 +6225,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "rfrp",
@@ -6228,7 +6263,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Chunk Fold",
@@ -6261,7 +6296,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Termexo",
@@ -6298,7 +6333,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "F*ck Data Brokers",
@@ -6336,12 +6371,12 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "VPN Builder",
       "category": "Cloudflare deployment utilities",
-      "description": "Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.",
+      "description": "Set up your own VPN in four steps with a free open-source app for Windows, macOS and Linux, then scan a QR code on a compatible phone. Cloudflare and Gcore accounts, quotas and terms apply, including Cloudflare’s written permission rule for providing VPN or proxy services.",
       "repo": "https://github.com/nikitea/vpn-builder",
       "url": "https://nikitea.github.io/vpn-builder/en",
       "language": "TypeScript",
@@ -6374,7 +6409,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Claude Limit Saver",
@@ -6410,7 +6445,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Proxy Workbench",
@@ -6445,7 +6480,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "XXF JSON Diff",
@@ -6477,7 +6512,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "LumioUI CLI",
@@ -6509,7 +6544,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "ads-txt-preflight",
@@ -6540,7 +6575,657 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Network Doctor",
+      "category": "Network Troubleshooting",
+      "description": "Network troubleshooting CLI/TUI for Linux, macOS and Windows; selected checks make network requests and explain results in plain English with technical evidence. Update checks are optional; the separate paid diagnosis service is paused. Release attestations are not OS code signing.",
+      "repo": "https://github.com/heymaikol/network-doctor",
+      "url": "https://networkdoctor.dev",
+      "language": "Go",
+      "license": "Apache-2.0",
+      "auth": "No account or API key required for the CLI/TUI.",
+      "freeTier": "Free and open source; no subscription required to use the application.",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "tags": [
+        "networking",
+        "troubleshooting",
+        "diagnostics",
+        "cli",
+        "tui",
+        "go"
+      ],
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "PhotonData",
+      "category": "Local market data",
+      "description": "Python package and CLI for keeping market data in local Parquet files and querying them with DuckDB. The linked example makes two sample price files and finds a revised close.",
+      "repo": "https://github.com/photon-research/photondata",
+      "url": "https://photonresearch.dev/photondata-snapshots",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No account is needed to run the example or query local files. Some optional data providers require their own API key.",
+      "freeTier": "MIT-licensed local software with no subscription, credit card or query quota. Optional external data feeds have their own terms.",
+      "featured": false,
+      "tags": [
+        "python",
+        "cli",
+        "duckdb",
+        "parquet",
+        "market-data"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "pdf-redaction-audit",
+      "category": "PDF Redaction & Metadata Security Auditor",
+      "description": "Zero-dependency MIT-licensed Node.js CLI that inspects PDF files locally for unapplied /Redact annotations, hidden text under black-box overlays, incremental %%EOF save history, and XMP or /Info metadata leaks.",
+      "repo": "https://github.com/pdffields/pdf-redaction-audit",
+      "url": "https://pdffields.com/pdf-redaction-checker",
+      "language": "JavaScript (Node.js)",
+      "license": "MIT",
+      "auth": "No account or key required",
+      "freeTier": "100% free and open-source under MIT with zero runtime dependencies and no usage limits.",
+      "featured": false,
+      "tags": [
+        "pdf",
+        "security",
+        "redaction",
+        "privacy",
+        "forensics",
+        "cli"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Matlack for Claude",
+      "category": "CLI & Developer Productivity",
+      "description": "A Claude Code plugin for drafting proposals, quotes, and PDF signature requests with Matlack. It connects to Matlack’s hosted MCP server to check document status and opens Matlack for the user to confirm each send.",
+      "repo": "https://github.com/ankurmans/matlack-claude-plugin",
+      "url": "https://matlack.io/",
+      "language": "Claude Code plugin, Markdown skills and JSON manifests",
+      "license": "MIT",
+      "featured": false,
+      "auth": "Matlack account. Connect the hosted server through OAuth in supported Claude clients.",
+      "freeTier": "The plugin is free and open source. The hosted Matlack service has a free plan with monthly sending limits and optional paid plans.",
+      "nativeBinary": false,
+      "installDocsUrl": "https://github.com/ankurmans/matlack-claude-plugin#setup",
+      "installDocsLabel": "Plugin setup",
+      "tags": [
+        "claude-code",
+        "proposals",
+        "e-signatures",
+        "mcp"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Floop CLI",
+      "category": "Versioned visual feedback for AI coding agents",
+      "description": "Publish HTML builds or live URLs, then read version-scoped visual comments, app feedback, and opt-in errors from your terminal. Give coding agents structured evidence to reproduce issues and verify fixes.",
+      "repo": "https://github.com/lijma/floop-client",
+      "url": "https://floop-server.vercel.app",
+      "language": "Python 3.10+",
+      "license": "MIT",
+      "auth": "No authentication to install; Floop account/server session required for remote review and feedback",
+      "freeTier": "MIT-licensed CLI, free to install and use. Remote review requires a compatible Floop server; hosted service terms may differ.",
+      "featured": false,
+      "tags": [
+        "python",
+        "cli",
+        "visual-feedback",
+        "bug-reporting",
+        "coding-agents",
+        "qa"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "FileForge",
+      "category": "87 browser-based tools for file conversion, images, text and units",
+      "description": "FileForge is a free, MIT-licensed web toolkit with 87 tools for converting files, images, documents and running calculations — PDF, image, text and unit tools that run entirely in the browser, with no signup required. Built by Dre Dev alongside the CoatCalc MCP server.",
+      "repo": "https://github.com/andronaft/fileforge",
+      "url": "https://zhukovskyi.space/tools/fileforge",
+      "language": "JavaScript (static web app; Python build tooling)",
+      "license": "MIT",
+      "auth": "No key required — runs fully in the browser",
+      "freeTier": "100% free, unlimited, no account",
+      "featured": false,
+      "tags": [
+        "file-conversion",
+        "pdf",
+        "image-tools",
+        "text-tools",
+        "unit-converter",
+        "calculators",
+        "browser-tools",
+        "productivity"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 195,
+      "compactedTokens": 68,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "WorkflowXRay",
+      "category": "GitHub Actions workflow visualizer",
+      "description": "WorkflowXRay turns GitHub Actions YAML into an interactive job graph. Developers can inspect matrix combinations and estimate runner costs before a push, or run checks locally with the Node.js CLI.",
+      "repo": "https://github.com/jaimecab/workflowxray",
+      "url": "https://jaimecab.github.io/WorkflowXRay",
+      "language": "TypeScript / Node.js",
+      "license": "Apache-2.0",
+      "auth": "No account or API key required for local workflows",
+      "freeTier": "Free and open source. No usage quota for local analysis. Optional public repository imports are subject to GitHub API limits.",
+      "featured": false,
+      "tags": [
+        "github-actions",
+        "ci-cd",
+        "devops",
+        "workflow",
+        "visualization",
+        "cli"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Runbend",
+      "category": "GitHub Actions critical path analysis",
+      "description": "Runbend replays a completed GitHub Actions run to estimate which job or step changes would shorten CI. Its CLI can also find the smallest total cut in job time for a deadline and export an interactive offline report.",
+      "repo": "https://github.com/chidori31/runbend",
+      "url": "https://chidori31.github.io/runbend",
+      "language": "TypeScript / Node.js",
+      "license": "MIT",
+      "auth": "No sign-in or key for the example, local files or public GitHub runs. Private repositories require read access.",
+      "freeTier": "Free and open source. No usage quota for local analysis. Public run imports are subject to GitHub API limits.",
+      "featured": false,
+      "tags": [
+        "github-actions",
+        "critical-path",
+        "ci-cd",
+        "devops",
+        "performance",
+        "cli"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "TurnCrate",
+      "category": "Session backup and search",
+      "description": "TurnCrate backs up Codex CLI and Claude Code transcripts locally, storing identical blocks once across files. Search the archive by phrase or session ID and restore one verified JSONL file without unpacking the rest.",
+      "repo": "https://github.com/libi-dev/turncrate",
+      "url": "https://libi-dev.github.io/turncrate/codex",
+      "language": "Go",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "Free and open source, with no usage quotas. Archives are local and unencrypted.",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "tags": [
+        "codex-cli",
+        "claude-code",
+        "backup",
+        "jsonl",
+        "deduplication"
+      ],
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "az2aws",
+      "category": "AWS CLI authentication",
+      "description": "Sign in to the AWS CLI and SDKs through Microsoft Entra ID with SAML and browser-based MFA. Named profiles can refresh temporary AWS role credentials on demand.",
+      "repo": "https://github.com/kuma0128/az2aws",
+      "url": "https://github.com/kuma0128/az2aws/blob/main/readme.md",
+      "language": "TypeScript",
+      "license": "MIT",
+      "auth": "An existing Microsoft Entra ID account with access to an AWS SAML application and an assigned IAM role.",
+      "freeTier": "MIT-licensed CLI with no usage cap. AWS and Microsoft services are separate.",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "tags": [
+        "aws",
+        "aws-cli",
+        "entra-id",
+        "saml",
+        "mfa",
+        "sso"
+      ],
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "TabRetake",
+      "category": "Browser automation",
+      "description": "Record a web app walkthrough as editable JSON and replay it after UI changes. The CLI renders README GIFs and vertical MP4 videos locally.",
+      "repo": "https://github.com/gnawbit/tabretake",
+      "url": "https://gnawbit.github.io/tabretake",
+      "language": "JavaScript / Node.js",
+      "license": "MIT",
+      "auth": "No account or API key required",
+      "freeTier": "Free and open source with no usage limits",
+      "featured": false,
+      "tags": [
+        "cli",
+        "playwright",
+        "readme",
+        "gif",
+        "video"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 150,
+      "compactedTokens": 53,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Agent Preflight",
+      "category": "Git worktree / local development verification",
+      "description": "Read-only Go CLI checks one literal loopback endpoint against the intended Git checkout; match/different/unknown does not prove served content. Stable v0.2.1 is Linux x86-64; unsigned Mac/Windows previews have limited modes. Maintainer submission with AI assistance.",
+      "repo": "https://github.com/gamail767yo-a11y/agent-preflight",
+      "url": "https://gamail767yo-a11y.github.io/agent-preflight",
+      "language": "Go; Git on PATH; stable Linux uses procfs",
+      "license": "MIT",
+      "auth": "No account, key or network service required for local diagnostic",
+      "freeTier": "100% MIT open source, no paid tier or quota. Stable Linux x86-64; macOS/Windows separate preview ZIP archives. Windows passive observation returns unknown.",
+      "featured": false,
+      "nativeBinary": true,
+      "codeSigned": false,
+      "tags": [
+        "git",
+        "worktree",
+        "cli",
+        "linux",
+        "loopback",
+        "development",
+        "testing"
+      ],
+      "statusTags": [
+        "[UNVERIFIED BINARY - UNSIGNED]"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 5.6,
+      "sandboxTier": "Sandbox Caution",
+      "zeroLeakVerified": false,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "ShotCache",
+      "category": "Media pipeline caching and incremental builds",
+      "description": "Local-first build system for code-driven animation and creative AI pipelines. Reuses verified scene, narration and rendering artifacts across edits, supports targeted builds and portable cache bundles, and uses existing ComfyUI, Blender or custom command tools.",
+      "repo": "https://github.com/42potatohead/shotcache",
+      "language": "Python 3.11+, optional Node.js CLI launcher",
+      "license": "MIT",
+      "auth": "No key required for local CLI; optional hosted TTS providers require user's own API key and explicit approval.",
+      "freeTier": "100% MIT open-source CLI, no ShotCache subscription or card. Optional hosted model/API services may incur separate charges.",
+      "featured": false,
+      "tags": [
+        "cli",
+        "python",
+        "video",
+        "animation",
+        "ffmpeg",
+        "build-system",
+        "caching",
+        "comfyui",
+        "blender",
+        "agent-skills"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 205,
+      "compactedTokens": 72,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "ConflictTwins",
+      "category": "Syncthing conflict review",
+      "description": "Scan a synced directory or a list of paths and group Syncthing conflict copies by expected original. Export missing paths and unparsed filenames as JSON without opening the contents of the synced files.",
+      "repo": "https://github.com/libi-dev/conflicttwins",
+      "url": "https://libi-dev.github.io/conflicttwins",
+      "language": "JavaScript (Node.js 20+ or a browser)",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "Free and open source. The local path list is limited to 2 MiB per scan.",
+      "featured": false,
+      "tags": [
+        "syncthing",
+        "cli",
+        "file-management",
+        "obsidian",
+        "offline"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "RetrySift",
+      "category": "MCP agent debugging",
+      "description": "Local Python CLI that groups recurring MCP tool errors across agent runs and shows which retries recovered. Developers can compare prompt versions on matched tasks and inspect tool results alongside independent task outcomes.",
+      "repo": "https://github.com/faridahmadkan/retrysift",
+      "url": "https://retrysift.faridahmad.com",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "auth": "No key required",
+      "freeTier": "100% free and open source. No usage limits.",
+      "featured": false,
+      "tags": [
+        "mcp",
+        "python",
+        "cli",
+        "debugging",
+        "ai-agents",
+        "retries",
+        "sqlite"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Mergestorm CLI",
+      "category": "Code review from the terminal",
+      "description": "Review a Git branch before opening a pull request and read findings as terminal output or JSON. The same client can run tests remotely on Mergestorm Cloud.",
+      "repo": "https://github.com/marginsystems/mergestorm-cli",
+      "url": "https://mergestorm.ai/ai-code-review",
+      "language": "TypeScript / Node.js",
+      "license": "MIT (CLI source)",
+      "auth": "A Mergestorm account and sign-in or API key are required for the hosted services.",
+      "freeTier": "40 monthly credits for public reviews and Cyclone patches in any repository. Private reviews have a one-time trial of 25 credits for up to 14 days, then 10 free credits monthly. Usage per review varies. No card required. https://mergestorm.ai/pricing",
+      "featured": false,
+      "tags": [
+        "git",
+        "github",
+        "cli",
+        "code review",
+        "pull requests"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "AibotOps Community",
+      "category": "System & Process Monitoring",
+      "description": "Monitor CPU, memory and root disk usage on up to three Linux hosts over SSH, then open a browser terminal from the affected host. Optional AI explains fresh readings without executing commands.",
+      "repo": "https://github.com/whatmryang/aibotops-community",
+      "url": "https://jyops.cn/en/products.html",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "auth": "A local admin password and SSH access to the monitored hosts. No external AI account is required for monitoring.",
+      "freeTier": "Self-hosted Community edition: one administrator, up to three Linux hosts, no time limit or subscription. Hosting and optional model services may cost extra.",
+      "featured": false,
+      "tags": [
+        "linux",
+        "ssh",
+        "monitoring",
+        "docker-compose",
+        "alerts"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 175,
+      "compactedTokens": 61,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "LockGuard",
+      "category": "npm Dependency Review · CI",
+      "description": "Offline Node.js CLI and GitHub Action comparing npm v2/v3 lockfiles for review-worthy metadata changes (install script declarations, same-version integrity and source changes). No dependency installation; not a vulnerability scanner. AI-assisted project.",
+      "repo": "https://github.com/timaaa2005/lockguard",
+      "url": "https://github.com/marketplace/actions/lockguard-dependency-review",
+      "language": "JavaScript / Node.js 24",
+      "license": "MIT",
+      "auth": "No account or API key needed for local CLI; GitHub Actions runtime for CI usage.",
+      "freeTier": "100% free and MIT-licensed; local use has no service quotas. GitHub Actions usage is subject to GitHub plan limits.",
+      "featured": false,
+      "tags": [
+        "npm",
+        "lockfile",
+        "dependency-review",
+        "github-actions",
+        "cli",
+        "nodejs",
+        "supply-chain"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Failure Capsule",
+      "category": "CI log triage and AI coding workflows",
+      "description": "Offline Python CLI that extracts failure context from CI logs, groups duplicates, masks common secret patterns on a best-effort basis, and produces byte-budgeted text or JSON reports for maintainers and coding agents.",
+      "repo": "https://github.com/artemmyasnikov96-creator/failure-capsule",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No authentication or API key required",
+      "freeTier": "100% free and open source; runs locally with no service quota.",
+      "featured": false,
+      "tags": [
+        "python",
+        "cli",
+        "ci",
+        "devops",
+        "logs",
+        "testing",
+        "coding-agents"
+      ],
+      "type": "cli",
+      "section": "CLI & Productivity Tools",
+      "tokenFootprint": 185,
+      "compactedTokens": 65,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
     }
   ]
 }
