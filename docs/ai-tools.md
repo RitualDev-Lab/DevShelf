@@ -4,10 +4,10 @@
 
 [← Back to Main Directory](../README.md) • [🌐 Live Search App](https://devshelf.ritualdev.in) • [➕ Submit New Resource](../README.md#-how-to-submit-your-project-or-api)
 
-[![Total AI Tools](https://img.shields.io/badge/AI_Tools-130_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
+[![Total AI Tools](https://img.shields.io/badge/AI_Tools-134_Curated-blueviolet?style=for-the-badge)](https://devshelf.ritualdev.in)
 
 **Jump to Subcategory:**
-[AI & Machine Learning](#ai-machine-learning) • [AI agent action verification](#ai-agent-action-verification) • [AI agent collaboration / engineering review](#ai-agent-collaboration-engineering-review) • [AI agent governance](#ai-agent-governance) • [AI Agent Security & Defense](#ai-agent-security-defense) • [AI Agent Security & Guardrails](#ai-agent-security-guardrails) • [AI Agents & Autonomous Coding](#ai-agents-autonomous-coding) • [AI Agents & Local LLMs](#ai-agents-local-llms) • [AI Agents & MCP Servers](#ai-agents-mcp-servers) • [AI Coding & MCP](#ai-coding-mcp) • [AI coding agent: File an Issue. Get a release.](#ai-coding-agent-file-an-issue-get-a-release) • [AI Development & Local Retrieval](#ai-development-local-retrieval) • [AI memory in plain files](#ai-memory-in-plain-files) • [AI Workflow & Orchestration](#ai-workflow-orchestration) • [ai-tools](#ai-tools) • [Autonomous Coding & Agent Dev](#autonomous-coding-agent-dev) • [Coding Agent Skills](#coding-agent-skills) • [Compliance](#compliance) • [Decision memory for coding agents](#decision-memory-for-coding-agents) • [Local AI & Inference](#local-ai-inference) • [Local Coding Agent Handoffs](#local-coding-agent-handoffs) • [Local LLM serving and speculative decoding](#local-llm-serving-and-speculative-decoding) • [MCP / Offline Request Planning](#mcp-offline-request-planning) • [MCP Server & CLI for X Creator Sponsorships](#mcp-server-cli-for-x-creator-sponsorships) • [MCP server for model discovery and API access](#mcp-server-for-model-discovery-and-api-access) • [Offline Windows assistant for documents and meeting notes](#offline-windows-assistant-for-documents-and-meeting-notes) • [Remote-first tmux IDE for coding agents](#remote-first-tmux-ide-for-coding-agents) • [Self-hosted AI coding orchestration](#self-hosted-ai-coding-orchestration) • [Web UI & Chat](#web-ui-chat)
+[AI & Machine Learning](#ai-machine-learning) • [AI agent action verification](#ai-agent-action-verification) • [AI agent collaboration / engineering review](#ai-agent-collaboration-engineering-review) • [AI agent governance](#ai-agent-governance) • [AI Agent Security & Defense](#ai-agent-security-defense) • [AI Agent Security & Guardrails](#ai-agent-security-guardrails) • [AI Agents & Autonomous Coding](#ai-agents-autonomous-coding) • [AI Agents & Local LLMs](#ai-agents-local-llms) • [AI Agents & MCP Servers](#ai-agents-mcp-servers) • [AI Coding & MCP](#ai-coding-mcp) • [AI coding agent: File an Issue. Get a release.](#ai-coding-agent-file-an-issue-get-a-release) • [AI Development & Local Retrieval](#ai-development-local-retrieval) • [AI memory in plain files](#ai-memory-in-plain-files) • [AI Workflow & Orchestration](#ai-workflow-orchestration) • [ai-tools](#ai-tools) • [Autonomous Coding & Agent Dev](#autonomous-coding-agent-dev) • [Coding Agent Skills](#coding-agent-skills) • [Compliance](#compliance) • [Decision memory for coding agents](#decision-memory-for-coding-agents) • [Google Antigravity CLI companion](#google-antigravity-cli-companion) • [Local AI & Inference](#local-ai-inference) • [Local Coding Agent Handoffs](#local-coding-agent-handoffs) • [Local LLM serving and speculative decoding](#local-llm-serving-and-speculative-decoding) • [MCP / Offline Request Planning](#mcp-offline-request-planning) • [MCP server / desktop companion](#mcp-server-desktop-companion) • [MCP Server & CLI for X Creator Sponsorships](#mcp-server-cli-for-x-creator-sponsorships) • [MCP Server Directory & Catalog](#mcp-server-directory-catalog) • [MCP server for model discovery and API access](#mcp-server-for-model-discovery-and-api-access) • [Offline Windows assistant for documents and meeting notes](#offline-windows-assistant-for-documents-and-meeting-notes) • [On-device language models](#on-device-language-models) • [Remote-first tmux IDE for coding agents](#remote-first-tmux-ide-for-coding-agents) • [Self-hosted AI coding orchestration](#self-hosted-ai-coding-orchestration) • [Web UI & Chat](#web-ui-chat)
 
 ---
 
@@ -175,6 +175,12 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**Selvedge**](https://github.com/masondelan/selvedge) | `Python` | `MIT` | A local stdio MCP server and Python CLI for storing explicitly recorded project decisions, rationale, and rejected approaches in SQLite. Coding agents can retrieve those records across sessions. | [GitHub](https://github.com/masondelan/selvedge) |
 
+### <a id="google-antigravity-cli-companion"></a>Google Antigravity CLI companion (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Project AGY**](https://github.com/jaraxit/project-agy) | `Python/PowerShell; bundled native TinyASR DLL (not verified code-signed), signed Android APK` | `MIT` | Modular Windows companion for Google Antigravity CLI: offline speech recognition, visual desktop automation, a control hub and Android pairing. Actively developed, with more modules possible. Submitted by the maintainer’s AI assistant. | [GitHub](https://github.com/jaraxit/project-agy) |
+
 ### <a id="local-ai-inference"></a>Local AI & Inference (51)
 
 | Tool | Language | License | Description | Links |
@@ -249,11 +255,23 @@
 | :--- | :---: | :---: | :--- | :---: |
 | [**SocialMediaScraper MCP (Python)**](https://github.com/aistudio12/socialmediascraper-mcp) | `Python 3.11+` | `MIT` | Maker/AI-assisted submission: MIT Python stdio MCP with offline list_operations, describe_operation and preview_request across a dated 197-operation social-data catalog and 20 guides. Optional execute_request is disabled by default; live data needs a customer key/prepaid balance. | [GitHub](https://github.com/aistudio12/socialmediascraper-mcp) |
 
+### <a id="mcp-server-desktop-companion"></a>MCP server / desktop companion (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**DIYPets**](https://github.com/smresponsibilities/diypets) | `Rust` | `MIT` | Desktop mascot built in Rust with a native MCP server that lets agents customize it; bring your own mascot or use the built-in one. | [GitHub](https://github.com/smresponsibilities/diypets) |
+
 ### <a id="mcp-server-cli-for-x-creator-sponsorships"></a>MCP Server & CLI for X Creator Sponsorships (1)
 
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**Transformer.gg**](https://github.com/nbv-appfactory/transformer-mcp) | `JavaScript / Node.js` | `MIT` | MCP server, CLI and REST API for booking sponsored posts from X creators. Free to join, with free creator rate lookups and free offer sending; creators keep 80%. | [GitHub](https://github.com/nbv-appfactory/transformer-mcp) |
+
+### <a id="mcp-server-directory-catalog"></a>MCP Server Directory & Catalog (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**BestMCPServers**](https://github.com/bestmcpservers/best-mcp-servers) | `TypeScript` | `MIT` | Open, searchable directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, and VS Code, backed by a PR-driven GitHub catalog. | [GitHub](https://github.com/bestmcpservers/best-mcp-servers) |
 
 ### <a id="mcp-server-for-model-discovery-and-api-access"></a>MCP server for model discovery and API access (1)
 
@@ -266,6 +284,12 @@
 | Tool | Language | License | Description | Links |
 | :--- | :---: | :---: | :--- | :---: |
 | [**OSTUM Desktop**](https://github.com/ranis2023/ostum-desktop) | `C# / WPF / .NET Framework 4.8` | `MIT` | Run Qwen and Whisper on a Windows PC, review meeting notes against timestamped quotes, and compare Excel workbooks by key. Chat is free. The optional Pro workspace unlocks after a one-time Telegram subscription check. | [GitHub](https://github.com/ranis2023/ostum-desktop) |
+
+### <a id="on-device-language-models"></a>On-device language models (1)
+
+| Tool | Language | License | Description | Links |
+| :--- | :---: | :---: | :--- | :---: |
+| [**Spark-X2.6**](https://github.com/xhtoken/spark-x2.6) | `Model weights / Ollama, llama.cpp, LM Studio` | `Apache-2.0` | Run 1.7B and 4B language models locally for coding and tool use. The 4B reasoning preset in LM Studio supports direct answers and two reasoning levels. | [GitHub](https://github.com/xhtoken/spark-x2.6) |
 
 ### <a id="remote-first-tmux-ide-for-coding-agents"></a>Remote-first tmux IDE for coding agents (1)
 

@@ -1,6 +1,6 @@
 # DevShelf - Complete Free Developer Tools Knowledge Base (Full Catalog)
 
-> Complete metadata dump of all 724 free and open-source developer tools indexed on DevShelf.
+> Complete metadata dump of all 774 free and open-source developer tools indexed on DevShelf.
 > Authoritative Source: https://devshelf.ritualdev.in
 > License: MIT
 
@@ -1209,6 +1209,46 @@
 - **URL**: https://github.com/aigovdev/aigov-core
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/aigov-core.html
 - **Description**: AIGov Core – Open-source runtime for evaluating authorization rules and recording audit evidence for agent actions. Submitted by the maintainer with AI assistance.
+
+### DIYPets
+- **Category**: MCP server / desktop companion
+- **Pricing Model**: Open source under MIT; runs locally with no subscription.
+- **License**: MIT
+- **Language**: Rust
+- **Auth**: No account or API key required for local use.
+- **URL**: https://diypets.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/diypets.html
+- **Description**: Desktop mascot built in Rust with a native MCP server that lets agents customize it; bring your own mascot or use the built-in one.
+
+### BestMCPServers
+- **Category**: MCP Server Directory & Catalog
+- **Pricing Model**: 100% free and open-source directory; no login required to browse or copy install configs.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: No key required
+- **URL**: https://bestmcpservers.ai
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bestmcpservers.html
+- **Description**: Open, searchable directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, and VS Code, backed by a PR-driven GitHub catalog.
+
+### Project AGY
+- **Category**: Google Antigravity CLI companion
+- **Pricing Model**: Free open-source AGY software; external Google Antigravity service terms apply.
+- **License**: MIT
+- **Language**: Python/PowerShell; bundled native TinyASR DLL (not verified code-signed), signed Android APK
+- **Auth**: No AGY account; agent features require a separately installed, signed-in Antigravity CLI.
+- **URL**: https://github.com/jaraxit/project-agy
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/project-agy.html
+- **Description**: Modular Windows companion for Google Antigravity CLI: offline speech recognition, visual desktop automation, a control hub and Android pairing. Actively developed, with more modules possible. Submitted by the maintainer’s AI assistant.
+
+### Spark-X2.6
+- **Category**: On-device language models
+- **Pricing Model**: Open source. Users provide their own compute. External services may incur charges.
+- **License**: Apache-2.0
+- **Language**: Model weights / Ollama, llama.cpp, LM Studio
+- **Auth**: No API key required for local inference.
+- **URL**: https://github.com/xhtoken/spark-x2.6
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/spark-x26.html
+- **Description**: Run 1.7B and 4B language models locally for coding and tool use. The 4B reasoning preset in LM Studio supports direct answers and two reasoning levels.
 
 ### FinePrint AI
 - **Category**: Developer Utilities
@@ -2427,6 +2467,15 @@
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/just.html
 - **Description**: Handy, modern command runner to save and run project-specific recipes without make syntax quirks.
 
+### Task
+- **Category**: Build & Task Automation
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Go
+- **URL**: https://taskfile.dev
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/task.html
+- **Description**: A cross-platform task runner that reads Taskfile.yml definitions to run build and development workflows.
+
 ### difftastic
 - **Category**: Git & Version Control
 - **Pricing Model**: See official site for free access and limits
@@ -2824,7 +2873,7 @@
 - **Auth**: Cloudflare via Wrangler OAuth and a Gcore account. The Gcore API token is optional for manual CDN setup.
 - **URL**: https://nikitea.github.io/vpn-builder/en
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/vpn-builder.html
-- **Description**: Desktop wizard for deploying BPB Worker Panel to Cloudflare Pages, configuring Gcore CDN and exporting a subscription QR code. Separate profiles isolate Cloudflare logins and project settings.
+- **Description**: Set up your own VPN in four steps with a free open-source app for Windows, macOS and Linux, then scan a QR code on a compatible phone. Cloudflare and Gcore accounts, quotas and terms apply, including Cloudflare’s written permission rule for providing VPN or proxy services.
 
 ### Claude Limit Saver
 - **Category**: CLI & Developer Productivity
@@ -2874,6 +2923,196 @@
 - **URL**: https://github.com/greenham13/ads-txt-preflight
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/ads-txt-preflight.html
 - **Description**: Compares two local ads.txt snapshots and reports missing seller records by line number before a hosting change. Runs as a Python command or as an Agent Skill for web apps, games and data sites.
+
+### Network Doctor
+- **Category**: Network Troubleshooting
+- **Pricing Model**: Free and open source; no subscription required to use the application.
+- **License**: Apache-2.0
+- **Language**: Go
+- **Auth**: No account or API key required for the CLI/TUI.
+- **URL**: https://networkdoctor.dev
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/network-doctor.html
+- **Description**: Network troubleshooting CLI/TUI for Linux, macOS and Windows; selected checks make network requests and explain results in plain English with technical evidence. Update checks are optional; the separate paid diagnosis service is paused. Release attestations are not OS code signing.
+
+### PhotonData
+- **Category**: Local market data
+- **Pricing Model**: MIT-licensed local software with no subscription, credit card or query quota. Optional external data feeds have their own terms.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No account is needed to run the example or query local files. Some optional data providers require their own API key.
+- **URL**: https://photonresearch.dev/photondata-snapshots
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/photondata.html
+- **Description**: Python package and CLI for keeping market data in local Parquet files and querying them with DuckDB. The linked example makes two sample price files and finds a revised close.
+
+### pdf-redaction-audit
+- **Category**: PDF Redaction & Metadata Security Auditor
+- **Pricing Model**: 100% free and open-source under MIT with zero runtime dependencies and no usage limits.
+- **License**: MIT
+- **Language**: JavaScript (Node.js)
+- **Auth**: No account or key required
+- **URL**: https://pdffields.com/pdf-redaction-checker
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/pdf-redaction-audit.html
+- **Description**: Zero-dependency MIT-licensed Node.js CLI that inspects PDF files locally for unapplied /Redact annotations, hidden text under black-box overlays, incremental %%EOF save history, and XMP or /Info metadata leaks.
+
+### Matlack for Claude
+- **Category**: CLI & Developer Productivity
+- **Pricing Model**: The plugin is free and open source. The hosted Matlack service has a free plan with monthly sending limits and optional paid plans.
+- **License**: MIT
+- **Language**: Claude Code plugin, Markdown skills and JSON manifests
+- **Auth**: Matlack account. Connect the hosted server through OAuth in supported Claude clients.
+- **URL**: https://matlack.io/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/matlack-for-claude.html
+- **Description**: A Claude Code plugin for drafting proposals, quotes, and PDF signature requests with Matlack. It connects to Matlack’s hosted MCP server to check document status and opens Matlack for the user to confirm each send.
+
+### Floop CLI
+- **Category**: Versioned visual feedback for AI coding agents
+- **Pricing Model**: MIT-licensed CLI, free to install and use. Remote review requires a compatible Floop server; hosted service terms may differ.
+- **License**: MIT
+- **Language**: Python 3.10+
+- **Auth**: No authentication to install; Floop account/server session required for remote review and feedback
+- **URL**: https://floop-server.vercel.app
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/floop-cli.html
+- **Description**: Publish HTML builds or live URLs, then read version-scoped visual comments, app feedback, and opt-in errors from your terminal. Give coding agents structured evidence to reproduce issues and verify fixes.
+
+### FileForge
+- **Category**: 87 browser-based tools for file conversion, images, text and units
+- **Pricing Model**: 100% free, unlimited, no account
+- **License**: MIT
+- **Language**: JavaScript (static web app; Python build tooling)
+- **Auth**: No key required — runs fully in the browser
+- **URL**: https://zhukovskyi.space/tools/fileforge
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/fileforge.html
+- **Description**: FileForge is a free, MIT-licensed web toolkit with 87 tools for converting files, images, documents and running calculations — PDF, image, text and unit tools that run entirely in the browser, with no signup required. Built by Dre Dev alongside the CoatCalc MCP server.
+
+### WorkflowXRay
+- **Category**: GitHub Actions workflow visualizer
+- **Pricing Model**: Free and open source. No usage quota for local analysis. Optional public repository imports are subject to GitHub API limits.
+- **License**: Apache-2.0
+- **Language**: TypeScript / Node.js
+- **Auth**: No account or API key required for local workflows
+- **URL**: https://jaimecab.github.io/WorkflowXRay
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/workflowxray.html
+- **Description**: WorkflowXRay turns GitHub Actions YAML into an interactive job graph. Developers can inspect matrix combinations and estimate runner costs before a push, or run checks locally with the Node.js CLI.
+
+### Runbend
+- **Category**: GitHub Actions critical path analysis
+- **Pricing Model**: Free and open source. No usage quota for local analysis. Public run imports are subject to GitHub API limits.
+- **License**: MIT
+- **Language**: TypeScript / Node.js
+- **Auth**: No sign-in or key for the example, local files or public GitHub runs. Private repositories require read access.
+- **URL**: https://chidori31.github.io/runbend
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/runbend.html
+- **Description**: Runbend replays a completed GitHub Actions run to estimate which job or step changes would shorten CI. Its CLI can also find the smallest total cut in job time for a deadline and export an interactive offline report.
+
+### TurnCrate
+- **Category**: Session backup and search
+- **Pricing Model**: Free and open source, with no usage quotas. Archives are local and unencrypted.
+- **License**: MIT
+- **Language**: Go
+- **Auth**: No account or API key required.
+- **URL**: https://libi-dev.github.io/turncrate/codex
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/turncrate.html
+- **Description**: TurnCrate backs up Codex CLI and Claude Code transcripts locally, storing identical blocks once across files. Search the archive by phrase or session ID and restore one verified JSONL file without unpacking the rest.
+
+### az2aws
+- **Category**: AWS CLI authentication
+- **Pricing Model**: MIT-licensed CLI with no usage cap. AWS and Microsoft services are separate.
+- **License**: MIT
+- **Language**: TypeScript
+- **Auth**: An existing Microsoft Entra ID account with access to an AWS SAML application and an assigned IAM role.
+- **URL**: https://github.com/kuma0128/az2aws/blob/main/readme.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/az2aws.html
+- **Description**: Sign in to the AWS CLI and SDKs through Microsoft Entra ID with SAML and browser-based MFA. Named profiles can refresh temporary AWS role credentials on demand.
+
+### TabRetake
+- **Category**: Browser automation
+- **Pricing Model**: Free and open source with no usage limits
+- **License**: MIT
+- **Language**: JavaScript / Node.js
+- **Auth**: No account or API key required
+- **URL**: https://gnawbit.github.io/tabretake
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tabretake.html
+- **Description**: Record a web app walkthrough as editable JSON and replay it after UI changes. The CLI renders README GIFs and vertical MP4 videos locally.
+
+### Agent Preflight
+- **Category**: Git worktree / local development verification
+- **Pricing Model**: 100% MIT open source, no paid tier or quota. Stable Linux x86-64; macOS/Windows separate preview ZIP archives. Windows passive observation returns unknown.
+- **License**: MIT
+- **Language**: Go; Git on PATH; stable Linux uses procfs
+- **Auth**: No account, key or network service required for local diagnostic
+- **URL**: https://gamail767yo-a11y.github.io/agent-preflight
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agent-preflight.html
+- **Description**: Read-only Go CLI checks one literal loopback endpoint against the intended Git checkout; match/different/unknown does not prove served content. Stable v0.2.1 is Linux x86-64; unsigned Mac/Windows previews have limited modes. Maintainer submission with AI assistance.
+
+### ShotCache
+- **Category**: Media pipeline caching and incremental builds
+- **Pricing Model**: 100% MIT open-source CLI, no ShotCache subscription or card. Optional hosted model/API services may incur separate charges.
+- **License**: MIT
+- **Language**: Python 3.11+, optional Node.js CLI launcher
+- **Auth**: No key required for local CLI; optional hosted TTS providers require user's own API key and explicit approval.
+- **URL**: https://github.com/42potatohead/shotcache
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shotcache.html
+- **Description**: Local-first build system for code-driven animation and creative AI pipelines. Reuses verified scene, narration and rendering artifacts across edits, supports targeted builds and portable cache bundles, and uses existing ComfyUI, Blender or custom command tools.
+
+### ConflictTwins
+- **Category**: Syncthing conflict review
+- **Pricing Model**: Free and open source. The local path list is limited to 2 MiB per scan.
+- **License**: MIT
+- **Language**: JavaScript (Node.js 20+ or a browser)
+- **Auth**: No account or API key required.
+- **URL**: https://libi-dev.github.io/conflicttwins
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/conflicttwins.html
+- **Description**: Scan a synced directory or a list of paths and group Syncthing conflict copies by expected original. Export missing paths and unparsed filenames as JSON without opening the contents of the synced files.
+
+### RetrySift
+- **Category**: MCP agent debugging
+- **Pricing Model**: 100% free and open source. No usage limits.
+- **License**: Apache-2.0
+- **Language**: Python
+- **Auth**: No key required
+- **URL**: https://retrysift.faridahmad.com
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/retrysift.html
+- **Description**: Local Python CLI that groups recurring MCP tool errors across agent runs and shows which retries recovered. Developers can compare prompt versions on matched tasks and inspect tool results alongside independent task outcomes.
+
+### Mergestorm CLI
+- **Category**: Code review from the terminal
+- **Pricing Model**: 40 monthly credits for public reviews and Cyclone patches in any repository. Private reviews have a one-time trial of 25 credits for up to 14 days, then 10 free credits monthly. Usage per review varies. No card required. https://mergestorm.ai/pricing
+- **License**: MIT (CLI source)
+- **Language**: TypeScript / Node.js
+- **Auth**: A Mergestorm account and sign-in or API key are required for the hosted services.
+- **URL**: https://mergestorm.ai/ai-code-review
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/mergestorm-cli.html
+- **Description**: Review a Git branch before opening a pull request and read findings as terminal output or JSON. The same client can run tests remotely on Mergestorm Cloud.
+
+### AibotOps Community
+- **Category**: System & Process Monitoring
+- **Pricing Model**: Self-hosted Community edition: one administrator, up to three Linux hosts, no time limit or subscription. Hosting and optional model services may cost extra.
+- **License**: Apache-2.0
+- **Language**: Python
+- **Auth**: A local admin password and SSH access to the monitored hosts. No external AI account is required for monitoring.
+- **URL**: https://jyops.cn/en/products.html
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/aibotops-community.html
+- **Description**: Monitor CPU, memory and root disk usage on up to three Linux hosts over SSH, then open a browser terminal from the affected host. Optional AI explains fresh readings without executing commands.
+
+### LockGuard
+- **Category**: npm Dependency Review · CI
+- **Pricing Model**: 100% free and MIT-licensed; local use has no service quotas. GitHub Actions usage is subject to GitHub plan limits.
+- **License**: MIT
+- **Language**: JavaScript / Node.js 24
+- **Auth**: No account or API key needed for local CLI; GitHub Actions runtime for CI usage.
+- **URL**: https://github.com/marketplace/actions/lockguard-dependency-review
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lockguard.html
+- **Description**: Offline Node.js CLI and GitHub Action comparing npm v2/v3 lockfiles for review-worthy metadata changes (install script declarations, same-version integrity and source changes). No dependency installation; not a vulnerability scanner. AI-assisted project.
+
+### Failure Capsule
+- **Category**: CI log triage and AI coding workflows
+- **Pricing Model**: 100% free and open source; runs locally with no service quota.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No authentication or API key required
+- **URL**: https://github.com/artemmyasnikov96-creator/failure-capsule
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/failure-capsule.html
+- **Description**: Offline Python CLI that extracts failure context from CI logs, groups duplicates, masks common secret patterns on a best-effort basis, and produces byte-budgeted text or JSON reports for maintainers and coding agents.
 
 ### MockForge AI
 - **Category**: Browser & E2E Testing
@@ -3601,7 +3840,7 @@
 - **License**: MIT
 - **Language**: JavaScript
 - **Auth**: No account or API key required
-- **URL**: https://ignav.com/docs/solutions/ai-travel-tools
+- **URL**: https://gusgordon.github.io/flight-itinerary-tool-calling-evals/index.html
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/flight-tool-calling-evals.html
 - **Description**: Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.
 
@@ -3640,6 +3879,75 @@
 - **URL**: https://github.com/sunxiuguo/junit-collision-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/junit-collision-check.html
 - **Description**: Offline Python CLI for auditing duplicate JUnit XML test identities and conflicting outcomes. It does not rewrite reports or replace the test runner. Self-submission, AI-assisted; the README includes a runnable synthetic demo.
+
+### skilltrigger
+- **Category**: Testing & QA Reliability
+- **Pricing Model**: 100% open source; local use, no service quota, trial or payment.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No account or API key required; the built-in demo agent runs offline, and a real agent uses your own CLI.
+- **URL**: https://github.com/lsszz2100/skilltrigger
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/skilltrigger.html
+- **Description**: Offline Python CLI that measures whether an Agent Skill triggers, by running labelled eval queries through your agent and reporting per-query trigger rates. Saved JSON reports compare against a baseline. Self-submission, AI-assisted; the demo agent needs no account.
+
+### SSE Tape
+- **Category**: Server-Sent Events replay and reconnect testing
+- **Pricing Model**: Fully open source. Local replay and browser inspection are free with no service quota.
+- **License**: MIT
+- **Language**: JavaScript (Node.js 20+ and browser)
+- **Auth**: No account or API key required
+- **URL**: https://anlan666.github.io/sse-tape
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sse-tape.html
+- **Description**: Replay a saved SSE response on localhost, cut the connection at a chosen event and test resume with Last-Event-ID. The browser inspector highlights missing or repeated IDs with built-in stream fixtures.
+
+### Blind Fate
+- **Category**: Stateful regression testing and replay
+- **Pricing Model**: Fully open source under the MIT license. Runs locally without a subscription or hosted service.
+- **License**: MIT
+- **Language**: Python
+- **Auth**: No account or API key required.
+- **URL**: https://github.com/evilpeach1/blind-fate/blob/main/readme.md
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/blind-fate.html
+- **Description**: Blind Fate is a Python state kernel that replays stored observations to check rule changes. It compares each result and event against the saved history, so a test can catch an alarm firing too early even when the final state matches.
+
+### SuiteGrid
+- **Category**: JUnit XML report viewer
+- **Pricing Model**: Free and open source. Each comparison accepts up to 30 XML files, 20 MiB total and 50,000 test cases.
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No account or API key required.
+- **URL**: https://libi-dev.github.io/suitegrid/demo.html
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/suitegrid.html
+- **Description**: Compare JUnit XML reports from multiple CI runs in a single offline HTML file. See which tests passed after a retry, disappeared from the latest report or slowed down, then export the comparison as JSON.
+
+### check-expiry-action
+- **Category**: CI expiry checks
+- **Pricing Model**: Open source, no action fee or built-in usage quota. Runner usage and registry rate limits apply.
+- **License**: MIT
+- **Language**: Python 3 (standard library), Bash
+- **Auth**: No account, token or API key needed by the action.
+- **URL**: https://github.com/hal-boring-utils/check-expiry-action
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/check-expiry-action.html
+- **Description**: This GitHub Action checks TLS certificate expiry and queries RDAP for domain registration expiry on the workflow runner. It reports missing registration dates as unknown and can fail the run when a date is required.
+
+### honest-green
+- **Category**: Unit & Integration Testing
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python
+- **URL**: https://github.com/Master-626/honest-green
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/honest-green.html
+- **Description**: Offline CLI and Agent Skill that audit a Git diff for skipped, deleted or weakened tests and CI commands changed to ignore failures, and can replay the original tests against the new code.
+
+### Prism UI Localization
+- **Category**: Browser & E2E Testing
+- **Pricing Model**: MIT-licensed local checks with no monthly quota. Website scans require Node.js and a Chromium browser.
+- **License**: MIT
+- **Language**: JavaScript
+- **Auth**: No account or API key required.
+- **URL**: https://thamaraiselvans2005.github.io/prism
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/prism-ui-localization.html
+- **Description**: Compare clipped and wrapped labels at larger text sizes in five languages. Check JSON translation files locally and inspect keyboard focus and axe-core findings with the desktop scanner.
 
 ### Left Unsaid Public Site Information
 - **Category**: Other
@@ -4729,6 +5037,14 @@ This is a public Streamable...
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/lead-scorer-mcp.html
 - **Description**: Connect an AI agent to a B2B workspace over OAuth MCP to monitor market conversations, schedule approved LinkedIn content, score leads, and track sales opportunities.
 
+### Inola Decider
+- **Category**: AI & Machine Learning
+- **Pricing Model**: Free plan: up to 30,000 documents a month in batch, 15,000 real-time
+- **Auth**: Free API Key
+- **URL**: https://inola.ai/docs/models/decider
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/inola-decider.html
+- **Description**: Fast model API that reads a document and answers your questions about it, each answer with a probability and with the probability that the document does not hold the answer. Free plan, no card.
+
 ### TidalFrame AI Demo API
 - **Category**: Development and testing
 - **Pricing Model**: Three free simulations with fictional data. No numeric quota published.
@@ -4816,6 +5132,110 @@ This is a public Streamable...
 - **URL**: https://a7s.ai/docs/api
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/a7s-analytics-a7sai.html
 - **Description**: Read-only JSON web & AI crawler analytics API (plus Streamable HTTP MCP server at https://a7s.ai/mcp): visitors, pageviews, AI visits, and referrers. Permanent free plan, no card required; payment revenue connectors require paid plans. Submitted by the A7s.ai team.
+
+### CodeTrendy MCP
+- **Category**: Development & Testing
+- **Pricing Model**: 600 tool calls per minute per IP without a session, or 120 per minute per MCP session. Over the limit it answers HTTP 429 with Retry-After.
+- **Auth**: No Key
+- **URL**: https://codetrendy.com/mcp
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/codetrendy-mcp.html
+- **Description**: Hosted read-only MCP server (https://codetrendy.com/api/mcp, Streamable HTTP) to search a directory of software, SaaS and developer tools, read listing profiles and find alternatives. Paid listings rank first in results. Submitted by the CodeTrendy team.
+
+### Tronergy Price API
+- **Category**: Finance & Crypto
+- **Pricing Model**: Limited per IP address, the current limits for each endpoint are in the linked documentation. No key, account or payment is needed.
+- **Auth**: No Key
+- **URL**: https://docs.tronergy.io/docs/api/pricing
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tronergy-price-api.html
+- **Description**: Returns the current price of TRON energy in TRX and its hourly history as JSON. Useful for showing what a USDT (TRC-20) transfer will cost. The prices are Tronergy's own. Reading them is free and needs no account. Renting energy is a separate paid service and is not part of this entry. We are...
+
+### DeedArc Public API
+- **Category**: Finance & Crypto
+- **Pricing Model**: Free guest access; current usage guidance is on the official documentation page.
+- **Auth**: No Key
+- **URL**: https://deedarc.com/rest-api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/deedarc-public-api.html
+- **Description**: Free guest API for indicative UK bridging finance quotes, scenario calculations and DeedArc contact support.
+
+### NextReset API
+- **Category**: Public AI quota-reset data for developers
+- **Pricing Model**: Free read-only access; no published numeric quota. Cache responses for at least 5 minutes and respect rate limits.
+- **Auth**: No Key
+- **URL**: https://nextreset.org
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/nextreset-api.html
+- **Description**: Public read-only JSON snapshots of Codex and Google Antigravity reset status, history and source evidence for developer dashboards and alerts. The linked repo provides Codex open data and local MCP tools; no personal account data is exposed.
+
+### SportScore API
+- **Category**: Entertainment & Media
+- **Pricing Model**: About 10,000 requests per day per IP
+- **Auth**: No Key
+- **URL**: https://sportscore.com/developers
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/sportscore-api.html
+- **Description**: Live scores, fixtures, results, standings, top scorers and player stats for football, basketball, tennis and cricket as JSON. Free use needs a visible "Powered by SportScore" link.
+
+### Codex Reset Tracker
+- **Category**: Development & Testing
+- **Pricing Model**: No published request quota. Avoid rapid polling.
+- **Auth**: No Key
+- **URL**: https://codex-reset.opentunnel.asia/en/guide/reset-api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/codex-reset-tracker.html
+- **Description**: Free read-only JSON for public Codex resets, pending announcements and banked grants, with timestamps and links to original posts. I maintain this independent tracker. It has no access to personal usage limits.
+
+### BulkMail
+- **Category**: Development & Testing
+- **Pricing Model**: 5 emails a day, 150 a month, no credit card
+- **Auth**: Free API Key
+- **URL**: https://bulkmail.dev/en/docs
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bulkmail.html
+- **Description**: Transactional email API. Send verification codes, account notices and order updates from your own domain with one HTTP request. DKIM signing, delivery records and webhooks are included. I run this service.
+
+### Agent Parts
+- **Category**: Development & Testing
+- **Pricing Model**: 120 requests per minute per IP, shared by REST and MCP. After HTTP 429, wait 60 seconds.
+- **Auth**: No Key
+- **URL**: https://agentparts.dev/data
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/agent-parts.html
+- **Description**: Search tool profiles by interface over REST. Find MCP servers that document OAuth and a read-only option on the same connection, then check the linked sources.
+
+### Altworthy MCP lookup API
+- **Category**: AI & Machine Learning
+- **Pricing Model**: 1,000 products returned per person or address per day, across the ten public lookup tools.
+- **Auth**: No Key
+- **URL**: https://altworthy.com/agents
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/altworthy-mcp-lookup-api.html
+- **Description**: Search for alternatives to Big Tech apps and compare ownership, pricing and licences with dated sources. The public JSON-RPC endpoint at https://altworthy.com/mcp uses MCP over Streamable HTTP.
+
+### ShortsMonkey
+- **Category**: Entertainment & Media
+- **Pricing Model**: 10 data calls per account per day. No subscription or time-limited trial. [Usage details](https://www.shortsmonkey.com/en/docs/credits)
+- **Auth**: Free API Key
+- **URL**: https://shortsmonkey.com/en/docs
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/shortsmonkey.html
+- **Description**: Find YouTube Shorts and long-form videos whose views are unusually high for the channel's subscriber count. A server-side app can also retrieve trending videos and inspect a single video by ID.
+
+### The Jobs API US Sample
+- **Category**: Development & Testing
+- **Pricing Model**: Up to 90 requests per minute per IP, subject to shared capacity. Up to 100 jobs per page.
+- **Auth**: No Key
+- **URL**: https://thejobsapi.com/docs
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/the-jobs-api-us-sample.html
+- **Description**: Build a job search screen with 500 real US postings refreshed daily at midnight UTC. Filter by title, city, state or remote work and page through results without a key. The full international feed requires a separate account.
+
+### Vaneform
+- **Category**: Other
+- **Pricing Model**: 100 research credits per UTC month. Each key allows 60 requests per minute and 5,000 per day. The monthly credit allowance still applies.
+- **Auth**: Free API Key
+- **URL**: https://vaneform.com/docs/api
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/vaneform.html
+- **Description**: Look up estimated monthly visits and registration details for a public domain. Compare up to three domains on the free plan.
+
+### TovaHub VPS Deposit Options
+- **Category**: Finance & Crypto
+- **Pricing Model**: 120 requests per minute per IP per server process, shared across the HTTP API. Respect Retry-After on HTTP 429.
+- **Auth**: No Key
+- **URL**: https://tovahub.com/docs/api/get_deposit_options
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/tovahub-vps-deposit-options.html
+- **Description**: Our free TovaHub API lists supported networks, token addresses and decimals for USDC, USDT and USDG deposits to a VPS account. GET https://tovahub.com/api/v1/deposits shows which networks are available without issuing a deposit address or placing an order.
 
 ### Supabase
 - **Category**: Databases & BaaS
@@ -5396,6 +5816,15 @@ This is a public Streamable...
 - **URL**: https://bosbase.com
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/bosbase.html
 - **Description**: BosBase is a self-hosted PostgreSQL backend for apps and AI agents. It provides authentication, real-time record subscriptions, S3-compatible storage and an MCP endpoint in a Docker deployment.
+
+### Zipline
+- **Category**: CI/CD
+- **Pricing Model**: 12,000 vCPU-minutes every month on any runner size, which is 6,000 minutes on 2 vCPU, and 500 GiB of Actions cache. After that it is $0.001 per vCPU-minute.
+- **License**: Proprietary hosted service. The linked repository is the public support tracker.
+- **Language**: GitHub Actions jobs on Ubuntu 24.04 or 26.04 virtual machines
+- **URL**: https://zipline.fast
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/zipline.html
+- **Description**: Zipline runs GitHub Actions jobs on hosted Linux x86-64 runners with 2 to 64 vCPU. You change the runs-on line of a job and keep the rest of the workflow.
 
 ### JetBrains Free Open Source License
 - **Category**: Developer Tools & IDEs
@@ -6322,3 +6751,39 @@ This is a public Streamable...
 - **URL**: https://github.com/volkan-creator/locale-check
 - **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/locale-check.html
 - **Description**: Locale Check compares JSON translations for missing keys, empty text and placeholder mismatches. Python contributors can help explain type errors, summarize findings or support input from a pipe, with sample files and standard-library tests.
+
+### WinHarbor
+- **Category**: Linux Desktop & Compatibility
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: Python
+- **URL**: https://winharbor.hikariserver.com/
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/winharbor.html
+- **Description**: GTK desktop app and CLI for opening local Linux files in compatible Windows applications through Wine.
+
+### CS Learn Hub
+- **Category**: Community & Education
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT (software), CC BY-NC-SA 4.0 (lessons and artwork)
+- **Language**: TypeScript
+- **URL**: https://cslearnhub.vercel.app/practice/python-range
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/cs-learn-hub.html
+- **Description**: We built CS Learn Hub so beginners can predict the output of a Python loop, check their answer and try a browser lesson without signing up. First-time contributors can write an if/elif question or test the private sharing fallback in Playwright.
+
+### RepoReady
+- **Category**: Good first issues · Developer onboarding
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: JavaScript / Node.js 24
+- **URL**: https://ozgungul09.github.io/RepoReady
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/repoready.html
+- **Description**: Browser and GitHub Action checklist for missing contributor docs, README setup hints and cross-platform filename conflicts. Beginner-friendly issues are available.
+
+### CloneCheck
+- **Category**: Developer Utilities & CLI
+- **Pricing Model**: See official site for free access and limits
+- **License**: MIT
+- **Language**: JavaScript
+- **URL**: https://chaucong0.github.io/CloneCheck
+- **DevShelf Dossier**: https://devshelf.ritualdev.in/tools/clonecheck.html
+- **Description**: CloneCheck checks Git paths for filenames that can break Windows checkouts. Contributors can run a one-minute browser scan and report unclear rename warnings or verify scan completion with a screen reader.
