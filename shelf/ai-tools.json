@@ -1509,5 +1509,21 @@
     "codeSigned": false,
     "tags": ["antigravity", "voice", "desktop automation", "mcp", "windows", "ai agents"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "Astron RPA",
+    "category": "Desktop and browser automation for agents",
+    "description": "Design repeatable Windows desktop and browser tasks visually using over 300 built-in operations. Trigger workflows from Astron Agent, an API or MCP.",
+    "repo": "https://github.com/iflytek/astron-rpa",
+    "url": "https://github.com/iflytek/astron-rpa/blob/main/docker/quick_start.md",
+    "language": "Python / Windows 10 and 11 desktop client",
+    "license": "Apache-2.0",
+    "auth": "Account on the configured RPA service.",
+    "freeTier": "Open source. Users provide their own compute. External services may incur charges.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["rpa", "windows", "automation", "mcp"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
