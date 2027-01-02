@@ -1509,5 +1509,18 @@
     "codeSigned": false,
     "tags": ["antigravity", "voice", "desktop automation", "mcp", "windows", "ai agents"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "SkillHub",
+    "category": "Self-hosted agent skill registry",
+    "description": "Publish and review versioned agent skills in a team registry, then search and install them from the CLI. Namespaces, role-based access and audit logs help teams manage who can ship updates.",
+    "repo": "https://github.com/iflytek/skillhub",
+    "url": "https://iflytek.github.io/skillhub",
+    "language": "Java 21 / React 19 / Node.js CLI",
+    "license": "Apache-2.0",
+    "auth": "Self-hosted accounts. The CLI supports OAuth device login.",
+    "freeTier": "Free and open source with no software usage quota. Bring your own infrastructure.",
+    "featured": false,
+    "tags": ["agent-skills", "registry", "self-hosted", "codex", "cli"]
   }
 ]
