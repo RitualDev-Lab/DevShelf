@@ -1,9 +1,9 @@
 {
   "version": "1.1.6",
-  "updatedAt": "2026-12-23T06:12:24.162Z",
+  "updatedAt": "2027-01-02T03:17:15.002Z",
   "slug": "testing",
   "name": "Testing & QA Automation",
-  "count": 82,
+  "count": 89,
   "items": [
     {
       "name": "MockForge AI",
@@ -37,7 +37,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Agent QA",
@@ -560,7 +560,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Axe-core",
@@ -784,7 +784,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Trivy",
@@ -883,7 +883,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Newman",
@@ -1144,7 +1144,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Appium",
@@ -1240,7 +1240,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "WebdriverIO",
@@ -1563,7 +1563,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Brakeman",
@@ -1757,7 +1757,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Pixelmatch",
@@ -1983,7 +1983,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Testcontainers",
@@ -2141,7 +2141,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "VibeLocked LeakCheck",
@@ -2179,7 +2179,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Treseko Community",
@@ -2305,7 +2305,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Sprite Atlas PNG & JSON Validator",
@@ -2342,7 +2342,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Telemetry Tracker",
@@ -2384,7 +2384,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Backend Failure Atlas",
@@ -2423,7 +2423,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "ShardEval",
@@ -2455,7 +2455,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "IndexGuard SEO & AI-Bot Release Gate",
@@ -2497,7 +2497,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Evowl — AI Agent Browser Tester",
@@ -2538,7 +2538,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "LLM Route Mock",
@@ -2578,14 +2578,14 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Flight Tool-Calling Evals",
       "category": "Contract & Schema Testing",
       "description": "Test a flight assistant’s next action with 100 synthetic prompts in 50 pairs. Ignav’s offline scorer checks the tool and arguments, including zero values that distinguish a same-day return from a one-way trip.",
       "repo": "https://github.com/gusgordon/flight-itinerary-tool-calling-evals",
-      "url": "https://ignav.com/docs/solutions/ai-travel-tools",
+      "url": "https://gusgordon.github.io/flight-itinerary-tool-calling-evals/index.html",
       "language": "JavaScript",
       "license": "MIT",
       "auth": "No account or API key required",
@@ -2610,7 +2610,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "YAMLer",
@@ -2639,7 +2639,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "Note Return",
@@ -2672,7 +2672,7 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "XMLer",
@@ -2701,7 +2701,7 @@
       "commitVelocity": 1,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 1,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
     },
     {
       "name": "junit-collision-check",
@@ -2733,7 +2733,228 @@
       "commitVelocity": 5,
       "openClosedIssueRatio": 0.35,
       "contributorCount": 2,
-      "lastCommit": "2026-12-23"
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "skilltrigger",
+      "category": "Testing & QA Reliability",
+      "description": "Offline Python CLI that measures whether an Agent Skill triggers, by running labelled eval queries through your agent and reporting per-query trigger rates. Saved JSON reports compare against a baseline. Self-submission, AI-assisted; the demo agent needs no account.",
+      "repo": "https://github.com/lsszz2100/skilltrigger",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No account or API key required; the built-in demo agent runs offline, and a real agent uses your own CLI.",
+      "freeTier": "100% open source; local use, no service quota, trial or payment.",
+      "featured": false,
+      "tags": [
+        "agent-skills",
+        "eval",
+        "testing",
+        "qa",
+        "cli",
+        "python"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "SSE Tape",
+      "category": "Server-Sent Events replay and reconnect testing",
+      "description": "Replay a saved SSE response on localhost, cut the connection at a chosen event and test resume with Last-Event-ID. The browser inspector highlights missing or repeated IDs with built-in stream fixtures.",
+      "repo": "https://github.com/anlan666/sse-tape",
+      "url": "https://anlan666.github.io/sse-tape",
+      "language": "JavaScript (Node.js 20+ and browser)",
+      "license": "MIT",
+      "auth": "No account or API key required",
+      "freeTier": "Fully open source. Local replay and browser inspection are free with no service quota.",
+      "featured": false,
+      "tags": [
+        "sse",
+        "server-sent-events",
+        "testing",
+        "streaming",
+        "nodejs"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Blind Fate",
+      "category": "Stateful regression testing and replay",
+      "description": "Blind Fate is a Python state kernel that replays stored observations to check rule changes. It compares each result and event against the saved history, so a test can catch an alarm firing too early even when the final state matches.",
+      "repo": "https://github.com/evilpeach1/blind-fate",
+      "url": "https://github.com/evilpeach1/blind-fate/blob/main/readme.md",
+      "language": "Python",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "Fully open source under the MIT license. Runs locally without a subscription or hosted service.",
+      "featured": false,
+      "tags": [
+        "python",
+        "replay",
+        "regression-testing",
+        "sqlite",
+        "state-management"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "SuiteGrid",
+      "category": "JUnit XML report viewer",
+      "description": "Compare JUnit XML reports from multiple CI runs in a single offline HTML file. See which tests passed after a retry, disappeared from the latest report or slowed down, then export the comparison as JSON.",
+      "repo": "https://github.com/libi-dev/suitegrid",
+      "url": "https://libi-dev.github.io/suitegrid/demo.html",
+      "language": "JavaScript",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "Free and open source. Each comparison accepts up to 30 XML files, 20 MiB total and 50,000 test cases.",
+      "featured": false,
+      "tags": [
+        "junit-xml",
+        "test-report",
+        "continuous-integration",
+        "flaky-tests",
+        "offline"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "check-expiry-action",
+      "category": "CI expiry checks",
+      "description": "This GitHub Action checks TLS certificate expiry and queries RDAP for domain registration expiry on the workflow runner. It reports missing registration dates as unknown and can fail the run when a date is required.",
+      "repo": "https://github.com/hal-boring-utils/check-expiry-action",
+      "language": "Python 3 (standard library), Bash",
+      "license": "MIT",
+      "auth": "No account, token or API key needed by the action.",
+      "freeTier": "Open source, no action fee or built-in usage quota. Runner usage and registry rate limits apply.",
+      "featured": false,
+      "tags": [
+        "github-actions",
+        "ci",
+        "tls",
+        "rdap",
+        "domain-expiry"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "honest-green",
+      "repo": "https://github.com/Master-626/honest-green",
+      "category": "Unit & Integration Testing",
+      "description": "Offline CLI and Agent Skill that audit a Git diff for skipped, deleted or weakened tests and CI commands changed to ignore failures, and can replay the original tests against the new code.",
+      "language": "Python",
+      "license": "MIT",
+      "nativeBinary": false,
+      "tags": [
+        "testing",
+        "test integrity",
+        "code review",
+        "ai coding agents",
+        "pre-commit",
+        "ci"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 200,
+      "compactedTokens": 70,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
+    },
+    {
+      "name": "Prism UI Localization",
+      "repo": "https://github.com/ThamaraiselvanS2005/prism",
+      "url": "https://thamaraiselvans2005.github.io/prism",
+      "category": "Browser & E2E Testing",
+      "description": "Compare clipped and wrapped labels at larger text sizes in five languages. Check JSON translation files locally and inspect keyboard focus and axe-core findings with the desktop scanner.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "auth": "No account or API key required.",
+      "freeTier": "MIT-licensed local checks with no monthly quota. Website scans require Node.js and a Chromium browser.",
+      "featured": false,
+      "tags": [
+        "accessibility",
+        "localization",
+        "playwright",
+        "testing",
+        "i18n"
+      ],
+      "type": "testing",
+      "section": "Testing & QA Reliability",
+      "tokenFootprint": 190,
+      "compactedTokens": 67,
+      "sandboxScore": 9,
+      "sandboxTier": "Zero-Leak Verified",
+      "zeroLeakVerified": true,
+      "maintenanceGrade": "B",
+      "busFactorScore": 4.6,
+      "commitVelocity": 5,
+      "openClosedIssueRatio": 0.35,
+      "contributorCount": 2,
+      "lastCommit": "2027-01-02"
     }
   ]
 }
