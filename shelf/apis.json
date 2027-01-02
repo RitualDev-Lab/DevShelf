@@ -1737,5 +1737,17 @@
     "cors": "Yes",
     "rateLimit": "120 requests per minute per IP per server process, shared across the HTTP API. Respect Retry-After on HTTP 429.",
     "https": true
+  },
+  {
+    "name": "AI K-Stock Data (aikstockdata)",
+    "url": "https://aikstockdata.com",
+    "category": "Finance & Crypto",
+    "description": "Free daily end-of-day data for KOSPI, KOSDAQ and KONEX stocks: prior-day settled closing prices, market cap, DART regulatory filings with receipt time (HH:MM), earnings and price history. Read-only JSON/CSV and a hosted MCP server; no sign-up or API key. Data: non-commercial with attribution.",
+    "auth": "No Key",
+    "cors": "Yes",
+    "rateLimit": "No request quota (fair use)",
+    "https": true,
+    "repo": "https://github.com/na77tech-creator/aikstockdata",
+    "statusTags": ["No Card Required"]
   }
 ]
