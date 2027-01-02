@@ -1494,7 +1494,7 @@
   },
   {
     "name": "Inola Resolver",
-    "url": "https://inola.ai/docs/models/resolver/",
+    "url": "https://inola.ai/docs/models/resolver",
     "category": "AI & Machine Learning",
     "description": "Model that answers questions about a document with exact quotes from it. Each quote comes with its position in the text and a confidence. Free plan, no card.",
     "auth": "Free API Key",
