@@ -1509,5 +1509,18 @@
     "codeSigned": false,
     "tags": ["antigravity", "voice", "desktop automation", "mcp", "windows", "ai agents"],
     "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
+  },
+  {
+    "name": "Astron Agent",
+    "category": "Visual agent workflow builder",
+    "description": "Build workflows that connect models to tools and knowledge bases. Publish an Astron Agent workflow and stream its output to an existing application over SSE.",
+    "repo": "https://github.com/iflytek/astron-agent",
+    "url": "https://github.com/iflytek/astron-agent/blob/main/docs/guide/integration.md",
+    "language": "Python, Java and TypeScript / Docker Compose",
+    "license": "Apache-2.0",
+    "auth": "Self-hosted user accounts. Model providers may require credentials.",
+    "freeTier": "Open source. Users provide their own compute. External services may incur charges.",
+    "featured": false,
+    "tags": ["workflow", "agent", "mcp"]
   }
 ]
