@@ -2326,5 +2326,20 @@
     "freeTier": "100% free and open source; runs locally with no service quota.",
     "featured": false,
     "tags": ["python", "cli", "ci", "devops", "logs", "testing", "coding-agents"]
+  },
+  {
+    "name": "Phish Analyzer",
+    "category": "Email Security",
+    "description": "Analyze EML files locally with a Python CLI or Windows desktop app. Inspect sender and attachment warnings and export indicators to JSON or CSV.",
+    "repo": "https://github.com/mrnoisyboy/phish-analyzer",
+    "language": "Python",
+    "license": "MIT",
+    "auth": "No key required for local analysis",
+    "freeTier": "Free and open source. No account or usage quota for local analysis.",
+    "featured": false,
+    "nativeBinary": true,
+    "codeSigned": false,
+    "tags": ["email", "phishing-detection", "python", "cli", "windows"],
+    "statusTags": ["[UNVERIFIED BINARY - UNSIGNED]"]
   }
 ]
